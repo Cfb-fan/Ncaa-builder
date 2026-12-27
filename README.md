@@ -60,4 +60,10 @@ python builder\build.py --root "C:\NCAA 14" --iso "D:\my disc.iso"
 ```
 
 The parts: `builder/` this program, `recomp/` settings and corrections for the translation, `runtime_latest/` what the game runs on (graphics,
-sound, controllers, files, network), `launcher/`, `online/` the league server, `tools/` the disc reader. Credits are in [THIRD_PARTY.md](THIRD_PARTY.md).
+sound, controllers, files, network), `launcher/`, `online/` the league server, `tools/` the disc reader.
+
+## License
+
+This repository's own source is under the [MIT License](LICENSE). Parts that come from other projects keep their own licenses, listed in
+[THIRD_PARTY.md](THIRD_PARTY.md); one section of `recomp/xenonrecomp-ncaa14.patch` is under the GNU GPL. The license doesn't cover
+NCAA Football 14 or the `ncaa14.exe` made from your disc: those contain the game itself and are not ours to license.
