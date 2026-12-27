@@ -1,0 +1,23 @@
+[main]
+file_path = "default.xex"
+out_directory_path = "ppc"
+switch_table_file_path = "switch_tables.toml"
+
+skip_lr = false
+skip_msr = false
+ctr_as_local = false
+xer_as_local = false
+reserved_as_local = false
+cr_as_local = false
+non_argument_as_local = false
+non_volatile_as_local = false
+
+restgprlr_14_address = 0x82FF5750
+savegprlr_14_address = 0x82FF5700
+restfpr_14_address = 0x82FF6F7C
+savefpr_14_address = 0x82FF6F30
+restvmx_14_address = 0x82FF7408
+savevmx_14_address = 0x82FF7170
+restvmx_64_address = 0x82FF749C
+savevmx_64_address = 0x82FF7204
+

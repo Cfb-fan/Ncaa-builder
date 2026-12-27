@@ -1,0 +1,903 @@
+diff --git a/XenonRecomp/recompiler.cpp b/XenonRecomp/recompiler.cpp
+index fa91527..a300fd2 100644
+--- a/XenonRecomp/recompiler.cpp
++++ b/XenonRecomp/recompiler.cpp
+@@ -1,3 +1,4 @@
++#include <fstream>
+ #include "pch.h"
+ #include "recompiler.h"
+ #include <xex_patcher.h>
+@@ -193,6 +194,124 @@ void Recompiler::Analyse()
+         }
+     }
+ 
++    // NCAA14: functions sized by Function::Analyze must not run into a function that .pdata or the config defines.
++    // Without this, a small bl-target function that tail-branches into its neighbour swallows the neighbour's code.
++    std::vector<size_t> knownStarts;
++    for (auto& f : functions) knownStarts.push_back(f.base);
++    std::sort(knownStarts.begin(), knownStarts.end());
++    auto clampToKnown = [&](Function& f)
++        {
++            auto it = std::upper_bound(knownStarts.begin(), knownStarts.end(), f.base);
++            if (it != knownStarts.end() && f.base + f.size > *it)
++                f.size = *it - f.base;
++        };
++
++    // NCAA14: functions that are only ever reached through pointers stored in data (vtables, callback tables) have no
++    // .pdata entry when they are small leaf functions, and are never bl targets, so nothing above discovers them; an
++    // indirect call to one then finds an empty lookup slot. Treat a code address stored in a data section as a function
++    // start when it lies outside every known function and directly follows the end of another (blr / bctr / b / padding).
++    {
++        const Section* code = nullptr;
++        for (const auto& section : image.sections)
++            if (section.flags & SectionFlags_Code) { code = &section; break; }
++
++        // ranges of the functions known so far (.pdata + config), for "is this address inside a function" checks
++        std::vector<std::pair<size_t, size_t>> knownRanges;
++        for (auto& f : functions) knownRanges.push_back({ f.base, f.base + f.size });
++        std::sort(knownRanges.begin(), knownRanges.end());
++        auto insideKnown = [&](size_t a)
++            {
++                auto it = std::upper_bound(knownRanges.begin(), knownRanges.end(), std::make_pair(a, SIZE_MAX));
++                if (it == knownRanges.begin()) return false;
++                --it;
++                return a >= it->first && a < it->second;
++            };
++
++        std::vector<size_t> dataFns;
++        if (code)
++        {
++            const size_t codeLo = code->base, codeHi = code->base + code->size;
++            for (const auto& section : image.sections)
++            {
++                if ((section.flags & SectionFlags_Code) || section.data == nullptr) continue; // skip code and zero-fill sections
++                // a section's virtual size can exceed what the image actually stores; stay inside the loaded image
++                size_t limit = section.size;
++                if (section.base < image.base || section.base >= image.base + image.size) continue;
++                limit = std::min<size_t>(limit, image.base + image.size - section.base);
++                for (size_t off = 0; off + 4 <= limit; off += 4)
++                {
++                    const uint32_t target = ByteSwap(*(uint32_t*)(section.data + off));
++                    if (target < codeLo + 4 || target >= codeHi || (target & 3)) continue;
++                    if (insideKnown(target)) continue; // a known function's start or body
++                    // import stubs (and other named symbols) already have their own handling; replacing them with an
++                    // ordinary recompiled function would cut the game off from the host's kernel implementations
++                    if (auto sym = image.symbols.find(target); sym != image.symbols.end() && sym->address == target) continue;
++                    const uint32_t prev = ByteSwap(*(uint32_t*)(code->data + (target - 4 - codeLo)));
++                    const bool afterEnd = prev == 0x4E800020 || prev == 0x4E800420 || prev == 0 ||
++                        ((prev >> 26) == 18 && (prev & 1) == 0); // blr, bctr, padding, b (no link)
++                    if (afterEnd) dataFns.push_back(target);
++                }
++            }
++        }
++        std::sort(dataFns.begin(), dataFns.end());
++        dataFns.erase(std::unique(dataFns.begin(), dataFns.end()), dataFns.end());
++
++        knownStarts.insert(knownStarts.end(), dataFns.begin(), dataFns.end());
++        std::sort(knownStarts.begin(), knownStarts.end());
++
++        for (size_t address : dataFns)
++        {
++            uint8_t* data = code->data + (address - code->base);
++            auto& fn = functions.emplace_back(Function::Analyze(data, code->base + code->size - address, address));
++            clampToKnown(fn);
++            image.symbols.emplace(fmt::format("sub_{:X}", fn.base), fn.base, fn.size, Symbol_Function);
++        }
++        fmt::println("Found {} functions reachable only through data pointers", dataFns.size());
++
++        // NCAA14: code addresses the program builds as constants (lis/addi) and stores at run time -- e.g. the handler
++        // table of a bytecode interpreter -- are called indirectly but can lie inside a larger .pdata function. Give
++        // each one its own entry point (the containing function keeps its copy of the code). List: one hex address
++        // per line, in the file named by NCAA_EXTRA_ENTRIES.
++        if (const char* extra = getenv("NCAA_EXTRA_ENTRIES"); extra && code)
++        {
++            std::ifstream in(extra);
++            std::vector<size_t> extraFns;
++            std::string line;
++            while (std::getline(in, line))
++            {
++                if (line.empty()) continue;
++                size_t a = std::stoull(line, nullptr, 16);
++                if (a < code->base || a >= code->base + code->size || (a & 3)) continue;
++                if (auto sym = image.symbols.find(a); sym != image.symbols.end() && sym->address == a) continue;
++                extraFns.push_back(a);
++            }
++            std::sort(extraFns.begin(), extraFns.end());
++            extraFns.erase(std::unique(extraFns.begin(), extraFns.end()), extraFns.end());
++            knownStarts.insert(knownStarts.end(), extraFns.begin(), extraFns.end());
++            std::sort(knownStarts.begin(), knownStarts.end());
++            size_t added = 0, skipped = 0;
++            for (size_t address : extraFns)
++            {
++                uint8_t* data = code->data + (address - code->base);
++                if (getenv("NCAA_EXTRA_TRACE")) fprintf(stderr, "extra %zX\n", address);
++                // bound the analysis to the next known function start, so a bad entry can't wander off
++                auto next = std::upper_bound(knownStarts.begin(), knownStarts.end(), address);
++                size_t limit = (next != knownStarts.end() ? *next : code->base + code->size) - address;
++                // a fixed range (up to the next known start) instead of Function::Analyze, which can loop on code
++                // that is the middle of another function
++                (void)data;
++                Function fn;
++                fn.base = address;
++                fn.size = std::min<size_t>(limit, 0x4000);
++                if (fn.size == 0 || fn.size > 0x8000) { skipped++; continue; } // not a plausible handler: leave it
++                functions.push_back(fn);
++                image.symbols.emplace(fmt::format("sub_{:X}", fn.base), fn.base, fn.size, Symbol_Function);
++                added++;
++            }
++            fmt::println("Added {} entry points from {} ({} skipped)", added, extra, skipped);
++        }
++    }
++
+     for (const auto& section : image.sections)
+     {
+         if (!(section.flags & SectionFlags_Code))
+@@ -214,6 +333,7 @@ void Recompiler::Analyse()
+                 {
+                     auto data = section.data + address - section.base;
+                     auto& fn = functions.emplace_back(Function::Analyze(data, section.base + section.size - address, address));
++                    clampToKnown(fn);
+                     image.symbols.emplace(fmt::format("sub_{:X}", fn.base), fn.base, fn.size, Symbol_Function);
+                 }
+             }
+@@ -243,6 +363,7 @@ void Recompiler::Analyse()
+             else
+             {
+                 auto& fn = functions.emplace_back(Function::Analyze(data, dataEnd - data, base));
++                clampToKnown(fn);
+                 image.symbols.emplace(fmt::format("sub_{:X}", fn.base), fn.base, fn.size, Symbol_Function);
+ 
+                 base += fn.size;
+@@ -404,6 +525,23 @@ bool Recompiler::Recompile(
+             }
+         };
+ 
++    // NCAA14: CTR branches whose target lies outside the analyzed function become tail calls (like printConditionalBranch).
++    auto printCtrBranch = [&](const std::string& cond, size_t target)
++        {
++            if (target < fn.base || target >= fn.base + fn.size)
++            {
++                println("\tif ({}) {{", cond);
++                print("\t");
++                printFunctionCall(target);
++                println("\t\treturn;");
++                println("\t}}");
++            }
++            else
++            {
++                println("\tif ({}) goto loc_{:X};", cond, target);
++            }
++        };
++
+     auto printConditionalBranch = [&](bool not_, const std::string_view& cond)
+         {
+             if (insn.operands[1] < fn.base || insn.operands[1] >= fn.base + fn.size)
+@@ -649,7 +787,7 @@ bool Recompiler::Recompile(
+ 
+     case PPC_INST_BDZ:
+         println("\t--{}.u64;", ctr());
+-        println("\tif ({}.u32 == 0) goto loc_{:X};", ctr(), insn.operands[0]);
++        printCtrBranch(fmt::format("{}.u32 == 0", ctr()), insn.operands[0]);
+         break;
+ 
+     case PPC_INST_BDZLR:
+@@ -659,15 +797,263 @@ bool Recompiler::Recompile(
+ 
+     case PPC_INST_BDNZ:
+         println("\t--{}.u64;", ctr());
+-        println("\tif ({}.u32 != 0) goto loc_{:X};", ctr(), insn.operands[0]);
++        printCtrBranch(fmt::format("{}.u32 != 0", ctr()), insn.operands[0]);
+         break;
+ 
+     case PPC_INST_BDNZF:
+         // NOTE: assuming eq here as a shortcut because all the instructions in the game do that
+         println("\t--{}.u64;", ctr());
+-        println("\tif ({}.u32 != 0 && !{}.eq) goto loc_{:X};", ctr(), cr(insn.operands[0] / 4), insn.operands[1]);
++        printCtrBranch(fmt::format("{}.u32 != 0 && !{}.{}", ctr(), cr(insn.operands[0] / 4), (const char*[]){"lt","gt","eq","so"}[insn.operands[0] % 4]), insn.operands[1]);
++        break;
++
++    // ===== NCAA14 port: instructions missing from upstream XenonRecomp =====
++    case PPC_INST_BDZF:
++    case PPC_INST_BDNZT:
++    {
++        static const char* crBits[] = { "lt", "gt", "eq", "so" };
++        const bool isBdzf = insn.opcode->id == PPC_INST_BDZF;
++        println("\t--{}.u64;", ctr());
++        printCtrBranch(fmt::format("{}.u32 {} 0 && {}{}.{}", ctr(), isBdzf ? "==" : "!=", isBdzf ? "!" : "",
++            cr(insn.operands[0] / 4), crBits[insn.operands[0] % 4]), insn.operands[1]);
++        break;
++    }
++
++    case PPC_INST_BSO:
++        printConditionalBranch(false, "so");
++        break;
++
++    case PPC_INST_BNS:
++        printConditionalBranch(true, "so");
++        break;
++
++    // --- D-form update loads/stores: rD, d, rA ---
++    case PPC_INST_LHZU:
++    case PPC_INST_LHAU:
++    case PPC_INST_STHU:
++    case PPC_INST_LFSU:
++    case PPC_INST_LFDU:
++    case PPC_INST_STFSU:
++    case PPC_INST_STFDU:
++    // --- X-form update loads/stores: rD, rA, rB ---
++    case PPC_INST_LBZUX:
++    case PPC_INST_LHZUX:
++    case PPC_INST_LWZUX:
++    case PPC_INST_LFSUX:
++    case PPC_INST_LFDUX:
++    case PPC_INST_STBUX:
++    case PPC_INST_STHUX:
++    case PPC_INST_STFSUX:
++    case PPC_INST_STFDUX:
++    case PPC_INST_STDUX:
++    {
++        const auto id = insn.opcode->id;
++        const bool xform = id == PPC_INST_LBZUX || id == PPC_INST_LHZUX || id == PPC_INST_LWZUX || id == PPC_INST_LFSUX ||
++            id == PPC_INST_LFDUX || id == PPC_INST_STBUX || id == PPC_INST_STHUX || id == PPC_INST_STFSUX ||
++            id == PPC_INST_STFDUX || id == PPC_INST_STDUX;
++        size_t rA;
++        if (xform)
++        {
++            rA = insn.operands[1];
++            println("\t{} = {}.u32 + {}.u32;", ea(), r(insn.operands[1]), r(insn.operands[2]));
++        }
++        else
++        {
++            rA = insn.operands[2];
++            println("\t{} = {} + {}.u32;", ea(), int32_t(insn.operands[1]), r(insn.operands[2]));
++        }
++        const auto d = insn.operands[0];
++        switch (id)
++        {
++        case PPC_INST_LBZUX: println("\t{}.u64 = PPC_LOAD_U8({});", r(d), ea()); break;
++        case PPC_INST_LHZU:
++        case PPC_INST_LHZUX: println("\t{}.u64 = PPC_LOAD_U16({});", r(d), ea()); break;
++        case PPC_INST_LHAU: println("\t{}.s64 = int16_t(PPC_LOAD_U16({}));", r(d), ea()); break;
++        case PPC_INST_LWZUX: println("\t{}.u64 = PPC_LOAD_U32({});", r(d), ea()); break;
++        case PPC_INST_LFSU:
++        case PPC_INST_LFSUX:
++            printSetFlushMode(false);
++            println("\t{}.u32 = PPC_LOAD_U32({});", temp(), ea());
++            println("\t{}.f64 = double({}.f32);", f(d), temp());
++            break;
++        case PPC_INST_LFDU:
++        case PPC_INST_LFDUX: println("\t{}.u64 = PPC_LOAD_U64({});", f(d), ea()); break;
++        case PPC_INST_STBUX: println("\tPPC_STORE_U8({}, {}.u8);", ea(), r(d)); break;
++        case PPC_INST_STHU:
++        case PPC_INST_STHUX: println("\tPPC_STORE_U16({}, {}.u16);", ea(), r(d)); break;
++        case PPC_INST_STDUX: println("\tPPC_STORE_U64({}, {}.u64);", ea(), r(d)); break;
++        case PPC_INST_STFSU:
++        case PPC_INST_STFSUX:
++            printSetFlushMode(false);
++            println("\t{}.f32 = float({}.f64);", temp(), f(d));
++            println("\tPPC_STORE_U32({}, {}.u32);", ea(), temp());
++            break;
++        case PPC_INST_STFDU:
++        case PPC_INST_STFDUX: println("\tPPC_STORE_U64({}, {}.u64);", ea(), f(d)); break;
++        }
++        println("\t{}.u32 = {};", r(rA), ea());
++        break;
++    }
++
++    // --- integer ---
++    case PPC_INST_EQV:
++        println("\t{}.u64 = ~({}.u64 ^ {}.u64);", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.compare<int32_t>({}.s32, 0, {});", cr(0), r(insn.operands[0]), xer());
++        break;
++
++    case PPC_INST_ADDC:
++        println("\t{}.ca = {}.u32 + {}.u32 < {}.u32;", xer(), r(insn.operands[1]), r(insn.operands[2]), r(insn.operands[1]));
++        println("\t{}.u64 = {}.u64 + {}.u64;", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.compare<int32_t>({}.s32, 0, {});", cr(0), r(insn.operands[0]), xer());
++        break;
++
++    case PPC_INST_ADDME:
++        println("\t{}.u64 = {}.u64 + {}.ca - 1;", temp(), r(insn.operands[1]), xer());
++        println("\t{}.ca = ({}.u32 != 0) | {}.ca;", xer(), r(insn.operands[1]), xer());
++        println("\t{}.u64 = {}.u64;", r(insn.operands[0]), temp());
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.compare<int32_t>({}.s32, 0, {});", cr(0), r(insn.operands[0]), xer());
++        break;
++
++    case PPC_INST_SUBFZE:
++        println("\t{}.u64 = ~{}.u64 + {}.ca;", temp(), r(insn.operands[1]), xer());
++        println("\t{}.ca = ({}.u32 == 0) & {}.ca;", xer(), r(insn.operands[1]), xer());
++        println("\t{}.u64 = {}.u64;", r(insn.operands[0]), temp());
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.compare<int32_t>({}.s32, 0, {});", cr(0), r(insn.operands[0]), xer());
+         break;
+ 
++    case PPC_INST_MULHD:
++        println("\t{}.s64 = int64_t((__int128({}.s64) * __int128({}.s64)) >> 64);", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
++        break;
++
++    case PPC_INST_MULHDU:
++        println("\t{}.u64 = uint64_t(((unsigned __int128){}.u64 * (unsigned __int128){}.u64) >> 64);", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
++        break;
++
++    // --- floating point ---
++    case PPC_INST_FRSQRTE:
++        printSetFlushMode(false);
++        println("\t{}.f64 = 1.0 / sqrt({}.f64);", f(insn.operands[0]), f(insn.operands[1]));
++        break;
++
++    // --- VMX / VMX128 ---
++    case PPC_INST_VNOR:
++    case PPC_INST_VNOR128:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_xor_si128(simde_mm_or_si128(simde_mm_load_si128((simde__m128i*){}.u8), simde_mm_load_si128((simde__m128i*){}.u8)), simde_mm_set1_epi32(-1)));", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]));
++        break;
++
++    case PPC_INST_VSUBUBM:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_sub_epi8(simde_mm_load_si128((simde__m128i*){}.u8), simde_mm_load_si128((simde__m128i*){}.u8)));", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]));
++        break;
++
++    case PPC_INST_VSUBUWM:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u32, simde_mm_sub_epi32(simde_mm_load_si128((simde__m128i*){}.u32), simde_mm_load_si128((simde__m128i*){}.u32)));", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]));
++        break;
++
++    case PPC_INST_VSUBUWS:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u32, simde_mm_sub_epi32(simde_mm_max_epu32(simde_mm_load_si128((simde__m128i*){}.u32), simde_mm_load_si128((simde__m128i*){}.u32)), simde_mm_load_si128((simde__m128i*){}.u32)));", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]), v(insn.operands[2]));
++        break;
++
++    case PPC_INST_VADDSWS:
++        for (size_t i = 0; i < 4; i++)
++            println("\t{}.s64 = int64_t({}.s32[{}]) + int64_t({}.s32[{}]); {}.s32[{}] = int32_t({}.s64 > INT_MAX ? INT_MAX : {}.s64 < INT_MIN ? INT_MIN : {}.s64);",
++                temp(), v(insn.operands[1]), i, v(insn.operands[2]), i, v(insn.operands[0]), i, temp(), temp(), temp());
++        break;
++
++    case PPC_INST_VSL:
++    case PPC_INST_VSLO:
++    case PPC_INST_VSLO128:
++    case PPC_INST_VSRO128:
++    {
++        // Registers are stored byte-reversed, so the 128-bit little-endian value equals the PPC big-endian value.
++        const auto id = insn.opcode->id;
++        const char* amount = id == PPC_INST_VSL ? "({}.u8[0] & 0x7)" : "(({}.u8[0] >> 3) & 0xF) * 8";
++        println("\t{{");
++        println("\t\tunsigned __int128 x_;");
++        println("\t\tmemcpy(&x_, {}.u8, 16);", v(insn.operands[1]));
++        println("\t\tx_ {}= {};", id == PPC_INST_VSRO128 ? ">>" : "<<", fmt::format(fmt::runtime(amount), v(insn.operands[2])));
++        println("\t\tmemcpy({}.u8, &x_, 16);", v(insn.operands[0]));
++        println("\t}}");
++        break;
++    }
++
++    case PPC_INST_VSRB:
++        for (size_t i = 0; i < 16; i++)
++            println("\t{}.u8[{}] = {}.u8[{}] >> ({}.u8[{}] & 0x7);", v(insn.operands[0]), i, v(insn.operands[1]), i, v(insn.operands[2]), i);
++        break;
++
++    case PPC_INST_VRLW128:
++        for (size_t i = 0; i < 4; i++)
++            println("\t{}.u32 = {}.u32[{}] & 0x1F; {}.u32[{}] = ({}.u32[{}] << {}.u32) | ({}.u32[{}] >> ((32 - {}.u32) & 0x1F));", temp(), v(insn.operands[2]), i, v(insn.operands[0]), i, v(insn.operands[1]), i, temp(), v(insn.operands[1]), i, temp());
++        break;
++
++    case PPC_INST_VCMPGTUW:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_cmpgt_epi32(simde_mm_xor_si128(simde_mm_load_si128((simde__m128i*){}.u32), simde_mm_set1_epi32(INT_MIN)), simde_mm_xor_si128(simde_mm_load_si128((simde__m128i*){}.u32), simde_mm_set1_epi32(INT_MIN))));", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]));
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.setFromMask(simde_mm_load_ps({}.f32), 0xF);", cr(6), v(insn.operands[0]));
++        break;
++
++    case PPC_INST_VCMPGTSW:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_cmpgt_epi32(simde_mm_load_si128((simde__m128i*){}.u32), simde_mm_load_si128((simde__m128i*){}.u32)));", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]));
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.setFromMask(simde_mm_load_ps({}.f32), 0xF);", cr(6), v(insn.operands[0]));
++        break;
++
++    case PPC_INST_VCMPGTSB:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_cmpgt_epi8(simde_mm_load_si128((simde__m128i*){}.u8), simde_mm_load_si128((simde__m128i*){}.u8)));", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]));
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.setFromMask(simde_mm_load_si128((simde__m128i*){}.u8), 0xFFFF);", cr(6), v(insn.operands[0]));
++        break;
++
++    case PPC_INST_VCMPEQUH:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_cmpeq_epi16(simde_mm_load_si128((simde__m128i*){}.u16), simde_mm_load_si128((simde__m128i*){}.u16)));", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]));
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.setFromMask(simde_mm_load_si128((simde__m128i*){}.u8), 0xFFFF);", cr(6), v(insn.operands[0]));
++        break;
++
++    case PPC_INST_VMAXUB:
++    case PPC_INST_VMINUB:
++    case PPC_INST_VMAXSB:
++    case PPC_INST_VMINSB:
++    {
++        const auto id = insn.opcode->id;
++        const char* op = id == PPC_INST_VMAXUB ? "max_epu8" : id == PPC_INST_VMINUB ? "min_epu8" : id == PPC_INST_VMAXSB ? "max_epi8" : "min_epi8";
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_{}(simde_mm_load_si128((simde__m128i*){}.u8), simde_mm_load_si128((simde__m128i*){}.u8)));", v(insn.operands[0]), op, v(insn.operands[1]), v(insn.operands[2]));
++        break;
++    }
++
++    // Packs: PPC puts vA in the high half; storage is reversed, so vB is passed first (same as upstream VPKSHUS).
++    case PPC_INST_VPKSWSS128:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_packs_epi32(simde_mm_load_si128((simde__m128i*){}.s32), simde_mm_load_si128((simde__m128i*){}.s32)));", v(insn.operands[0]), v(insn.operands[2]), v(insn.operands[1]));
++        break;
++
++    case PPC_INST_VPKSHSS128:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_packs_epi16(simde_mm_load_si128((simde__m128i*){}.s16), simde_mm_load_si128((simde__m128i*){}.s16)));", v(insn.operands[0]), v(insn.operands[2]), v(insn.operands[1]));
++        break;
++
++    case PPC_INST_VPKUWUS128:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_packus_epi32(simde_mm_min_epu32(simde_mm_load_si128((simde__m128i*){}.u32), simde_mm_set1_epi32(0xFFFF)), simde_mm_min_epu32(simde_mm_load_si128((simde__m128i*){}.u32), simde_mm_set1_epi32(0xFFFF))));", v(insn.operands[0]), v(insn.operands[2]), v(insn.operands[1]));
++        break;
++
++    case PPC_INST_VPKUHUS128:
++        println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_packus_epi16(simde_mm_min_epu16(simde_mm_load_si128((simde__m128i*){}.u16), simde_mm_set1_epi16(0xFF)), simde_mm_min_epu16(simde_mm_load_si128((simde__m128i*){}.u16), simde_mm_set1_epi16(0xFF))));", v(insn.operands[0]), v(insn.operands[2]), v(insn.operands[1]));
++        break;
++
++    case PPC_INST_VCFPUXWS128:
++        printSetFlushMode(true);
++        for (size_t i = 0; i < 4; i++)
++            println("\t{}.f64 = double({}.f32[{}]) * {}.0; {}.u32[{}] = ({}.f64 != {}.f64 || {}.f64 <= 0.0) ? 0u : ({}.f64 >= 4294967295.0 ? 0xFFFFFFFFu : uint32_t({}.f64));",
++                temp(), v(insn.operands[1]), i, 1u << insn.operands[2], v(insn.operands[0]), i, temp(), temp(), temp(), temp(), temp());
++        break;
++
++    case PPC_INST_VRFIP128:
++        printSetFlushMode(true);
++        println("\tsimde_mm_store_ps({}.f32, simde_mm_round_ps(simde_mm_load_ps({}.f32), SIMDE_MM_FROUND_TO_POS_INF | SIMDE_MM_FROUND_NO_EXC));", v(insn.operands[0]), v(insn.operands[1]));
++        break;
++    // ===== end NCAA14 additions =====
++
+     case PPC_INST_BEQ:
+         printConditionalBranch(false, "eq");
+         break;
+@@ -712,7 +1098,9 @@ bool Recompiler::Recompile(
+         break;
+ 
+     case PPC_INST_BLRL:
+-        println("__builtin_debugtrap();");
++        // call the address in LR, with LR set to the next instruction
++        println("\t{{ uint32_t target = uint32_t(ctx.lr); ctx.lr = 0x{:X}; PPC_CALL_INDIRECT_FUNC(target); }}", base + 4);
++        csrState = CSRState::Unknown;
+         break;
+ 
+     case PPC_INST_BLT:
+@@ -827,23 +1215,23 @@ bool Recompiler::Recompile(
+         break;
+ 
+     case PPC_INST_DIVD:
+-        println("\t{}.s64 = {}.s64 / {}.s64;", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
++        println("\t{}.s64 = PPC_SAFE_DIV({}.s64, {}.s64);", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
+         break;
+ 
+     case PPC_INST_DIVDU:
+-        println("\t{}.u64 = {}.u64 / {}.u64;", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
++        println("\t{}.u64 = PPC_SAFE_DIV({}.u64, {}.u64);", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
+         if (strchr(insn.opcode->name, '.'))
+             println("\t{}.compare<int32_t>({}.s32, 0, {});", cr(0), r(insn.operands[0]), xer());
+         break;
+ 
+     case PPC_INST_DIVW:
+-        println("\t{}.s32 = {}.s32 / {}.s32;", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
++        println("\t{}.s32 = PPC_SAFE_DIV({}.s32, {}.s32);", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
+         if (strchr(insn.opcode->name, '.'))
+             println("\t{}.compare<int32_t>({}.s32, 0, {});", cr(0), r(insn.operands[0]), xer());
+         break;
+ 
+     case PPC_INST_DIVWU:
+-        println("\t{}.u32 = {}.u32 / {}.u32;", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
++        println("\t{}.u32 = PPC_SAFE_DIV({}.u32, {}.u32);", r(insn.operands[0]), r(insn.operands[1]), r(insn.operands[2]));
+         if (strchr(insn.opcode->name, '.'))
+             println("\t{}.compare<int32_t>({}.s32, 0, {});", cr(0), r(insn.operands[0]), xer());
+         break;
+@@ -1133,6 +1521,7 @@ bool Recompiler::Recompile(
+         println("\t{}.s64 = {};", r(insn.operands[0]), int32_t(insn.operands[1] << 16));
+         break;
+ 
++    case PPC_INST_LVEHX:
+     case PPC_INST_LVEWX:
+     case PPC_INST_LVEWX128:
+     case PPC_INST_LVX:
+@@ -1260,7 +1649,7 @@ bool Recompiler::Recompile(
+         break;
+ 
+     case PPC_INST_MFTB:
+-        println("\t{}.u64 = __rdtsc();", r(insn.operands[0]));
++        println("\t{}.u64 = ppc_mftb();", r(insn.operands[0]));
+         break;
+ 
+     case PPC_INST_MR:
+@@ -1369,6 +1758,8 @@ bool Recompiler::Recompile(
+ 
+     case PPC_INST_RLDICL:
+         println("\t{}.u64 = __builtin_rotateleft64({}.u64, {}) & 0x{:X};", r(insn.operands[0]), r(insn.operands[1]), insn.operands[2], ComputeMask(insn.operands[3], 63));
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.compare<int64_t>({}.s64, 0, {});", cr(0), r(insn.operands[0]), xer());
+         break;
+ 
+     case PPC_INST_RLDICR:
+@@ -1386,6 +1777,8 @@ bool Recompiler::Recompile(
+     {
+         const uint64_t mask = ComputeMask(insn.operands[3] + 32, insn.operands[4] + 32);
+         println("\t{}.u64 = (__builtin_rotateleft32({}.u32, {}) & 0x{:X}) | ({}.u64 & 0x{:X});", r(insn.operands[0]), r(insn.operands[1]), insn.operands[2], mask, r(insn.operands[0]), ~mask);
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.compare<int32_t>({}.s32, 0, {});", cr(0), r(insn.operands[0]), xer());
+         break;
+     }
+ 
+@@ -1769,6 +2162,7 @@ bool Recompiler::Recompile(
+         println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_and_si128(simde_mm_load_si128((simde__m128i*){}.u8), simde_mm_load_si128((simde__m128i*){}.u8)));", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]));
+         break;
+ 
++    case PPC_INST_VANDC:
+     case PPC_INST_VANDC128:
+         println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_andnot_si128(simde_mm_load_si128((simde__m128i*){}.u8), simde_mm_load_si128((simde__m128i*){}.u8)));", v(insn.operands[0]), v(insn.operands[2]), v(insn.operands[1]));
+         break;
+@@ -1831,7 +2225,10 @@ bool Recompiler::Recompile(
+ 
+     case PPC_INST_VCMPBFP:
+     case PPC_INST_VCMPBFP128:
+-        println("\t__builtin_debugtrap();");
++        printSetFlushMode(true);
++        println("\tppc_vcmpbfp({}, {}, {});", v(insn.operands[0]), v(insn.operands[1]), v(insn.operands[2]));
++        if (strchr(insn.opcode->name, '.'))
++            println("\t{}.setFromMask(simde_mm_load_ps({}.f32), 0xF);", cr(6), v(insn.operands[0]));
+         break;
+ 
+     case PPC_INST_VCMPEQFP:
+@@ -2037,7 +2434,7 @@ bool Recompiler::Recompile(
+             break;
+ 
+         default:
+-            println("\t__builtin_debugtrap();");
++            println("\tppc_vpkd3d({}, {}, {}, {}, {});", v(insn.operands[0]), v(insn.operands[1]), insn.operands[2], insn.operands[3], insn.operands[4]);
+             break;
+         }
+         break;
+@@ -2087,6 +2484,7 @@ bool Recompiler::Recompile(
+         println("\tsimde_mm_store_ps({}.f32, simde_mm_div_ps(simde_mm_set1_ps(1), simde_mm_sqrt_ps(simde_mm_load_ps({}.f32))));", v(insn.operands[0]), v(insn.operands[1]));
+         break;
+ 
++    case PPC_INST_VSEL128:
+     case PPC_INST_VSEL:
+         println("\tsimde_mm_store_si128((simde__m128i*){}.u8, simde_mm_or_si128(simde_mm_andnot_si128(simde_mm_load_si128((simde__m128i*){}.u8), simde_mm_load_si128((simde__m128i*){}.u8)), simde_mm_and_si128(simde_mm_load_si128((simde__m128i*){}.u8), simde_mm_load_si128((simde__m128i*){}.u8))));", v(insn.operands[0]), v(insn.operands[3]), v(insn.operands[1]), v(insn.operands[3]), v(insn.operands[2]));
+         break;
+@@ -2213,7 +2611,7 @@ bool Recompiler::Recompile(
+             break;
+ 
+         default:
+-            println("\t__builtin_debugtrap();");
++            println("\tppc_vupkd3d({}, {}, {});", v(insn.operands[0]), v(insn.operands[1]), insn.operands[2] >> 2);
+             break;
+         }
+         break;
+diff --git a/XenonUtils/ppc_context.h b/XenonUtils/ppc_context.h
+index 31a86cd..305781d 100644
+--- a/XenonUtils/ppc_context.h
++++ b/XenonUtils/ppc_context.h
+@@ -6,6 +6,8 @@
+ #endif
+ 
+ #include <climits>
++#include <limits>
++#include <type_traits>
+ #include <cmath>
+ #include <csetjmp>
+ #include <cstdint>
+@@ -688,6 +690,145 @@ inline simde__m128i simde_mm_vsr(simde__m128i a, simde__m128i b)
+     return simde_mm_castps_si128(simde_mm_insert_ps(simde_mm_castsi128_ps(simde_mm_srl_epi64(a, b)), simde_mm_castsi128_ps(simde_mm_srl_epi64(simde_mm_srli_si128(a, 4), b)), 0x10));
+ }
+ 
++
++// ---- NCAA14: Xbox 360 D3D vector pack/unpack (vpkd3d128 / vupkd3d128) and vcmpbfp.
++// Vectors are stored reversed: guest element k lives in host element 3 - k. Normalized integers use the Xenos
++// encoding 3.0 + n * 2^-22 (as float bits: 0x40400000 + n). Xenos half floats have no inf/NaN: exponent 31 is an
++// ordinary exponent.
++inline float ppc_xenos_half_to_float(uint16_t h)
++{
++    uint32_t sign = uint32_t(h & 0x8000) << 16, exp = (h >> 10) & 0x1F, mant = h & 0x3FF, bits;
++    if (exp == 0)
++    {
++        if (mant == 0) bits = sign;
++        else
++        {
++            int e = -1;
++            do { e++; mant <<= 1; } while (!(mant & 0x400));
++            bits = sign | uint32_t(127 - 15 - e) << 23 | (mant & 0x3FF) << 13;
++        }
++    }
++    else bits = sign | (exp + 127 - 15) << 23 | mant << 13;
++    float f; memcpy(&f, &bits, 4); return f;
++}
++
++inline uint16_t ppc_xenos_float_to_half(float f)
++{
++    uint32_t bits; memcpy(&bits, &f, 4);
++    uint32_t sign = (bits >> 16) & 0x8000, abs = bits & 0x7FFFFFFF;
++    if (abs != abs || abs > 0x477FE000) return uint16_t(sign | 0x7FFF); // NaN or too large: saturate (no inf)
++    int32_t exp = int32_t(abs >> 23) - 127 + 15;
++    uint32_t mant = abs & 0x7FFFFF;
++    if (exp <= 0)
++    {
++        if (exp < -10) return uint16_t(sign);
++        mant |= 0x800000;
++        return uint16_t(sign | (mant >> (14 - exp)));
++    }
++    return uint16_t(sign | uint32_t(exp) << 10 | (mant >> 13));
++}
++
++inline uint32_t ppc_clamp_bits(uint32_t v, uint32_t lo, uint32_t hi)
++{
++    // the encoded values are positive floats, which order like their bit patterns
++    float f, flo, fhi; memcpy(&f, &v, 4); memcpy(&flo, &lo, 4); memcpy(&fhi, &hi, 4);
++    if (!(f >= flo)) return lo;
++    if (f > fhi) return hi;
++    return v;
++}
++
++// type: 0 D3DCOLOR, 1 SHORT2, 2 2101010, 3 FLOAT16_2, 4 SHORT4, 5 FLOAT16_4
++inline void ppc_vupkd3d(PPCVRegister& d, const PPCVRegister& s, uint32_t type)
++{
++    PPCVRegister r;
++    switch (type)
++    {
++    case 2: // x,y,z: signed 10-bit, w: unsigned 2-bit, packed in guest word 3
++    {
++        uint32_t p = s.u32[0];
++        for (int k = 0; k < 3; k++)
++        {
++            int32_t n = int32_t((p >> (10 * k)) & 0x3FF);
++            if (n & 0x200) n -= 0x400;
++            r.u32[3 - k] = 0x40400000u + uint32_t(n);
++        }
++        r.u32[0] = 0x3F800000u + (p >> 30);
++        break;
++    }
++    case 3: // two halves in guest word 3 (x high), z = 0, w = 1
++        r.f32[3] = ppc_xenos_half_to_float(s.u16[1]);
++        r.f32[2] = ppc_xenos_half_to_float(s.u16[0]);
++        r.f32[1] = 0.0f;
++        r.f32[0] = 1.0f;
++        break;
++    case 4: // four shorts in guest words 2-3
++        for (int i = 0; i < 4; i++) r.u32[i] = 0x40400000u + uint32_t(int32_t(s.s16[i]));
++        break;
++    case 5: // four halves in guest words 2-3
++        for (int i = 0; i < 4; i++) r.f32[i] = ppc_xenos_half_to_float(s.u16[i]);
++        break;
++    default:
++        r = s;
++        break;
++    }
++    d = r;
++}
++
++// Packs s by type, then places the 32-bit (pack 1) or 64-bit (pack 2) result into d at position `shift`.
++inline void ppc_vpkd3d(PPCVRegister& d, const PPCVRegister& s, uint32_t type, uint32_t pack, uint32_t shift)
++{
++    uint32_t hi = 0, lo = 0; // guest word 2 / word 3 of the packed value
++    switch (type)
++    {
++    case 2:
++        lo = (ppc_clamp_bits(s.u32[3], 0x403FFE01, 0x404001FF) & 0x3FF)
++           | (ppc_clamp_bits(s.u32[2], 0x403FFE01, 0x404001FF) & 0x3FF) << 10
++           | (ppc_clamp_bits(s.u32[1], 0x403FFE01, 0x404001FF) & 0x3FF) << 20
++           | (ppc_clamp_bits(s.u32[0], 0x3F800000, 0x3F800003) & 0x3) << 30;
++        break;
++    case 3:
++        lo = uint32_t(ppc_xenos_float_to_half(s.f32[3])) << 16 | ppc_xenos_float_to_half(s.f32[2]);
++        break;
++    case 4:
++        hi = (ppc_clamp_bits(s.u32[3], 0x403F8001, 0x40407FFF) & 0xFFFF) << 16 | (ppc_clamp_bits(s.u32[2], 0x403F8001, 0x40407FFF) & 0xFFFF);
++        lo = (ppc_clamp_bits(s.u32[1], 0x403F8001, 0x40407FFF) & 0xFFFF) << 16 | (ppc_clamp_bits(s.u32[0], 0x403F8001, 0x40407FFF) & 0xFFFF);
++        break;
++    case 5:
++        hi = uint32_t(ppc_xenos_float_to_half(s.f32[3])) << 16 | ppc_xenos_float_to_half(s.f32[2]);
++        lo = uint32_t(ppc_xenos_float_to_half(s.f32[1])) << 16 | ppc_xenos_float_to_half(s.f32[0]);
++        break;
++    }
++    if (pack == 2 && shift < 3) { d.u32[1 + shift] = hi; d.u32[shift] = lo; }
++    else d.u32[shift & 3] = lo;
++}
++
++// vcmpbfp: per element, bit 31 = !(a <= b), bit 30 = !(a >= -b)
++inline void ppc_vcmpbfp(PPCVRegister& d, const PPCVRegister& a, const PPCVRegister& b)
++{
++    PPCVRegister r;
++    for (int i = 0; i < 4; i++)
++        r.u32[i] = (a.f32[i] <= b.f32[i] ? 0u : 0x80000000u) | (a.f32[i] >= -b.f32[i] ? 0u : 0x40000000u);
++    d = r;
++}
++
++// Integer division as the CPU does it: dividing by zero (or the most negative value by -1) does not trap on the
++// Xenon, it just gives an undefined result; on x86 it would crash the process. Use 0 / the dividend.
++template <typename T>
++inline T ppc_safe_div_impl(T a, T b)
++{
++    if (b == 0) return T(0);
++    if constexpr (std::is_signed_v<T>)
++        if (b == T(-1) && a == std::numeric_limits<T>::min()) return a;
++    return a / b;
++}
++#define PPC_SAFE_DIV(a, b) ppc_safe_div_impl<decltype((a) / (b))>((a), (b))
++
++// mftb reads the guest time base, provided by the host runtime at the Xbox 360's 50 MHz
++#ifndef ppc_mftb
++unsigned long long ppc_mftb_raw();
++#define ppc_mftb() ((uint64_t)ppc_mftb_raw())
++#endif
++
+ #if defined(__aarch64__) || defined(_M_ARM64)
+ inline uint64_t __rdtsc()
+ {
+diff --git a/thirdparty/disasm/ppc-dis.c b/thirdparty/disasm/ppc-dis.c
+index 3e224b4..00a3d13 100644
+--- a/thirdparty/disasm/ppc-dis.c
++++ b/thirdparty/disasm/ppc-dis.c
+@@ -2184,90 +2184,90 @@ const struct powerpc_opcode powerpc_opcodes[] = {
+ { "twi",     OP(3),	OP_MASK,	PPCCOM,		{ TO, RA, SI }, PPC_INST_TWI },
+ { "ti",      OP(3),	OP_MASK,	PWRCOM,		{ TO, RA, SI }, PPC_INST_TI },
+ 
+-{ "macchw",	XO(4,172,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHW },
+-{ "macchw.",	XO(4,172,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHW },
+-{ "macchwo",	XO(4,172,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWO },
+-{ "macchwo.",	XO(4,172,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWO },
+-{ "macchws",	XO(4,236,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWS },
+-{ "macchws.",	XO(4,236,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWS },
+-{ "macchwso",	XO(4,236,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSO },
+-{ "macchwso.",	XO(4,236,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSO },
+-{ "macchwsu",	XO(4,204,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSU },
+-{ "macchwsu.",	XO(4,204,0,1), XO_MASK, PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSU },
+-{ "macchwsuo",	XO(4,204,1,0), XO_MASK, PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSUO },
+-{ "macchwsuo.",	XO(4,204,1,1), XO_MASK, PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSUO },
+-{ "macchwu",	XO(4,140,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWU },
+-{ "macchwu.",	XO(4,140,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWU },
+-{ "macchwuo",	XO(4,140,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWUO },
+-{ "macchwuo.",	XO(4,140,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWUO },
+-{ "machhw",	XO(4,44,0,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHW },
+-{ "machhw.",	XO(4,44,0,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHW },
+-{ "machhwo",	XO(4,44,1,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWO },
+-{ "machhwo.",	XO(4,44,1,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWO },
+-{ "machhws",	XO(4,108,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWS },
+-{ "machhws.",	XO(4,108,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWS },
+-{ "machhwso",	XO(4,108,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSO },
+-{ "machhwso.",	XO(4,108,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSO },
+-{ "machhwsu",	XO(4,76,0,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSU },
+-{ "machhwsu.",	XO(4,76,0,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSU },
+-{ "machhwsuo",	XO(4,76,1,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSUO },
+-{ "machhwsuo.",	XO(4,76,1,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSUO },
+-{ "machhwu",	XO(4,12,0,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWU },
+-{ "machhwu.",	XO(4,12,0,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWU },
+-{ "machhwuo",	XO(4,12,1,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWUO },
+-{ "machhwuo.",	XO(4,12,1,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWUO },
+-{ "maclhw",	XO(4,428,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHW },
+-{ "maclhw.",	XO(4,428,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHW },
+-{ "maclhwo",	XO(4,428,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWO },
+-{ "maclhwo.",	XO(4,428,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWO },
+-{ "maclhws",	XO(4,492,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWS },
+-{ "maclhws.",	XO(4,492,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWS },
+-{ "maclhwso",	XO(4,492,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSO },
+-{ "maclhwso.",	XO(4,492,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSO },
+-{ "maclhwsu",	XO(4,460,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSU },
+-{ "maclhwsu.",	XO(4,460,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSU },
+-{ "maclhwsuo",	XO(4,460,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSUO },
+-{ "maclhwsuo.",	XO(4,460,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSUO },
+-{ "maclhwu",	XO(4,396,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWU },
+-{ "maclhwu.",	XO(4,396,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWU },
+-{ "maclhwuo",	XO(4,396,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWUO },
+-{ "maclhwuo.",	XO(4,396,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWUO },
+-{ "mulchw",	XRC(4,168,0),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULCHW },
+-{ "mulchw.",	XRC(4,168,1),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULCHW },
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchw",	XO(4,172,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchw.",	XO(4,172,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwo",	XO(4,172,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwo.",	XO(4,172,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchws",	XO(4,236,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchws.",	XO(4,236,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwso",	XO(4,236,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwso.",	XO(4,236,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwsu",	XO(4,204,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwsu.",	XO(4,204,0,1), XO_MASK, PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwsuo",	XO(4,204,1,0), XO_MASK, PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwsuo.",	XO(4,204,1,1), XO_MASK, PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWSUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwu",	XO(4,140,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwu.",	XO(4,140,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwuo",	XO(4,140,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "macchwuo.",	XO(4,140,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACCHWUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhw",	XO(4,44,0,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhw.",	XO(4,44,0,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwo",	XO(4,44,1,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwo.",	XO(4,44,1,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhws",	XO(4,108,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhws.",	XO(4,108,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwso",	XO(4,108,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwso.",	XO(4,108,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwsu",	XO(4,76,0,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwsu.",	XO(4,76,0,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwsuo",	XO(4,76,1,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwsuo.",	XO(4,76,1,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWSUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwu",	XO(4,12,0,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwu.",	XO(4,12,0,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwuo",	XO(4,12,1,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "machhwuo.",	XO(4,12,1,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACHHWUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhw",	XO(4,428,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhw.",	XO(4,428,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwo",	XO(4,428,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwo.",	XO(4,428,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhws",	XO(4,492,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhws.",	XO(4,492,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwso",	XO(4,492,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwso.",	XO(4,492,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwsu",	XO(4,460,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwsu.",	XO(4,460,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwsuo",	XO(4,460,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwsuo.",	XO(4,460,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWSUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwu",	XO(4,396,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwu.",	XO(4,396,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwuo",	XO(4,396,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "maclhwuo.",	XO(4,396,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MACLHWUO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "mulchw",	XRC(4,168,0),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULCHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "mulchw.",	XRC(4,168,1),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULCHW }, */
+ //{ "mulchwu",	XRC(4,136,0),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULCHWU },
+ //{ "mulchwu.",	XRC(4,136,1),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULCHWU },
+ //{ "mulhhw",	XRC(4,40,0),   X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULHHW },
+ //{ "mulhhw.",	XRC(4,40,1),   X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULHHW },
+-{ "mulhhwu",	XRC(4,8,0),    X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULHHWU },
+-{ "mulhhwu.",	XRC(4,8,1),    X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULHHWU },
+-{ "mullhw",	XRC(4,424,0),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULLHW },
+-{ "mullhw.",	XRC(4,424,1),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULLHW },
+-{ "mullhwu",	XRC(4,392,0),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULLHWU },
+-{ "mullhwu.",	XRC(4,392,1),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULLHWU },
+-{ "nmacchw",	XO(4,174,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHW },
+-{ "nmacchw.",	XO(4,174,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHW },
+-{ "nmacchwo",	XO(4,174,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWO },
+-{ "nmacchwo.",	XO(4,174,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWO },
+-{ "nmacchws",	XO(4,238,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWS },
+-{ "nmacchws.",	XO(4,238,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWS },
+-{ "nmacchwso",	XO(4,238,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWSO },
+-{ "nmacchwso.",	XO(4,238,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWSO },
+-{ "nmachhw",	XO(4,46,0,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHW },
+-{ "nmachhw.",	XO(4,46,0,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHW },
+-{ "nmachhwo",	XO(4,46,1,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWO },
+-{ "nmachhwo.",	XO(4,46,1,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWO },
+-{ "nmachhws",	XO(4,110,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWS },
+-{ "nmachhws.",	XO(4,110,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWS },
+-{ "nmachhwso",	XO(4,110,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWSO },
+-{ "nmachhwso.",	XO(4,110,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWSO },
+-{ "nmaclhw",	XO(4,430,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHW },
+-{ "nmaclhw.",	XO(4,430,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHW },
+-{ "nmaclhwo",	XO(4,430,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWO },
+-{ "nmaclhwo.",	XO(4,430,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWO },
+-{ "nmaclhws",	XO(4,494,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWS },
+-{ "nmaclhws.",	XO(4,494,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWS },
+-{ "nmaclhwso",	XO(4,494,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWSO },
+-{ "nmaclhwso.",	XO(4,494,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWSO },
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "mulhhwu",	XRC(4,8,0),    X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULHHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "mulhhwu.",	XRC(4,8,1),    X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULHHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "mullhw",	XRC(4,424,0),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULLHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "mullhw.",	XRC(4,424,1),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULLHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "mullhwu",	XRC(4,392,0),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULLHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "mullhwu.",	XRC(4,392,1),  X_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_MULLHWU }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmacchw",	XO(4,174,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmacchw.",	XO(4,174,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmacchwo",	XO(4,174,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmacchwo.",	XO(4,174,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmacchws",	XO(4,238,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmacchws.",	XO(4,238,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmacchwso",	XO(4,238,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmacchwso.",	XO(4,238,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACCHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmachhw",	XO(4,46,0,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmachhw.",	XO(4,46,0,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmachhwo",	XO(4,46,1,0),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmachhwo.",	XO(4,46,1,1),  XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmachhws",	XO(4,110,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmachhws.",	XO(4,110,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmachhwso",	XO(4,110,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmachhwso.",	XO(4,110,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACHHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmaclhw",	XO(4,430,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmaclhw.",	XO(4,430,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHW }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmaclhwo",	XO(4,430,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmaclhwo.",	XO(4,430,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmaclhws",	XO(4,494,0,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmaclhws.",	XO(4,494,0,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWS }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmaclhwso",	XO(4,494,1,0), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWSO }, */
++/* NCAA14: removed PPC405/440-only op4 entry (shadows VMX128 on Xenon): { "nmaclhwso.",	XO(4,494,1,1), XO_MASK,	PPC405 | PPC440,	{ RT, RA, RB }, PPC_INST_NMACLHWSO }, */
+ { "mfvscr",  VX(4, 1540), VX_MASK,	PPCVEC,		{ VD }, PPC_INST_MFVSCR },
+ { "mtvscr",  VX(4, 1604), VX_MASK,	PPCVEC,		{ VB }, PPC_INST_MTVSCR },
+ 
