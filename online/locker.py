@@ -18,6 +18,12 @@ def answer(cmd,q,u):
             store.save()
         return {'INFO':info(cid,f)}
     if cmd==9: # ListContent: owner, group and "not finished yet" filters
+        if any(q.get('GPID',(0,0,0))) and q.get('PEND'): # opening a league before the season: the commissioner's saved custom schedule comes back.
+            # The game puts it in place of the whole schedule, so not once a newer league file has it. STTS 1 means "never got finished", and
+            # the game deletes such a file at once: only this one file is ever listed, and with 0.
+            g=list(q['GPID']); since=F.get(str(store.S['dynasties'].get(str(g[2]),{}).get('file')),{}).get('uploaded',0)
+            mine=sorted((f['uploaded'],int(c)) for c,f in F.items() if f['done'] and f['owner']==u['id'] and f['group']==g and f['name'].endswith('.cussced') and f.get('uploaded',0)>since)
+            r=[dict(info(c,F[str(c)]),STTS=0) for _,c in mine[-1:]]; return {'LKRS':L(STRUCT,r),'MSIZ':0,'TCNT':len(r)}
         g=list(q.get('GPID',(0,0,0))); r=[]
         for c,f in F.items():
             if q.get('CCAT') and f['cat']!=q['CCAT']: continue

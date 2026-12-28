@@ -2,9 +2,9 @@
 # come in through one more port, 33200 TCP and UDP (gateway.py). --listen ADDRESS[:PORT] opens that port on one address only.
 # --router also asks the router to let that port through (router.py).
 import os,importlib,socket,struct,threading,time,traceback,sys
-import tdf,replies,store,locker,dynasty,games,gateway,accounts,router
+import tdf,replies,store,locker,dynasty,games,rooms,stats,gateway,accounts,router
 def log(*a): print(time.strftime('%H:%M:%S'),*a,flush=True)
-MODS=[locker,dynasty,games,replies]; AGE={}
+MODS=[locker,dynasty,games,rooms,stats,replies]; AGE={}
 def fresh(): # edited answers are used without a restart
     with store.LOCK:
         t=max(os.path.getmtime(m.__file__) for m in MODS)
@@ -39,7 +39,7 @@ def blaze(c,port):
         u=st.get('user')
         if u and LINES.get(u['id']) is tell:
             del LINES[u['id']]
-            for n in games.gone(u['id']): push(n[3],n)
+            for n in games.gone(u['id'])+rooms.gone(u['id']): push(n[3],n)
 def talk(c,st,lock,tell):
     while 1:
         h=rx(c,12); n,comp,cmd,err,k,mid=struct.unpack('>HHHHHH',h)
@@ -111,5 +111,9 @@ if '--internet' in sys.argv or '--listen' in sys.argv:
     log('open to players with a join code at %s port %d, TCP and UDP'%w)
     router.forget()
     if '--router' in sys.argv: threading.Thread(target=router.keep,args=(w[1],log),daemon=True).start()
+games.PUSH[0]=push; games.ONLINE[0]=lambda: list(LINES)
 log('ready')
-while 1: time.sleep(60)
+while 1: # waiting players
+    time.sleep(1)
+    try: games.tick(log)
+    except Exception: traceback.print_exc()

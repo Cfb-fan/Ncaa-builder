@@ -34,8 +34,9 @@ def hello(c): # -> (line, port asked for)
     if h[:5]!=MAGIC or not 0<h[5]<=15: raise Refused('not a game')
     port=struct.unpack('>H',h[6:8])[0]; name=exactly(c,h[5]).decode('latin1'); a=accounts.find(name)
     who,key=a or (None,secrets.token_bytes(16)) # an unknown name looks the same as a wrong code
-    mine=secrets.token_bytes(16); all_=h+name.encode('latin1')+mine; c.sendall(mine)
-    if not secrets.compare_digest(exactly(c,32),mac(key,b'client',all_)): c.sendall(b'\0'*32); raise Refused('wrong join code for %r'%name)
+    mine=secrets.token_bytes(16); all_=h+name.encode('latin1')+mine; t=time.perf_counter(); c.sendall(mine); proof=exactly(c,32); t=time.perf_counter()-t
+    if not secrets.compare_digest(proof,mac(key,b'client',all_)): c.sendall(b'\0'*32); raise Refused('wrong join code for %r'%name)
+    accounts.PING[who]=max(1,round(1000*t)) # there and back: the signal bars in the lobby
     c.sendall(mac(key,b'server',all_)); return Line(c,mac(key,b'tcp',all_),who),port
 def tcp(where,ports,log):
     s=socket.create_server(where,backlog=16); room=threading.BoundedSemaphore(24) # at most 24 strangers at the door

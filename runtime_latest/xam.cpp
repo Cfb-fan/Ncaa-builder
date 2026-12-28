@@ -1419,7 +1419,8 @@ HOST_IMPORT(XamShowDirtyDiscErrorUI)
 
 // Live / social UI that isn't available offline: shown and closed
 #define UI_CLOSED(name, what) HOST_IMPORT(name) { IMPL(name); ShowUi(what " (unavailable offline)"); ctx.r3.u64 = 0; }
-UI_CLOSED(XamShowFriendsUI, "friends")
+static void InviteEverybody();
+HOST_IMPORT(XamShowFriendsUI) { IMPL(XamShowFriendsUI); InviteEverybody(); ShowUi("friends"); ctx.r3.u64 = 0; }
 UI_CLOSED(XamShowGameInviteUI, "game invite")
 UI_CLOSED(XamShowGamerCardUIForXUID, "gamer card")
 UI_CLOSED(XamShowMarketplaceUI, "marketplace")
@@ -1592,6 +1593,8 @@ static std::atomic<bool> g_invited{ false };
 static void InviteThread()
 {
     std::string answered; // session of the invite already accepted
+    bool shown = false;
+    std::chrono::steady_clock::time_point until{}; // a message of the server's is on screen until then
     int held = 0;
     auto next = std::chrono::steady_clock::now();
     std::string invite;
@@ -1600,11 +1603,24 @@ static void InviteThread()
         std::this_thread::sleep_for(std::chrono::milliseconds(100));
         if (std::chrono::steady_clock::now() >= next)
         {
-            invite = netreal::Http("GET", "/invite?me=" + std::to_string(OnlineXuid()), "");
+            char teams[24]; snprintf(teams, sizeof(teams), "&teams=%08X", netreal::Teams.load());
+            invite = netreal::Http("GET", "/invite?me=" + std::to_string(OnlineXuid()) + (netreal::Teams ? teams : ""), "");
             next = std::chrono::steady_clock::now() + std::chrono::seconds(1);
-            if (invite.size() < 68 || invite.compare(8, 60, answered) == 0) invite.clear();
+            if (invite.size() > 8 && invite.compare(0, 8, std::string(8, '\0')) == 0) // no invite, a message
+            {
+                render::SetNotice(invite.substr(8));
+                until = next + std::chrono::seconds(7);
+                g_invited = shown = false;
+                invite.clear();
+                continue;
+            }
+            if (until != std::chrono::steady_clock::time_point{} && next > until) { until = {}; render::SetNotice(""); }
+            if (invite.size() < 68) { invite.clear(); answered.clear(); } // over: the same match may invite again
+            if (!invite.empty() && invite.compare(8, 60, answered) == 0) invite.clear();
             g_invited = !invite.empty();
-            render::SetNotice(invite.empty() ? std::string() : invite.substr(68) + " invites you to play: hold BACK to join");
+            if (g_invited) render::SetNotice(invite.substr(68) + " invites you to play: hold BACK to join");
+            else if (shown) render::SetNotice("");
+            shown = g_invited;
         }
         uint32_t packet; HostPad pad{};
         held = !invite.empty() && ReadPadState(0, packet, pad) && (pad.buttons & 0x20) ? held + 1 : 0;
@@ -1612,7 +1628,7 @@ static void InviteThread()
         held = 0;
         answered = invite.substr(8, 60);
         { std::lock_guard l(g_inviteLock); g_accepted = invite.substr(0, 68); }
-        invite.clear();
+        invite.clear(); shown = false;
         render::SetNotice("");
         fprintf(stderr, "[live] invite accepted\n");
         std::lock_guard lock(g_notifyLock);
@@ -1625,6 +1641,21 @@ static void StartInvites()
 {
     static std::once_flag once;
     if (netreal::On()) std::call_once(once, [] { std::thread(InviteThread).detach(); });
+}
+
+// "Invite Friends" on the team screen opened the console's friends list. There is none here: the server invites everybody
+// who is signed in and not playing, and answers with a line about it.
+static void InviteEverybody()
+{
+    std::string session;
+    { std::lock_guard l(g_inviteLock); session = g_mySession; }
+    if (!netreal::On() || session.size() != 60) return;
+    std::thread([session] {
+        const std::string line = netreal::Http("POST", "/invite?from=" + std::to_string(OnlineXuid()) + "&to=0", session);
+        render::SetNotice(line.empty() ? "Nobody to invite right now" : line);
+        std::this_thread::sleep_for(std::chrono::seconds(5));
+        render::SetNotice("");
+    }).detach();
 }
 
 // XInviteSend(user, count, u64 xuids[], text, overlapped)
@@ -1709,6 +1740,7 @@ static uint32_t DispatchAppMessage(uint32_t app, uint32_t message, uint32_t buff
         fprintf(stderr, "\n");
         if (message == 0x00058003) return kLogonEstablished;                    // XOnlineGetLogonStatus
         if (message == 0x00058006 && GuestPtr(buffer)) { Store32(buffer, 1); return 0; } // NAT type: open
+        if (message == 0x0005800E && GuestPtr(length)) { Store32(length, 0); return 0; } // is this player muted? no (chat was dropped without an answer)
     }
     if (app == 0xFC) return X_ONLINE_E_LOGON_NOT_LOGGED_ON; // Live: not signed in
     if (app == 0xFB && netreal::On() && message >= 0x000B0010 && message <= 0x000B0025 && GuestPtr(buffer)) return SessionMessage(message, buffer);

@@ -1,5 +1,5 @@
 import time,secrets
-import store,locker,dynasty,games,accounts
+import store,locker,dynasty,games,rooms,stats,accounts
 from tdf import *
 def http(port,d):
     if b'bugsentry' in d: return b'<?xml version="1.0"?><session><sampleRate>0</sampleRate></session>'
@@ -21,10 +21,20 @@ def lobby(cmd,q,u,st):
                 o['members'].pop(u['id'],None)
                 if not o['members']: GROUPS.pop(k)
     return {}
+def extra(i): # what the server tells about a player besides the name: match, record
+    return {'ADDR':U(127),'BPS':'local','CTY':'','DMAP':stats.card(i),'HWFG':0,'PSLM':L(INT,[getattr(accounts,'PING',{}).get((store.user_by_id(i) or {}).get('name'),1)]),'QDAT':{'DBPS':0,'NATT':1,'UBPS':0},'UATT':0,'ULST':L(OID,games.rooms(i))}
+def numbers(p): return (30722,1,{'DATA':extra(p),'SUBS':1,'USID':p}) # a player's match and record, for a game that knows older ones
 def answer(comp,cmd,q,st,log):
     u=st.get('user'); i=u['id'] if u else 0; mem=store.S['settings'].setdefault(str(i),{})
     if comp==20: return locker.answer(cmd,q,u) if u else 1
     if comp==4: return games.answer(cmd,q,u,log) if u else 1
+    if comp==21:
+        r=rooms.answer(cmd,q,u,log) if u else 1
+        if cmd!=20 or not isinstance(r,tuple): return r
+        o=[x for x in rooms.members(u['id']) if x!=u['id']]; return r[0],r[1]+[numbers(x) for x in o]+[numbers(u['id'])+(x,) for x in o] # their signal bars and records
+    if comp==7: return stats.answer(cmd,q,u,log) if u else 1
+    if (comp,cmd)==(28,1): # a match's result; everybody online hears the new numbers
+        new=stats.report(q,u,log) if u else []; return {},[numbers(p)+(x,) for p in new for x in games.ONLINE[0]()]
     if comp==6: return lobby(cmd,q,u,st) if u else 1
     if comp==2148: return dynasty.answer(cmd,q,u,log) if u else 1
     if (comp,cmd)==(5,1): # where is the game server
@@ -46,15 +56,13 @@ def answer(comp,cmd,q,st,log):
         key=secrets.token_hex(16); SESSIONS[key]=u
         info={'BUID':i,'FRST':0,'KEY':key,'LLOG':now,'MAIL':'player@example.com','UID':i}
         who={'AID':i,'ALOC':1701729619,'EXBB':b'','EXID':x,'ID':i,'NAME':n,'NASP':'cem_ea_id'}
-        ext={'ADDR':U(127),'BPS':'local','CTY':'','CVAR':T(VLIST,[]),'DMAP':M(INT,INT),'HWFG':0,'PSLM':L(INT,[0]),'QDAT':{'DBPS':0,'NATT':1,'UBPS':0},'UATT':0,'ULST':L(OID)}
-        ext.pop('CVAR')
         return ({'AGUP':0,'NTOS':0,'PRIV':'','SESS':dict(info,PDTL={'DSNM':n,'LAST':now,'PID':i,'PLAT':3,'STAS':2,'XREF':x}),'SPAM':0,'TSUI':'','TURI':''},
-          [(30722,2,{'DATA':ext,'USER':who}),(30722,5,{'FLGS':3,'ID':i}),
-           (30722,8,dict(info,ALOC=1701729619,DSNM=n,PID=i,PLAT=3,XREF=x))])
+          # signed in (8) first, then the player's details (2): the game's sign-in waits for them; the other way round it crashes at the next sign-in
+          [(30722,8,dict(info,ALOC=1701729619,DSNM=n,PID=i,PLAT=3,XREF=x)),(30722,2,{'DATA':extra(i),'USER':who}),(30722,5,{'FLGS':3,'ID':i})]+[numbers(p) for p in stats.record() if p!=i])
     if (comp,cmd)==(30722,12): # lookupUser: by number, account or name
         x=next((x for x in store.S['users'].values() if x['id']==q.get('ID') or x['xuid']==q.get('EXID') or x['name']==q.get('NAME')),None)
         if not x: return 1
-        return {'EDAT':{'ADDR':U(127),'BPS':'local','CTY':'','DMAP':M(INT,INT),'HWFG':0,'PSLM':L(INT,[0]),'QDAT':{'DBPS':0,'NATT':1,'UBPS':0},'UATT':0,'ULST':L(OID,games.rooms(x['id']))},'FLGS':3,
+        return {'EDAT':extra(x['id']),'FLGS':3,
           'USER':{'AID':x['id'],'ALOC':1701729619,'EXBB':b'','EXID':x['xuid'],'ID':x['id'],'NAME':x['name'],'NASP':'cem_ea_id'}}
     if (comp,cmd)==(30722,35): # resumeSession
         if q.get('SKEY') not in SESSIONS or st.get('who') not in (None,SESSIONS[q['SKEY']]['name']): return 1
@@ -65,7 +73,9 @@ def answer(comp,cmd,q,st,log):
           'TICK':{'ADRS':'127.0.0.1','PORT':8999,'SKEY':''},'UROP':{'TMOP':0,'UID':i}}
     if (comp,cmd)==(2249,1): return {'LSIN':L(STRUCT),'LSST':L(STRUCT,[{'DEF':'','HLAB':'','ID':'O_TKfilter','LABL':''}])}
     if (comp,cmd)==(2249,2): return {'LGRP':L(STRUCT,[{'ID':'O_SG_TCKR','LSET':L(STR,['O_TKfilter']),'LVWS':L(STRUCT)}])}
+    if (comp,cmd)==(15,1): return rooms.say(q,u) if u else 1
     if (comp,cmd)==(15,2): return {'MCNT':0}
+    if comp==10 and cmd in (1,2): return games.counting(i,cmd==1)
     if (comp,cmd)==(9,20): return {'TLST':L(STRUCT,[{'DIRT':0,'UTXT':t.get('UTXT','')} for t in q.get('TLST',[])])}
     if (comp,cmd)==(9,4): # texts by name
         return {'SMAP':M(STR,STR,{k:k.replace('SDB_','').replace('_',' ').title() for k in q.get('LSID',[])})}

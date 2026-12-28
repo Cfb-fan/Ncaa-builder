@@ -3,6 +3,8 @@
 // Personal project; not for redistribution. (Diagnostic hooks used during bring-up are kept in hooks_debug_backup.cpp.)
 #include "host.h"
 #include "fcs_season.h"
+#include "netreal.h"
+#include "query.h"
 #include "render.h"
 #include <atomic>
 #include <chrono>
@@ -455,6 +457,51 @@ PPC_FUNC(sub_829D1E70) // depth chart, always right after the players
     ctx.r3.u64 = ret;
 }
 
+// The stadium of a match (GINF.SGID). An online match takes the home team's own, and most FCS schools have none (1023): the
+// field stayed grey and nobody on it was drawn. They get Falcon Stadium, as in Play Now.
+extern "C" PPC_FUNC(__imp__sub_8291AA60);
+PPC_FUNC(sub_8291AA60)
+{
+    if (ctx.r3.u32 == 1023) ctx.r3.u64 = 0;
+    __imp__sub_8291AA60(ctx, base);
+}
+
+// The version of the rosters, which both players of an online match must share (online/games.py compares it). In the game it is a fixed
+// number, whatever mod is loaded, and with other teams on the other side the two games would drift apart. So the teams' numbers and
+// ratings go behind it: "436.1A2B3C4D", which still reads as 436. Not those of the FCS schools: one of them is a full team by choice.
+static void MarkTeams(PPCContext& ctx, uint8_t* base)
+{
+    if (!netreal::On()) return;
+    const auto start = std::chrono::steady_clock::now();
+    Db db(ctx, base);
+    uint32_t mark = 2166136261u, teams = 0;
+    for (uint32_t t = 0; t < 1023; t++)
+    {
+        bool fcs = false;
+        for (const host::School& s : host::FcsSchools()) fcs |= s.team == t;
+        if (fcs) continue;
+        db.Run("use 'LEAG' select 'TROV' into %d and 'TROF' into %d and 'TRDE' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, 0), db.Out(1, 0), db.Out(2, 0), t });
+        if (!db.In(0)) continue;
+        teams++;
+        for (uint32_t v : { t, db.In(0), db.In(1), db.In(2) }) mark = (mark ^ v) * 16777619u;
+    }
+    if (!teams) return; // they are not in memory just now: as before
+    netreal::Teams = mark;
+    fprintf(stderr, "[live] teams %08X, %u of them, %.1f ms\n", mark, teams, std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - start).count());
+}
+extern "C" PPC_FUNC(__imp__sub_826875B0);
+PPC_FUNC(sub_826875B0) // buffer, its size
+{
+    const uint32_t text = ctx.r4.u32, room = ctx.r5.u32;
+    __imp__sub_826875B0(ctx, base);
+    if (!text) return;
+    MarkTeams(ctx, base);
+    if (!netreal::Teams) return;
+    char s[32]; snprintf(s, sizeof(s), "%.20s.%08X", (const char*)base + text, netreal::Teams.load());
+    if (strlen(s) < room) strcpy((char*)base + text, s);
+    fprintf(stderr, "[live] roster version %s\n", s);
+}
+
 // How many FBS teams Dynasty makes room for. The game was built for exactly 126; recomp/fix_team_limit.py makes its loops use
 // this number and gives its arrays room for kMaxTeams. It follows the game's own list of FBS teams (TEAM.TTYP 0), which
 // sub_8291D918 fills from the database whenever a dynasty, save or roster is opened. Never below 126, so nothing changes for the
@@ -481,6 +528,11 @@ PPC_FUNC(sub_82A33358)
     g_scriptCall = ctx.r3.u32;
     if (l) fprintf(stderr, "[script] %s\n", (const char*)host::Ptr(ctx.r3.u32));
     host::ScriptCall(ctx, base, (const char*)host::Ptr(ctx.r3.u32));
+    if (netreal::On() && !netreal::Teams) // known from the main menu on: an invite can come before any other online page is opened
+    {
+        static auto next = std::chrono::steady_clock::time_point{};
+        if (const auto now = std::chrono::steady_clock::now(); now >= next) { next = now + std::chrono::seconds(1); MarkTeams(ctx, base); }
+    }
     __imp__sub_82A33358(ctx, base);
 }
 extern "C" PPC_FUNC(__imp__sub_82A33360);

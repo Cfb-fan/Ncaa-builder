@@ -70,6 +70,17 @@ Revamped is on another drive. Keep your downloads or delete them afterwards, as 
 
 The intro is `game\ncaa14_data\intro.vp6`. Delete it to have the game's own back; the builder won't put it there again.
 
+## Playing online
+
+One person hosts; everybody plays with their own game, made from their own disc, in the same version and
+with the same mod selected in the launcher.
+
+- **Host:** in the launcher, **Host a league...**: start the server and make a join code for each player. A code is a password: send it privately.
+- **Everybody:** paste the code into the launcher, turn on **Play online** and press **Play**.
+- **In the game:** a league with friends is under **Dynasty**. Single matches are under **XBOX LIVE** in the main menu: **Create Match**
+  opens one, **Join Match** finds it, and **Lobby** has rooms with a chat. While you wait for an opponent in an unranked match, RT invites
+  everybody who is online; they hold BACK to join. Ranked matches count for the **Leaderboards**, and leaving one early is a loss.
+
 ## Updating
 
 Press **Check for updates**. If there is a newer version, the builder gets its source from here and compiles only what changed.

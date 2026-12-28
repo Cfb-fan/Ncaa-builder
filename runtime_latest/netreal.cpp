@@ -22,6 +22,8 @@
 
 using namespace host;
 
+std::atomic<uint32_t> netreal::Teams{ 0 };
+
 #ifndef _WIN32
 bool netreal::On() { return false; }
 uint32_t netreal::OwnAddress() { return 0x7F000001; }

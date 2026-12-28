@@ -1,5 +1,5 @@
 # Blaze "TDF" encoding, from the wire format: 3-byte tag, type byte, value
-INT,STR,BLOB,STRUCT,LIST,MAP,UNION,VLIST,OTYPE,OID,FLT,TIME=range(12)
+INT,STR,BLOB,STRUCT,LIST,MAP,UNION,VAR,OTYPE,OID,FLT,TIME=range(12)
 def tag(s):
     v=0
     for c in s.ljust(4): v=(v<<6)|((ord(c)-32)&63)
@@ -29,7 +29,6 @@ class R:
             a=s.u8()
             if a==127: return ('U',a)
             n=untag(s.take(3)); return ('U',a,n,s.val(s.u8()))
-        if t==VLIST: return [s.vint() for _ in range(s.vint())]
         if t==OTYPE: return (s.vint(),s.vint())
         if t==OID: return (s.vint(),s.vint(),s.vint())
         if t==FLT: import struct; return struct.unpack('>f',s.take(4))[0]
@@ -38,8 +37,9 @@ class R:
         o={}
         while s.p<len(s.d):
             if s.d[s.p]==0: s.p+=1; break
-            n=untag(s.take(3)); t=s.u8(); o[n]=s.nets() if n=='HNET' and t==LIST else s.val(t)
+            n=untag(s.take(3)); t=s.u8(); o[n]=s.nets() if n=='HNET' and t==LIST else s.any(n) if t==VAR else s.val(t)
         return o
+    def any(s,n): return dict({'#class':s.vint()},**s.struct().get(n,{})) if s.u8() else None # any message: there or not, the number of its class, then the message once more under the same tag
     def nets(s): # host addresses: a list of unions, each a kind byte ('#') and then the fields
         s.u8(); return [dict({'#':s.u8()},**s.struct()) for _ in range(s.vint())]
 def dec(d): return R(d).struct()
@@ -49,6 +49,7 @@ class T:
 def L(st,items=()): return T(LIST,list(items),st)
 def M(k,v,d=None): return T(MAP,d or {},k,v)
 def U(a,n=None,v=None): return T(UNION,v,a,n)
+def V(c=0,v=None): return T(VAR,v,c)
 def typ(v):
     if isinstance(v,T): return v.t
     if isinstance(v,(bool,int)): return INT
@@ -65,7 +66,6 @@ def body(v):
     if t==LIST: return bytes([v.a])+vint(len(v.v))+b''.join(body(x) for x in v.v)
     if t==MAP: return bytes([v.a,v.b])+vint(len(v.v))+b''.join(body(k)+body(x) for k,x in (sorted(v.v.items(),key=lambda kv:kv[0].lower()) if v.a==STR else v.v.items())) # the game searches maps with text keys as sorted lists
     if t==UNION: return bytes([127]) if v.v is None else bytes([v.a])+tag(v.b)+bytes([typ(v.v)])+body(v.v)
-    if t==VLIST: return vint(len(v.v))+b''.join(vint(x) for x in v.v)
     if t in(OTYPE,OID): return b''.join(vint(x) for x in v.v)
 def enc(d):
-    return b''.join(tag(k)+bytes([typ(v)])+body(v) for k,v in sorted(d.items(),key=lambda kv:tag(kv[0])))
+    return b''.join(tag(k)+bytes([typ(v)])+(body(v) if typ(v)!=VAR else b'\0' if v.v is None else b'\1'+vint(v.a)+tag(k)+bytes([STRUCT])+enc(v.v)+b'\0\0') for k,v in sorted(d.items(),key=lambda kv:tag(kv[0])))

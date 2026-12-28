@@ -4,7 +4,8 @@
 #   python accounts.py list
 # The player saves the file as ncaa14_data\online.txt. A code is a password: send it privately, one per person.
 import hashlib,hmac,json,os,re,secrets,sys
-D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'data'); PORT=33200
+D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'data'); PING={} # name -> milliseconds to that player's PC
+PORT=33200
 def path(): return os.path.join(D,'accounts.json')
 def load():
     try: return json.load(open(path(),encoding='utf8'))

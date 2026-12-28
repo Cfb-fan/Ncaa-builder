@@ -98,6 +98,19 @@ namespace
         return p;
     }
 
+    // an update came while the server was running: it reloads its other files by itself, but not these
+    bool Outdated(HANDLE server)
+    {
+        FILETIME born{}, e, k, u;
+        GetProcessTimes(server, &born, &e, &k, &u);
+        for (const wchar_t* n : { L"server.py", L"tdf.py", L"accounts.py", L"gateway.py", L"router.py", L"store.py" })
+        {
+            WIN32_FILE_ATTRIBUTE_DATA a;
+            if (GetFileAttributesExW((ServerDir() + L"\\" + n).c_str(), GetFileExInfoStandard, &a) && CompareFileTime(&a.ftLastWriteTime, &born) > 0) return true;
+        }
+        return false;
+    }
+
     // this PC's address in the home network (asking for a route sends nothing)
     std::wstring HomeAddress()
     {
@@ -165,6 +178,7 @@ namespace
         const std::wstring says = RouterSays(), from = PublicAddress();
         std::wstring t = g_started && !pid ? L"Starting the server..." : !pid ? L"The server is off."
             : !ours ? L"The server is running (started outside this window; stop it there)."
+            : Outdated(ours) ? L"The server is still the version from before the update. Stop it and start it again."
             : !from.empty() ? L"The server is on. Friends can join from anywhere: port 33200 is open on your router."
             : asked && says.empty() ? L"The server is on. Asking your router to open port 33200..."
             : asked ? L"The server is on, but your router didn't open port 33200 for friends outside your home."

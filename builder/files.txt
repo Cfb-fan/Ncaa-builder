@@ -328,8 +328,10 @@ online/games.py
 online/gateway.py
 online/locker.py
 online/replies.py
+online/rooms.py
 online/router.py
 online/server.py
+online/stats.py
 online/store.py
 online/tdf.py
 recomp/EASwitchScan.cpp

@@ -1,9 +1,8 @@
-2026.12.28.2
-Hosting a league for friends anywhere: the launcher now opens port 33200 on your router by itself and closes it when you stop the server. Leave "Your address" empty, it is found by itself. Needs UPnP on the router, which most have on.
-The launcher refuses an address that can't work when you make a join code. If a friend saw "EA servers not available", make them a new code.
-No FCS schools in Dynasty, and old conferences? That was a roster saved before Revamped was added, which the game loaded over the 2026 teams. It is skipped now and stays on your PC. Start a new Dynasty to get the new teams.
-Rosters saved in the 2026 season were cut off and lost their teams. They are saved whole now; one saved before has to be made again.
-The launcher and the builder now say how to get the 2026 season as long as College Football Revamped isn't added.
-Since 2026.12.27.3: real uniforms and logos for 70 FCS schools and the look of the playoff bracket, from their makers' pages.
-"Add mods..." also takes the uniform packs for Sam Houston, Kennesaw State and Houston, and Revamped's new ESPN score bar.
-A new intro before the title screen. To have the game's own back, delete game\ncaa14_data\intro.vp6.
+2026.12.28.3
+XBOX LIVE in the main menu works: Create Match, Join Match, the Lobby with its chat, and Leaderboards. Everybody with a join code from the same host can play each other, no league needed.
+Ranked matches count for your record, and leaving one early is a loss. Unranked and league matches don't count.
+"Invite Friends" (RT) in an unranked match invites everybody who is online. They hold BACK to join.
+Both players of a match need the same mod and version. If somebody has another one, the game tells you.
+Online matches at an FCS school's home showed an empty field. They work now, in Falcon Stadium.
+A custom schedule saved in an online league is there again when you come back.
+Everybody needs this version. The host has to stop the server and start it again after updating; the launcher's "Host a league" window says so from now on.
