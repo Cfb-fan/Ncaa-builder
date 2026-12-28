@@ -233,9 +233,18 @@ namespace
         PostMessageW(g_wnd, WM_ENDED, WPARAM(code), 0);
     }
 
+    // The game is there, but without Revamped: the way to it stands in the window as long as that is so
+    const wchar_t* const kFirst = L"The first build downloads about 300 MB of free tools and needs about 3 GB of space. It takes about ten minutes on a fast PC and "
+                                  L"can take an hour on an old one; updates are much quicker. The disc image stays where it is.";
+    const wchar_t* const kRevamped = L"This is the original game. For the 2026 season, rosters and FCS schools, download College Football Revamped V21 for Xbox 360 "
+                                     L"(the set with the new ESPN scorebug), put all its files in one folder, press \"Add mods...\" and choose qkl_boot.ast there.";
+    const wchar_t* const kPage = L"https://www.collegefootballrevamped.com/";
+    bool Revamped() { return Exists(Text(ID_ROOT) + L"\\game\\ncaa14_data\\mods\\cfbr\\qkl_boot.ast"); }
+
     void Buttons()
     {
         const bool built = Exists(Text(ID_ROOT) + L"\\game\\NCAA14 Launcher.exe");
+        if (const wchar_t* note = built && !Revamped() ? kRevamped : kFirst; Text(ID_NOTE) != note) SetWindowTextW(Item(ID_NOTE), note);
         for (int id : { ID_ISO, ID_ISO_PICK, ID_ROOT, ID_ROOT_PICK }) EnableWindow(Item(id), !g_busy);
         SetWindowTextW(Item(ID_BUILD), g_busy && !g_quiet ? L"Stop" : L"Build");
         EnableWindow(Item(ID_BUILD), !g_quiet);
@@ -306,7 +315,12 @@ namespace
         {
             SendMessageW(Item(ID_BAR), PBM_SETPOS, 1000, 0);
             SetWindowTextW(Item(ID_STATUS), (L"Ready to play (version " + rest + L").").c_str());
-            Say(L"The game is built. Press Play to start it.\n\nKeep your disc image where it is: the game reads it while you play.", MB_ICONINFORMATION);
+            const std::wstring built = L"The game is built. Press Play to start it.\n\nKeep your disc image where it is: the game reads it while you play.";
+            if (Revamped()) Say(built, MB_ICONINFORMATION);
+            else if (Say(built + L"\n\nThis is the original game. To get the 2026 season with real rosters, all FCS schools and the playoffs:\n\n"
+                                 L"1. Download College Football Revamped V21 for Xbox 360, the set with the new ESPN scorebug. Put its six qkl_ files and DLC.rar in one folder.\n"
+                                 L"2. Press \"Add mods...\" here and choose qkl_boot.ast in that folder.\n\nOpen the download page now?", MB_YESNO | MB_ICONINFORMATION) == IDYES)
+                ShellExecuteW(g_wnd, L"open", kPage, nullptr, nullptr, SW_SHOWNORMAL);
         }
         else if (kind == L"@added")
         {
@@ -487,8 +501,7 @@ namespace
             make(ID_LABEL2, L"STATIC", L"Folder for the game", 0);
             make(ID_ROOT, L"EDIT", L"", WS_TABSTOP | ES_AUTOHSCROLL, WS_EX_CLIENTEDGE);
             make(ID_ROOT_PICK, L"BUTTON", L"Browse...", WS_TABSTOP);
-            make(ID_NOTE, L"STATIC", L"The first build downloads about 265 MB of free tools and needs about 3 GB of space. It takes about ten minutes on a fast PC and "
-                                     L"can take an hour on an old one; updates are much quicker. The disc image stays where it is.", 0);
+            make(ID_NOTE, L"STATIC", kFirst, SS_NOPREFIX);
             make(ID_STATUS, L"STATIC", L"Choose your disc image and press Build.", SS_ENDELLIPSIS);
             make(ID_BAR, PROGRESS_CLASSW, L"", 0);
             make(ID_LIST, L"EDIT", L"", WS_VSCROLL | ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL, WS_EX_CLIENTEDGE);

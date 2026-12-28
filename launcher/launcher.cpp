@@ -31,7 +31,11 @@ namespace
     HWND g_list, g_play, g_status, g_fps, g_fast, g_res, g_aa, g_borderless, g_online, g_code, g_school;
     HFONT g_font, g_title;
 
-    enum { ID_LIST = 100, ID_PLAY, ID_QUIT, ID_LOG, ID_FPS, ID_FAST, ID_RES, ID_AA, ID_BORDERLESS, ID_ONLINE, ID_CODE, ID_HOST, ID_SCHOOL };
+    enum { ID_LIST = 100, ID_PLAY, ID_QUIT, ID_LOG, ID_FPS, ID_FAST, ID_RES, ID_AA, ID_BORDERLESS, ID_ONLINE, ID_CODE, ID_HOST, ID_SCHOOL, ID_HOWTO, ID_GET, ID_BUILDER };
+
+    // without any mods the list is one line high, and below it stands how to get some
+    bool NoMods() { return g_mods.size() < 2; }
+    std::wstring Builder() { return g_dir.substr(0, g_dir.find_last_of(L"\\/")) + L"\\NCAA Builder.exe"; }
 
     // the most frames per second (NCAA_HZ; drawing only)
     struct Rate { int fps; const wchar_t *text, *hz; };
@@ -269,7 +273,11 @@ namespace
         int w = r.right, h = r.bottom, pad = S(16), bh = S(34), bw = S(110);
         MoveWindow(GetDlgItem(wnd, 1), pad, pad, w - 2 * pad, S(30), TRUE);
         MoveWindow(GetDlgItem(wnd, 2), pad, pad + S(32), w - 2 * pad, S(20), TRUE);
-        MoveWindow(g_list, pad, pad + S(60), w - 2 * pad, h - pad * 4 - bh - S(60) - S(234), TRUE);
+        const int space = h - pad * 4 - bh - S(60) - S(234), line = NoMods() ? S(33) : space;
+        MoveWindow(g_list, pad, pad + S(60), w - 2 * pad, line, TRUE);
+        MoveWindow(GetDlgItem(wnd, ID_HOWTO), pad, pad + S(60) + line + S(10), w - 2 * pad, std::max(0, space - line - S(46)), TRUE);
+        MoveWindow(GetDlgItem(wnd, ID_GET), pad, pad + S(60) + space - S(29), S(170), S(29), TRUE);
+        MoveWindow(GetDlgItem(wnd, ID_BUILDER), pad + S(178), pad + S(60) + space - S(29), S(170), S(29), TRUE);
         MoveWindow(GetDlgItem(wnd, 5), pad, h - pad * 2 - bh - S(229), S(156), S(24), TRUE);
         MoveWindow(g_school, pad + S(156), h - pad * 2 - bh - S(234), S(210), S(330), TRUE);
         MoveWindow(GetDlgItem(wnd, 3), pad, h - pad * 2 - bh - S(195), S(90), S(24), TRUE);
@@ -373,6 +381,16 @@ namespace
             }
             SendMessageW(g_list, LB_SETCURSEL, pick, 0);
             FillSchools();
+            if (NoMods())
+            {
+                SetWindowTextW(g_status, L"No mods yet: this is the game as it is on the disc.");
+                CreateWindowW(L"STATIC", L"To get the 2026 season, rosters and FCS schools:\n"
+                                         L"1. Download College Football Revamped V21 for Xbox 360, the set with the new ESPN scorebug. Put all its files in one folder.\n"
+                                         L"2. In NCAA Builder press \"Add mods...\" and choose qkl_boot.ast in that folder.",
+                              WS_CHILD | WS_VISIBLE | SS_NOPREFIX, 0, 0, 0, 0, wnd, HMENU(ID_HOWTO), hi, nullptr);
+                CreateWindowW(L"BUTTON", L"Download page", WS_CHILD | WS_VISIBLE | WS_TABSTOP, 0, 0, 0, 0, wnd, HMENU(ID_GET), hi, nullptr);
+                if (Exists(Builder())) CreateWindowW(L"BUTTON", L"Open NCAA Builder", WS_CHILD | WS_VISIBLE | WS_TABSTOP, 0, 0, 0, 0, wnd, HMENU(ID_BUILDER), hi, nullptr);
+            }
             if (GetPrivateProfileIntW(L"launcher", L"fps", 0, Ini().c_str())) SendMessageW(g_fps, BM_SETCHECK, BST_CHECKED, 0);
             MakeFonts(wnd);
             Layout(wnd);
@@ -408,6 +426,12 @@ namespace
             }
             else if (LOWORD(wp) == ID_LIST && HIWORD(wp) == LBN_SELCHANGE) FillSchools();
             else if (LOWORD(wp) == ID_HOST) OpenHost(wnd);
+            else if (LOWORD(wp) == ID_GET) ShellExecuteW(wnd, L"open", L"https://www.collegefootballrevamped.com/", nullptr, nullptr, SW_SHOWNORMAL);
+            else if (LOWORD(wp) == ID_BUILDER)
+            {
+                const std::wstring b = Builder();
+                if (INT_PTR(ShellExecuteW(wnd, L"open", b.c_str(), nullptr, b.substr(0, b.find_last_of(L'\\')).c_str(), SW_SHOWNORMAL)) > 32) DestroyWindow(wnd);
+            }
             else if (LOWORD(wp) == ID_LOG)
             {
                 if (Exists(Path(L"run_log.txt"))) ShellExecuteW(wnd, L"open", Path(L"run_log.txt").c_str(), nullptr, nullptr, SW_SHOWNORMAL);
@@ -425,7 +449,7 @@ namespace
         case WM_GETMINMAXINFO:
         {
             UINT dpi = GetDpiForWindow(wnd);
-            ((MINMAXINFO*)lp)->ptMinTrackSize = { MulDiv(414, int(dpi), 96), MulDiv(560, int(dpi), 96) };
+            ((MINMAXINFO*)lp)->ptMinTrackSize = { MulDiv(414, int(dpi), 96), MulDiv(NoMods() ? 640 : 560, int(dpi), 96) };
             return 0;
         }
         case WM_CTLCOLORSTATIC:
