@@ -141,6 +141,45 @@ namespace
         const size_t a = c.find_first_not_of(blank);
         return a == std::wstring::npos ? L"" : c.substr(a, c.find_last_not_of(blank) - a + 1);
     }
+    // What is wrong with an address others should connect to (IPv4 or a name, maybe with :port); empty when it can work.
+    // Windows takes "1234" for 0.0.4.210, so a slip like that gave a code that led nowhere.
+    std::wstring AddressProblem(std::wstring a)
+    {
+        const wchar_t* digits = L"0123456789";
+        if (a.empty()) return L"The address is missing.";
+        if (std::count(a.begin(), a.end(), L':') > 1) return L"That is an IPv6 address (the long kind with colons). It doesn't work here, the IPv4 address is needed.";
+        if (const size_t p = a.find(L':'); p != std::wstring::npos)
+        {
+            const std::wstring port = a.substr(p + 1);
+            if (port.empty() || port.size() > 5 || port.find_first_not_of(digits) != std::wstring::npos || _wtoi(port.c_str()) < 1 || _wtoi(port.c_str()) > 65535)
+                return L"The part after the colon is not a port number.";
+            a.resize(p);
+        }
+        std::vector<std::wstring> part(1);
+        for (wchar_t c : a) if (c == L'.') part.emplace_back(); else part.back() += c;
+        for (const auto& s : part) if (s.empty()) return L"\"" + a + L"\" is not a complete address.";
+        const bool number = wcschr(digits, part.back()[0]) != nullptr;     // the last part of a name starts with a letter
+        if (!number) return part.size() > 1 ? L"" : L"\"" + a + L"\" is not an address others can find.";
+        if (part.size() != 4) return L"\"" + a + L"\" is not a complete address.";
+        int v[4];
+        for (int i = 0; i < 4; i++)
+        {
+            if (part[i].size() > 3 || part[i].find_first_not_of(digits) != std::wstring::npos || (v[i] = _wtoi(part[i].c_str())) > 255)
+                return L"\"" + a + L"\" is not a real address: each of the four numbers goes from 0 to 255.";
+            if (part[i].size() > 1 && part[i][0] == L'0') return L"\"" + a + L"\" is not a real address: a number can't start with 0.";
+        }
+        if (v[0] == 127) return a + L" always means the PC it is used on, so your friend would look for the league on their own PC.";
+        if (v[0] == 203 && v[1] == 0 && v[2] == 113) return a + L" is only the example, not your address.";
+        if (v[0] == 0 || v[0] > 223 || (v[0] == 169 && v[1] == 254)) return a + L" is not an address others can connect to.";
+        return L"";
+    }
+    // an address that only works inside one home network
+    bool HomeOnly(const std::wstring& a)
+    {
+        int x = 0, y = 0, z = 0, w = 0;
+        return swscanf(a.c_str(), L"%d.%d.%d.%d", &x, &y, &z, &w) == 4 && (x == 10 || (x == 192 && y == 168) || (x == 172 && y > 15 && y < 32));
+    }
+    std::wstring CodeAddress(const std::wstring& c) { return c.substr(7, c.find(L'/', 7) - 7); }     // of a code that passed GoodCode
     bool GoodCode(const std::wstring& c)
     {
         const size_t a = c.find(L'/'), b = c.find(L'/', a + 1), d = b == std::wstring::npos ? b : c.find(L'/', b + 1);
@@ -200,6 +239,7 @@ namespace
             const bool plain = std::all_of(code.begin(), code.end(), [](wchar_t c) { return c > 32 && c < 127; });
             const wchar_t* wrong = code.empty() ? L"Paste the join code you got from the league's host, or turn off Play online."
                 : !plain || !GoodCode(code) ? L"That is not a complete join code. Copy the whole line from the host; it starts with NCAA14/."
+                : CodeAddress(code).rfind(L"127.", 0) != 0 && !AddressProblem(CodeAddress(code)).empty() ? L"This join code leads nowhere: the host's address in it is wrong. Ask the host for a new code."
                 : !SaveCode(code) ? L"Couldn't save the join code in ncaa14_data\\online.txt." : nullptr;
             if (wrong)
             {

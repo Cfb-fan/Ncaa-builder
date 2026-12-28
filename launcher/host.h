@@ -147,9 +147,9 @@ namespace
                 std::wstring n = fd.cFileName, c = ReadFirstLine(CodesDir() + fd.cFileName);
                 if (!GoodCode(c)) continue;
                 n.resize(n.size() - 4);
-                const std::wstring where = c.substr(7, c.find(L'/', 7) - 7);
+                const std::wstring where = CodeAddress(c);
                 g_players.push_back(n);
-                SendMessageW(g_codes, LB_ADDSTRING, 0, LPARAM((n + (_wcsicmp(n.c_str(), me.c_str()) ? L"   (joins at " + where + L")" : L"   (you)")).c_str()));
+                SendMessageW(g_codes, LB_ADDSTRING, 0, LPARAM((n + (_wcsicmp(n.c_str(), me.c_str()) ? (AddressProblem(where).empty() ? L"   (joins at " + where + L")" : L"   (wrong address " + where + L", make a new code)") : L"   (you)")).c_str()));
             } while (FindNextFileW(h, &fd));
             FindClose(h);
         }
@@ -194,9 +194,9 @@ namespace
         return !n.empty() && n.size() < 16 && letter(n[0]) &&
             std::all_of(n.begin(), n.end(), [&](wchar_t c) { return letter(c) || (c >= '0' && c <= '9') || c == '_' || c == '-'; });
     }
-    bool GoodAddress(const std::wstring& a)
+    bool GoodAddress(const std::wstring& a) // only characters that are safe on a command line; AddressProblem looks at the rest
     {
-        return !a.empty() && a.size() < 200 && a[0] != '-' && a.find_first_not_of(L"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.-:") == std::wstring::npos;
+        return a.size() < 200 && a[0] != '-' && a.find_first_not_of(L"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.-:") == std::wstring::npos;
     }
     bool CopyText(const std::wstring& t)
     {
@@ -218,7 +218,15 @@ namespace
     bool Make(const std::wstring& name, const std::wstring& where)
     {
         if (!GoodName(name)) { Say(L"A name has 1 to 15 letters, digits, - or _, and starts with a letter."); return false; }
-        if (!GoodAddress(where)) { Say(L"Type the address your friend should connect to, like 203.0.113.5."); return false; }
+        const std::wstring wrong = !GoodAddress(where) ? L"An address has only letters, digits, dots and dashes." : where == L"127.0.0.1" ? L"" : AddressProblem(where);
+        if (!wrong.empty())
+        {
+            const std::wstring home = HomeAddress();
+            Say(wrong + L"\n\nYour address tells your friend's game where to find this PC. It is four numbers with dots, like 203.0.113.5.\n\n"
+                L"Friend anywhere else: your public address. Search the web for \"what is my IPv4\" on this PC.\n"
+                L"Friend in your home network: " + (home.empty() ? L"this PC's local address" : home));
+            return false;
+        }
         if (Exists(CodesDir() + name + L".txt") && Say(name + L" already has a join code. Make a new one? The old code stops working.", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2) != IDYES) return false;
         return Accounts(L"add " + name + L" " + where);
     }
@@ -312,10 +320,11 @@ namespace
             Add(L"STATIC", L"Friend's name", 0, 4);
             g_friend = Add(L"EDIT", L"", WS_TABSTOP | ES_AUTOHSCROLL, ID_FRIEND);
             Add(L"STATIC", L"Your address", 0, 5);
-            g_addr = Add(L"EDIT", Setting(L"hostaddress"), WS_TABSTOP | ES_AUTOHSCROLL, ID_ADDR);
+            const std::wstring before = Setting(L"hostaddress");
+            g_addr = Add(L"EDIT", AddressProblem(before).empty() ? before : L"", WS_TABSTOP | ES_AUTOHSCROLL, ID_ADDR);
             Add(L"BUTTON", L"Make a code", WS_TABSTOP, ID_ADD);
             const std::wstring home = HomeAddress();
-            Add(L"STATIC", L"Friend in your home network: " + (home.empty() ? L"this PC's local address" : home) + L"\r\nFriend anywhere else: your public address (search the web for \"what is my IP\").", SS_NOPREFIX, 6);
+            Add(L"STATIC", L"Friend in your home network: " + (home.empty() ? L"this PC's local address" : home) + L"\r\nFriend anywhere else: your public address (search the web for \"what is my IPv4\").", SS_NOPREFIX, 6);
             Add(L"STATIC", L"Players with a join code", 0, 7);
             g_codes = Add(L"LISTBOX", L"", WS_TABSTOP | WS_VSCROLL | LBS_NOTIFY | LBS_NOINTEGRALHEIGHT, ID_CODES);
             Add(L"BUTTON", L"Copy code", WS_TABSTOP, ID_COPY);
@@ -368,15 +377,23 @@ namespace
             {
                 const std::wstring n = Text(g_friend), a = Text(g_addr);
                 if (!_wcsicmp(n.c_str(), Setting(L"hostname").c_str()) && !n.empty()) { Say(L"That's your own name. Pick another one for your friend."); break; }
+                if (a == L"127.0.0.1") { Say(AddressProblem(a)); break; }   // allowed for the host's own code only
                 if (!Make(n, a)) break;
                 Set(L"hostaddress", a);
                 SetWindowTextW(g_friend, L"");
                 ListPlayers();
                 for (size_t i = 0; i < g_players.size(); i++) if (!_wcsicmp(g_players[i].c_str(), n.c_str())) SendMessageW(g_codes, LB_SETCURSEL, i, 0);
-                if (CopyText(ReadFirstLine(CodesDir() + n + L".txt"))) Say(L"The join code for " + n + L" is copied. Send it to them privately; it works like a password.");
+                if (CopyText(ReadFirstLine(CodesDir() + n + L".txt"))) Say(L"The join code for " + n + L" is copied. Send it to them privately; it works like a password."
+                    + (HomeOnly(a) ? L"\n\n" + a + L" only works for a PC in your home network. A friend anywhere else needs a code with your public address." : L""));
                 break;
             }
             case ID_COPY:
+                if (!who.empty() && _wcsicmp(who.c_str(), Setting(L"hostname").c_str()))
+                    if (const std::wstring w = AddressProblem(CodeAddress(ReadFirstLine(CodesDir() + who + L".txt"))); !w.empty())
+                    {
+                        Say(w + L"\n\nThe code for " + who + L" would lead nowhere. Type the name and your address above and make a new one.");
+                        break;
+                    }
                 if (!who.empty() && CopyText(ReadFirstLine(CodesDir() + who + L".txt"))) Say(L"The join code for " + who + L" is copied. Send it only to them; it works like a password.");
                 break;
             case ID_REMOVE:

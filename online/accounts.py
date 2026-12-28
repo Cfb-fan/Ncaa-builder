@@ -31,6 +31,8 @@ def add(name,where):
     if not re.fullmatch(r'[A-Za-z][A-Za-z0-9_-]{0,14}',name): raise SystemExit('A name has 1-15 letters, digits, - or _, and starts with a letter.')
     m=re.fullmatch(r'([A-Za-z0-9.-]+)(?::(\d{1,5}))?',where)
     if not m or not 0<int(m[2] or PORT)<65536: raise SystemExit('The address is a name or number like 203.0.113.5, with :port if it is not %d.'%PORT)
+    if m[1]!='localhost' and not re.fullmatch(r'(?:[A-Za-z0-9-]+\.)+[A-Za-z][A-Za-z0-9-]*|(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(?:25[0-5]|2[0-4]\d|1?\d?\d)',m[1]):
+        raise SystemExit('%s is not a complete address: four numbers with dots like 203.0.113.5, or a name with a dot in it.'%m[1])
     a=load()
     for n in list(a):
         if n.lower()==name.lower(): del a[n]
