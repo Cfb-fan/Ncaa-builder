@@ -1,5 +1,6 @@
-2026.12.28.1
-Online: the launcher now refuses an address that can't work when you make a join code, and says what to type. If a friend saw "EA servers not available", make them a new code with your public IPv4 address.
+2026.12.28.2
+Hosting a league for friends anywhere: the launcher now opens port 33200 on your router by itself and closes it when you stop the server. Leave "Your address" empty, it is found by itself. Needs UPnP on the router, which most have on.
+The launcher refuses an address that can't work when you make a join code. If a friend saw "EA servers not available", make them a new code.
 No FCS schools in Dynasty, and old conferences? That was a roster saved before Revamped was added, which the game loaded over the 2026 teams. It is skipped now and stays on your PC. Start a new Dynasty to get the new teams.
 Rosters saved in the 2026 season were cut off and lost their teams. They are saved whole now; one saved before has to be made again.
 The launcher and the builder now say how to get the 2026 season as long as College Football Revamped isn't added.

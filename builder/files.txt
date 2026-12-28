@@ -328,6 +328,7 @@ online/games.py
 online/gateway.py
 online/locker.py
 online/replies.py
+online/router.py
 online/server.py
 online/store.py
 online/tdf.py

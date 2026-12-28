@@ -1,7 +1,8 @@
 # Stand-in for EA's game servers. Listens on 127.0.0.1 only; with --internet players with a join code (accounts.py) can also
 # come in through one more port, 33200 TCP and UDP (gateway.py). --listen ADDRESS[:PORT] opens that port on one address only.
+# --router also asks the router to let that port through (router.py).
 import os,importlib,socket,struct,threading,time,traceback,sys
-import tdf,replies,store,locker,dynasty,games,gateway,accounts
+import tdf,replies,store,locker,dynasty,games,gateway,accounts,router
 def log(*a): print(time.strftime('%H:%M:%S'),*a,flush=True)
 MODS=[locker,dynasty,games,replies]; AGE={}
 def fresh(): # edited answers are used without a restart
@@ -108,5 +109,7 @@ if '--internet' in sys.argv or '--listen' in sys.argv:
     w=(a.split(':')[0],int(a.split(':')[1]) if ':' in a else accounts.PORT)
     threading.Thread(target=gateway.tcp,args=(w,PORTS,log),daemon=True).start(); threading.Thread(target=gateway.udp,args=(w,log),daemon=True).start()
     log('open to players with a join code at %s port %d, TCP and UDP'%w)
+    router.forget()
+    if '--router' in sys.argv: threading.Thread(target=router.keep,args=(w[1],log),daemon=True).start()
 log('ready')
 while 1: time.sleep(60)

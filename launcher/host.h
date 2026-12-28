@@ -3,12 +3,14 @@
 // process number and start time are remembered in launcher.ini; only that very process is ever stopped.
 namespace
 {
-    enum { ID_START = 200, ID_OPEN, ID_ME, ID_MAKEME, ID_FRIEND, ID_ADDR, ID_ADD, ID_CODES, ID_COPY, ID_REMOVE, ID_SRVLOG };
-    HWND g_host, g_state, g_start, g_open, g_me, g_friend, g_addr, g_codes;
+    enum { ID_START = 200, ID_OPEN, ID_ME, ID_MAKEME, ID_FRIEND, ID_ADDR, ID_ADD, ID_CODES, ID_COPY, ID_REMOVE, ID_SRVLOG, ID_ROUTER };
+    HWND g_host, g_state, g_start, g_open, g_router, g_me, g_friend, g_addr, g_codes;
     HFONT g_hostFont;
     std::vector<std::wstring> g_players;
     HANDLE g_started = nullptr;      // the server just started from here, watched until it listens
     int g_wait = 0;
+    bool g_tell = false;             // say it when the router doesn't open the port (once per start)
+    std::wstring g_home, g_public;   // this PC's address at home; the one from outside as last shown
 
     std::wstring ServerDir() { return Path(L"..\\online"); }
     std::wstring CodesDir() { return ServerDir() + L"\\data\\codes\\"; }
@@ -116,13 +118,56 @@ namespace
         return r;
     }
 
+    // The server asks the router to open the port (online\\router.py) and writes how that went into data\\router.txt:
+    // "open ADDRESS", "shared", "none" or "no REASON". Empty: not asked, or no answer yet.
+    std::wstring RouterFile() { return ServerDir() + L"\\data\\router.txt"; }
+    std::wstring RouterSays()
+    {
+        return Setting(L"hostopen") == L"1" && Setting(L"hostrouter") == L"1" && Listening() ? ReadFirstLine(RouterFile()) : L"";
+    }
+    std::wstring PublicAddress()
+    {
+        const std::wstring r = RouterSays();
+        return r.rfind(L"open ", 0) == 0 && AddressProblem(r.substr(5)).empty() ? r.substr(5) : L"";
+    }
+    // takes the port away from the router again; quick, because router.txt says whom to ask
+    void ClosePort()
+    {
+        const std::wstring python = Python();
+        if (!Exists(RouterFile()) || python.empty()) return;
+        std::wstring cmd = L"\"" + python + L"\" -B router.py close";
+        STARTUPINFOW si{ sizeof(si) };
+        PROCESS_INFORMATION pi{};
+        if (!CreateProcessW(nullptr, cmd.data(), nullptr, nullptr, FALSE, CREATE_NO_WINDOW, nullptr, ServerDir().c_str(), &si, &pi)) return;
+        const HCURSOR was = SetCursor(LoadCursorW(nullptr, IDC_WAIT));
+        WaitForSingleObject(pi.hProcess, 10000);
+        SetCursor(was);
+        CloseHandle(pi.hThread); CloseHandle(pi.hProcess);
+    }
+    void TellRouter(const std::wstring& r)
+    {
+        const std::wstring other = L"\n\nFriends in your home network can join. For a friend anywhere else, ";
+        if (r == L"shared")
+            Say(L"Your router has no public address of its own: your internet provider shares one between its customers, or there is a second router in front of it. "
+                L"Nobody outside can reach this PC that way." + other + L"let them host the league instead, or connect both PCs with an app like Tailscale.");
+        else
+            Say(L"Your router didn't open port 33200" + (r == L"none" ? std::wstring(L"; none answered.") : L": " + r.substr(std::min<size_t>(3, r.size())) + L".") + other + L"do one of these:\n\n"
+                L"- Turn on UPnP in your router's settings, then stop and start the server.\n"
+                L"- Forward port 33200 (TCP and UDP) to " + (g_home.empty() ? L"this PC" : g_home) + L" on your router yourself.\n"
+                L"- Let your friend host the league instead.");
+    }
+
     void Refresh()
     {
         const DWORD pid = Listening();
         HANDLE ours = Ours(pid);
-        const bool open = Setting(L"hostopen") == L"1";
+        const bool open = Setting(L"hostopen") == L"1", asked = open && Setting(L"hostrouter") == L"1";
+        const std::wstring says = RouterSays(), from = PublicAddress();
         std::wstring t = g_started && !pid ? L"Starting the server..." : !pid ? L"The server is off."
             : !ours ? L"The server is running (started outside this window; stop it there)."
+            : !from.empty() ? L"The server is on. Friends can join from anywhere: port 33200 is open on your router."
+            : asked && says.empty() ? L"The server is on. Asking your router to open port 33200..."
+            : asked ? L"The server is on, but your router didn't open port 33200 for friends outside your home."
             : open ? L"The server is on. Other PCs can join on port 33200." : L"The server is on, for this PC only.";
         if (Text(g_state) != t) SetWindowTextW(g_state, t.c_str());
         const bool on = pid || g_started;
@@ -130,10 +175,26 @@ namespace
         if (Text(g_start) != b) SetWindowTextW(g_start, b.c_str());
         EnableWindow(g_start, !on || ours);
         EnableWindow(g_open, !on);
+        EnableWindow(g_router, !on && SendMessageW(g_open, BM_GETCHECK, 0, 0) == BST_CHECKED);
+        const std::wstring hint = L"Friend in your home network: " + (g_home.empty() ? L"this PC's local address" : g_home) + L"\r\nFriend anywhere else: "
+            + (!from.empty() ? L"leave this empty. The router told us your address." : pid && !(asked && says.empty()) ? L"your public address (search the web for \"what is my IPv4\")."
+                : L"start the server first, then leave this empty.");
+        if (Text(GetDlgItem(g_host, 6)) != hint) SetWindowTextW(GetDlgItem(g_host, 6), hint.c_str());
         if (ours) CloseHandle(ours);
+    }
+    // where a code leads, for the list. A public address is not shown: people post pictures of this window
+    std::wstring Joins(const std::wstring& where)
+    {
+        if (!AddressProblem(where).empty()) return L"wrong address " + where + L", make a new code";
+        const std::wstring a = where.substr(0, where.find(L':'));
+        int x = 0, y = 0;
+        const bool number = a.find_first_not_of(L"0123456789.") == std::wstring::npos;
+        if (!number || HomeOnly(a) || (swscanf(a.c_str(), L"%d.%d.", &x, &y) == 2 && x == 100 && y > 63 && y < 128)) return L"joins at " + where;
+        return g_public.empty() || a == g_public ? L"joins over the internet" : L"your address has changed, make a new code";
     }
     void ListPlayers()
     {
+        g_public = PublicAddress();
         const int old = int(SendMessageW(g_codes, LB_GETCURSEL, 0, 0));
         SendMessageW(g_codes, LB_RESETCONTENT, 0, 0);
         g_players.clear();
@@ -149,7 +210,7 @@ namespace
                 n.resize(n.size() - 4);
                 const std::wstring where = CodeAddress(c);
                 g_players.push_back(n);
-                SendMessageW(g_codes, LB_ADDSTRING, 0, LPARAM((n + (_wcsicmp(n.c_str(), me.c_str()) ? (AddressProblem(where).empty() ? L"   (joins at " + where + L")" : L"   (wrong address " + where + L", make a new code)") : L"   (you)")).c_str()));
+                SendMessageW(g_codes, LB_ADDSTRING, 0, LPARAM((n + (_wcsicmp(n.c_str(), me.c_str()) ? L"   (" + Joins(where) + L")" : L"   (you)")).c_str()));
             } while (FindNextFileW(h, &fd));
             FindClose(h);
         }
@@ -221,10 +282,10 @@ namespace
         const std::wstring wrong = !GoodAddress(where) ? L"An address has only letters, digits, dots and dashes." : where == L"127.0.0.1" ? L"" : AddressProblem(where);
         if (!wrong.empty())
         {
-            const std::wstring home = HomeAddress();
             Say(wrong + L"\n\nYour address tells your friend's game where to find this PC. It is four numbers with dots, like 203.0.113.5.\n\n"
-                L"Friend anywhere else: your public address. Search the web for \"what is my IPv4\" on this PC.\n"
-                L"Friend in your home network: " + (home.empty() ? L"this PC's local address" : home));
+                L"Friend anywhere else: " + (!PublicAddress().empty() ? L"leave it empty, the router told us your address.\n"
+                    : L"your public address. Start the server with \"Open the port on my router\" ticked and leave the box empty, or search the web for \"what is my IPv4\" on this PC.\n") +
+                L"Friend in your home network: " + (g_home.empty() ? L"this PC's local address" : g_home));
             return false;
         }
         if (Exists(CodesDir() + name + L".txt") && Say(name + L" already has a join code. Make a new one? The old code stops working.", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2) != IDYES) return false;
@@ -235,13 +296,14 @@ namespace
     {
         std::wstring python;
         if (Listening() || !Ready(python)) { Refresh(); return; }
-        const bool open = SendMessageW(g_open, BM_GETCHECK, 0, 0) == BST_CHECKED;
+        const bool open = SendMessageW(g_open, BM_GETCHECK, 0, 0) == BST_CHECKED, router = SendMessageW(g_router, BM_GETCHECK, 0, 0) == BST_CHECKED;
         CreateDirectoryW((ServerDir() + L"\\data").c_str(), nullptr);
+        ClosePort();    // left over when the server didn't end here
         SECURITY_ATTRIBUTES sa{ sizeof(sa), nullptr, TRUE };
         HANDLE log = CreateFileW(ServerLog().c_str(), GENERIC_WRITE, FILE_SHARE_READ, &sa, CREATE_ALWAYS, 0, nullptr);
         STARTUPINFOW si{ sizeof(si) };
         if (log != INVALID_HANDLE_VALUE) { si.dwFlags = STARTF_USESTDHANDLES; si.hStdOutput = si.hStdError = log; }
-        std::wstring cmd = L"\"" + python + L"\" -B -u server.py " + (open ? L"--internet" : L"--listen 127.0.0.1");
+        std::wstring cmd = L"\"" + python + L"\" -B -u server.py " + (!open ? L"--listen 127.0.0.1" : router ? L"--internet --router" : L"--internet");
         PROCESS_INFORMATION pi{};
         const BOOL ok = CreateProcessW(nullptr, cmd.data(), nullptr, nullptr, TRUE, CREATE_NO_WINDOW, nullptr, ServerDir().c_str(), &si, &pi);
         if (log != INVALID_HANDLE_VALUE) CloseHandle(log);
@@ -249,6 +311,8 @@ namespace
         Set(L"serverpid", std::to_wstring(pi.dwProcessId));
         Set(L"serverborn", Born(pi.hProcess));
         Set(L"hostopen", open ? L"1" : L"0");
+        Set(L"hostrouter", router ? L"1" : L"0");
+        g_tell = open && router;
         CloseHandle(pi.hThread);
         g_started = pi.hProcess; g_wait = 0;
         Refresh();
@@ -260,6 +324,7 @@ namespace
         {
             TerminateProcess(p, 0);
             WaitForSingleObject(p, 3000);
+            ClosePort();
             if (g_started) { CloseHandle(g_started); g_started = nullptr; }
         }
         if (p) CloseHandle(p);
@@ -276,7 +341,8 @@ namespace
         At(1, p, 16, in - bw - S(8), 40);                 // server
         At(ID_START, w - p - bw, 14, bw, 32);
         At(ID_OPEN, p, 58, in, 24);
-        At(2, p + S(18), 82, in - S(18), 60);
+        At(ID_ROUTER, p, 82, in, 24);
+        At(2, p + S(18), 107, in - S(18), 42);
         At(3, p, 157, lab, 22); At(ID_ME, p + lab, 154, in - lab - bw - S(8), 26); At(ID_MAKEME, w - p - bw, 152, bw, 30); // you
         At(4, p, 199, lab, 22); At(ID_FRIEND, p + lab, 196, in - lab - bw - S(8), 26); // a friend
         At(5, p, 231, lab, 22); At(ID_ADDR, p + lab, 228, in - lab - bw - S(8), 26); At(ID_ADD, w - p - bw, 226, bw, 30);
@@ -313,7 +379,8 @@ namespace
             g_state = Add(L"STATIC", L"", 0, 1);
             g_start = Add(L"BUTTON", L"Start server", WS_TABSTOP, ID_START);
             g_open = Add(L"BUTTON", L"Let other PCs join", WS_TABSTOP | BS_AUTOCHECKBOX, ID_OPEN);
-            Add(L"STATIC", L"Opens port 33200 on this PC; only people with a join code get in. Allow it (TCP and UDP) if Windows Firewall asks. For friends outside your home, also forward it on your router.", 0, 2);
+            g_router = Add(L"BUTTON", L"Open the port on my router, for friends outside my home", WS_TABSTOP | BS_AUTOCHECKBOX, ID_ROUTER);
+            Add(L"STATIC", L"Only people with a join code get in (port 33200). Allow it if Windows Firewall asks. Stopping the server closes the port again.", 0, 2);
             Add(L"STATIC", L"Your name", 0, 3);
             g_me = Add(L"EDIT", Setting(L"hostname"), WS_TABSTOP | ES_AUTOHSCROLL, ID_ME);
             Add(L"BUTTON", L"Use as mine", WS_TABSTOP, ID_MAKEME);
@@ -323,8 +390,8 @@ namespace
             const std::wstring before = Setting(L"hostaddress");
             g_addr = Add(L"EDIT", AddressProblem(before).empty() ? before : L"", WS_TABSTOP | ES_AUTOHSCROLL, ID_ADDR);
             Add(L"BUTTON", L"Make a code", WS_TABSTOP, ID_ADD);
-            const std::wstring home = HomeAddress();
-            Add(L"STATIC", L"Friend in your home network: " + (home.empty() ? L"this PC's local address" : home) + L"\r\nFriend anywhere else: your public address (search the web for \"what is my IPv4\").", SS_NOPREFIX, 6);
+            g_home = HomeAddress();
+            Add(L"STATIC", L"", SS_NOPREFIX, 6);
             Add(L"STATIC", L"Players with a join code", 0, 7);
             g_codes = Add(L"LISTBOX", L"", WS_TABSTOP | WS_VSCROLL | LBS_NOTIFY | LBS_NOINTEGRALHEIGHT, ID_CODES);
             Add(L"BUTTON", L"Copy code", WS_TABSTOP, ID_COPY);
@@ -334,6 +401,8 @@ namespace
             SendMessageW(g_friend, EM_SETLIMITTEXT, 15, 0);
             SendMessageW(g_addr, EM_SETLIMITTEXT, 200, 0);
             if (Setting(L"hostopen") == L"1") SendMessageW(g_open, BM_SETCHECK, BST_CHECKED, 0);
+            // on unless it was turned off; a server from before this option runs without it
+            if (const std::wstring v = Setting(L"hostrouter"); v == L"1" || (v.empty() && !Listening())) SendMessageW(g_router, BM_SETCHECK, BST_CHECKED, 0);
             HostFonts(wnd); HostLayout(wnd); ListPlayers(); Refresh();
             SetTimer(wnd, 1, 1000, nullptr);
             return 0;
@@ -350,6 +419,11 @@ namespace
                 }
             }
             Refresh();
+            if (const std::wstring r = RouterSays(); !r.empty())
+            {
+                if (PublicAddress() != g_public) ListPlayers();
+                if (std::exchange(g_tell, false) && r.rfind(L"open ", 0) != 0) TellRouter(r);
+            }
             return 0;
         case WM_COMMAND:
         {
@@ -357,6 +431,7 @@ namespace
             const std::wstring who = sel >= 0 && sel < int(g_players.size()) ? g_players[sel] : L"";
             switch (LOWORD(wp))
             {
+            case ID_OPEN: Refresh(); break;
             case ID_START: if (Listening()) StopServer(); else if (!g_started) StartServer(); break;
             case ID_MAKEME:
             {
@@ -375,11 +450,11 @@ namespace
             }
             case ID_ADD:
             {
-                const std::wstring n = Text(g_friend), a = Text(g_addr);
+                const std::wstring n = Text(g_friend), typed = Text(g_addr), a = typed.empty() ? PublicAddress() : typed;
                 if (!_wcsicmp(n.c_str(), Setting(L"hostname").c_str()) && !n.empty()) { Say(L"That's your own name. Pick another one for your friend."); break; }
                 if (a == L"127.0.0.1") { Say(AddressProblem(a)); break; }   // allowed for the host's own code only
                 if (!Make(n, a)) break;
-                Set(L"hostaddress", a);
+                Set(L"hostaddress", typed);
                 SetWindowTextW(g_friend, L"");
                 ListPlayers();
                 for (size_t i = 0; i < g_players.size(); i++) if (!_wcsicmp(g_players[i].c_str(), n.c_str())) SendMessageW(g_codes, LB_SETCURSEL, i, 0);

@@ -82,7 +82,7 @@ Saves, settings and mods stay as they are; the 2026 season is made again if it h
 | `NCAA Builder.exe` | the builder, for updates |
 | `game\` | the launcher, the game, `ncaa14_data` with your saves and settings |
 | `game\ncaa14_data\mods\NAME\` | the mods you added. To remove one, delete its folder |
-| `online\` | the league server, started by "Host a league" in the launcher |
+| `online\` | the league server, started by "Host a league" in the launcher. If "Open the port on my router" is ticked, it asks your router (UPnP) to let port 33200 through while the server runs |
 | `build\` | tools, compiled parts and the uniform packs you added. Deleting it is safe, but the next build starts from nothing, and the packs have to be added again |
 
 If something goes wrong, `build\log.txt` says what.
