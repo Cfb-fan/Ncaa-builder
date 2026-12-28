@@ -2,6 +2,7 @@
 // NCAA 14 recompiled runtime: fixes applied to specific game functions (strong overrides of the weak sub_X aliases).
 // Personal project; not for redistribution. (Diagnostic hooks used during bring-up are kept in hooks_debug_backup.cpp.)
 #include "host.h"
+#include "fcs_season.h"
 #include "render.h"
 #include <atomic>
 #include <chrono>
@@ -566,6 +567,16 @@ PPC_FUNC(sub_83663710)
 // The audio callback: see AudioCallbackLock in audio.cpp.
 extern "C" PPC_FUNC(__imp__sub_8303B420);
 PPC_FUNC(sub_8303B420) { __imp__sub_8303B420(ctx, base); host::AudioCallbackLock(false); }
+// Sets up the kind of save file for rosters: +24 is the room for the database in it, 1400 KB on the disc. With the FCS schools it needs about
+// 2.4 MB and was cut off when saved: the file had no teams any more. Rosters of the other kind are hidden (OtherGames in xam.cpp), so the
+// two sizes never meet.
+extern "C" PPC_FUNC(__imp__sub_8287CE60);
+PPC_FUNC(sub_8287CE60)
+{
+    const uint32_t type = ctx.r3.u32;
+    __imp__sub_8287CE60(ctx, base);
+    if (fcs::Loaded()) host::Store32(type + 24, 3584 * 1024);
+}
 // Loads a menu script: r4 = its code, r5 = its table of texts and numbers ("Apt1", +24 count, +28 offset; 8 bytes each: type (1 = text),
 // value). Signed in, the main menu adds a box for EA's adverts under Team Management and moves the other tiles; there are no adverts any
 // more. It does so when GetOnline().GetLoginModule().IsLoggedIn() is true. That one call gets a name nobody has, whose answer is "no", so

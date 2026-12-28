@@ -9,6 +9,7 @@
 #include "netreal.h"
 #include "tunnel.h"
 #include "bracket.h"
+#include "fcs_season.h"
 #include "render.h"
 
 #include <algorithm>
@@ -549,13 +550,116 @@ static fsys::path ContentDir(uint32_t contentType)
     return fsys::path(DataRoot()) / "content" / t;
 }
 
+// The team numbers in a saved roster (56 bytes, then an EA database: TEAM.TGID); empty if it is not one we can read. cut: the end is missing
+// (saved with the 2026 season up to 2026.12.27.4, see sub_8287CE60 in hooks.cpp)
+static std::vector<uint32_t> RosterTeams(const fsys::path& dir, bool& cut)
+{
+    std::vector<uint32_t> ids;
+    std::error_code ec;
+    for (auto& entry : fsys::directory_iterator(dir, ec))
+    {
+        std::ifstream f(entry.path(), std::ios::binary);
+        std::string b((std::istreambuf_iterator<char>(f)), {});
+        auto u32 = [&](size_t at) { return at + 4 <= b.size() ? uint32_t(uint8_t(b[at])) << 24 | uint8_t(b[at + 1]) << 16 | uint8_t(b[at + 2]) << 8 | uint8_t(b[at + 3]) : 0u; };
+        const size_t db = b.find(std::string("DB\0\x08", 4));
+        if (db == std::string::npos || db > 1024) continue;
+        if (u32(db + 8) > b.size() - db) { cut = true; return {}; }
+        const size_t tables = u32(db + 16);
+        for (size_t i = 0; i < tables && i < 256; i++)
+        {
+            if (u32(db + 24 + 8 * i) != 0x4D414554) continue;       // names are stored back to front
+            const size_t t = db + 24 + 8 * tables + u32(db + 28 + 8 * i), length = u32(t + 8), rows = u32(t + 20) & 0xFFFF, fields = u32(t + 28) >> 24;
+            for (size_t k = 0; k < fields; k++)
+            {
+                const size_t d = t + 40 + 16 * k, bit = u32(d + 4), bits = u32(d + 12);
+                if (u32(d + 8) != 0x44494754 || bits > 32) continue;
+                for (size_t r = 0; r < rows; r++)
+                {
+                    uint32_t v = 0;
+                    for (size_t j = bit; j < bit + bits; j++)
+                    {
+                        const size_t at = t + 40 + 16 * fields + r * length + j / 8;
+                        if (at >= b.size()) return {};
+                        v = v << 1 | (uint8_t(b[at]) >> (7 - j % 8) & 1);
+                    }
+                    ids.push_back(v);
+                }
+            }
+        }
+    }
+    return ids;
+}
+
+// A saved roster holds all teams and conferences, and the game loads the last one again at every start. One from before a mod with more
+// schools was added would take them all away again, and the original game has no uniforms for a mod's schools: such a file is as good as
+// not there, until the game it belongs to is played.
+static bool OtherGames(const fsys::path& dir)
+{
+    if (dir.filename().string().rfind("ROSTER-", 0) != 0) return false;
+    static std::mutex lock;
+    static std::map<std::string, std::pair<fsys::file_time_type, bool>> known;
+    std::error_code ec;
+    fsys::file_time_type when{};
+    for (auto& entry : fsys::directory_iterator(dir, ec)) when = std::max(when, entry.last_write_time(ec));
+    std::lock_guard<std::mutex> l(lock);
+    if (auto it = known.find(dir.string()); it != known.end() && it->second.first == when) return it->second.second;
+    bool other = false;
+    std::vector<uint32_t> ids = RosterTeams(dir, other);
+    std::sort(ids.begin(), ids.end());
+    if (!ids.empty() && fcs::Loaded())
+        for (uint32_t s : fcs::Schools()) other |= !std::binary_search(ids.begin(), ids.end(), s);
+    else
+        for (uint32_t i : ids) other |= i >= 256 && i < 610;        // (the disc's own go to 235, and from 610 on)
+    if (other) fprintf(stderr, "[save] %s: %zu teams, from another version of the game; not used\n", dir.filename().string().c_str(), ids.size());
+    known[dir.string()] = { when, other };
+    return other;
+}
+
+// Says once for each file (<name>.skipped remembers it) why the player's roster is not there: the game itself just goes on with the built-in one
+static void SayOtherGames(const fsys::path& dir)
+{
+    std::error_code ec;
+    const std::string told = dir.string() + ".skipped";
+    if (fsys::exists(told, ec)) return;
+    std::ofstream(told, std::ios::binary) << "The game has told the player about this roster (see OtherGames in xam.cpp).";
+    std::thread([] {
+        render::SetNotice("Your saved roster was not loaded. It is from another version.");
+        std::this_thread::sleep_for(std::chrono::seconds(12));
+        render::SetNotice("");
+    }).detach();
+}
+
+// A new file with the name of such a roster: the old one stays, with a number behind its name
+static void KeepOtherGames(const fsys::path& dir)
+{
+    std::error_code ec;
+    for (int n = 2; n < 100; n++)
+    {
+        const std::string name = dir.filename().string().substr(0, 38) + " " + std::to_string(n);
+        const fsys::path to = dir.parent_path() / name;
+        if (fsys::exists(to, ec)) continue;
+        fsys::rename(dir, to, ec);
+        if (ec) return;
+        fsys::rename(to / dir.filename(), to / name, ec);
+        fsys::rename(dir.string() + ".thumbnail", to.string() + ".thumbnail", ec);
+        fsys::rename(dir.string() + ".skipped", to.string() + ".skipped", ec);
+        fsys::remove(dir.string() + ".displayname", ec);
+        std::ofstream(to.string() + ".displayname", std::ios::binary) << name;
+        return;
+    }
+}
+
 // Every package of a type: the ones in content\<type>, and for add-ons (type 2) also the loaded mods' dlc folders
 static std::vector<fsys::path> ContentPackages(uint32_t type)
 {
     std::vector<fsys::path> all;
     std::error_code ec;
     for (auto& entry : fsys::directory_iterator(ContentDir(type), ec))
-        if (entry.is_directory()) all.push_back(entry.path());
+        if (entry.is_directory())
+        {
+            if (type == 1 && OtherGames(entry.path())) SayOtherGames(entry.path());
+            else all.push_back(entry.path());
+        }
     if (type == 2)
         for (auto& p : ModContentFolders()) all.push_back(p);
     return all;
@@ -693,6 +797,11 @@ static uint32_t CreateContent(const std::string& root, uint32_t data, uint32_t f
     std::error_code ec;
     bool exists = fsys::is_directory(dir, ec);
     uint32_t mode = flags & 0xF;
+    if (type == 1 && exists && OtherGames(dir))
+    {
+        if (mode != 3 && mode != 5) KeepOtherGames(dir);
+        exists = false;
+    }
     if (fsys::path mod = ModPackage(type, file); !exists && !mod.empty())
     {
         // a mod's add-on package can be opened, never created over
@@ -760,6 +869,7 @@ static uint32_t DeleteContent(uint32_t data)
     fsys::remove_all(dir, ec);
     fsys::remove(dir.string() + ".displayname", ec);
     fsys::remove(dir.string() + ".thumbnail", ec);
+    fsys::remove(dir.string() + ".skipped", ec);
     return 0;
 }
 
