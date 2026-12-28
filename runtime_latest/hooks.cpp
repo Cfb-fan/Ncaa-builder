@@ -1,4 +1,5 @@
 #include <string>
+#include <vector>
 // NCAA 14 recompiled runtime: fixes applied to specific game functions (strong overrides of the weak sub_X aliases).
 // Personal project; not for redistribution. (Diagnostic hooks used during bring-up are kept in hooks_debug_backup.cpp.)
 #include "host.h"
@@ -392,6 +393,68 @@ PPC_FUNC(sub_825A27A8)
     ctx.r3.u64 = total;
 }
 
+// Favorite Team, Default Home Team and Default Away Team (System Settings, and the question at the first start): 82774F80 fills one
+// option's list (r4) with the first 126 FBS teams; 825A41A8 gives team n's name and id. The list is written again here with the teams
+// of team select, so with all FBS teams and the FCS schools. Default Home and Away have three more entries at the end.
+static thread_local std::vector<uint32_t> t_listed;
+static thread_local uint32_t t_chosen = 0, t_setting = 0;
+extern "C" PPC_FUNC(__imp__sub_825A41A8);
+PPC_FUNC(sub_825A41A8) { __imp__sub_825A41A8(ctx, base); t_listed.push_back(ctx.r3.u32); }
+extern "C" PPC_FUNC(__imp__sub_825203E8);
+PPC_FUNC(sub_825203E8) { __imp__sub_825203E8(ctx, base); t_chosen = ctx.r3.u32; t_setting = 0; }                       // the user's favorite
+extern "C" PPC_FUNC(__imp__sub_82521210);
+PPC_FUNC(sub_82521210) { const uint32_t key = ctx.r5.u32, out = ctx.r6.u32; __imp__sub_82521210(ctx, base); t_chosen = host::Load32(out); t_setting = key; }
+PPC_FUNC(sub_8290AB30);                                                                                                // a team's name
+extern "C" PPC_FUNC(__imp__sub_82774F80);
+PPC_FUNC(sub_82774F80)
+{
+    const uint32_t list = ctx.r4.u32;
+    PPCContext c = ctx;
+    c.r1.u64 = (ctx.r1.u32 - 0x1000) & ~15u;
+    t_listed.clear();
+    __imp__sub_82774F80(ctx, base);
+    const uint32_t before = uint32_t(t_listed.size());
+    if (!before) return;
+    const uint32_t name = c.r1.u32 + 0x180, ids = c.r1.u32 + 0x200;
+    c.r3.u64 = 0; c.r4.u64 = ids; c.r5.u64 = 400; c.r6.u64 = 0;
+    PPCContext d = c;
+    sub_825A27A8(d, base);
+    const uint32_t teams = d.r3.u32;
+    if (teams <= before) return;                                                // the disc game
+    auto put = [&](uint32_t method, uint32_t row, uint32_t key, uint32_t value)     // 1 number of rows, 3 yes or no, 4 number, 6 text
+    {
+        PPCContext m = c;
+        m.r3.u64 = list; m.r4.u64 = row; m.r5.u64 = key; m.r6.u64 = value;
+        (PPC_LOOKUP_FUNC(base, host::Load32(host::Load32(list) + 4 * method)))(m, base);
+    };
+    enum : uint32_t { SHOWN = 0x8202E670, VALUE = 0x8202E678, DEFAULT = 0x82061144, RESET = 0x82061170 };
+    struct Extra { uint32_t text, value; };
+    std::vector<Extra> extras;
+    if (t_setting) extras = { { 0x8206A228, 0 }, { t_setting == 0x48464450 ? 0x8206CDECu : 0x8206CDDCu, uint32_t(-1) }, { 0x82005C38, t_setting == 0x48464450 ? uint32_t(-3) : uint32_t(-2) } };
+    // the game's marks: the chosen row (the first when it is none of them), and what "reset to default" goes back to
+    uint32_t marked = 0, chosen = 0;
+    for (uint32_t i = 0; i < before; i++) if (t_listed[i] == t_chosen) marked = i;
+    for (uint32_t i = 0; i < extras.size(); i++) if (extras[i].value == t_chosen) marked = before + i;
+    const uint32_t last = extras.empty() ? marked : t_setting == 0x48464450 ? before : before + 2;
+    put(3, marked, DEFAULT, 0); put(3, last, RESET, 0);
+    put(1, teams + uint32_t(extras.size()), 0, 0);
+    for (uint32_t i = 0; i < teams; i++)
+    {
+        const uint32_t id = host::Load32(ids + 4 * i);
+        d = c; d.r3.u64 = id; d.r4.u64 = name; d.r5.u64 = 23;
+        sub_8290AB30(d, base);
+        put(6, i, SHOWN, name); put(4, i, VALUE, id);
+        if (id == t_chosen) chosen = i;
+    }
+    for (uint32_t i = 0; i < extras.size(); i++)
+    {
+        put(6, teams + i, SHOWN, extras[i].text); put(4, teams + i, VALUE, extras[i].value);
+        if (extras[i].value == t_chosen) chosen = teams + i;
+    }
+    put(3, chosen, DEFAULT, 1);
+    put(3, extras.empty() ? chosen : last - before + teams, RESET, 1);
+}
+
 // GetCustomLogoStatus of the menu scripts: logos 201-401 (r5) are those of downloaded Team Builder teams, and team select says
 // "Press A to load team" for them. The schools of mods/fcs_real.py have logos in that range that are always there.
 extern "C" PPC_FUNC(__imp__sub_82731C08);
@@ -541,9 +604,18 @@ PPC_FUNC(sub_82A33360)
     static const bool l = getenv("NCAA_UILOG") != nullptr;
     const uint32_t i = ctx.r3.u32;
     __imp__sub_82A33360(ctx, base);
-    host::MenuFocus(g_scriptCall, i, ctx.r3.u32);
+    host::MenuFocus(ctx, base, g_scriptCall, i, ctx.r3.u32);
     if (const uint32_t v = host::MenuNumber(ctx, base, g_scriptCall, i, ctx.r3.u32); v != ctx.r3.u32) ctx.r3.s64 = int32_t(v);
     if (l) fprintf(stderr, "[script]   %u: %d\n", i, ctx.r3.s32);
+}
+// a page opens one of its data sources (r4: its number)
+extern "C" PPC_FUNC(__imp__sub_825C0A08);
+PPC_FUNC(sub_825C0A08)
+{
+    static const bool l = getenv("NCAA_UILOG") != nullptr;
+    const uint32_t n = ctx.r4.u32;
+    __imp__sub_825C0A08(ctx, base);
+    if (l) fprintf(stderr, "[source] %u: %08X\n", n, ctx.r3.u32);
 }
 // NCAA_PKGLOG=1: every picture or movie the menus ask a package for in the background, and the answer. The game counts the ones
 // under way (83E9D360) and does not start a match before that count is 0.

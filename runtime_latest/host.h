@@ -115,9 +115,10 @@ namespace host
 
     // File system (fs.cpp)
     void InitFileSystem(const char* isoPath);
-    void MenuFocus(uint32_t call, uint32_t argument, uint32_t value); // a menu script's call to the game (playoff.cpp)
+    void MenuFocus(PPCContext& ctx, uint8_t* base, uint32_t call, uint32_t argument, uint32_t value); // a menu script's call to the game (playoff.cpp)
     void ScriptCall(PPCContext& ctx, uint8_t* base, const char* name);
     bool MenuBusy();                                    // the A button has to wait
+    bool MenuDead();                                    // the A button does nothing here
     void MenuKey(uint32_t key);                         // a button on its way to the menus
     uint32_t MenuNumber(PPCContext& ctx, uint8_t* base, uint32_t call, uint32_t argument, uint32_t value); // the same, and what the game gets as the number (fcs_menu.cpp)
     struct School { uint32_t team; std::string name; };

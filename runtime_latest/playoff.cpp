@@ -21,17 +21,22 @@
 #include <initializer_list>
 #include <iterator>
 #include <map>
+#include <mutex>
 #include <random>
+#include <set>
 #include <string>
 #include <vector>
 
 PPC_FUNC(sub_82914D28);
 
 extern "C" int g_firstYear;
+static void ScheduleFocus(PPCContext& ctx, uint8_t* base, const char* call, uint32_t argument, uint32_t value);
 
 namespace
 {
 constexpr uint32_t NOBODY = 1023, FINAL = 39, NOTRE_DAME = 68;
+void Leave(Db& db);                                     // the schedule pages' guests go
+bool Records(uint32_t team);                            // does a schedule page show this FCS school's record?
 constexpr uint32_t FIRST_GAME = 60;                     // SGNM of the first round; the game's own bowls use up to about 45
 struct FirstRound { uint32_t bidx, high, low, quarter; };
 constexpr FirstRound FIRST[4] = { {46, 8, 9, 0}, {47, 6, 11, 2}, {48, 5, 12, 3}, {49, 7, 10, 1} };
@@ -654,9 +659,10 @@ std::map<uint32_t, uint32_t> g_poll;                    // while the FCS poll is
 }
 
 // All three rows open the bowl page; the playoff's has no team, and the bracket is a picture over the playoff's. The menu names the row that gets the focus (GetListTopicStoryInfo: page, team).
-void host::MenuFocus(uint32_t call, uint32_t argument, uint32_t value)
+void host::MenuFocus(PPCContext& ctx, uint8_t* base, uint32_t call, uint32_t argument, uint32_t value)
 {
     static uint32_t team = 0;
+    if (call) ScheduleFocus(ctx, base, (const char*)Ptr(call), argument, value);
     if (call && argument == 0 && value != POLL_PAGE && value != DIALOG && !strcmp((const char*)Ptr(call), "GameOnScreenEnter")) g_poll.clear();
     if (!call || strcmp((const char*)Ptr(call), "GetListTopicStoryInfo")) return;
     if (argument == 1) team = value;
@@ -922,6 +928,7 @@ PPC_FUNC(sub_825C95F8)
         Db db(ctx, base);
         db.Run("select 'SEWN' into %d from 'SEAI'", { db.Out(0, 0) });
         const uint32_t week = db.In(0);
+        Leave(db);
         g_stop = false;
         g_canStop = Active(db) && week >= (Full(db) != NOBODY ? fcs::FIRST_WEEK - 1 : Where(db, FIRST[0].bidx).week);
     }
@@ -932,6 +939,7 @@ PPC_EXTERN_FUNC(sub_8291A6A8);                         // clears the match table
 extern "C" PPC_FUNC(__imp__sub_829FFCA8);               // one game
 PPC_FUNC(sub_829FFCA8)
 {
+    { Db db(ctx, base); Leave(db); }                    // (from the schedule page: "Sim to this Game")
     if (!g_stop) { __imp__sub_829FFCA8(ctx, base); return; }
     PPCContext c = ctx;                                 // a simulated game leaves "game in progress" set until the week is over: the
     c.r1.u64 = ctx.r1.u32 - 512;                        // next one would then be resumed instead of set up (no quarter length)
@@ -1129,6 +1137,11 @@ PPC_FUNC(sub_82749800)
     PPCContext c = ctx;
     c.r1.u64 = Db(ctx, base).frame;
     __imp__sub_82749800(ctx, base);
+    if (Records(team))
+    {
+        c.r3.u64 = to; c.r4.u64 = 0x820607EC; c.r5.u64 = 1;             // "is1A": the menu shows the record of those only
+        (PPC_LOOKUP_FUNC(base, host::Load32(host::Load32(to) + 4)))(c, base);
+    }
     const auto p = g_poll.find(team);
     if (p == g_poll.end()) return;
     const uint32_t functions = host::Load32(to);
@@ -1233,3 +1246,385 @@ PPC_FUNC(sub_829B2F60)
                { db.Out(0, NOBODY), db.Out(1, NOBODY), db.Out(2, 255), week, team, team }) || db.In(2) == 255) return;
     for (int i = 0; i < 3; i++) if (out[i]) host::Store32(out[i], db.In(i));
 }
+
+// --- the FCS on the schedule pages (ESPN > "Scores/Schedules") ----------------------------------------------------------
+// Two pages: a week's games by conference (35; data sources 60 the conferences, 109 the games) and a team's games (36; 1 the teams, 103 the
+// games). Both read SCHD, the second one also TSCH, which has a row per team and week. The games among FCS schools are in neither: they are
+// written there while such a list is shown (with numbers below 0) and taken out again when the page is left or a week is played.
+PPC_FUNC(sub_82CB2308); PPC_FUNC(sub_82946028);
+namespace
+{
+constexpr uint32_t BOWLS = 30;                          // SEWT, by which the week page chooses: the week, from the bowls on 30, 31, 32, 40
+constexpr int GUEST = -128, LAST_GUEST = -2;            // their numbers (SGNM is a signed byte); the game's own ones are never below 0
+constexpr uint32_t WEEK_PAGE = 35, TEAM_PAGE = 36, FCS_CONFERENCE = 17, ALL = 31, TOP_25 = 28, NO_GAME = 127, WEEKS = 14;
+std::atomic<uint32_t> g_page{ 0 }, g_focus{ 0 };        // the menu's page, and the game (SGNM) that has the focus there
+bool g_fcsList = false;                                 // the week page shows the FCS now, or did when the team page was opened
+uint32_t g_week = 0, g_last[2] = { 0, 255 };            // the week of the game with the focus; week and game when the week page was left
+bool g_records = false;                                 // this Dynasty has an FCS season, so the schools have records
+struct Guest { fcs::Result game; int number; };
+struct Visit { uint32_t team, other, week, number, home; };
+std::vector<Guest> g_guests;                            // those rows of SCHD
+std::vector<Visit> g_visits;                            // and of TSCH
+std::recursive_mutex g_guestLock;                       // (the Dynasty is saved by another thread)
+
+void TakeOut(Db& db)
+{
+    db.Run("delete from 'SCHD' where 'SGNM' < %d", { 0 });
+    db.Run("delete from 'WQSC' where 'SGNM' < %d", { 0 });
+    std::set<uint32_t> teams;
+    for (const Visit& v : g_visits) if (teams.insert(v.team).second) db.Run("delete from 'TSCH' where 'TGID' = %d", { v.team });
+}
+void Leave(Db& db)
+{
+    std::lock_guard lock(g_guestLock);
+    if (g_guests.empty() && g_visits.empty()) return;
+    TakeOut(db);
+    g_guests.clear(); g_visits.clear();
+}
+
+// a value the page wants its rows to have
+bool Filter(Db& db, uint32_t source, uint32_t field, uint32_t& value)
+{
+    PPCContext c = db.ctx;
+    c.r1.u64 = db.frame; c.r3.u64 = source;
+    sub_82CB2308(c, db.base);
+    if (!c.r3.u32) return false;
+    const uint32_t holder = c.r3.u32, type = db.Out(0, 0), text = db.Out(1, 0);
+    c = db.ctx;
+    c.r1.u64 = db.frame; c.r3.u64 = holder; c.r4.u64 = field; c.r5.u64 = type; c.r6.u64 = text; c.r7.u64 = db.Out(2, 0);
+    (PPC_LOOKUP_FUNC(db.base, host::Load32(host::Load32(holder) + 40)))(c, db.base);
+    if (!uint8_t(c.r3.u32)) return false;
+    const uint32_t v = db.In(1);
+    switch (db.In(0))
+    {
+    case 0: value = v ? uint32_t(atoi((const char*)host::Ptr(v))) : 0; return v != 0;
+    case 2: case 3: value = v; return true;
+    case 4: { float f; memcpy(&f, &v, 4); value = uint32_t(int(f)); return true; }
+    }
+    return false;
+}
+
+// The games among FCS schools in a week; busy: who has a game of the Dynasty's own in it
+std::vector<fcs::Result> Others(Db& db, const fcs::Bracket& season, uint32_t week)
+{
+    std::set<uint32_t> busy;
+    for (uint32_t game = 0, missing = 0; game < NO_GAME && missing < 12; game++)
+    {
+        db.Run("select 'GHTG' into %d and 'GATG' into %d from 'SCHD' where 'SEWN' = %d and 'SGNM' = %d", { db.Out(0, NOBODY), db.Out(1, NOBODY), week, game });
+        if (db.In(0) == NOBODY && db.In(1) == NOBODY) { missing++; continue; }
+        missing = 0;
+        busy.insert(db.In(0)); busy.insert(db.In(1));
+    }
+    std::vector<fcs::Result> games;
+    for (const fcs::Result& r : season.others)
+        if (r.week == week && (r.homeScore >= 0 || (!busy.count(r.home) && !busy.count(r.away)))) games.push_back(r);
+    return games;
+}
+// a final score in touchdowns and field goals, spread over the quarters (the season is worked out without them)
+std::array<int, 4> Quarters(int score, uint32_t seed)
+{
+    std::array<int, 4> q{};
+    for (int first : { 0, 8, 6, 2, 16, 12, 4 })             // (what sevens and threes cannot make)
+        for (int sevens = (score - first) / 7; score >= first && sevens >= 0; sevens--)
+        {
+            const int rest = score - first - 7 * sevens;
+            if (rest % 3 || (rest > 12 && sevens)) continue;
+            std::vector<int> plays(size_t(sevens), 7);
+            plays.insert(plays.end(), size_t(rest / 3), 3);
+            if (first) plays.push_back(first);
+            for (int points : plays) { seed = seed * 1103515245 + 12345; q[seed >> 16 & 3] += points; }
+            return q;
+        }
+    q[3] = score;
+    return q;
+}
+bool PutIn(Db& db, const fcs::Result& r, int number)
+{
+    static constexpr uint32_t KICKOFFS[] = { 720, 780, 780, 840, 840, 900, 930, 1020, 1080, 1140 };
+    const bool playoff = r.week >= fcs::FIRST_WEEK, final = r.week == fcs::FIRST_WEEK + fcs::ROUNDS - 1;
+    db.Run("select 'SGID' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, NOBODY), r.home });
+    const uint32_t stadium = final ? fcs::FinalStadium() : db.In(0);
+    const uint32_t time = final ? 1170 : KICKOFFS[(r.home * 7 + r.away * 3 + r.week) % std::size(KICKOFFS)];
+    const bool played = r.homeScore >= 0;
+    const uint32_t e = db.Run("insert into 'SCHD' set 'SEWN' = %d and 'SEWT' = %d and 'SGNM' = %d and 'GSTA' = %d and 'GHTG' = %d and 'GATG' = %d and 'GHSC' = %d"
+        " and 'GASC' = %d and 'GTOD' = %d and 'GDAT' = %d and 'SGID' = %d and 'GFHU' = %d and 'CPCK' = %d and 'HPCK' = %d",
+        { r.week, playoff ? BOWLS : r.week, uint32_t(number), !played ? 1u : r.homeScore > r.awayScore ? 3u : 2u, r.home, r.away, uint32_t(played ? r.homeScore : 0),
+          uint32_t(played ? r.awayScore : 0), time, final ? 0u : 5u, stadium, 0, ~0u, ~0u });
+    if (!e && played)
+    {
+        const auto home = Quarters(r.homeScore, r.week * 977 + r.home), away = Quarters(r.awayScore, r.week * 977 + r.away);
+        for (uint32_t i = 0; i < 4; i++)
+            db.Run("insert into 'WQSC' set 'GHSC' = %d and 'GASC' = %d and 'GQTR' = %d and 'SGNM' = %d and 'SEWN' = %d", { uint32_t(home[i]), uint32_t(away[i]), i + 1, uint32_t(number), r.week });
+    }
+    if (e) fprintf(stderr, "[fcs] schedule, week %u: no room for %u at %u (error %u)\n", r.week, r.away, r.home, e);
+    return !e;
+}
+bool Insert(Db& db, const fcs::Result& r, int number)
+{
+    if (!PutIn(db, r, number)) return false;
+    g_guests.push_back({ r, number });
+    return true;
+}
+void PutIn(Db& db, const Visit& v)
+{
+    if (const uint32_t e = db.Run("insert into 'TSCH' set 'TGID' = %d and 'OGID' = %d and 'SEWN' = %d and 'SGNM' = %d and 'THOA' = %d", { v.team, v.other, v.week, v.number, v.home }))
+        fprintf(stderr, "[fcs] schedule of %u: error %u\n", v.team, e);
+}
+// Out and in again. The page remembers where its rows lie: new rows take the places that became free last, so after a first time in which the
+// places may change, each row gets its own one back every time.
+void PutBack(Db& db)
+{
+    for (const Guest& g : g_guests) PutIn(db, g.game, g.number);
+    for (const Visit& v : g_visits) PutIn(db, v);
+}
+void Settle(Db& db) { TakeOut(db); PutBack(db); }
+bool Records(uint32_t team) { const uint32_t page = g_page; return g_records && (page == WEEK_PAGE || page == TEAM_PAGE) && FcsSchool(team); }
+fcs::Bracket Season(Db& db) { return FcsPlay(db, FcsWeek(db), Full(db)); }
+}
+
+// what the menu says: the page it is on (a question over it, DIALOG, is one too) and the game with the focus
+static void ScheduleFocus(PPCContext& ctx, uint8_t* base, const char* call, uint32_t argument, uint32_t value)
+{
+    const bool enter = argument == 0 && !strcmp(call, "GameOnScreenEnter"), exit = argument == 0 && !strcmp(call, "GameOnScreenExit");
+    const bool schedule = value == WEEK_PAGE || value == TEAM_PAGE;
+    if (enter && schedule) { g_page = value; g_focus = 0; }     // (after a simulation nothing else says it)
+    else if ((exit && schedule) || (enter && value != DIALOG))
+    {
+        g_page = 0; g_focus = 0;
+        Db db(ctx, base);
+        Leave(db);
+    }
+    else if (argument == 0 && !strcmp(call, "GameOnScreenEnumChange"))
+    {
+        g_last[0] = g_week; g_last[1] = g_page == WEEK_PAGE ? g_focus.load() : 255;
+        g_page = value; g_focus = 0;
+    }
+    else if (!strcmp(call, "Global_GetGameInfoForWeekAndGame")) { if (argument == 1) g_focus = value; else if (argument == 0) g_week = value; }
+}
+// The Dynasty cannot play games among FCS schools: A does nothing on them
+bool host::MenuDead() { const uint32_t page = g_page; return (page == WEEK_PAGE || page == TEAM_PAGE) && int(g_focus.load()) >= GUEST && int(g_focus.load()) <= LAST_GUEST; }
+
+// the conferences to choose from (r3: the source; +888 its table): "FCS" behind All, Top 25 and one's own
+extern "C" PPC_FUNC(__imp__sub_828EA0D8);
+PPC_FUNC(sub_828EA0D8)
+{
+    if (g_page == WEEK_PAGE)
+    {
+        Db db(ctx, base);
+        Leave(db); TakeOut(db);                             // (should there be any in the save)
+        const uint32_t week = FcsWeek(db);
+        if (week && week < fcs::FIRST_WEEK + fcs::ROUNDS && FcsInstalled(db)) FcsRecords(db, week);     // (a save from before has the old ones)
+    }
+    host::g_moreRows = g_page == WEEK_PAGE ? 1 : 0;
+    __imp__sub_828EA0D8(ctx, base);
+    host::g_moreRows = 0;
+}
+extern "C" PPC_FUNC(__imp__sub_828DDD80);
+PPC_FUNC(sub_828DDD80)
+{
+    const uint32_t source = ctx.r3.u32;
+    host::g_moreRows = 0;
+    __imp__sub_828DDD80(ctx, base);
+    Db db(ctx, base);
+    if (g_page != WEEK_PAGE || !FcsInstalled(db)) return;
+    const uint32_t table = host::Load32(source + 888);
+    db.Run("select 'CGID' into %d from # where 'CGID' != %d and 'CGID' != %d", { db.Out(0, ALL), table, ALL, TOP_25 });
+    const uint32_t own = db.In(0);
+    std::vector<uint32_t> others;                           // in the order they have there
+    if (Full(db) != NOBODY) others.push_back(own);          // (the independents, where the full FCS school is: the FCS comes first)
+    for (uint32_t c = 0; c < TOP_25; c++)
+    {
+        db.Run("select 'LGID' into %d from 'CONF' where 'CGID' = %d", { db.Out(0, 99), c });
+        if (c != own && db.In(0) == 0) others.push_back(c);
+    }
+    // the rows are shown as they lie there, so each one moves a place down
+    auto put = [&](uint32_t c, uint32_t place)
+    {
+        memset(host::Ptr(db.out), 0, 32);
+        if (c == FCS_CONFERENCE) strcpy((char*)host::Ptr(db.out), "FCS");
+        else db.Run("select 'CNAM' into $ from 'CONF' where 'CGID' = %d", { db.out, c });
+        const uint32_t e = place == NOBODY ? db.Run("insert into # set 'CNAM' = $ and 'CGID' = %d", { table, db.out, c })
+                                           : db.Run("update # set 'CNAM' = $ and 'CGID' = %d where 'CGID' = %d", { table, db.out, c, place });
+        if (e) fprintf(stderr, "[fcs] list %u of the schedule: error %u\n", c, e);
+    };
+    uint32_t next = FCS_CONFERENCE;
+    for (uint32_t c : others) { put(next, c); next = c; }
+    put(next, NOBODY);
+}
+
+// The games of a week (r3: the source; +764 its table: a row for each of SCHD with the conferences of the two teams, as many as SCHD had)
+extern "C" PPC_FUNC(__imp__sub_828B4BC8);
+PPC_FUNC(sub_828B4BC8)
+{
+    Db db(ctx, base);
+    Leave(db);
+    __imp__sub_828B4BC8(ctx, base);
+}
+extern "C" PPC_FUNC(__imp__sub_828B5038);
+PPC_FUNC(sub_828B5038)
+{
+    const uint32_t source = ctx.r3.u32, table = host::Load32(source + 764);
+    Db db(ctx, base);
+    uint32_t conference = ALL, week = NOBODY;
+    if (g_page == WEEK_PAGE) Filter(db, source, 0x44494743, conference);        // CGID
+    g_records = FcsInstalled(db);
+    g_fcsList = conference == FCS_CONFERENCE && g_records;
+    if (g_fcsList && Filter(db, source, 0x54574553, week))                      // SEWT
+    {
+        const uint32_t full = Full(db);
+        std::lock_guard lock(g_guestLock);
+        db.Run("delete from # where 'SGNM' < %d", { table, 0 });
+        Leave(db);
+        for (uint32_t w = 0; full != NOBODY && w < fcs::FIRST_WEEK + fcs::ROUNDS; w++)
+        {
+            db.Run("select 'SGNM' into %d from 'SCHD' where 'SEWN' = %d and ('GHTG' = %d or 'GATG' = %d)", { db.Out(0, 255), w, full, full });
+            if (db.In(0) != 255) db.Run("update # set 'SBHP' = %d where 'SEWN' = %d and 'SGNM' = %d", { table, FCS_CONFERENCE, w, db.In(0) });
+        }
+        db.Run("delete from # where 'SBHP' != %d and 'SBAP' != %d", { table, FCS_CONFERENCE, FCS_CONFERENCE });      // room for the others
+        int number = GUEST;
+        const fcs::Bracket season = Season(db);
+        const bool playoff = week == BOWLS;                 // all of its rounds
+        for (uint32_t w = playoff ? fcs::FIRST_WEEK : week; w <= (playoff ? fcs::FIRST_WEEK + fcs::ROUNDS - 1 : week) && w < BOWLS; w++)
+            for (const fcs::Result& r : Others(db, season, w))
+            {
+                if (number > LAST_GUEST || !Insert(db, r, number)) break;
+                if (const uint32_t e = db.Run("insert into # set 'SEWN' = %d and 'SEWT' = %d and 'SGNM' = %d and 'TCRK' = %d and 'SBAP' = %d and 'SBHP' = %d and 'GFHU' = %d",
+                                              { table, w, week, uint32_t(number), NO_GAME, FCS_CONFERENCE, FCS_CONFERENCE, 0 })) { fprintf(stderr, "[fcs] schedule, week %u: error %u\n", w, e); break; }
+                number++;
+            }
+        Settle(db);
+        fprintf(stderr, "[fcs] schedule, week %u: %d games among FCS schools\n", week, number - GUEST);
+    }
+    __imp__sub_828B5038(ctx, base);
+}
+
+// The teams to choose from (r3: the source; +612 its table). Coming from the FCS list, only its schools are there, the two of the
+// game that had the focus first; otherwise they are behind the FBS teams.
+extern "C" PPC_FUNC(__imp__sub_828F3A00);
+PPC_FUNC(sub_828F3A00)
+{
+    host::g_moreRows = g_page == TEAM_PAGE ? uint32_t(fcs::Schools().size()) + 1 : 0;
+    __imp__sub_828F3A00(ctx, base);
+    host::g_moreRows = 0;
+}
+extern "C" PPC_FUNC(__imp__sub_828DD898);
+PPC_FUNC(sub_828DD898)
+{
+    const uint32_t table = host::Load32(ctx.r3.u32 + 612);
+    Db db(ctx, base);
+    if (g_page != TEAM_PAGE || !FcsInstalled(db)) { __imp__sub_828DD898(ctx, base); return; }
+    if (!g_fcsList) __imp__sub_828DD898(ctx, base);
+    const uint32_t full = Full(db);
+    PPCContext c = ctx;
+    c.r1.u64 = db.frame;
+    sub_82946028(c, base);
+    const uint32_t own = c.r3.u32;                          // the player's team
+    db.Run("select 'GHTG' into %d and 'GATG' into %d from 'SCHD' where 'SEWN' = %d and 'SGNM' = %d", { db.Out(0, NOBODY), db.Out(1, NOBODY), g_last[0], g_last[1] });
+    const uint32_t home = db.In(0), away = db.In(1);
+    std::vector<std::pair<std::string, uint32_t>> schools;
+    if (g_fcsList && own != NOBODY) schools.push_back({ "", own });
+    for (uint32_t t : fcs::Schools())
+    {
+        db.Run("select 'TTYP' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, 0), t });
+        if (t == own || (t == full ? !g_fcsList : db.In(0) != 1)) continue;       // (not 1: moved up)
+        schools.push_back({ (!g_fcsList ? "" : t == home ? " 0" : t == away ? " 1" : "") + Name(db, t), t });
+    }
+    std::sort(schools.begin(), schools.end());
+    for (size_t i = 0; i < schools.size(); i++)             // (they are shown as they lie there)
+    {
+        const uint32_t t = schools[i].second;
+        db.Run("select 'CGID' into %d and 'DGID' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, FCS_CONFERENCE), db.Out(1, 30), t });
+        const uint32_t conference = db.In(0), division = db.In(1);
+        strcpy((char*)host::Ptr(db.out), Name(db, t).c_str());
+        if (const uint32_t e = db.Run("insert into # set 'TGID' = %d and 'TDNA' = $ and 'TORD' = %d and 'CGID' = %d and 'DGID' = %d", { table, t, db.out, uint32_t(1000 + i), conference, division }))
+        { fprintf(stderr, "[fcs] schedule: no school %u, error %u\n", t, e); break; }
+    }
+}
+
+// The games of a team (vtable 8208F188): an FCS school gets the rows every FBS team has, one for each week
+extern "C" PPC_FUNC(__imp__sub_82CB6DE0);
+PPC_FUNC(sub_82CB6DE0)
+{
+    const uint32_t source = ctx.r3.u32;
+    if (g_page == TEAM_PAGE && host::Load32(source) == 0x8208F188)
+    {
+        Db db(ctx, base);
+        uint32_t team = NOBODY;
+        Leave(db);
+        if (Filter(db, source, 0x44494754, team) && team != NOBODY && FcsInstalled(db) && FcsSchool(team))       // TGID
+        {
+            db.Run("select 'TTYP' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, 0), team });
+            if (db.In(0) == 1)
+            {
+                const fcs::Bracket season = Season(db);
+                std::lock_guard lock(g_guestLock);
+                db.Run("delete from 'TSCH' where 'TGID' = %d", { team });
+                for (uint32_t week = 0; week < WEEKS; week++)
+                {
+                    db.Run("select 'SGNM' into %d and 'GHTG' into %d and 'GATG' into %d from 'SCHD' where 'SEWN' = %d and ('GHTG' = %d or 'GATG' = %d)",
+                           { db.Out(0, NO_GAME), db.Out(1, NOBODY), db.Out(2, NOBODY), week, team, team });
+                    uint32_t number = db.In(0), home = db.In(1), away = db.In(2);
+                    if (number == NO_GAME)
+                        for (const fcs::Result& r : Others(db, season, week))
+                            if ((r.home == team || r.away == team) && Insert(db, r, GUEST)) { number = uint32_t(GUEST); home = r.home; away = r.away; break; }
+                    g_visits.push_back({ team, home == team ? away : home, week, number, uint32_t(home == team) });
+                    PutIn(db, g_visits.back());
+                }
+                Settle(db);
+            }
+        }
+    }
+    __imp__sub_82CB6DE0(ctx, base);
+}
+
+// the opponent's record in a team's games: "---" for one from a conference that is not in the FBS
+namespace { thread_local bool t_record = false; }
+extern "C" PPC_FUNC(__imp__sub_828226C8);
+PPC_FUNC(sub_828226C8)
+{
+    t_record = g_records && g_page == TEAM_PAGE;
+    __imp__sub_828226C8(ctx, base);
+    t_record = false;
+}
+extern "C" PPC_FUNC(__imp__sub_82945D00);
+PPC_FUNC(sub_82945D00)
+{
+    __imp__sub_82945D00(ctx, base);
+    if (t_record && ctx.r3.u32 == 1) ctx.r3.u64 = 0;
+}
+
+// the record of all opponents together (r3, r4: where wins and losses go, r5: team); the game leaves out the FCS schools
+extern "C" PPC_FUNC(__imp__sub_829A1C30);
+PPC_FUNC(sub_829A1C30)
+{
+    const uint32_t wins = ctx.r3.u32, losses = ctx.r4.u32, team = ctx.r5.u32;
+    __imp__sub_829A1C30(ctx, base);
+    if (!g_records || g_page != TEAM_PAGE) return;
+    Db db(ctx, base);
+    uint32_t w = 0, l = 0;
+    for (uint32_t week = 0; week < WEEKS; week++)
+    {
+        db.Run("select 'OGID' into %d from 'TSCH' where 'TGID' = %d and 'SEWN' = %d", { db.Out(0, NOBODY), team, week });
+        const uint32_t other = db.In(0);
+        if (other == NOBODY) continue;
+        db.Run("select 'TSWI' into %d and 'TSLO' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, 0), db.Out(1, 0), other });
+        w += db.In(0); l += db.In(1);
+    }
+    host::Store32(wins, w); host::Store32(losses, l);
+}
+
+// The Dynasty is written into its save file, or for the league's server (the other two): without the guests
+template <class Write> static void WithoutGuests(PPCContext& ctx, uint8_t* base, Write write)
+{
+    std::lock_guard lock(g_guestLock);
+    const bool guests = !g_guests.empty() || !g_visits.empty();
+    if (guests) { Db db(ctx, base); TakeOut(db); }
+    write(ctx, base);
+    if (guests) { Db db(ctx, base); PutBack(db); fprintf(stderr, "[fcs] saved without the %zu games of the schedule page\n", g_guests.size()); }
+}
+extern "C" PPC_FUNC(__imp__sub_82878478);
+PPC_FUNC(sub_82878478) { WithoutGuests(ctx, base, __imp__sub_82878478); }
+extern "C" PPC_FUNC(__imp__sub_82909398);
+PPC_FUNC(sub_82909398) { WithoutGuests(ctx, base, __imp__sub_82909398); }
+extern "C" PPC_FUNC(__imp__sub_82948C80);
+PPC_FUNC(sub_82948C80) { WithoutGuests(ctx, base, __imp__sub_82948C80); }

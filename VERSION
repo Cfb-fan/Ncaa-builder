@@ -1,8 +1,7 @@
-2026.12.28.3
-XBOX LIVE in the main menu works: Create Match, Join Match, the Lobby with its chat, and Leaderboards. Everybody with a join code from the same host can play each other, no league needed.
-Ranked matches count for your record, and leaving one early is a loss. Unranked and league matches don't count.
-"Invite Friends" (RT) in an unranked match invites everybody who is online. They hold BACK to join.
-Both players of a match need the same mod and version. If somebody has another one, the game tells you.
-Online matches at an FCS school's home showed an empty field. They work now, in Falcon Stadium.
-A custom schedule saved in an online league is there again when you come back.
-Everybody needs this version. The host has to stop the server and start it again after updating; the launcher's "Host a league" window says so from now on.
+2026.12.28.4
+Any school can be your favorite team now, the FCS schools too: Settings > System Settings > Favorite Team. The same goes for Default Home and Default Away. The last twelve FBS teams were missing in these lists and are there now.
+FCS schedules in Dynasty and Season mode: ESPN > Scores/Schedules, then RT until it says FCS. Every week with its results, and the FCS playoffs under Bowl Season.
+RB on that page and then LT shows the schedule of a single FCS school, with its results and its opponents' records.
+Games between two FCS schools can be looked at, not played. Their kick-off times and quarter scores are made up; final scores and records are those of the simulated season.
+Dynasties from before the FCS season keep the old page.
+To play somebody online, both of you need this version.

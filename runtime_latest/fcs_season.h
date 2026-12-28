@@ -37,6 +37,9 @@ namespace fcs
         std::vector<Vote> poll;                     // the same after 56 voters have named their 25 best; with the playoff
         std::map<uint32_t, Result> last, next;      // every school's game last week and this week
         std::map<uint32_t, Entry> season, league;   // every school's games so far (with the playoff), and those in its conference
+        // All games of the season that are not the Dynasty's own, the playoff's too as far as it is known; to be played: -1. The ones of this
+        // week and later are those of the real schedule: a school may have been given to somebody else in the Dynasty.
+        std::vector<Result> others;
     };
     constexpr int HOSTS[8] = { 1, 8, 5, 4, 3, 6, 7, 2 };
     constexpr int FIRST_OF[ROUNDS] = { 0, 8, 16, 20, 22 }, GAMES_IN[ROUNDS] = { 8, 8, 4, 2, 1 };

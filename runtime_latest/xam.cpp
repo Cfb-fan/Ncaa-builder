@@ -1164,6 +1164,7 @@ static void HoldA(uint32_t index, uint32_t& packet, HostPad& pad)
     static std::mutex lock;
     std::lock_guard guard(lock);
     State& s = states[index & 3];
+    if (host::MenuDead()) { pad.buttons &= ~0x1000; return; }
     const bool down = pad.buttons & 0x1000, busy = host::MenuBusy();
     if (down && !s.down && busy) { s.waiting = true; s.changes++; }
     s.down = down;

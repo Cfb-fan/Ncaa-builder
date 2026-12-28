@@ -104,12 +104,18 @@ fcs::Bracket fcs::Play(const Input& in)
         }
     for (const Game& g : g_games)
     {
-        if (g.week >= in.week || g.home == in.full || g.away == in.full || g.home == in.gone || g.away == in.gone) continue;
+        if (g.home == in.full || g.away == in.full || g.home == in.gone || g.away == in.gone) continue;
+        if (g.week >= in.week)
+        {
+            if (g.away) out.others.push_back({ g.week, in.season % 2 ? g.away : g.home, in.season % 2 ? g.home : g.away, -1, -1 });
+            continue;
+        }
         if (busy.count({ g.week, g.home }) || (g.away && busy.count({ g.week, g.away }))) continue;
         busy.insert({ g.week, g.home });
         if (g.away) busy.insert({ g.week, g.away });
         if (!g.away) { table[g.home].wins++; continue; }
         all.push_back(in.season % 2 ? simulate(g.week, g.away, g.home, false) : simulate(g.week, g.home, g.away, false));
+        out.others.push_back(all.back());
     }
     std::map<uint32_t, Entry> inLeague;
     std::map<uint32_t, std::vector<std::pair<uint32_t, double>>> met;      // opponent, worth of the result
@@ -211,6 +217,13 @@ fcs::Bracket fcs::Play(const Input& in)
             table[winner[g] == a ? b : a].losses++;
         }
     out.champion = winner[22];
+    for (int round = 0; round < ROUNDS; round++)
+        for (int n = 0; n < GAMES_IN[round]; n++)
+        {
+            const Match& m = out.games[FIRST_OF[round] + n];
+            if (in.week >= FIRST_WEEK && m.home != NOBODY && m.away != NOBODY && m.home != in.full && m.away != in.full)
+                out.others.push_back({ FIRST_WEEK + round, m.home, m.away, m.homeScore, m.awayScore });
+        }
 
     // the poll: every voter sees the schools a little differently, but the same all season. What kind of year a school has shows only in its results.
     for (uint32_t t : schools) rank[t] += (rated(t) - strength(t)) / double(met[t].size() + 2);
