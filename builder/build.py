@@ -613,6 +613,15 @@ def renew(source, new):
         os.remove(os.path.join(source, f))
 
 
+def lacking():
+    """Files of this version that aren't here: the update of an older builder leaves out kinds of files it doesn't know (the first one: mods)."""
+    try:
+        with open(os.path.join(HERE, 'files.txt'), encoding='utf-8') as f:      # written by publish.py
+            return [n for n in f.read().split() if not os.path.exists(os.path.join(SOURCE, n))]
+    except FileNotFoundError:
+        return []
+
+
 # --- updates ----------------------------------------------------------------------------------------------------------------
 def newest():
     try:
@@ -640,13 +649,13 @@ def check(root):
         print('@latest ' + have, flush=True)
 
 
-def update(root):
-    """Gets the newest source and lets it build itself."""
+def update(root, again=False):
+    """Gets the newest source and lets it build itself. again: also if it is the version that is here already."""
     v, _ = newest()
     source = os.path.join(root, 'build', 'source')
     have = version()
-    if number(v) > number(have):
-        say('update %s -> %s' % (have, v))
+    if number(v) > number(have) or again:
+        say('getting the rest of the source' if again else 'update %s -> %s' % (have, v))
         z, new = os.path.join(root, 'build', 'downloads', 'update.zip'), source + '.new'
         for p in (z, new):
             remove(p)
@@ -657,11 +666,13 @@ def update(root):
             unpack(z, new)
         except (OSError, zipfile.BadZipFile):
             raise Problem('Couldn\'t download the update. Try again later; the game you have still works.')
-        if not os.path.exists(os.path.join(new, 'builder', 'build.py')) or number(version(new)) <= number(have):
+        if not os.path.exists(os.path.join(new, 'builder', 'build.py')) or number(version(new)) < number(have) or not again and number(version(new)) == number(have):
             raise Problem('The update is not complete yet. Try again later; the game you have still works.')
         renew(source, new)
         remove(new)
         os.remove(z)
+        if again and version() == have and lacking():
+            raise Problem('The source is not complete. Get the newest NCAA Builder.exe from github.com/%s/releases and press Build in it.' % REPOSITORY)
         return True
 
 
@@ -691,7 +702,7 @@ def main():
         if b.state.get('version') != version() or not os.path.exists(os.path.join(b.game, 'ncaa14.exe')):
             raise Problem('Press Build first: the game in that folder is not made yet, or by an older version of this builder.')
         return b.add([os.path.abspath(p) for p in o.add])
-    new = o.update and update(root)
+    new = o.update and update(root) or not away and bool(lacking()) and update(root, True)
     if away and not new:                    # started from a copy of the repository: it is always build\source that gets compiled
         renew(source, SOURCE)
     if away or new:
