@@ -1,0 +1,70 @@
+# Eastern Kentucky 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Jordyn,Potts,QB,SR,0,6-0,188,64,Powell,Tennessee
+10,Myles,Burkett,QB,SR,0,6-0,213,71,Milwaukee,Wisconsin
+17,Tyler,Travers,QB,SO,0,6-4,216,63,Mount Juliet,Tennessee
+42,Brady,Hensley,HB,JR,0,5-11,215,75,Richmond,Kentucky
+14,Brayden,Latham,HB,SR,0,5-11,216,64,Gadsden,Alabama
+24,Ryder,Hooks,HB,FR,0,5-8,193,60,Middletown,Ohio
+22,Cortez,Stone,HB,SO,0,5-10,193,59,Louisville,Kentucky
+21,Gervaris,Leaphart Jr.,HB,SO,0,5-8,214,57,Fort Myers,Florida
+9,Elijah,Caldwell,WR,SR,0,6-1,206,69,Rock Hill,South Carolina
+0,Jayden,West,WR,SR,0,6-3,183,68,Richmond,Kentucky
+16,Jackson,House,WR,SR,0,6-0,194,65,Baton Rouge,Louisiana
+11,Jarvis,Hayes,WR,SR,0,6-0,194,62,Waycross,Georgia
+2,Cameron,Hergott,WR,SR,0,6-3,208,61,Fort Thomas,Kentucky
+85,Braylon,Newcomb,WR,SO,0,5-7,186,60,Dayton,Ohio
+80,Donte,Sterling,WR,SR,0,6-0,204,59,Knoxville,Tennessee
+86,Colton,Childress,WR,SR,0,6-0,191,59,Appomattox,Virginia
+84,AJ,Johnson,WR,SO,0,6-4,205,59,Gary,Indiana
+89,Caeleb,Schlachter,TE,SR,0,6-3,228,69,Kelowna,Canada
+92,Simon,Ghee,TE,SR,0,6-2,260,62,Bowling Green,Kentucky
+7,Colbey,Lamberth,TE,SR,0,6-4,244,62,Dickson,Tennessee
+81,Mena,Mannan,TE,SR,0,6-3,243,61,Franklin,Tennessee
+43,Braylon,Kuenker-Foco,TE,SO,0,6-3,238,60,Powder Springs,Georgia
+82,Leland,Germany,TE,SO,0,6-4,236,60,Dallas,Texas
+74,JJ,Dollenmeyer,LT,SR,0,6-3,293,68,Liberty Township,Ohio
+71,Andrew,Steger,LT,JR,0,6-7,326,65,Fremont,Michigan
+79,Antonio,Gaines,LG,SR,0,6-2,338,68,Columbia,South Carolina
+63,Hunter,Gulley,LG,JR,0,6-3,320,65,Winchester,Kentucky
+60,Anthony,Johns,C,SR,0,6-1,294,68,Winchester,Kentucky
+50,Jovan,Ortiz,C,SR,0,5-10,248,65,Stafford,Virginia
+64,Samuel,Eskridge,RG,SR,0,6-2,307,68,Kings Mountain,North Carolina
+61,Kobe,Murphy,RG,JR,0,5-10,360,65,Bunnell,Florida
+69,Avery,Ferris,RT,SR,0,6-3,290,67,Auburn,Alabama
+52,Yusef,Kendrick,RT,JR,0,6-4,317,65,Henderson,Kentucky
+91,Davi'yon,Ingram,LE,JR,0,6-2,265,64,West Cocoa,Florida
+90,Marveen,Moise,LE,FR,0,6-0,267,59,Florence,Kentucky
+4,Keshawn,Hayden,RE,SR,0,6-3,255,70,St. Louis,Missouri
+92,Umar,Hameed,RE,SR,0,6-3,255,60,San Francisco,California
+97,Payne,Miller,DT,JR,0,6-2,301,71,Princeton,Illinois
+0,Jayden,Marable,DT,SR,0,6-2,314,71,Smyrna,Tennessee
+96,Jalen,Hand,DT,SR,0,6-3,318,65,Lexington,Kentucky
+95,Lendric,Barber,DT,JR,0,6-3,325,60,Mcdonough,Georgia
+51,Chenellson,Exume,DT,JR,0,6-4,273,60,Miami,Florida
+1,Kaden,Smith,LOLB,JR,0,6-2,222,75,Campbellsville,Kentucky
+34,Caleb,Redd,LOLB,JR,0,6-3,235,67,St. Louis,Missouri
+39,Cam,Jessee,MLB,SO,0,6-1,233,77,Louisville,Kentucky
+5,Nasir,Spruill,MLB,SR,0,6-3,235,68,Norfolk,Virginia
+18,Preston,Swope,MLB,SO,0,6-5,232,61,West Palm Beach,Florida
+8,Brock,Driver,MLB,SO,0,6-2,225,61,Danville,Kentucky
+15,Ashton,Bracewell,MLB,SR,0,6-4,238,60,Palm Coast,Florida
+32,Jack,Chappell,MLB,JR,0,6-3,223,60,London,Kentucky
+48,Bryson,Gardner,MLB,JR,0,6-1,220,60,Lenoir City,Tennessee
+25,Jack,McGrath,ROLB,JR,0,6-3,220,69,Deerfield,Illinois
+37,Jackson,Marshall,ROLB,SR,0,6-2,229,66,Lexington,Kentucky
+6,D.J.,Galva,CB,JR,0,6-1,179,69,Bartow,Florida
+12,Cristian,Conyer,CB,SR,0,6-1,183,68,Bowling Green,Kentucky
+21,Rishad,Hence,CB,SR,0,5-11,163,61,Detroit,Michigan
+19,EJ,Clinkscale,CB,JR,0,5-9,166,60,Youngstown,Ohio
+41,Darius,Akal,CB,SO,0,5-10,185,59,Lynch,Kentucky
+49,Avaion,Johnson,CB,SO,0,6-0,184,59,Louisville,Kentucky
+2,Amontez,Woolfolk,CB,SO,0,6-1,182,59,Louisville,Kentucky
+30,Jeffrey,Kinley,FS,SR,0,6-0,211,77,Richmond,Kentucky
+13,Aden,Nelson,FS,SR,0,6-1,193,74,Lexington,Kentucky
+3,Dyson,Bell,FS,SR,0,6-2,195,60,Murfreesboro,Tennessee
+10,Derek,Taylor,SS,SR,0,6-3,210,76,Greenbrier,Tennessee
+20,Kaleb,Neal,SS,JR,0,6-1,203,62,Snellville,Georgia
+23,Maurice,Wells,SS,JR,0,6-3,196,60,Dallas,Texas
+44,Devin,Orr,K,JR,0,6-0,208,75,Cincinnati,Ohio
+36,Buzz,Flabiano,P,SR,0,6-0,201,70,Murphy,Texas

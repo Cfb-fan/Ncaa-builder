@@ -1,0 +1,75 @@
+# Alabama 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Dijon Lee Jr., Rico Scott, Ryan Williams, Derek Meadows, MJ Chirgwin
+# PR: Rico Scott, Dijon Lee Jr., Ryan Williams, Derek Meadows, MJ Chirgwin
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Keelon,Russell,QB,FR,2,6-3,207,90,Duncanville,Texas
+15,Jett,Thomalla,QB,FR,0,6-4,229,75,Omaha,Nebraska
+10,Austin,Mack,QB,JR,2,6-6,237,69,Folsom,California
+4,Daniel,Hill,HB,SO,2,6-1,234,83,Meridian,Mississippi
+17,Trae'shawn,Brown,HB,FR,0,5-10,206,81,Huntsville,Texas
+13,EJ,Crowell,HB,FR,0,5-11,224,75,Jackson,Alabama
+6,Kevin,Riley,HB,SO,2,5-11,198,73,Northport,Alabama
+20,Khalifa,Keith,HB,JR,2,6-1,232,72,Birmingham,Alabama
+7,Rico,Scott,WR,SO,2,6-0,203,84,Harrisburg,Pennsylvania
+3,Lotzeir,Brooks,WR,SO,0,5-9,197,82,Millville,New Jersey
+1,Ryan,Williams,WR,JR,0,6-0,184,81,Saraland,Alabama
+30,Derek,Meadows,WR,SO,0,6-5,212,77,Las Vegas,Nevada
+23,MJ,Chirgwin,WR,SR,2,6-0,195,73,Huntington Beach,California
+8,Cederian,Morgan,WR,FR,0,6-4,222,73,Alexander City,Alabama
+5,Noah,Rogers,WR,JR,2,6-2,206,73,Raleigh,North Carolina
+14,Tyler,Henderson,WR,JR,0,6-1,177,70,Vicksburg,Mississippi
+37,Tailan,Hall,WR,JR,0,5-11,180,70,Tanner,Alabama
+81,Kaleb,Edwards,TE,SO,0,6-6,264,82,El Dorado Hills,California
+9,Marshall,Pritchett,TE,SO,0,6-5,246,81,Rabun,Georgia
+87,Danny,Lewis Jr.,TE,SR,2,6-5,260,73,New Iberia,Louisiana
+40,Josh,Ford,TE,JR,0,6-6,266,73,Stillwater,Oklahoma
+77,Jackson,Lloyd,LT,FR,2,6-7,326,85,Carmel,California
+69,Baker,Hickman,LT,JR,2,6-3,334,77,Tuscaloosa,Alabama
+54,Jayvin,James,LT,JR,2,6-5,317,71,Dearfield Beach,Florida
+71,Nick,Brooks,LG,SO,0,6-7,333,82,Loganville,Georgia
+62,Davis,Peterson,LG,SO,2,6-1,268,76,Birmingham,Alabama
+52,Mal,Waldrep Jr.,C,FR,2,6-5,324,81,Phenix City,Alabama
+59,JD,Martin,C,SO,2,6-2,266,76,Pisgah,Alabama
+79,Kaden,Strayhorn,RG,FR,2,6-2,310,81,Novi,Michigan
+75,Ethan,Fields,RG,JR,2,6-3,313,77,Geismar,Louisiana
+68,Billy,Roby,RG,SO,2,5-11,280,72,Huntsville,Alabama
+65,Tyrell,Miller,RT,JR,0,6-5,312,82,Newark,California
+72,Ty,Haywood,RT,FR,2,6-5,318,75,Denton,Texas
+53,Mac,Smith,RT,JR,2,6-3,300,73,Birmingham,Alabama
+14,Fatutoa,Henry,LE,SR,2,6-4,272,82,Lawndale,California
+8,Justin,Hill,LE,SO,0,6-3,245,77,Cincinnati,Ohio
+9,Desmond,Umeozulu,LE,SR,0,6-6,255,76,Upper Marlboro,Maryland
+41,Jamarion,Matthews,LE,FR,0,6-2,254,72,Gainesville,Georgia
+0,Yhonzae,Pierre,RE,JR,2,6-4,251,89,Eufaula,Alabama
+1,Devan,Thompkins,RE,SR,2,6-5,300,84,Stockton,California
+20,Jah-Marien,Latham,RE,SR,2,6-3,273,74,Reform,Alabama
+99,Terrance,Green,DT,JR,2,6-6,313,82,Cypress,Texas
+90,London,Simmons,DT,SO,0,6-3,300,82,Flowood,Mississippi
+22,Kedrick,Bingley-Jones,DT,SR,2,6-4,302,78,Concord,North Carolina
+88,Isaia,Faga,DT,SO,2,6-2,291,75,Phenix City,Alabama
+94,Edric,Hill,DT,JR,2,6-3,292,74,Kansas City,Missouri
+25,Steve Bolo,Mboumoua,DT,SO,2,6-4,303,72,Saint-Augustin-de-Desmaures,Canada
+7,Caleb,Woodson,LOLB,SR,0,6-3,240,88,Haymarket,Virginia
+4,Luke,Metz,MLB,SO,0,6-3,235,88,Hoschton,Georgia
+11,Xavier,Griffin,MLB,FR,0,6-3,228,76,Gainesville,Georgia
+35,Abduall,Sanders Jr.,MLB,FR,2,6-2,231,73,Santa Ana,California
+15,Duke,Johnson II,MLB,SO,0,6-1,233,72,Eastman,Georgia
+36,QB,Reese,ROLB,SO,2,6-0,230,80,Birmingham,Alabama
+5,Dijon,Lee Jr.,CB,SO,0,6-4,202,84,Mission Viejo,California
+6,Red,Morgan,CB,JR,0,6-0,191,83,Phenix City,Alabama
+28,Carmelo,O'Neal,CB,JR,0,6-4,210,81,Atlanta,Georgia
+2,Zabien,Brown,CB,JR,0,6-2,196,79,Santa Ana,California
+19,Chuck,McDonald III,CB,FR,2,6-1,199,77,Santa Ana,California
+16,Jorden,Edmonds,CB,FR,0,6-3,190,73,Marietta,Georgia
+17,Zyan,Gibson,CB,FR,0,6-0,195,73,Gadsden,Alabama
+18,Bray,Hubbard,FS,SR,0,6-2,215,88,Ocean Springs,Mississippi
+13,Ivan,Taylor,FS,SO,0,6-0,198,79,Winter Garden,Florida
+10,Jireh,Edwards,FS,FR,0,6-2,218,72,Baltimore,Maryland
+3,Keon,Sabb,SS,SR,2,6-3,205,82,Glassboro,New Jersey
+12,Zavier,Mincey,SS,JR,0,6-3,206,75,Daytona Beach,Florida
+24,Rihyael,Kelley,SS,FR,0,6-3,205,70,Cincinnati,Ohio
+31,Conor,Talty,K,JR,2,6-1,201,88,Chicago,Illinois
+90,Lorcan,Quinn,K,SO,0,6-1,196,73,Donaghmore,Ireland
+32,Alex,Asparuhov,P,FR,2,6-3,202,80,Fresno,California

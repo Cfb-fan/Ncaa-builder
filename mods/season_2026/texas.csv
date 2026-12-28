@@ -1,0 +1,75 @@
+# Texas 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jermaine Bishop Jr., Raleek Brown, Cam Coleman, Sterling Berkhalter, Kade Phillips
+# PR: Jermaine Bishop Jr., Cam Coleman, Sterling Berkhalter, Kade Phillips, Warren Roberson
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+16,Arch,Manning,QB,JR,2,6-4,219,84,New Orleans,Louisiana
+9,Karle,Lacey Jr.,QB,FR,2,6-0,189,76,Saraland,Alabama
+6,Dia,Bell,QB,FR,0,6-2,215,72,Plantation,Florida
+0,Raleek,Brown,HB,SR,2,5-9,195,85,Stockton,California
+5,Derrek,Cooper,HB,FR,0,6-1,205,77,Hollywood,Florida
+2,Hollywood,Smothers,HB,JR,2,5-11,195,76,Charlotte,North Carolina
+11,Michael,Terry III,HB,FR,2,6-3,216,75,San Antonio,Texas
+31,James,Simon,HB,FR,2,5-11,205,72,Shreveport,Louisiana
+1,Ryan,Wingo,WR,JR,0,6-2,214,87,St. Louis,Missouri
+3,Emmett,Mosley V,WR,JR,0,6-2,210,84,Chicago,Illinois
+8,Cam,Coleman,WR,JR,0,6-3,201,80,Phenix City,Alabama
+4,Jermaine,Bishop Jr.,WR,FR,0,5-11,155,77,Willis,Texas
+18,Sterling,Berkhalter,WR,SR,2,6-3,203,74,Cincinnati,Ohio
+17,Daylan,McCutcheon,WR,SO,0,5-11,178,74,Lucas,Texas
+35,Rett,Andersen,WR,JR,2,5-11,188,71,San Antonio,Texas
+13,Kohen,Brown,WR,FR,0,6-0,190,71,Waxahachie,Texas
+7,Kaliq,Lockett,WR,FR,2,6-2,185,71,Sachse,Texas
+85,Emaree,Winston,TE,SO,0,6-1,237,78,Calhoun,Georgia
+15,Michael,Masunas,TE,SR,2,6-5,259,74,Tucson,Arizona
+83,Spencer,Shannon,TE,JR,2,6-7,252,72,San Clemente,California
+81,Nick,Townsend,TE,SO,0,6-3,241,72,Houston,Texas
+74,Trevor,Goosby,LT,JR,2,6-7,312,88,Melissa,Texas
+71,Melvin,Siani,LT,JR,2,6-6,302,83,Hamilton Ontario,Canada
+75,Jaydon,Chatman,LT,JR,2,6-4,306,77,Harker Heights,Texas
+56,Dylan,Sikorski,LG,SO,2,6-4,332,82,Sumner,Washington
+58,Devin,Coleman,LG,FR,2,6-5,331,75,Cedar Hill,Texas
+69,Brooks,Kieschnick,LG,JR,2,6-3,273,73,San Antonio,Texas
+62,Connor,Robertson,C,SR,2,6-4,312,83,Austin,Texas
+76,Jackson,Christian,C,FR,2,6-5,310,75,Port Neches,Texas
+73,Brandon,Baker,RG,JR,0,6-4,308,82,Ontario,California
+54,Cole,Hutson,RG,SR,2,6-5,308,77,Frisco,Texas
+77,Andre,Cojoe,RT,JR,2,6-6,335,83,Grand Prairie,Texas
+78,Jordan,Coleman,RT,FR,2,6-5,354,75,Cedar Hill,Texas
+79,Jonte,Newman,RT,FR,2,6-4,331,71,Cypress,Texas
+40,Lance,Jackson,LE,SO,0,6-5,254,84,Texarkana,Texas
+19,Zina,Umeozulu,LE,SO,2,6-5,262,83,Allen,Texas
+94,Jamarion,Carlton,LE,FR,0,6-4,275,73,Temple,Texas
+1,Colin,Simmons,RE,JR,0,6-3,240,93,Dallas,Texas
+92,Colton,Vasek,RE,JR,2,6-5,250,79,Austin,Texas
+14,Brad,Spence,RE,SR,0,6-2,241,78,Houston,Texas
+88,Maraad,Watson,DT,JR,0,6-3,327,84,Irvington,New Jersey
+97,Alex,January,DT,JR,0,6-5,308,81,Duncanville,Texas
+95,Ian,Geffrard,DT,JR,2,6-5,378,79,Mableton,Georgia
+15,Justus,Terry,DT,SO,0,6-5,287,78,Manchester,Georgia
+93,Hero,Kanu,DT,SR,2,6-5,299,78,Rancho Santa Margarita,California
+3,Rasheem,Biles,LOLB,SR,0,6-1,220,93,Pickerington,Ohio
+45,Darius,Snow,LOLB,SR,2,6-1,230,73,Frisco,Texas
+28,Justin,Cryer,MLB,SR,0,6-1,238,89,Katy,Texas
+18,Kosi,Okpala,MLB,FR,0,6-2,230,73,Houston,Texas
+16,Tyler,Atkinson,MLB,FR,0,6-2,210,71,Loganville,Georgia
+23,Jordon,Rubell,MLB,JR,0,5-10,189,71,Fort Worth,Texas
+44,Markus,Boswell,MLB,SO,0,6-1,230,70,Austin,Texas
+30,Rocky,Cummings,ROLB,FR,0,6-4,220,73,Carlsbad,California
+29,Graceson,Littleton,CB,SO,0,6-0,180,86,Tampa,Florida
+5,Bo,Mascoe,CB,JR,2,5-11,185,86,Kissimmee,Florida
+8,Kade,Phillips,CB,SO,0,6-0,190,84,Missouri City,Texas
+24,Warren,Roberson,CB,JR,2,5-10,188,76,Red Oak,Texas
+17,Xavier,Filsaime,CB,SO,2,6-1,194,75,McKinney,Texas
+11,Samari,Matthews,CB,FR,0,6-0,190,73,Cornelius,North Carolina
+0,John,Meredith III,CB,FR,0,6-2,185,73,Fort Worth,Texas
+2,Derek,Williams Jr.,FS,JR,2,6-2,201,83,New Iberia,Louisiana
+6,Kobe,Black,FS,JR,0,6-2,199,75,Waco,Texas
+25,Toray,Davis,FS,FR,0,6-1,185,73,Boulder,Colorado
+4,Jelani,McDonald,SS,SR,0,6-2,199,93,Waco,Texas
+9,Jonah,Williams,SS,SO,0,6-3,213,75,Galveston,Texas
+13,Zelus,Hicks,SS,FR,2,6-2,198,70,Carrollton,Georgia
+44,Gianni,Spetic,K,SR,0,6-3,211,86,Chardon,Ohio
+49,Jake,Collett,K,FR,0,6-0,175,74,Ringgold,Georgia
+43,Mac,Chiumento,P,SR,2,6-4,227,80,Daytona Beach,Florida

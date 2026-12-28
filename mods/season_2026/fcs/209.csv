@@ -1,0 +1,70 @@
+# Northern Colorado 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+18,Brayten,Silbor,QB,SR,0,6-3,220,70,Scottsdale,Arizona
+12,Kenny,Lueth,QB,SR,0,6-4,235,69,Rocklin,California
+3,Keegan,Patterson,QB,SR,0,6-0,200,66,Longmont,Colorado
+6,Justin,Guin,HB,SR,0,5-10,205,73,Novato,California
+10,Kieryus,Boone,HB,SR,0,5-8,185,64,Saginaw,Michigan
+28,Brandon,Lambert Jr.,HB,SO,0,5-11,190,64,Sacramento,California
+5,Mathias,Price,HB,JR,0,6-2,220,63,Colorado Springs,Colorado
+22,Zach,Pekarek,HB,SR,0,6-1,205,61,Burlington,Colorado
+13,Trey,Olsen,WR,SO,0,6-2,208,72,Loveland,Colorado
+81,Marcus,Mozer,WR,SO,0,6-3,200,71,Fort Collins,Colorado
+47,Garrett,Harstad,WR,JR,0,6-5,220,68,Loveland,Colorado
+1,Evan,Morris,WR,JR,0,6-2,195,65,Sherwood,Oregon
+46,Jordan,Herron,WR,JR,0,5-10,160,63,Aurora,Colorado
+9,Gavin,Lockett,WR,SO,0,6-0,195,63,Pueblo,Colorado
+19,Luke,Womack,WR,SO,0,6-4,210,62,Happy Valley,Oregon
+8,Keenan,Campbell,WR,JR,0,6-2,205,62,Colorado Springs,Colorado
+2,Dylan,Evans,WR,SR,0,6-1,190,62,Little Elm,Texas
+87,Brayden,Welch,TE,JR,0,6-6,250,66,Oregon City,Oregon
+44,Kruse,Redding,TE,JR,0,6-4,250,63,Peoria,Arizona
+88,Brody,Judd,TE,JR,0,6-4,245,63,Westminster,Colorado
+89,Spensor,Sharp,TE,SO,0,6-6,265,63,Castle Rock,Colorado
+74,Montrey,Strickland,LT,JR,0,6-6,340,69,Arvada,Colorado
+77,Zion,Sauvao,LT,SO,0,6-6,320,66,Fagatogo,-
+72,Lincoln,Fa'apouli,LG,JR,0,6-5,330,69,Fountain,Colorado
+62,Ian,Bonneau,LG,JR,0,6-5,305,67,Minneapolis,Minnesota
+63,Jack,Ziebell,C,SR,0,6-3,330,71,Austin,Texas
+67,D'Andre,Ferguson,C,SO,0,6-3,310,66,Colorado Springs,Colorado
+58,AJ,Burton,RG,JR,0,6-5,315,69,Englewood,Colorado
+52,Colton,Patterson,RG,JR,0,6-4,300,67,Lakewood,Colorado
+70,Levi,Johnson,RT,SR,0,6-6,310,71,Colorado Springs,Colorado
+79,Andrias,Guillory,RT,SO,0,6-6,305,65,Lakewood,Colorado
+3,Ezra,Ekuban,LE,SR,0,6-3,245,70,Parker,Colorado
+15,George,Patterson,LE,JR,0,6-5,260,65,Arvada,Colorado
+5,Makur,Abram,LE,JR,0,6-4,255,64,Denver,Colorado
+53,Dominic,Butts,RE,SR,0,6-5,260,72,Johnstown,Colorado
+11,Blake,Weslin,RE,JR,0,6-4,260,69,Lakewood,Colorado
+4,Brennen,Acosta,RE,SR,0,6-5,265,64,Lake Forest,California
+99,Levi,Little,DT,SR,0,6-3,295,71,Clovis,California
+55,Brooks,Maile,DT,SR,0,6-2,300,71,Saint George,Utah
+94,Ayden,Merrihew,DT,SR,0,6-4,285,68,Clovis,California
+52,Andres,Rodriguez,DT,SR,0,6-1,300,66,Delano,California
+90,Nick,Sill,DT,SR,0,6-3,305,63,Spokane,Washington
+45,Hudson,Voggesser,LOLB,JR,0,6-3,230,74,Fort Collins,Colorado
+43,Jackson,Raguse,LOLB,FR,0,6-1,225,64,Manhattan Beach,California
+8,KJ,Smedley,MLB,SR,0,6-3,230,75,Colorado Springs,Colorado
+7,Blake,Palladino,MLB,JR,0,6-3,225,66,Littleton,Colorado
+50,Colby,Olson,MLB,SO,0,6-0,220,63,Cheyenne,Wyoming
+48,Kai,Shelton,MLB,SO,0,6-2,220,63,Denver,Colorado
+40,Tyler,Woods,MLB,SO,0,6-2,225,62,Moorpark,California
+51,Rylen,Renton,ROLB,JR,0,6-2,220,67,Windsor,Colorado
+46,Cade,Kunz,ROLB,SR,0,6-1,225,63,Littleton,Colorado
+30,Cadence,Turner,CB,SO,0,5-10,180,73,Torrance,California
+25,Evan,Harrell,CB,SR,0,5-10,185,70,Aurora,Colorado
+14,Kaleb,Quammie,CB,SR,0,6-1,195,67,Brighton,Colorado
+31,Zion,Parker,CB,SR,0,6-2,185,67,Broward County,Florida
+36,Joshua,Gallien,CB,FR,0,6-0,185,65,Aurora,Colorado
+0,Derrick,Jones,CB,SR,0,6-1,185,64,Houston,Texas
+16,Jackson,Quammie,CB,JR,0,6-1,200,64,Brighton,Colorado
+24,Marquis,Jamison,CB,SO,0,6-1,195,64,Aurora,Colorado
+6,Franky,Morales,FS,SR,0,5-8,195,76,Chandler,Arizona
+39,Owen,Wind,FS,FR,0,6-3,195,67,Fort Collins,Colorado
+20,Carson,Keach,FS,JR,0,6-3,225,64,Parker,Colorado
+9,Cory,Jackson Jr.,FS,JR,0,6-1,195,63,Aurora,Colorado
+12,Mikhail,Benner,SS,SO,0,6-1,200,72,Thornton,Colorado
+21,Joshua,Harvey,SS,SR,0,6-1,190,64,Aurora,Colorado
+33,Myles,McClarity,SS,JR,0,6-0,185,64,Fountain,Colorado
+23,Landon,Richardson,K,JR,0,6-3,210,72,Antelope,California
+27,James,Moore,P,FR,0,6-4,235,71,San Jose,California

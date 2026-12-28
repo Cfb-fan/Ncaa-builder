@@ -1,0 +1,70 @@
+# East Tennessee State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Mason,Mims,QB,FR,0,6-3,211,73,Oxford,Alabama
+1,Jadyn,Davis,QB,SO,0,6-2,199,61,Charlotte,North Carolina
+10,Jake,McNamara,QB,JR,0,5-11,198,62,Franklin,Tennessee
+5,TJ,Peyton,HB,SO,0,5-9,210,76,Buford,Georgia
+21,Jason,Albritton,HB,SR,0,5-9,222,69,Lithia,Florida
+7,Jaiden,Daniels,HB,FR,0,5-7,167,69,Commerce,Georgia
+26,D'Marius,Rucker,HB,SO,0,5-8,195,63,Lakeland,Florida
+41,Mike,Hassell,HB,FR,0,5-11,185,60,Nashville,Tennessee
+9,Suderian,Harrison,WR,SR,0,5-9,182,71,McCormick,South Carolina
+0,Brandon,Winton,WR,SO,0,5-11,183,70,Knoxville,Tennessee
+4,Tyler,Griffin,WR,SR,0,6-3,202,68,Statesboro,Georgia
+8,Trey,Weary,WR,SR,0,6-2,180,66,Houston,Texas
+2,Xavier,Gaillardetz,WR,SR,0,6-1,205,63,Trois Rivieres,Canada
+3,Tommy,Winton III,WR,SR,0,5-10,199,62,Knoxville,Tennessee
+82,Izay,Bridges,WR,SO,0,5-6,171,61,Shelby,North Carolina
+11,Josh,Buckhalter,WR,FR,0,5-7,169,61,Rabun Gap,Georgia
+14,Trenton,Wanjogu,WR,FR,0,6-1,194,61,Marietta,Georgia
+88,Charlie,Browder,TE,SR,0,6-7,254,73,Kingsport,Tennessee
+6,Khristian,Means,TE,JR,0,6-3,230,67,Jonesville,South Carolina
+19,Vashawn,Nalls,TE,SO,0,6-2,230,65,Oak Ridge,Tennessee
+80,Jacob,Coleman,TE,SR,0,6-3,230,64,Chesterfield,Virginia
+89,Billy,Lyons,TE,FR,0,6-3,236,63,Cincinnati,Ohio
+60,Micah,Sumpter,LT,SR,0,6-3,319,71,Knightdale,North Carolina
+68,Noah,Anker,LT,SO,0,6-8,332,66,Vejle,-
+55,Will,McCraw,LG,SR,0,6-3,276,69,Tiger,Georgia
+52,Frank,West,LG,SO,0,6-3,313,66,Corbin,Kentucky
+58,Maddox,Radcliffe,C,JR,0,6-0,297,68,Rockville,Virginia
+54,Cal,Grubbs,C,JR,0,6-2,290,67,Maryville,Tennessee
+57,Ty,Williams,RG,JR,0,6-2,310,69,Greeneville,Tennessee
+76,Steve,Lizama,RG,SO,0,6-2,310,66,West New York,New Jersey
+50,Brodie,Bass,RT,JR,0,6-3,296,68,Sumrall,Mississippi
+79,Mitchell,Dunlap,RT,SO,0,6-4,283,65,Cumming,Georgia
+20,Josiha,Mason,LE,JR,0,6-1,248,70,Kankakee,Illinois
+17,KJ,Gillespie,LE,FR,0,6-2,244,65,Mooresville,North Carolina
+1,Gideon,Herbert,LE,SO,0,6-3,250,63,Munich,-
+0,Charles,Woodard,RE,JR,0,6-3,233,75,Starkville,Mississippi
+45,Ayden,Guess,RE,JR,0,6-3,238,66,Tulsa,Oklahoma
+50,Josh,Meltzer,RE,JR,0,6-0,266,63,Port Saint Lucie,Florida
+91,Brenden,LeBlanc,DT,SR,0,5-11,270,73,Marrero,Louisiana
+98,Tyreek'e,Robinson,DT,SO,0,6-2,325,71,Bradenton,Florida
+97,Isaiah,Potts,DT,SR,0,6-0,305,66,Fayetteville,North Carolina
+22,Jayden,Wilson-Abrams,DT,SO,0,6-0,284,65,Greenville,South Carolina
+99,Mason,Ball,DT,SO,0,6-4,284,64,Elizabethton,Tennessee
+13,Yasir,Smith,DT,FR,0,6-4,272,63,Summerville,South Carolina
+3,Jarvis,Johnson,LOLB,SO,0,5-11,220,76,Miami,Florida
+35,Jeremiah,Curry,LOLB,SO,0,6-0,217,65,Bluffton,South Carolina
+33,Dre,Delinois,MLB,SR,0,6-0,230,78,Chicoutimi,Canada
+46,Samuel,Iroh,MLB,FR,0,6-0,216,66,Collierville,Tennessee
+28,Jamari,Farmer,MLB,SO,0,6-0,217,65,Mooresville,North Carolina
+29,Elijah,Taylor,MLB,SR,0,6-4,234,63,Gadsden,Alabama
+10,Jarris,Coney,MLB,JR,0,5-9,220,63,Warner Robins,Georgia
+14,Qua,Birdsong,ROLB,JR,0,6-2,186,69,Roanoke,Alabama
+7,Eugene,Ware III,ROLB,FR,0,6-1,219,65,Thomasville,Georgia
+6,Jivon,Oggs,CB,SR,0,5-9,163,75,Mansfield,Texas
+5,Jimmy,Bowdry,CB,SR,0,6-0,186,74,Thomasville,Georgia
+15,CJ,Gilmore,CB,SR,0,5-10,176,70,Orlando,Florida
+21,Tamajh,Mitchell,CB,FR,0,5-8,162,66,Jacksonville,Florida
+18,Izziek,Chandler,CB,SO,0,6-0,178,65,San Antonio,Texas
+11,Moin,Gammage,CB,JR,0,5-10,164,64,Inglewood,California
+25,Jaden,Haywood,CB,FR,0,5-11,165,62,Ooltewah,Tennessee
+2,Mike,Jenkins,FS,SR,0,6-0,179,79,Summerville,South Carolina
+12,Damari,Burton,FS,JR,0,6-0,191,66,Tupelo,Mississippi
+9,Donya,Borden,FS,JR,0,5-10,199,64,Cincinnati,Ohio
+4,Devin,Hunter,SS,SR,0,6-0,183,72,Norcross,Georgia
+24,Terian,Williams II,SS,SR,0,5-11,190,65,Atlanta,Georgia
+8,Caleb,Cooper,SS,SO,0,5-9,190,63,Darrow,Louisiana
+15,Ewan,Johnson,K,SR,0,5-7,178,73,Knoxville,Tennessee
+44,Luke,Stewart,P,JR,0,6-0,195,73,Hattiesburg,Mississippi

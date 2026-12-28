@@ -1,0 +1,70 @@
+# Cornell 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Garrett,Bass-Sulpizio,QB,SR,0,6-5,231,71,San Diego,California
+18,Michael,McColgan,QB,FR,0,6-0,205,69,Cincinnati,Ohio
+14,Devin,Page,QB,SR,0,6-4,195,63,Valley Stream,New York
+41,Jordan,Triplett,HB,JR,0,5-10,205,69,Saint Simons Island,Georgia
+4,Ean,Pope,HB,SR,0,5-7,176,67,Miami,Florida
+1,Ty,Doughty,HB,SO,0,5-8,187,63,Madison,Alabama
+2,John,McAuliffe,HB,SO,0,6-0,205,63,Orland Park,Illinois
+0,Ricardo,Lagares Jr,HB,JR,0,6-0,180,61,North Chili,New York
+80,Brendan,Lee,WR,SR,0,5-11,176,72,Silver Spring,Maryland
+3,Samuel,Musungu,WR,SR,0,6-1,192,71,Andover,Minnesota
+15,Ja'von,Broussard,WR,SO,0,6-2,185,68,Marietta,Georgia
+24,Xavier,Bowman,WR,SO,0,6-0,200,64,Macomb,Michigan
+17,TJ,Hamilton,WR,JR,0,6-4,205,64,Creedmoor,North Carolina
+6,Jaxon,Long,WR,FR,0,6-3,215,63,Springboro,Ohio
+7,Ryan,Matulevich,WR,SO,0,6-0,185,63,Sarasota,Florida
+84,K'Adrian,McLee,WR,JR,0,6-5,192,62,Uniontown,Pennsylvania
+81,Zachary,Fagin,WR,JR,0,6-1,185,62,Los Altos,California
+87,Blaine,Zoller,TE,JR,0,6-3,215,72,Ballston Spa,New York
+86,Ryder,Kurtz,TE,SR,0,6-5,233,69,Stamford,Connecticut
+49,Nolan,Albright,TE,SR,0,6-5,232,65,Greensboro,North Carolina
+89,Brandon,Gilbert,TE,SO,0,6-4,250,64,Murrieta,California
+85,Maximus,Tomaszewski,TE,SO,0,6-4,240,64,Rochester,New York
+64,Dylan,Page,LT,SR,0,6-7,310,73,Valley Stream,New York
+71,Timothy,Bruen,LT,SR,0,6-7,280,69,West Roxbury,Massachusetts
+74,Matt,Pante,LG,SR,0,6-5,290,71,Media,Pennsylvania
+72,Tyler,Dunn,LG,JR,0,6-5,280,67,Berkeley Heights,New Jersey
+58,Zach,Quilici,C,SR,0,6-4,283,71,San Francisco,California
+70,Aiden,Compton,C,JR,0,6-1,300,68,Easton,Pennsylvania
+75,Kyle,Lenhart,RG,SR,0,6-4,301,73,New Castle,Pennsylvania
+78,Kamal,Harris,RG,JR,0,6-4,310,69,Orlando,Florida
+60,Mac,Dorward,RT,SR,0,6-5,307,72,Larkspur,California
+73,Seyi,Akinbola,RT,SO,0,6-5,310,67,Calgary,Canada
+98,Cole,Bennett,LE,JR,0,6-4,231,70,Glens Falls,New York
+56,Malachi,Edgerly,LE,SR,0,6-3,228,67,Bay Village,Ohio
+90,Gage,Homola,LE,JR,0,6-6,252,64,Hampshire,Illinois
+96,Tommy,Ducker,RE,JR,0,6-2,238,71,Pacific Grove,California
+34,Nolin,Thompson,RE,JR,0,6-2,220,68,Commerce Township,Michigan
+51,Jason,Kirkland,RE,SR,0,6-4,231,64,Peoria,Arizona
+88,Sam,Greenspan,DT,JR,0,6-2,270,75,Washington,District of Columbia
+50,Jared,Vilcina-Brown,DT,SO,0,6-2,280,64,Cambridge,Massachusetts
+95,Henry,Jackson,DT,FR,0,6-2,300,63,New Orleans,Louisiana
+92,Alyx,McWilliams,DT,FR,0,6-2,270,63,Charlottesville,Virginia
+0,Dalten,Phelan,LOLB,SO,0,6-2,230,71,Orlando,Florida
+42,Mason,Grabowski,LOLB,SO,0,6-3,240,70,Medford,New Jersey
+9,Cooper,Cameron,MLB,JR,0,6-1,211,72,Knoxville,Tennessee
+97,Saeed,Adames,MLB,SO,0,6-6,250,70,Miami,Florida
+45,Jack,Ramsay,MLB,SR,0,6-0,239,64,Larchmont,New York
+25,Michael,Taylor,MLB,SO,0,6-2,220,64,Bronx,New York
+35,Ogbonna,Ugwu-Uche,MLB,SR,0,6-0,210,64,Chicago,Illinois
+10,Ian,Wall,ROLB,SR,0,6-4,219,71,Washington,District of Columbia
+37,Bo,Draheim,ROLB,SO,0,6-2,225,65,Maple Grove,Minnesota
+5,Tyler,Gibson,CB,JR,0,6-0,166,75,Prospect,Connecticut
+20,Anthony,Atkins II,CB,FR,0,6-1,200,69,Greenville,South Carolina
+7,Braylon,Howard,CB,SR,0,6-1,160,67,Starkville,Mississippi
+11,Darius,Wise Jr,CB,JR,0,5-11,180,67,Washington,District of Columbia
+14,EJ,Dorelus,CB,FR,0,6-1,180,66,Port Saint Lucie,Florida
+3,Mikey,Gayle,CB,JR,0,6-0,179,65,Wellington,Florida
+22,Jacob,Carter,CB,SO,0,6-0,190,64,Phoenix,Arizona
+2,Johnny,Williamson,FS,SR,0,6-2,189,81,Grosse Pointe Farms,Michigan
+21,Brayden,Billman,FS,FR,0,6-0,185,65,New Oxford,Pennsylvania
+4,Nomar,Tejada,FS,SR,0,6-1,197,64,Santo Domingo,-
+24,Rodell,Evans III,FS,JR,0,6-1,184,64,Saratoga Springs,New York
+8,Tommy,MacPherson,SS,SR,0,6-2,184,81,Glenview,Illinois
+32,Chase,Calarco,SS,FR,0,5-11,200,65,Upper Saddle River,New Jersey
+1,Kandakai,Sherman Jr,SS,JR,0,6-1,165,64,Sterling Heights,Michigan
+12,Duke,Rich,SS,SO,0,5-11,180,64,St. Petersburg,Florida
+23,Alan,Zhao,K,SR,0,6-0,197,72,Marriottsville,Maryland
+30,Will,Buck,P,SO,0,6-5,225,73,Emmaus,Pennsylvania

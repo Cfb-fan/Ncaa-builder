@@ -1,0 +1,70 @@
+# St. Thomas 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Nick,Peipert,QB,SO,0,6-1,211,75,Barrington,Illinois
+11,Anthony,Policare,QB,JR,0,6-0,203,69,Endwell,New York
+17,Ryan,Jackson,QB,JR,0,5-9,192,59,Lagrange,Illinois
+1,Gabriel,Abel,HB,SR,0,5-8,208,68,Trenton,New Jersey
+26,Joseph,Koch,HB,JR,0,5-11,189,65,Menomonee Falls,Wisconsin
+23,Mordecai,Ford,HB,SO,0,5-10,192,61,Toms River,New Jersey
+25,Noah,Long,HB,SO,0,5-10,196,59,Liberty Hill,Texas
+32,Elijah,Johnson,HB,SO,0,5-9,219,59,Fairmont,Minnesota
+3,Quentin,Cobb-Butler,WR,JR,0,5-7,170,73,Woodbury,Minnesota
+2,Pierce,McCrary,WR,SO,0,6-2,202,72,Cedar Rapids,Iowa
+5,Eli,Paulson,WR,SR,0,5-7,174,65,Ramey,Minnesota
+18,Stefano,Giovannelli,WR,JR,0,6-1,194,64,Saint Louis Park,Minnesota
+19,Owen,Lyons,WR,SR,0,6-2,201,61,Evergreen Park,Illinois
+21,Ben,Buesgens,WR,JR,0,5-10,190,61,Farmington,Minnesota
+6,Bryan,Domino,WR,JR,0,5-11,185,59,Cypress,Texas
+24,Maverick,Inman,WR,SO,0,6-1,183,59,Waukee,Iowa
+8,Joseph,Mapson,WR,FR,0,6-1,208,58,Andover,Minnesota
+88,AJ,Boarman,TE,JR,0,6-4,234,66,Minneapolis,Minnesota
+86,Patrick,Wagner,TE,SR,0,6-4,244,64,Crofton,Maryland
+82,Luke,Schuler,TE,SR,0,6-4,243,64,Kenosha,Wisconsin
+85,Chase,Williamson,TE,FR,0,6-2,228,62,Highwood,Illinois
+89,Thomas,McGinnis,TE,SO,0,6-4,242,61,Hastings,Minnesota
+84,Jack,Wallace,TE,SO,0,6-3,231,61,Iowa City,Iowa
+78,James,Morrison,LT,SR,0,6-6,354,69,Saint Paul,Minnesota
+70,Hudson,Cleary,LT,JR,0,6-5,283,64,Middleton,Wisconsin
+61,Marcus,Johnson,LG,SR,0,6-5,314,69,Minnetonka,Minnesota
+79,Ben,Buie,LG,SO,0,6-4,314,64,Sun Prairie,Wisconsin
+73,Kaleb,Rector,C,SR,0,6-3,303,70,Chaska,Minnesota
+52,Lucas,Fors,C,JR,0,6-3,265,63,Grand Rapids,Michigan
+55,Jeffrey,Keller,RG,SR,0,6-5,286,68,Bloomington,Minnesota
+58,Collin,Weinschenk,RG,JR,0,6-4,270,64,Rochester,Minnesota
+71,Aiden,Horel,RT,JR,0,6-5,327,67,Prior Lake,Minnesota
+76,David,Regnier,RT,SO,0,6-4,315,64,Prescott,Wisconsin
+21,Malachi,Boadi-Aboagye,LE,SO,0,6-2,237,69,Mound,Minnesota
+92,Rocco,DiLeonardi,LE,JR,0,6-2,258,63,Geneva,Illinois
+47,Michael,Kelecic,LE,SO,0,6-1,248,61,Mendota Heights,Minnesota
+91,Walker,Owens,RE,JR,0,6-2,267,70,Wheaton,Illinois
+42,Evan,Tyler,RE,SR,0,6-3,261,66,Hudson,Wisconsin
+99,Aidan,Adamski,RE,SO,0,6-2,259,63,Duluth,Minnesota
+94,CJ,Johnson,DT,SR,0,6-2,288,65,Waukesha,Wisconsin
+93,Bless,Nyanneh,DT,JR,0,6-2,267,62,Providence,Rhode Island
+96,Blake,Osbahr,DT,SR,0,6-3,266,61,De Pere,Wisconsin
+10,Will,Seymour,LOLB,SO,0,6-2,239,74,Saint Louis Park,Minnesota
+31,Brent,Rowe,LOLB,JR,0,5-10,233,68,Milwaukee,Wisconsin
+30,Nash,Tichy,MLB,JR,0,6-1,225,78,Orono,Minnesota
+20,Charlie,Boucher,MLB,SR,0,6-3,244,70,Minneapolis,Minnesota
+43,Mitchell,Nigro,MLB,SO,0,6-2,243,63,Richfield,Wisconsin
+51,Chase,Ullom,MLB,SR,0,6-1,213,61,Plymouth,Minnesota
+19,Mason,Richter,MLB,SO,0,6-3,224,61,Stoughton,Wisconsin
+4,Cade,Caruso,MLB,JR,0,5-7,207,61,Saint Paul,Minnesota
+34,Jaden,Richberg,MLB,FR,0,6-0,232,61,Blue Springs,Missouri
+16,Mitchell,Schares,ROLB,SR,0,6-4,233,73,Cedar Rapids,Iowa
+7,Bakari,Edwards,ROLB,SR,0,6-2,221,63,Homestead,Florida
+15,Preston,Franklin,CB,SO,0,5-11,181,74,Kansas City,Missouri
+1,Kyle,Winchester,CB,JR,0,5-11,175,70,Atlanta,Georgia
+22,Noah,Kalipe,CB,FR,0,5-11,183,63,Prior Lake,Minnesota
+14,Matthew,Amofa,CB,JR,0,5-9,182,62,Hillsborough,New Jersey
+13,Jackson,Powers,CB,JR,0,5-11,185,61,Maple Grove,Minnesota
+3,Griffin,Bowers,CB,JR,0,5-10,172,61,Mequon,Wisconsin
+11,Den,Juette,CB,SR,0,6-2,187,61,Chicago,Illinois
+23,Peyton,Himley,FS,SR,0,6-1,198,74,Edina,Minnesota
+8,Rod,Finley,FS,SR,0,5-10,207,69,Farmington,Minnesota
+17,Will,Carlson,FS,SO,0,5-11,196,65,Glenview,Illinois
+9,Ty,Nielsen,SS,JR,0,5-10,198,70,Elkhorn,Nebraska
+2,Sam,Shaughnessy,SS,SO,0,6-1,188,67,Blaine,Minnesota
+28,Ben,Byszewski,SS,SO,0,5-10,189,61,Irvine,California
+39,Ben,Hoiland,K,JR,0,5-11,203,71,North Oaks,Minnesota
+38,Aidan,Macke,P,JR,0,6-3,202,62,Saint Paul,Minnesota

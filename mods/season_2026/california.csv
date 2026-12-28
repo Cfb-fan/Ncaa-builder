@@ -1,0 +1,75 @@
+# California 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Niles Davis, Adam Mohammed, Cooper Perry, Mark Hamper, Kyion Grayes
+# PR: Tyree Sams, Isaiah Crosby, Cooper Perry, Mark Hamper, Kyion Grayes
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Jaron-Keawe,Sagapolutele,QB,SO,0,6-3,225,74,'Ewa Beach,Hawaii
+11,Jackson,Brousseau,QB,JR,2,6-4,225,74,Lehi,Utah
+2,EJ,Caminong,QB,SO,2,6-2,220,68,Seattle,Washington
+24,Adam,Mohammed,HB,JR,0,6-0,220,77,Glendale,Arizona
+20,Ashten,Emory,HB,SO,2,5-11,210,71,Dallas,Texas
+25,Anthony,League,HB,FR,2,6-0,215,69,Long Beach,California
+33,Dean-Taylor,Chapman,HB,JR,2,5-9,185,68,San Leandro,California
+17,Carson,Perry-Smith,HB,SO,2,5-11,195,68,Granite Bay,California
+13,Victor,Santino,HB,FR,0,5-11,200,68,Los Angeles,California
+7,Chase,Hendricks,WR,SR,0,6-0,195,85,St. Louis,Missouri
+9,Ian,Strong,WR,SR,0,6-4,215,76,Coram,New York
+10,Cooper,Perry,WR,SO,0,6-1,200,72,Scottsdale,Arizona
+15,Mark,Hamper,WR,JR,2,6-2,205,70,West Linn,Oregon
+6,Kyion,Grayes,WR,SR,2,6-0,190,68,Chandler,Arizona
+4,Jordan,King,WR,SR,2,6-2,215,68,Portland,Oregon
+16,Kai,Meza,WR,FR,0,6-1,190,67,Herriman,Utah
+80,EJ,Morgan,WR,FR,0,6-0,160,67,Fresno,California
+81,Tyree,Sams,WR,FR,0,5-8,180,67,Fresno,California
+22,Taimane,Purcell,TE,FR,0,6-4,245,76,Aiea,Hawaii
+85,Mason,Mini,TE,JR,2,6-4,245,75,Pacifica,California
+39,Michael,Cooley,TE,JR,2,6-7,230,68,Piedmont,California
+90,Jack,Olyphant,TE,SO,2,6-4,240,68,Petaluma,California
+54,Frederick,Williams III,LT,JR,2,6-5,335,78,Los Angeles,California
+51,Kahlee,Tafai,LT,JR,2,6-5,340,72,Inglewood,California
+66,Sam,Bjerke,LT,SO,2,6-5,310,66,San Diego,California
+56,Tyson,Ruffins,LG,JR,2,6-2,310,78,Long Beach,California
+72,Ben,Howard,LG,FR,2,6-4,325,70,Lehi,Utah
+76,Bastian,Swinney,C,SR,2,6-6,315,78,Minneapolis,Minnesota
+58,Ashton,Rivera,C,SR,2,6-2,315,72,Cape Coral,Florida
+71,Sioape,Vatikani,RG,SR,2,6-4,330,78,Reno,Nevada
+70,Mykeal,Rabess,RG,JR,2,6-6,320,72,Miami,Florida
+77,Jimothy,Lewis Jr.,RT,SO,2,6-6,315,77,Ridgeland,Mississippi
+75,Jacob,Arop,RT,SO,2,6-6,330,71,South Omaha,Nebraska
+74,Michael,Klisiewicz,RT,FR,2,6-6,310,68,Brentwood,California
+56,Legend,Journey,LE,SO,2,6-2,275,76,Arlington,Texas
+10,Jayden,Wayne,LE,SR,0,6-5,255,71,Tacoma,Washington
+4,Justin,Beadles,LE,SR,2,6-5,275,68,Atlanta,Georgia
+0,Solomon,Williams,RE,SO,2,6-2,245,76,Tampa,Florida
+19,Odera,Okaka,RE,SR,0,6-4,230,73,Antioch,California
+98,Nate,Burrell,RE,SR,2,6-2,285,68,Los Angeles,California
+96,Derek,Wilkins,DT,SR,2,6-5,310,77,Irvine,California
+44,Jericho,Johnson,DT,SO,2,6-4,345,76,Suisun City,California
+99,Ashun,Shepphard,DT,SR,2,6-3,290,71,Brandon,Mississippi
+51,Jayden,Williams,DT,JR,0,6-2,315,71,Monroe,Louisiana
+97,Michael,Okwura,DT,SO,2,6-3,310,69,Katy,Texas
+92,LeBron,Williams,DT,FR,2,6-2,285,69,Kahuku,Hawaii
+3,Kamar,Mothudi,LOLB,SO,2,6-3,245,77,Los Angeles,California
+9,AJ,Tuitele,MLB,FR,2,6-2,220,80,North Las Vegas,Nevada
+32,Tristan,Jernigan,MLB,SO,2,6-0,230,73,Tupelo,Mississippi
+95,JD,McKinley,MLB,FR,0,6-2,250,72,Corona,California
+57,BJ,Jones,MLB,JR,2,6-2,230,67,Oakland,California
+41,Jaxon,Pyatt,MLB,FR,0,6-2,230,67,Wheat Ridge,Colorado
+21,Aaron,Hampton,ROLB,JR,0,6-1,235,71,Anchorage,Alaska
+1,Ricky,Fletcher,CB,SR,2,6-3,210,77,Durant,Mississippi
+7,Daniel,Harris,CB,SR,0,6-3,200,77,Miami,Florida
+20,Cam,Sidney,CB,SR,2,5-11,185,77,Riverside,California
+13,Jae'on,Young,CB,FR,2,5-11,175,77,Los Angeles,California
+25,Khamani,Hudson,CB,SO,2,6-0,185,71,Houston,Texas
+24,Quimari,Shemwell,CB,JR,0,5-11,175,71,Los Angeles,California
+26,Niles,Davis,CB,FR,0,5-11,190,68,Los Angeles,California
+2,Kingston,Lopa,FS,SO,2,6-5,210,90,Sacramento,California
+14,Aiden,Manutai,FS,SO,0,5-11,205,74,Waipahu,Hawaii
+22,Tristan,Dunn,FS,SR,2,6-5,210,70,Sumner,Washington
+23,Isaiah,Crosby,SS,SR,2,5-10,190,79,Manor,Texas
+16,Michael,Hurst Jr.,SS,SR,2,6-0,200,71,Los Angeles,California
+11,Dayday,Aupiu,SS,SO,2,6-2,170,67,Oxnard,California
+33,Towns,McGough,K,SO,2,6-0,200,78,Auburn,Alabama
+91,Chase,Meyer,K,SR,2,5-10,185,73,Los Angeles,California
+29,Angus,Davies,P,SR,0,6-1,210,76,Torquay Victoria,Australia

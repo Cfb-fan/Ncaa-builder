@@ -1,0 +1,75 @@
+# Texas State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Pac-12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jaylen Jenkins, Zechariah Sample, Tucker Cusano, Kylen Evans, Craig Royal Jr.
+# PR: Beau Sparks, Chris Dawn Jr., Zechariah Sample, Tucker Cusano, Kylen Evans
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Brad,Jackson,QB,SO,2,6-0,197,88,San Antonio,Texas
+17,Gavin,Parkhurst,QB,FR,2,6-3,207,72,Fort Worth,Texas
+10,Shaker,Reisig,QB,FR,2,6-0,194,69,Tulsa,Oklahoma
+4,Torrance,Burgess Jr.,HB,SR,2,5-8,176,90,Pearland,Texas
+6,Davian,Jackson,HB,FR,2,6-1,196,76,New Ilberia,Louisiana
+5,Jaylen,Jenkins,HB,SR,2,5-8,173,74,Dallas,Texas
+0,Taji,Atkins,HB,SO,2,5-8,181,69,Houston,Texas
+24,Juntavious,Harris,HB,FR,0,5-8,175,69,Euless,Texas
+1,Chris,Dawn Jr.,WR,SR,0,5-9,175,84,Dallas,Texas
+11,Beau,Sparks,WR,SR,0,5-11,181,84,El Paso,Texas
+3,Zechariah,Sample,WR,SO,2,5-10,175,77,Pickens,Mississippi
+13,Tucker,Cusano,WR,FR,2,6-2,205,74,Dallas,Texas
+2,Kylen,Evans,WR,SO,2,6-2,200,72,McKinney,Texas
+14,Jordan,Martin,WR,SO,2,6-1,192,70,Dallas,Texas
+20,Dameon,Crowe,WR,FR,0,5-6,160,68,Richardson,Texas
+12,La'Keyleon,Graves,WR,FR,0,6-2,201,68,Kilgore,Texas
+83,Jonah,Jones,WR,FR,2,6-1,189,68,Denton,Texas
+18,Ty,Stamey,TE,JR,2,6-7,250,75,Spring,Texas
+16,Blake,Smith,TE,SR,2,6-4,250,70,Southlake,Texas
+9,Arvis,Battle Jr.,TE,FR,2,6-4,246,69,Red Oak,Texas
+88,Jake,Simpson,TE,JR,2,6-5,246,68,Frisco,Texas
+68,Sully,Burns,LT,SR,2,6-7,327,79,Plano,Texas
+72,Kirk,Gildon,LT,FR,2,6-6,291,71,Temple,Texas
+74,Jayden,Luckett,LT,JR,0,6-6,306,67,San Diego,California
+66,Justin,DeLeon,LG,JR,2,6-3,319,84,Kingsville,Texas
+75,Rasheed,Jackson,LG,JR,2,6-7,339,79,Columbus,Ohio
+79,Alan,Grimme,LG,JR,2,6-5,319,71,Ocean City,Mississippi
+52,Mikel,Udengwu,C,JR,0,6-3,305,87,Norwalk,California
+55,Etueni,Ropati,C,JR,2,6-5,321,73,Killeen,Texas
+77,Bamidele,Badusi,RG,JR,2,6-6,328,84,Grand Prairie,Texas
+54,Tyler,Norris,RG,SO,2,6-4,315,72,Dallas,Texas
+71,William,Boone,RT,JR,2,6-6,351,87,Conyers,Georgia
+53,Cameron,Schultz,RT,JR,2,6-4,291,73,Foley,Alabama
+78,Amari,Smith,RT,JR,2,6-6,332,71,Brookhaven,Mississippi
+5,DonTerry,Russell,LE,SR,2,6-5,228,81,Jackson,Mississippi
+6,Jo'Laison,Landry,LE,JR,2,6-3,260,78,Houston,Texas
+33,Blake,Isbell,LE,FR,2,6-3,254,70,Dallas,Texas
+18,Josiah,Graham,LE,SR,2,6-5,250,70,Newport News,Virginia
+56,Tymere,Jackson,RE,SR,2,6-5,245,87,Woodbury,New Jersey
+38,Mekhi,Buchanan,RE,JR,2,6-5,247,72,Acworth,Georgia
+13,Ta'Derius,Collins,RE,JR,2,6-4,233,72,Shreveport,Louisiana
+90,Chancellor,Owens,DT,JR,2,6-3,296,78,Haslet,Texas
+96,Bryce,Carter,DT,SR,2,6-3,309,77,South Chesterfield,Virginia
+44,Phillip,Bradford,DT,SR,2,6-6,308,74,Monroe,Louisiana
+91,J.P.,Deeter,DT,SR,2,6-3,294,73,Manvel,Texas
+4,Tae,Woody,DT,SR,2,6-4,303,71,Welch,Alabama
+15,Ayden,Jones,LOLB,JR,2,6-2,224,78,Houston,Texas
+28,Tice,Williams,LOLB,SO,2,6-2,208,68,Conroe,Texas
+16,Terrence,Cooks II,MLB,SR,2,6-2,231,81,Pearland,Texas
+29,Treylin,Payne,MLB,SR,2,6-0,215,78,Converse,Texas
+11,TJ,Burkhalter,MLB,FR,2,6-2,230,75,Houston,Texas
+10,Cole,Nilles,MLB,JR,0,6-4,238,72,Philadelphia,Pennsylvania
+23,Darius,Davis,MLB,FR,2,6-2,216,71,San Marcos,Texas
+12,Javante,Mackey,ROLB,SR,2,6-2,251,74,Chicago,Illinois
+9,Jayden,Bradley,CB,FR,2,6-1,209,85,Pensacola,Florida
+2,Trez,Moore,CB,SR,2,6-1,186,84,St. Louis,Missouri
+3,Craig,Royal Jr.,CB,SR,0,6-2,185,80,Houston,Texas
+20,Malik,Willis,CB,JR,2,6-2,172,74,West Palm Beach,Florida
+24,Dexter,Ricks Jr.,CB,SR,2,5-11,178,73,Milledgeville,Georgia
+1,Amarion,Atwood,CB,JR,2,6-1,182,72,Mesquite,Texas
+8,Cordarian,Powell,CB,FR,2,6-1,180,71,Royse City,Texas
+0,Jayden,Lawton,FS,SR,2,6-3,193,78,Dallas,Texas
+26,Chase,Davis,FS,JR,2,6-3,197,75,Little Elm,Texas
+22,Will,Mitchell II,FS,SO,2,5-10,181,68,Missouri City,Texas
+19,Michael,Patterson III,SS,JR,2,5-10,169,84,Houston,Texas
+7,Ryan,Nolan,SS,SR,0,5-10,187,79,Gainesville,Florida
+38,Jacob,Bonilla,K,SO,2,5-10,167,76,Ontario,Canada
+41,Dylan,Cunanan,K,JR,0,5-9,183,70,Phoenix,Arizona
+92,Tom,Flintoff,P,FR,0,6-3,212,77,Melbourne Victoria,Australia

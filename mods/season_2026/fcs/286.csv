@@ -1,0 +1,70 @@
+# Northern Arizona 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Ty,Pennington,QB,SR,0,6-2,220,79,Sand Springs,Oklahoma
+2,Donivan,Dixon,QB,FR,0,5-8,185,61,Billings,Montana
+12,Tak,Tateoka,QB,JR,0,6-2,215,62,Waukesha,Wisconsin
+10,Quran,Gossett,HB,JR,0,5-11,215,78,Santa Barbara,California
+7,Kenveon,Stone,HB,SO,0,6-1,220,65,Kansas City,Missouri
+32,Jon,Wilson,HB,SO,0,5-8,200,64,Phoenix,Arizona
+13,Lindsey,Graves,HB,FR,0,5-9,170,62,Clovis,California
+25,Jonathan,Coar,HB,SO,0,5-10,210,61,Colorado Springs,Colorado
+3,Joey,Stout,WR,SR,0,5-9,180,78,Turlock,California
+4,Myseth,Currie,WR,JR,0,6-2,205,77,Laveen,Arizona
+1,Darius,Haskin,WR,SO,0,6-0,185,67,Buckeye,Arizona
+11,Deuce,Zimmerman,WR,SR,0,6-0,190,66,Anchorage,Alaska
+5,Jaxon,Williams,WR,JR,0,5-9,180,62,Dothan,Alabama
+83,Braylon,Gardner,WR,SO,0,6-2,205,62,Peoria,Arizona
+84,Luke,Edgecomb,WR,SO,0,6-1,200,62,Houston,Texas
+8,Joseph,Ramirez,WR,FR,0,6-2,205,62,Modesto,California
+16,Peyton,Stokes,WR,FR,0,6-4,200,61,Laveen,Arizona
+89,Jeter,Purdy,TE,SO,0,6-3,235,83,Atchison,Kansas
+87,Nassim,Isaac,TE,FR,0,6-3,240,67,Phoenix,Arizona
+14,Hayden,Daugherty,TE,SO,0,6-3,255,66,Gilbert,Arizona
+15,Nason,Coleman,TE,JR,0,6-3,235,64,Chandler,Arizona
+85,Jaxen,Robinson,TE,FR,0,6-5,250,64,Gilroy,California
+52,Mattis,Karrasch,LT,SO,0,6-5,305,69,Hamburg,-
+76,Evan,Haines,LT,FR,0,6-6,325,64,Thornton,Colorado
+59,Dallas,Fineanganofo,LG,JR,0,6-3,320,70,Elk Grove,California
+57,Carter,Lavrusky,LG,SO,0,6-6,315,67,Scottsdale,Arizona
+70,Travis,Gutierrez,C,JR,0,6-1,280,68,Phoenix,Arizona
+75,Corey,Johnson,C,SO,0,6-1,275,65,Perris,California
+56,Jefferson,Giles,RG,JR,0,6-2,290,69,Mesa,Arizona
+65,Brady,Bakke,RG,SO,0,6-5,310,67,Glendale,Arizona
+74,KT,Carter,RT,JR,0,6-4,295,69,Laveen,Arizona
+71,Camden,Jury,RT,SO,0,6-6,320,67,Gilbert,Arizona
+11,Ziggy,Loa,LE,SR,0,6-3,235,74,Tacoma,Washington
+96,Jayden,Baer,LE,FR,0,6-6,265,66,Quartz Hill,California
+50,Lawrence,Falatea,LE,SR,0,6-4,240,65,Sandy,Utah
+35,Devin,Murphy,RE,FR,0,6-2,230,80,Phoenix,Arizona
+15,Nikhil,Webb-Walker,RE,SR,0,6-6,260,67,Trelawny,-
+46,Maddox,Valoaga,RE,FR,0,6-3,250,66,Las Vegas,Nevada
+90,Jordan,Pigram,DT,JR,0,6-3,275,73,Jonesboro,Arkansas
+98,Braeden,Kaczmarek,DT,JR,0,6-3,295,71,Mesa,Arizona
+0,Jackson,Murray,DT,FR,0,6-1,285,69,Scottsdale,Arizona
+55,JaSire,Peterson,DT,JR,0,6-4,285,69,Union City,New Jersey
+91,Alani,Ma'afu,DT,SR,0,6-2,275,65,Scottsdale,Arizona
+2,Ammon,Allen,LOLB,SR,0,6-2,215,74,Queen Creek,Arizona
+22,Bryson,Torrie,LOLB,SR,0,6-0,225,69,Denver,Colorado
+8,Jaiden,Letua,MLB,SR,0,6-1,240,75,Oceanside,California
+28,Malaki,Te'o,MLB,SR,0,6-0,225,70,Laie,Hawaii
+42,Jordan,Lee,MLB,SO,0,6-1,225,64,Chandler,Arizona
+33,Josh,Hopphaus,MLB,SO,0,5-10,205,63,Surprise,Arizona
+34,Cannon,Garday,MLB,FR,0,6-0,220,62,Peoria,Arizona
+16,Noble,Blackgoat,ROLB,SO,0,6-1,210,72,Flagstaff,Arizona
+18,Matthew,Cooks,ROLB,SR,0,6-3,215,66,Bryan,Texas
+3,Jahaad,Fort,CB,JR,0,5-11,180,80,St. Louis,Missouri
+4,Michael,Beresford,CB,JR,0,5-9,165,74,Long Beach,California
+21,Jaelen,Collins,CB,SO,0,6-1,180,67,Tucson,Arizona
+10,Nijrell,Eason II,CB,SO,0,5-9,190,66,Gilbert,Arizona
+27,Nehemiah,Norwood,CB,SO,0,6-1,180,64,Riverside,California
+19,Cameron,Babineaux,CB,SO,0,6-0,175,63,Lancaster,California
+36,Trey,Smith,CB,SO,0,5-11,175,63,Glendale,Arizona
+1,Shoes,Brinkley,FS,SR,0,5-9,195,81,Philadelphia,Pennsylvania
+7,Braylon,Singleton,FS,SO,0,5-11,195,72,Culver City,California
+12,Aundre,Gibson,FS,SO,0,5-9,185,66,Goodyear,Arizona
+17,Myles,Singleton,FS,FR,0,5-10,175,65,Culver City,California
+6,Shahid,Wilson,SS,JR,0,6-0,200,79,Goodyear,Arizona
+5,Deliyon,Freeman,SS,JR,0,5-10,180,72,Sharpsburg,Georgia
+24,Isaiah,Sensabaugh,SS,FR,0,6-0,200,65,Los Angeles,California
+99,Francisco,Orduno Jr.,K,FR,0,6-2,190,71,Phoenix,Arizona
+37,Tyler,Manship,P,SR,0,6-1,180,74,Incline Village,Nevada

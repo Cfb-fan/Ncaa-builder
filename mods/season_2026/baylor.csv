@@ -1,0 +1,75 @@
+# Baylor 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Caden Knighten, Ryelan Morris, Louis Brown IV, Michael Allen, Jadon Porter
+# PR: Jayden McGowan, Gavin Freeman, Dre'lon Miller, Jadon Porter, Daniel Cobbs
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Nate,Bennett,QB,SO,2,6-1,192,84,Westlake Village,California
+2,DJ,Lagway,QB,JR,0,6-3,237,80,Willis,Texas
+14,Edward,Griffin,QB,FR,2,6-1,213,74,Coppell,Texas
+35,Dawson,Pendergrass,HB,JR,2,6-2,225,80,Alba,Texas
+11,Caden,Knighten,HB,SO,0,5-11,211,78,Pauls Valley,Oklahoma
+25,Ryelan,Morris,HB,FR,0,5-10,185,76,Honey Grove,Texas
+23,Michael,Turner,HB,SO,0,6-0,215,74,North Richland Hills,Texas
+33,HD,Davis,HB,FR,0,5-10,200,70,Wolfe City,Texas
+6,Gavin,Freeman,WR,SR,2,5-9,181,90,Oklahoma City,Oklahoma
+4,Louis,Brown IV,WR,SR,2,6-2,206,77,South Los Angeles,California
+3,Jadon,Porter,WR,JR,0,6-1,192,77,Lorena,Texas
+15,Jayden,McGowan,WR,SR,2,5-7,187,76,Laurens,South Carolina
+1,Dre'lon,Miller,WR,JR,0,6-0,207,72,Silsbee,Texas
+18,Taz,Williams Jr.,WR,FR,2,6-0,192,72,Red Oak,Texas
+83,DeBraun,Hampton,WR,SO,2,5-10,184,70,Montgomery,Texas
+16,London,Smith,WR,FR,0,6-0,211,69,Waco,Texas
+20,Jacorey,Watson,WR,FR,2,5-10,195,69,Pearland,Texas
+10,Tony,Livingston,TE,SR,0,6-6,255,85,Tampa,Florida
+85,Matthew,Klopfenstein,TE,SR,0,6-4,248,77,Scottsdale,Arizona
+86,Hawkins,Polley,TE,JR,2,6-4,256,75,Houston,Texas
+46,Parker,Almanza,TE,FR,0,6-2,245,70,Trophy Club,Texas
+74,Kaden,Sieracki,LT,SR,2,6-9,310,82,The Woodlands,Texas
+75,Muyont'a,Maxwell,LT,JR,0,6-4,295,75,Kansas City,Missouri
+73,Keystone,Allison,LT,JR,2,6-3,317,69,Carthage,Texas
+70,Nate,Kibble,LG,SO,2,6-3,333,80,Humble,Texas
+56,Harrison,Cluff,LG,FR,2,6-4,315,73,Columbia,Mississippi
+66,Koltin,Sieracki,C,SO,2,6-4,317,85,The Woodlands,Texas
+76,Lawson,Petty,C,JR,2,6-2,305,75,Dallas,Texas
+55,Cooper,Lovelace,RG,SR,2,6-5,313,82,Prairie Village,Kansas
+72,Asher,Hale,RG,JR,0,6-5,326,75,Mobile,Alabama
+78,Cole,Rhett,RT,JR,2,6-6,348,81,Columbus,Ohio
+77,Logan,Moore,RT,JR,2,6-8,296,75,San Diego,California
+71,Matthew,Parker,RT,FR,2,6-7,316,70,Flowood,Mississippi
+13,Garrick,Ponder,LE,SR,2,6-2,247,88,St. Petersburg,Florida
+97,Jordan,Mack,LE,SR,2,6-4,277,75,Waldorf,Maryland
+93,Zavion,Hardy,LE,JR,2,6-5,281,74,Macon,Georgia
+9,Ryan,Davis,RE,JR,2,6-4,251,80,Phoenix,Arizona
+40,Kyler,Jordan,RE,SR,2,6-2,251,75,Lubbock,Texas
+92,Trent,Thomas,RE,JR,2,6-6,259,71,Missouri City,Texas
+91,Traevon,Mitchell,DT,SR,2,6-0,282,90,Waldorf,Maryland
+0,Hosea,Wheeler,DT,SR,2,6-3,306,81,Sacramento,California
+99,Jamaal,Whyce Jr.,DT,SR,2,6-4,301,77,Miami,Florida
+96,Kamren,Washington,DT,SR,2,6-1,281,75,Arlington,Texas
+59,Devonte,Tezino,DT,SR,2,6-5,284,73,Killeen,Texas
+41,Kaleb,Burns,LOLB,SO,0,6-1,224,83,Houston,Texas
+31,Anthony,Crenshaw Jr.,LOLB,JR,2,6-0,218,71,Arlington,Texas
+5,Travion,Barnes,MLB,SR,2,6-0,247,86,Altamonte Springs,Florida
+36,Kedrick,Walker,MLB,SR,2,6-3,236,75,Adamsville,Alabama
+56,Kaleb,Arterberry,MLB,SO,0,6-3,246,71,Pearl,Mississippi
+42,Jamarion,Phillips,MLB,FR,0,6-0,222,69,Dallas,Texas
+49,Trey,Laurence,MLB,JR,2,6-0,220,69,San Antonio,Texas
+10,Kyland,Reed,ROLB,JR,0,6-1,222,81,Arlington,Texas
+44,JJ,Shelton,ROLB,SO,0,6-1,204,71,Dallas,Texas
+7,Devon,Jordan,CB,JR,0,5-11,183,93,Tulsa,Oklahoma
+25,LeVar,Thornton Jr.,CB,JR,2,6-3,182,83,Fort Worth,Texas
+14,Daniel,Cobbs,CB,SR,2,5-11,199,81,Fort Worth,Texas
+21,Bo,Onu,CB,SO,0,6-0,210,78,Carrollton,Texas
+22,Reggie,Bush II,CB,SR,2,6-0,190,76,Frisco,Texas
+23,Stilton,McKelvey,CB,JR,2,5-11,178,74,Houston,Texas
+27,Jayden,Rowe,CB,SR,2,6-2,227,71,Tulsa,Oklahoma
+15,Colby,McCalister,FS,SR,2,5-10,200,81,Houston,Texas
+17,Tyler,Turner,FS,JR,2,6-0,187,79,San Antonio,Texas
+29,Jordan,Davis,FS,FR,0,6-2,204,70,Prosper,Texas
+24,Micah,Gifford,SS,SR,0,6-3,205,87,Pflugerville,Texas
+11,Devin,Turner,SS,SR,2,6-2,205,81,Little Elm,Texas
+30,Michael,Allen,SS,SR,2,5-7,180,71,Stilwell,Kansas
+98,Rhett,Armstrong,K,SO,0,6-5,209,80,Monument,Colorado
+96,Riley,Sullivan,K,SR,2,6-3,216,72,Lexington,North Carolina
+94,Palmer,Williams,P,SR,0,6-2,221,89,Advance,North Carolina

@@ -1,0 +1,75 @@
+# Oregon State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Pac-12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Tre Garrison, Cornell Hatcher Jr., Xayvion Noland, Cynai Thomas, Aaron Butler
+# PR: Isaiah Houi, Xayvion Noland, Cynai Thomas, Aaron Butler, Malachi Durant
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Braden,Atkinson,QB,SO,0,6-1,208,84,Raleigh,North Carolina
+6,Maalik,Murphy,QB,SR,2,6-5,238,83,Inglewood,California
+10,Brady,Jones,QB,SR,0,6-4,210,71,Murrieta,California
+23,AJ,Newberry,HB,JR,2,6-1,200,78,Grand Prairie,Texas
+34,Jake,Reichle,HB,SR,2,6-2,225,77,Lake Oswego,Oregon
+3,Cornell,Hatcher Jr.,HB,SO,2,6-0,210,73,Corona,California
+25,Kourdey,Glass,HB,FR,2,5-10,210,71,Hanford,California
+22,Tre,Garrison,HB,FR,0,5-10,190,69,New Orleans,Louisiana
+12,Jesse,Legree,WR,FR,0,5-10,172,90,Baltimore,Maryland
+1,Adonis,McDaniel,WR,JR,2,5-8,172,73,Columbia,South Carolina
+16,Cynai,Thomas,WR,FR,0,6-3,188,73,East Palo Alto,California
+0,Aaron,Butler,WR,SO,2,6-0,180,72,Calabasas,California
+17,Malachi,Durant,WR,SO,2,6-2,190,69,Graham,Washington
+7,Bubba,Hampton,WR,SO,2,5-10,194,69,Daingerfield,Texas
+5,Karson,Boschma,WR,SR,2,6-3,202,68,Tigard,Oregon
+88,Ross,Nickson,WR,JR,0,6-2,190,68,Los Angeles,California
+4,Xayvion,Noland,WR,JR,2,5-6,170,68,San Diego,California
+80,Eric,Olsen,TE,SR,2,6-5,240,86,St. George,Utah
+8,DeCorion,Temple,TE,SR,2,6-6,245,79,Ypsilanti,Michigan
+82,Gabe,Milbourn,TE,SR,2,6-5,250,69,Sonora,California
+87,Jackson,Bowers,TE,JR,2,6-5,255,68,Mesa,Arizona
+74,Jacob,Anderson,LT,JR,2,6-6,300,79,Billings,Montana
+71,Josiah,Timoteo,LT,JR,2,6-5,310,73,Waianae,Hawaii
+69,Kwan,Johnson,LT,SO,2,6-5,305,70,Blue Island,Illinois
+78,Nathan,Elu,LG,SR,2,6-5,320,84,San Mateo,California
+56,Carter,Guillaume,LG,SO,2,6-1,295,72,Louisville,Kentucky
+58,Jack,Wagner,LG,SO,2,6-3,295,70,San Juan Capistrano,California
+55,Van,Wells,C,SR,0,6-2,310,87,Houston,Texas
+70,Michael,Langi,C,FR,0,6-2,285,70,San Bruno,California
+79,Tyler,Voltin,RG,SR,2,6-5,335,79,Stayton,Oregon
+65,Peter,Langi,RG,FR,0,6-4,380,70,San Francisco,California
+50,Teko,Shoats,RT,JR,0,6-3,295,84,Miami,Florida
+75,Will,Larkins,RT,JR,2,6-5,312,73,Hollywood,Florida
+72,Noah,Thomas,RT,FR,2,6-6,305,69,Vancouver,Washington
+44,Takari,Hickle,LE,SR,2,6-3,270,90,Tenino,Washington
+99,Niklas,Fisher,LE,FR,2,6-4,260,72,Cypress,Texas
+58,Adrian,Onyiego,LE,SO,2,6-3,230,68,Rogers,Minnesota
+10,Logan,Knapp,RE,FR,2,6-7,255,76,Clayton,California
+18,Jarrel,Comer,RE,JR,0,6-4,245,71,Gainesville,Florida
+50,Will,Haverland,RE,SO,2,6-6,250,70,Eugene,Oregon
+90,Daniel,Matagi,DT,SR,0,6-0,305,78,Chehalis,Washington
+62,Jacob,Schuster,DT,SR,2,6-2,330,78,Lacey,Washington
+59,Tevita,Pome'e,DT,JR,2,6-3,310,75,Hofoa,Tonga
+97,Tyler,Bailey,DT,JR,0,6-2,308,75,Hammond,Louisiana
+91,Jaylen,Hill,DT,FR,2,6-5,305,74,Portland,Oregon
+1,Dylan,Layne,LOLB,SR,2,6-2,225,78,Lake Oswego,Oregon
+47,Tyree,Blake,LOLB,SR,2,6-2,230,69,Portland,Oregon
+2,Aiden,Sullivan,MLB,SR,2,6-1,230,88,Twentynine Palms,California
+12,Gyriece,Goodman,MLB,SR,2,6-2,212,82,De Pere,Wisconsin
+9,Raesjon,Davis,MLB,SR,2,6-0,228,72,Santa Ana,California
+14,Kord,Shaw,MLB,SR,2,6-4,230,71,Ogden,Utah
+54,Clive,Pond,MLB,JR,2,6-2,225,70,Enumclaw,Washington
+3,Jabari,Odoemenem,ROLB,SR,0,6-1,234,77,Woodbridge,Virginia
+22,Isaiah,Houi,CB,JR,0,5-10,175,82,Rockton,Illinois
+4,TJ,Crandall,CB,JR,2,6-1,190,78,Sammamish,Washington
+19,Trey,Glasper,CB,SO,0,6-1,185,77,Henderson,Nevada
+28,Blake,Thompson,CB,FR,2,6-1,185,72,Richmond,Texas
+38,Milan,Clark,CB,JR,2,6-1,182,69,Portland,Oregon
+25,Kai,Wheaton,CB,FR,0,5-11,182,69,Allen,Texas
+20,David,Madison,CB,FR,2,6-0,176,68,Plano,Texas
+8,Sailasa,Vadrawale III,FS,JR,2,5-11,185,84,Rohnert Park,California
+5,Xander,Chisolm,FS,JR,2,6-2,190,72,Bakersfield,California
+15,RJ,Whitten,FS,SO,0,6-0,202,71,Sacramento,California
+36,Drake,Vickers,SS,SR,2,6-3,204,83,North Hollywood,California
+6,Jaheim,Patterson,SS,SR,0,6-4,205,72,Fort Worth,Texas
+7,Kahanu,Kalahiki,SS,SO,0,6-1,200,68,Kaimuki,Hawaii
+28,Caleb,Ojeda,K,SR,2,5-9,185,77,Morgan Hill,California
+37,Cameron,Smith,K,SO,2,5-11,175,70,Loomis,California
+38,AJ,Winsor,P,JR,2,6-2,195,76,Mukilteo,Washington

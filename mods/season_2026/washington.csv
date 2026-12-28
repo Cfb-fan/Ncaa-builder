@@ -1,0 +1,75 @@
+# Washington 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Elijah Durr, Rahshawn Clark, Rashid Williams, Jordan Clay, Trez Davis
+# PR: Dezmen Roebuck, Rahshawn Clark, Rashid Williams, Jordan Clay, Trez Davis
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Demond,Williams Jr.,QB,JR,0,5-11,190,84,Chandler,Arizona
+7,Elijah,Brown,QB,SO,2,6-2,215,79,Huntington Beach,California
+15,Derek,Zammit,QB,FR,0,6-1,210,71,Lincoln Park,New Jersey
+17,Jayden,Limar,HB,SR,0,5-10,210,80,Lake Stevens,Washington
+34,Brian,Bonner Jr.,HB,FR,0,6-0,205,76,Valencia,California
+22,Trey,Cooley,HB,SR,2,5-11,210,72,Raleigh,North Carolina
+32,Ryken,Moon,HB,FR,2,5-11,215,70,Bellevue,Washington
+30,Ansu,Sanoe,HB,FR,0,6-0,240,70,Lake Oswego,Oregon
+8,Chris,Lawson,WR,SO,0,6-0,185,89,San Francisco,California
+2,Dezmen,Roebuck,WR,SO,0,5-11,190,84,Marana,Arizona
+3,Rashid,Williams,WR,JR,2,6-1,205,76,Brentwood,California
+11,Jordan,Clay,WR,FR,0,6-2,215,72,San Antonio,Texas
+12,Trez,Davis,WR,FR,0,6-0,195,72,West Monroe,Louisiana
+6,Mason,James,WR,FR,0,5-11,185,72,Norman,Oklahoma
+16,Justice,Williams,WR,SO,2,6-4,220,70,Westlake Village,California
+82,Deji,Ajose,WR,FR,2,6-1,200,69,Hercules,California
+35,Jace,Burton,WR,SO,2,5-9,170,69,Portland,Oregon
+86,Decker,DeGraaf,TE,JR,0,6-4,250,81,San Dimas,California
+85,Baron,Naone,TE,FR,2,6-4,260,79,West Linn,Oregon
+44,Kade,Eldridge,TE,JR,2,6-4,250,71,Lynden,Washington
+89,Charlie,Crowell,TE,SO,2,6-5,255,69,Bend,Oregon
+76,Kodi,Greene,LT,FR,0,6-6,315,79,Renton,Washington
+68,Soane,Faasolo,LT,JR,2,6-8,320,75,East Palo Alto,California
+77,Elishah,Jackett,LT,JR,2,6-7,295,69,Orange,California
+72,John,Mills,LG,SO,0,6-6,325,88,San Francisco,California
+79,Dominic,Harris,LG,FR,0,6-7,340,72,Las Vegas,Nevada
+65,Jack,Shaffer,LG,FR,2,6-7,355,70,Bismarck,North Dakota
+55,Kolt,Dieterich,C,JR,2,6-6,305,81,Riesel,Texas
+54,Parker,Cross,C,JR,2,6-2,290,75,Seattle,Washington
+56,Geirean,Hatchett,RG,SR,2,6-4,310,81,Ferndale,Washington
+73,Champ,Taulealea,RG,FR,2,6-5,340,73,Milpitas,California
+78,Jake,Flores,RG,FR,2,6-6,305,70,Mission Viejo,California
+74,Drew,Azzopardi,RT,SR,2,6-7,325,85,Pacifica,California
+70,Justin,Hylkema,RT,SO,2,6-7,320,74,Santa Clara,California
+71,Ah,Yang,RT,FR,0,6-3,340,66,Puyallup,Washington
+48,Jacob,Lane,LE,SR,0,6-5,260,81,Puyallup,Washington
+12,Logan,George,LE,JR,2,6-4,265,74,Pocatello,Idaho
+52,Devin,Hyde,LE,SO,0,6-6,255,70,Menlo Park,California
+91,Isaiah,Ward,RE,SR,2,6-4,240,80,Ontario,California
+11,Ramzak,Fruean,RE,FR,0,6-5,235,75,Nanakuli,Hawaii
+99,Russell,Davis II,RE,SR,2,6-3,225,74,Chandler,Arizona
+33,Darin,Conley,DT,JR,2,6-3,290,82,Kansas City,Missouri
+90,Elinneus,Davis,DT,JR,2,6-3,315,80,Moorhead,Minnesota
+5,Derek,Colman-Brusa,DT,FR,0,6-5,295,76,Seattle,Washington
+58,DeSean,Watts,DT,JR,2,6-0,315,74,Fresno,California
+18,Kai,McClendon,DT,SO,2,6-2,325,73,Gulfport,Mississippi
+98,Omar,Khan,DT,SO,2,6-4,310,70,Cypress,Texas
+10,Xe'ree,Alexander,LOLB,SR,0,6-1,240,80,Auburn,Washington
+9,Jacob,Manu,MLB,SR,2,5-10,225,83,Santa Ana,California
+23,Zaydrius,Rainey-Sale,MLB,SO,0,6-2,240,80,Tacoma,Washington
+0,Taariq,Al-Uqdah,MLB,SR,2,5-10,230,78,South Central Los Angeles,California
+57,Jesse,Ewell Jr.,MLB,FR,0,6-2,210,69,San Clemente,California
+40,Ezaya,Tokio,MLB,FR,0,6-4,230,69,Oceanside,California
+25,Donovan,Robinson Jr.,ROLB,FR,2,6-2,225,72,Chicago,Illinois
+3,Emmanuel,Karnley,CB,JR,2,6-1,195,85,Antoch,California
+6,Dylan,Robinson,CB,SO,0,6-3,210,84,La Verne,California
+24,Jeron,Jones,CB,FR,0,5-11,180,80,Mission Viejo,California
+2,Rahshawn,Clark,CB,SO,2,6-0,200,79,Seattle,Washington
+26,Elias,Johnson,CB,SO,2,6-2,185,73,Tualatin,Oregon
+8,Ramonz,Adams Jr.,CB,FR,2,6-0,180,72,Smithville,Texas
+17,Elijah,Durr,CB,FR,0,6-0,190,70,Carson,California
+4,Rylon,Dillard-Allen,FS,SO,0,5-11,185,86,Phoenix,Arizona
+21,Gavin,Day,FS,FR,0,6-3,195,72,Las Vegas,Nevada
+31,Paul,Mencke Jr.,FS,SO,2,6-3,200,70,Cibolo,Texas
+7,Alex,McLaughlin,SS,SR,0,6-2,205,93,Chandler,Arizona
+15,Rahim,Wright II,SS,SO,2,5-10,195,73,Fontana,California
+95,Tyler,Robles,K,JR,2,5-7,175,82,Encinitas,California
+20,Grady,Gross,K,SR,2,5-11,210,72,Scottsdale,Arizona
+93,Hunter,Green,P,SR,0,6-4,235,86,Redmond,Washington

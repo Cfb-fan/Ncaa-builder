@@ -1,0 +1,70 @@
+# Wofford 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,J.T.,Fayard,QB,SR,0,6-5,225,67,Katy,Texas
+15,Ethan,Drumm,QB,SO,0,6-3,212,71,Jacksonville,Florida
+16,Kaeden,Gilstrap,QB,FR,0,6-2,215,60,Marietta,Georgia
+6,Gerald,Modest Jr.,HB,JR,0,6-1,208,76,Miami,Florida
+23,Davis,Penn,HB,FR,0,5-10,200,61,Southlake,Texas
+20,Isaiah,Nell,HB,JR,0,5-7,190,60,Winter Garden,Florida
+32,Troy,Timko,HB,SO,0,5-11,200,60,Hilton Head Island,South Carolina
+26,Tay,Franklin,HB,FR,0,6-0,220,60,Waycross,Georgia
+10,Terrence,Honeywood,WR,SO,0,6-1,180,69,Miami Gardens,Florida
+9,Isaiah,Scott,WR,JR,0,5-10,190,68,Miami,Florida
+0,Ivory,Aikens,WR,JR,0,5-7,165,67,Miami,Florida
+2,Colby,Alexander,WR,SO,0,5-9,170,65,Lawrenceville,Georgia
+14,Anjuan,Coleman Jr.,WR,SO,0,5-10,185,64,Miami,Florida
+4,Jack,Purdy,WR,SR,0,6-4,215,62,Columbia,South Carolina
+8,Gavin,Batt,WR,SR,0,6-3,200,61,Clemson,South Carolina
+11,Grant,Tucker,WR,SR,0,6-3,190,61,Charlotte,North Carolina
+83,Cooper,Williams,WR,SO,0,5-10,170,61,Sandy Springs,Georgia
+86,Jack,Ewell,TE,SO,0,6-4,240,67,Ayden,North Carolina
+18,Jaden,Fowler,TE,JR,0,6-3,230,64,Atlanta,Georgia
+87,Matt,Flanders,TE,SR,0,6-4,250,63,Huntersville,North Carolina
+80,Harry,Newton,TE,JR,0,6-5,245,63,Waynesboro,Georgia
+75,Ben,Holmes,LT,SR,0,6-7,300,70,Columbia,South Carolina
+70,Landon,Harris,LT,JR,0,6-5,275,65,King George,Virginia
+68,Clayton,Hixon,LG,SR,0,6-3,295,69,Jackson,Georgia
+50,Moritz,Schmoranzer,LG,JR,0,6-4,290,66,Langenfeld,-
+61,Nathanael,Cole,C,SR,0,6-2,290,69,Columbia,South Carolina
+57,J'Von,Lindsey,C,JR,0,6-2,290,66,Medina,Ohio
+53,Azrie,Yeager,RG,JR,0,6-2,290,67,Minneapolis,Minnesota
+65,Kendrell,Chambers,RG,SO,0,6-2,311,65,Columbia,South Carolina
+58,Esom,Nnajiofor,RT,JR,0,6-4,300,67,Lynchburg,Virginia
+76,Kam,Wallace,RT,SO,0,6-4,305,65,Pelzer,South Carolina
+92,Jordan,Johnson,LE,SO,0,6-4,250,66,Milton,Georgia
+14,Matthew,Fernandez,LE,JR,0,6-3,255,62,Hopewell Junction,New York
+39,Tyce,Donnelly,RE,SO,0,6-4,230,68,Fruit Cove,Florida
+99,Cooper,Horton,RE,JR,0,6-3,240,62,Columbia,South Carolina
+96,Zeb,Taylor,RE,SO,0,6-1,255,61,West Columbia,South Carolina
+95,Nicholas,Mathious,DT,SO,0,5-11,270,74,Powder Springs,Georgia
+91,Dh'King,Brown,DT,SO,0,6-3,272,67,Thomaston,Georgia
+90,Joseph,Polite,DT,SO,0,6-1,285,66,Springfield,Georgia
+97,Jeremiah,Shelby,DT,SO,0,6-3,280,66,Pensacola,Florida
+66,Ramon,McCollough,DT,JR,0,6-2,275,65,Daytona Beach,Florida
+48,Trenton,Kintigh,DT,SR,0,6-2,295,64,North Port,Florida
+41,Logan,McCloud,LOLB,SO,0,6-1,230,74,Newberry,Florida
+8,Elijah,Washington,LOLB,JR,0,6-1,230,68,Kennesaw,Georgia
+44,Wyatt,Ward,MLB,SO,0,6-1,220,75,Greenville,South Carolina
+24,Aiden,Morris,MLB,SR,0,6-0,220,69,Davidson,North Carolina
+19,Mark,Arthur,MLB,JR,0,6-1,205,64,Waxhaw,North Carolina
+42,Jake,Thorner,MLB,SO,0,6-2,235,64,Marietta,Georgia
+28,Whit,Blackburn,MLB,JR,0,6-1,215,63,Atlanta,Georgia
+33,Kade,Moledor,MLB,SR,0,6-0,230,63,Dawsonville,Georgia
+18,Corley,Watson IV,MLB,JR,0,6-1,215,63,Summerville,South Carolina
+12,Javario,Tinch,ROLB,SR,0,6-4,190,71,Calhoun Falls,South Carolina
+9,Alijah,Williams,ROLB,SR,0,6-2,225,67,Buford,Georgia
+4,Cole,Walker,CB,SO,0,5-10,180,73,Alpharetta,Georgia
+15,Ky'Ree,Murphy,CB,FR,0,5-11,178,73,Baltimore,Maryland
+27,Zayd,Rogan,CB,SO,0,5-10,185,67,Marietta,Georgia
+10,Tyree,Myrick,CB,SO,0,5-10,180,66,Austell,Georgia
+2,Marek,Marcellus,CB,FR,0,6-1,180,65,Miami,Florida
+3,J'vion,Luster,CB,SR,0,5-10,180,64,Columbus,Georgia
+34,Trace,Gaynes,CB,SO,0,5-11,175,61,Atlanta,Georgia
+0,Eli,Campbell,FS,SR,0,5-11,190,79,Sanford,Florida
+6,Corey,Williams,FS,JR,0,6-2,210,64,Philadelphia,Pennsylvania
+25,Will,White,FS,SR,0,6-1,195,62,Pauline,South Carolina
+5,Jacobi,Hatter,SS,SR,0,5-10,192,75,Columbus,Georgia
+22,Perrin,Ketchin,SS,JR,0,6-0,190,64,Mount Pleasant,South Carolina
+21,Wyatt,Thompson,SS,SO,0,6-1,200,61,Camden,South Carolina
+43,Conner,Deviney,K,SO,0,5-8,190,75,Atlanta,Georgia
+85,Breyson,Palmer,P,SO,0,5-11,190,71,Raleigh,North Carolina

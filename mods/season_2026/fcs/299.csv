@@ -1,0 +1,70 @@
+# Tarleton State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Kaden,Anderson,QB,SR,0,6-4,230,84,Southlake,Texas
+8,Braedyn,Locke,QB,SR,0,6-1,205,62,Rockwall,Texas
+2,Jackson,Gilkey,QB,SR,0,6-3,215,62,Ennis,Texas
+1,Tylan,Hines,HB,SR,0,5-7,180,83,Mount Pleasant,Texas
+22,Miequle,Brock,HB,JR,0,5-9,200,74,Pensacola,Florida
+19,Bryce,Green,HB,FR,0,5-9,180,65,Lilburn,Georgia
+14,James,Paige,HB,SR,0,5-10,195,62,Newnan,Georgia
+5,Aiden,Ramos,HB,SR,0,5-11,205,62,Covina,California
+7,Marquis,Willis,WR,SR,0,6-2,215,84,Atlanta,Georgia
+3,Tanner,Schmidt,WR,JR,0,5-11,185,78,Stillwater,Minnesota
+4,B.J.,Fleming,WR,SR,0,6-0,185,74,Mansfield,Texas
+10,Bryce,Parker,WR,SR,0,5-9,180,65,Corona,California
+82,Cydd,Ford,WR,SR,0,6-2,175,64,Arlington,Texas
+17,Mike,Hodge,WR,SR,0,6-1,200,63,Richmond,Virginia
+9,DeAndre,Buchannon,WR,SR,0,5-10,175,62,Atlanta,Georgia
+6,Ajai,Harrell,WR,SR,0,6-0,195,62,Daytona Beach,Florida
+88,Jaxson,Lavender,WR,SR,0,5-10,170,62,Lucas,Texas
+44,Danny,Joiner,TE,SR,0,6-3,250,72,Kansas City,Missouri
+85,Klein,Essler,TE,JR,0,6-4,220,67,Henrietta,Texas
+47,Charlie,Robinson,TE,SR,0,6-1,245,64,Lubbock,Texas
+41,Kyle,Thompson,TE,SR,0,6-3,255,64,Aledo,Texas
+73,Aidan,Moe,LT,SR,0,6-8,310,71,Parker,Colorado
+60,Malekai,Wheeler,LT,SR,0,6-4,300,70,Farmington,Utah
+53,Terrance,Saunders II,LG,SR,0,6-4,305,71,Olathe,Kansas
+66,Jake,Hall,LG,SR,0,6-3,300,70,Southlake,Texas
+50,Braxton,Goff,C,SR,0,6-2,300,71,Petal,Mississippi
+55,Derek,Joiner,C,JR,0,6-2,305,69,Kansas City,Missouri
+75,Alex,Todt,RG,SR,0,6-4,300,71,St. Louis,Missouri
+71,Connor,Beeman,RG,SR,0,6-3,280,69,Killeen,Texas
+78,Evan,Carney,RT,SR,0,6-5,305,71,Nashville,Tennessee
+77,Caleb,Flores,RT,SR,0,6-4,290,69,Heath,Texas
+15,Isaiah,Johnson,LE,JR,0,6-4,255,67,Webster,Texas
+48,Broderick,Johnson,LE,SR,0,6-3,250,63,Katy,Texas
+95,Tanner,Thompson,LE,SR,0,6-1,250,63,Red Oak,Texas
+9,Lance,Carson,RE,SR,0,6-3,240,73,Dallas,Texas
+45,Sam,Robles,RE,SR,0,6-2,255,63,Alief,Texas
+49,Quice,Hill,RE,SR,0,6-3,250,63,Long Beach,California
+7,Seven,Cloud,DT,SR,0,6-4,300,75,Atlanta,Georgia
+22,Xavier,Potts,DT,SR,0,6-0,270,74,Manvel,Texas
+99,Kareem,Edmon,DT,JR,0,6-3,285,68,Killeen,Texas
+44,O'Shea,Miller,DT,SR,0,6-4,295,66,Medford,Oregon
+94,Marius,Landsfeld,DT,SR,0,6-4,280,64,Bruhl,-
+17,Kaleb,Brown,LOLB,SR,0,6-2,235,77,La Plata,Maryland
+32,Roddrick,Roberts,LOLB,SO,0,6-1,190,70,North Richland Hills,Texas
+43,Chris,Robinson,MLB,SR,0,6-1,220,80,Beaufort,South Carolina
+33,Gerard,Culotta,MLB,JR,0,6-0,220,73,Montgomery,Texas
+10,Koby,Dickens,MLB,JR,0,6-0,225,67,Paradise,Texas
+0,Caden,Holt,MLB,SR,0,6-2,230,65,New Braunfels,Texas
+14,Sione,Teuhema,MLB,SR,0,6-3,220,65,Arlington,Texas
+12,Kenyon,Rivera,MLB,SO,0,6-2,225,65,Buford,Georgia
+11,Amir,Scarver,MLB,SR,0,6-1,220,64,Douglasville,Georgia
+5,Stephen,Woods Jr.,ROLB,SR,0,6-2,190,76,Houston,Texas
+4,Omar,Emmons,ROLB,SR,0,5-9,170,69,Greenwood,Mississippi
+8,Fredd,Adams,CB,SR,0,5-9,170,83,Tupelo,Mississippi
+21,Morsello,Hooker,CB,JR,0,6-3,170,69,Brownwood,Texas
+23,Alon,Woodberry,CB,SR,0,5-11,185,68,Oklahoma City,Oklahoma
+2,Jeremiah,Postell,CB,SR,0,5-10,185,66,Cibolo,Texas
+13,Nicc,Oliver,CB,SR,0,5-9,170,65,Fort Worth,Texas
+3,Ja'Mareion,Gipson,CB,SR,0,5-10,180,64,Houston,Texas
+27,Kenyan,Kelly,CB,JR,0,6-2,180,63,Denison,Texas
+24,Avian,Rice,FS,SR,0,6-0,200,80,Fort Myers,Florida
+6,Darrion,Perry,FS,SR,0,5-11,195,65,Charleston,South Carolina
+31,Deaubry,Hood,FS,SR,0,5-10,190,64,Harker Heights,Texas
+1,Jadan,Aubert,SS,SR,0,5-10,195,75,Vacherie,Louisiana
+41,Kam,Robinson,SS,JR,0,6-1,190,65,Dallas,Texas
+38,Danny,Hojdea,SS,SR,0,6-1,200,63,Fort Worth,Texas
+81,Alejandro,De La Poza,K,SO,0,6-2,195,74,Palma De Mallorca,-
+83,Charlie,Mullen,P,SR,0,6-4,220,73,Houston,Texas

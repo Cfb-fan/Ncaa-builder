@@ -1,0 +1,75 @@
+# Duke 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jayden Moore, Jonah Burton, CJ Campbell, Jared Richardson, Jaivon Solomon
+# PR: Javen Nicholas, KD Cotton, Jared Richardson, Jaivon Solomon, Kyon Loud
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Walker,Eget,QB,SR,2,6-3,235,79,Santa Clarita,California
+10,Dan,Mahan,QB,FR,2,6-2,200,74,Burlington,North Carolina
+16,Lawrence,Gardner,QB,FR,2,6-0,200,68,Dallas,Texas
+20,Nate,Sheppard,HB,SO,0,5-10,205,90,Mandeville,Louisiana
+0,CJ,Campbell,HB,SR,2,5-10,205,76,Kaplan,Louisiana
+22,Jayvian,Tanelus,HB,FR,0,5-10,200,72,Naples,Florida
+26,CJ,Givers,HB,FR,0,5-11,200,71,Roswell,Georgia
+24,Wilhelm,Daal II,HB,SR,2,6-1,215,70,Amityville,New York
+6,Jonah,Burton,WR,SR,2,5-11,210,78,Simi Valley,California
+8,Jayden,Moore,WR,SO,2,5-8,190,76,Sykesville,Maryland
+17,Jared,Richardson,WR,SR,2,6-2,220,76,Bethlehem,Pennsylvania
+4,Jaivon,Solomon,WR,FR,2,6-1,190,75,Gray,Georgia
+5,Javen,Nicholas,WR,SR,2,5-9,190,73,New Orleans,Louisiana
+3,Blake,Rohrer,WR,SR,2,6-3,215,72,Woodbury,Minnesota
+18,Brody,Keefe,WR,FR,0,6-3,200,71,Charlotte,North Carolina
+7,Kavon,Simmons,WR,FR,2,6-1,190,71,Wake Forest,North Carolina
+9,Kavon,Conciauro,WR,FR,0,6-4,205,70,Reidsville,Georgia
+85,Jeremiah,Hasley,TE,SR,2,6-3,250,85,Gibsonia,Pennsylvania
+44,Nate,Kurisky,TE,SR,2,6-3,245,73,Leesburg,Virginia
+15,Jake,Taylor,TE,SR,2,6-5,235,73,Apex,North Carolina
+46,Tony,Boggs,TE,JR,2,6-4,295,70,Wartrace,Tennessee
+56,Nick,Del Grande,LT,SR,2,6-4,300,85,Lancaster,Pennsylvania
+75,Micah,Sahakian,LT,SR,2,6-5,320,76,Mount Prospect,Illinois
+78,Nathan,Kutufaris,LT,FR,2,6-5,300,70,Springfield,Pennsylvania
+64,Jordan,Larsen,LG,SR,2,6-3,310,85,Harrisburg,South Dakota
+54,Daniel,Boyd,LG,FR,2,6-2,305,74,Las Vegas,Nevada
+72,Matt,Craycraft,C,SR,2,6-3,305,85,Dallas,Texas
+60,Sean,Stover,C,FR,0,6-4,305,73,Prosper,Texas
+63,Bradley,Smith,RG,SO,2,6-2,305,81,Newnan,Georgia
+76,Gemyel,Allen,RG,SO,2,6-3,320,75,Buford,Georgia
+77,Braden,Miller,RT,SR,2,6-6,315,82,Aurora,Colorado
+66,Caleb,Dorris,RT,JR,2,6-6,310,76,White House,Tennessee
+62,Cole,Allen,RT,FR,2,6-5,300,67,Jackson,Mississippi
+12,Bryce,Davis,LE,SO,0,6-3,265,85,Greensboro,North Carolina
+10,Tyshon,Reed Jr.,LE,JR,0,6-3,250,81,Moultrie,Georgia
+43,Semaj,Turner,LE,JR,2,6-3,255,72,Winston-Salem,North Carolina
+15,Kevin,O'Connor,RE,JR,2,6-4,245,80,Easton,Maryland
+18,Kobe,Smith,RE,SO,2,6-3,230,79,Chattanooga,Tennessee
+93,Sampson,Onuoha,RE,FR,2,6-3,245,72,London,England
+91,Owen,Wafle,DT,SO,2,6-2,285,80,Middletown,New Jersey
+95,Preston,Watson,DT,JR,0,6-1,300,80,Lake Mary,Florida
+55,Julius,Columbus,DT,FR,2,6-1,285,76,Gainesville,Georgia
+99,Dakota,Quinonez,DT,SR,2,6-1,295,75,Moore,South Carolina
+44,David,Anderson,DT,JR,2,6-4,290,73,Hampton,Virginia
+50,Chadwicke,Cannon Jr.,DT,FR,0,6-1,280,72,Port Orange,Florida
+42,Kendall,Johnson,LOLB,JR,2,6-3,225,80,Gaithersburg,Maryland
+11,Derrick,Brown Jr.,LOLB,SO,2,6-2,225,71,Waxhaw,North Carolina
+34,Luke,Mergott,MLB,SR,2,6-3,225,81,Berlin,Maryland
+7,Nick,Morris Jr.,MLB,SR,2,6-3,235,81,Austin,Texas
+30,Will,Felder Jr.,MLB,FR,2,6-0,195,74,Willingboro,New Jersey
+40,Asher,Wasserman,MLB,FR,2,6-2,225,73,Hamden,Connecticut
+19,Jon,Morris,MLB,SO,2,6-2,215,71,Fairfield,Connecticut
+24,Bradley,Gompers,ROLB,SO,0,6-5,230,79,Pittsburgh,Pennsylvania
+0,Dylan,Flowers,CB,SR,2,5-10,185,81,Playa del Rey,California
+4,Evan,Smith,CB,SR,2,5-10,185,81,Birmingham,Alabama
+1,Kyon,Loud,CB,SO,2,6-2,190,80,Richmond,California
+3,Landan,Callahan,CB,SO,2,5-11,185,76,Rural Hall,North Carolina
+5,Kimari,Robinson,CB,JR,2,5-10,180,75,Miramar,Florida
+28,Kaleb,Lanier,CB,FR,2,6-0,190,73,Decatur,Georgia
+23,Kolbe,Harmon,CB,FR,2,5-10,180,70,Brentwood,Tennessee
+35,Andrew,Pellicciotta,FS,SO,0,5-11,200,81,Malvern,Pennsylvania
+2,Patrick,Smith-Young,FS,SR,2,5-9,190,76,Sugar Land,Texas
+6,Leon,Griffin III,FS,JR,2,5-11,195,75,Virginia Beach,Virginia
+8,DaShawn,Stone,SS,JR,2,6-3,195,81,Asheville,North Carolina
+9,Che,Ojarikre,SS,JR,2,6-2,205,75,Alpharetta,Georgia
+21,KD,Cotton,SS,FR,0,5-9,185,71,Charlotte,North Carolina
+25,Gavin,Strange,K,FR,0,5-11,175,84,Southlake,Texas
+38,Ashton,Zamani,K,FR,2,5-11,175,72,Hidden Hills,California
+41,Kade,Reynoldson,P,JR,0,6-2,195,84,Mudgeeraba,Australia

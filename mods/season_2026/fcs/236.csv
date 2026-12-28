@@ -1,0 +1,70 @@
+# William & Mary 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Winston,Watkins,QB,JR,0,6-5,250,68,Pasadena,Maryland
+10,Carter,Carroll,QB,SO,0,6-3,205,60,Cohasset,Massachusetts
+7,Isaiah,French,QB,SO,0,6-3,215,56,Fredericksburg,Virginia
+8,Andrew,King,HB,JR,0,5-9,195,70,Falls Church,Virginia
+1,Jah'Kei,Chavis,HB,SO,0,5-10,200,61,Richmond,Virginia
+9,Josh,Miller,HB,JR,0,5-11,205,57,South Boston,Virginia
+47,Jack,Baumgartner,HB,JR,0,5-8,190,56,Stafford,Virginia
+31,Jack,Reuter,HB,JR,0,5-11,215,56,Cincinnati,Ohio
+5,Khylil,Johnson,WR,FR,0,5-11,190,66,Pittsburgh,Pennsylvania
+0,Kai,Austin,WR,SO,0,6-0,185,65,Springfield,Virginia
+11,Carson,Jenkins,WR,SR,0,5-10,195,60,Gate City,Virginia
+19,Luke,Vanantwerp,WR,FR,0,6-2,205,59,Wahiawa,Hawaii
+3,Alfred,Honesty,WR,SO,0,6-2,190,59,Aldie,Virginia
+80,Leonte,Oulahi,WR,JR,0,5-11,195,57,Richmond,Virginia
+14,Garrett,Robertson,WR,JR,0,6-3,195,57,Chantilly,Virginia
+81,Gavin,McIntosh,WR,SO,0,6-4,180,57,Oakton,Virginia
+4,Jaden,Ferguson,WR,JR,0,6-3,190,57,Charlottesville,Virginia
+87,Sean,McElwain,TE,SR,0,6-5,240,62,Glen Allen,Virginia
+86,Jackson,Blee,TE,JR,0,6-6,250,61,Belmont,North Carolina
+89,Haven,Mullins,TE,SO,0,6-4,260,58,Hardy,Virginia
+84,Benny,Denby,TE,SO,0,6-7,230,58,Palmyra,Virginia
+69,Linden,Clemmons,LT,SO,0,6-7,295,63,Shallotte,North Carolina
+68,Miles,Glover,LT,SO,0,6-8,365,61,Smyrna,Georgia
+72,Pryce,Roberts,LG,SR,0,6-5,295,65,Woodinville,Washington
+61,Matt,McElwain,LG,SO,0,6-6,285,60,Glen Allen,Virginia
+74,James,Spainhour,C,JR,0,6-5,280,63,King,North Carolina
+65,Kamron,Frye,C,JR,0,6-4,280,62,Fredericksburg,Virginia
+73,Luka,O'Day,RG,JR,0,6-5,290,63,Darnestown,Maryland
+52,Charles,Stewart,RG,SO,0,6-5,310,61,Raleigh,North Carolina
+66,Hayden,Raley,RT,JR,0,6-5,315,66,Maidens,Virginia
+78,Hunter,Svoboda,RT,SO,0,6-6,300,60,Fleetwood,Pennsylvania
+90,Lucas,Allen,LE,FR,0,6-3,255,62,Leesburg,Virginia
+92,Taygen,Huerta,LE,FR,0,6-3,230,57,Daleville,Virginia
+99,Nathaniel,McDonald,RE,SO,0,6-4,250,68,Chesapeake,Virginia
+95,Caleb,Martin,RE,SO,0,6-2,260,58,Danville,Virginia
+1,Davin,Dzidzienyo,DT,SR,0,6-4,295,73,Northwest,District of Columbia
+96,Brady,Echols,DT,SO,0,6-2,305,66,Springfield,Virginia
+9,Ty,Gordon,DT,JR,0,6-2,285,64,Gainesville,Virginia
+51,Cameryn,Heath,DT,SO,0,6-0,295,62,Chesapeake,Virginia
+3,Gerald,Williams,DT,SR,0,6-2,310,61,Olney,Maryland
+0,Gent,Veizi,DT,SR,0,6-2,310,58,Centreville,Virginia
+6,Elijah,Rainer,LOLB,JR,0,6-0,225,71,Moseley,Virginia
+33,Ryan,Matheny,LOLB,SO,0,6-1,215,63,Fairfax Station,Virginia
+34,Christopher,Higgins,MLB,SO,0,6-2,230,74,Chesapeake,Virginia
+8,Harrison,Johnson,MLB,JR,0,6-0,235,65,Indian Trail,North Carolina
+55,Clayton,Dobler,MLB,JR,0,6-4,245,60,Midlothian,Virginia
+38,Jaden,Boring,MLB,JR,0,6-4,245,60,Lovettsville,Virginia
+11,Xavier,Dillard,MLB,SO,0,6-2,200,59,Aldie,Virginia
+37,Tyler,Kann,MLB,FR,0,6-1,215,58,Stone Ridge,Virginia
+28,Jake,Worthen,MLB,JR,0,6-3,230,58,Fairfax,Virginia
+40,Declan,Ta'amai,MLB,FR,0,6-3,230,58,Fredericksburg,Virginia
+7,Stephon,Hicks,ROLB,JR,0,6-2,225,68,Chester,Virginia
+44,Kyle,Reviello,ROLB,SR,0,6-3,225,60,Colonial Beach,Virginia
+13,Trevon,Cannon,CB,SO,0,5-11,160,74,Norfolk,Virginia
+25,Brendan,Robinson,CB,JR,0,5-11,185,67,Leesburg,Virginia
+15,MJ,Jackson Jr.,CB,FR,0,6-1,175,63,Richmond,Virginia
+14,Branson,Leduc-Mattox,CB,SO,0,6-2,180,61,Martinsville,Virginia
+22,Isaiah,McDaniel,CB,FR,0,5-11,175,57,Norfolk,Virginia
+23,Antonio,Matos,CB,FR,0,5-11,180,57,Danville,Virginia
+12,Jahvon,Wiggins,CB,FR,0,5-10,150,57,Norfolk,Virginia
+5,Cade,Ellis,FS,FR,0,6-0,195,71,Orange,Virginia
+4,Jaden,Ratliff,FS,SO,0,5-10,200,68,Norfolk,Virginia
+29,Elijah,Williams,FS,SO,0,6-0,190,57,Yorktown,Virginia
+10,David,Roulley,SS,SR,0,6-3,215,70,Virginia Beach,Virginia
+2,Bryce,Barnes,SS,SR,0,6-1,190,63,Gaithersburg,Maryland
+24,Ryan,Vail,SS,FR,0,6-1,205,57,Chantilly,Virginia
+43,Max,Lipinski,K,JR,0,6-1,220,66,King George,Virginia
+94,Carter,Boyd,P,SO,0,6-2,210,67,Charlottesville,Virginia

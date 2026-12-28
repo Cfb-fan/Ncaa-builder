@@ -1,0 +1,75 @@
+# Clemson 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Chris Johnson Jr., Juju Preston, Tyler Brown, Naeem Burroughs, Branden Strozier
+# PR: Bryant Wesco Jr., T.J. Moore, Juju Preston, Tyler Brown, Naeem Burroughs
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Tait,Reynolds,QB,FR,0,6-2,215,75,Queen Creek,Arizona
+14,Trent,Pearman,QB,SR,2,6-0,190,74,Clemson,South Carolina
+5,Brock,Bradley,QB,FR,0,6-0,190,73,Birmingham,Alabama
+8,Gideon,Davidson,HB,SO,0,6-0,200,79,Lynchburg,Virginia
+21,Jarvis,Green,HB,JR,2,5-9,205,76,Irmo,South Carolina
+26,Jay,Haynes,HB,JR,2,5-11,200,72,Roanoke,Alabama
+16,Chris,Johnson Jr.,HB,JR,2,6-0,190,71,Fort Lauderdale,Florida
+34,Max,Wilson,HB,SO,2,5-10,200,70,Bogart,Georgia
+12,Bryant,Wesco Jr.,WR,JR,0,6-2,195,79,Midlothian,Texas
+1,T.J.,Moore,WR,JR,0,6-3,200,77,Key West,Florida
+10,Juju,Preston,WR,FR,2,6-0,155,75,Alexandria,Virginia
+6,Tyler,Brown,WR,JR,2,5-11,185,75,Greenville,South Carolina
+0,Naeem,Burroughs,WR,FR,0,5-11,185,71,Jacksonville,Florida
+20,Clark,Sanderson,WR,SO,2,5-9,175,71,Birmingham,Alabama
+19,Gordon,Sellars III,WR,FR,0,6-3,200,71,Charlotte,North Carolina
+86,Jaylen,Brown-Wallace,WR,JR,2,6-2,175,69,Central,South Carolina
+3,Tristan,Smith,WR,SR,0,6-5,210,69,LaGrange,Georgia
+11,Olsen,Patt-Henry,TE,SR,0,6-3,245,76,Naples,Florida
+87,Christian,Bentancur,TE,SO,2,6-4,250,75,Lakemoor,Illinois
+7,Logan,Brooking,TE,FR,2,6-4,240,70,Bluffton,South Carolina
+85,Charlie,Johnson,TE,JR,2,6-4,245,69,Columbia,South Carolina
+74,Brayden,Jacobs,LT,SO,0,6-7,345,79,Milton,Georgia
+54,Ian,Reed,LT,JR,2,6-6,305,75,Austin,Texas
+67,Carlito,Jones,LT,SR,2,6-8,275,69,Anderson,South Carolina
+52,Elyjah,Thurmon,LG,SO,2,6-4,325,80,Rienzi,Mississippi
+75,Tucker,Kattus,LG,FR,2,6-5,310,73,Cincinnati,Ohio
+55,Harris,Sewell,C,SR,0,6-4,310,80,Odessa,Texas
+64,Grant,Wise,C,FR,0,6-4,300,72,Pace,Florida
+94,Chapman,Pendergrass,C,SR,2,6-3,295,72,Anderson,South Carolina
+51,Gavin,Blanchard,RG,FR,2,6-2,305,79,Tampa,Florida
+77,Ronan,O'Connell,RG,SO,2,6-5,320,74,Franklin,Tennessee
+73,Hayes,Galloway,RG,SO,2,6-4,310,71,Concord,North Carolina
+50,Collin,Sadler,RT,SR,2,6-6,310,81,Inman,South Carolina
+71,Leo,Delaney,RT,FR,0,6-5,300,72,Charlotte,North Carolina
+62,Bryce,Smith,RT,JR,2,6-3,280,72,Six Mile,South Carolina
+15,Jahiem,Lawson,LE,SR,2,6-2,250,80,Central,South Carolina
+14,London,Merritt,LE,SO,0,6-3,255,75,Atlanta,Georgia
+23,C.J.,Wesley,LE,SR,2,6-2,245,71,West Orange,New Jersey
+13,Will,Heldt,RE,SR,0,6-6,260,90,Carmel,Indiana
+33,Caden,Story,RE,SR,2,6-3,270,74,Lanett,Alabama
+34,Armon,Mason,RE,SR,2,6-3,240,71,Richmond Hill,Georgia
+49,Darien,Mayo,DT,SO,2,6-7,270,79,York,Pennsylvania
+95,Amare,Adams,DT,SO,0,6-4,305,78,Jefferson,South Carolina
+56,Andy,Burburija,DT,JR,0,6-2,305,75,Crystal Lake,Illinois
+44,Kourtney,Kelly,DT,SO,2,6-3,290,73,Columbus,Georgia
+29,Champ,Thompson,DT,SO,2,6-3,290,72,Gainesville,Georgia
+47,Sammy,Brown,LOLB,JR,0,6-2,235,90,Commerce,Georgia
+50,Fletcher,Cothran,MLB,SR,2,6-3,220,80,Anderson,South Carolina
+7,Jeremiah,Alexander,MLB,SR,2,6-2,235,79,Alabaster,Alabama
+21,Kobe,McCloud,MLB,SR,2,5-11,225,74,Tampa,Florida
+24,Logan,Anderson,MLB,FR,2,6-2,225,70,Fyffe,Alabama
+39,J.D.,Bonamy,MLB,FR,0,5-9,200,69,Birmingham,Alabama
+26,C.J.,Kubah-Taylor,ROLB,SO,2,6-2,220,73,Frederick,Maryland
+2,Ashton,Hampton,CB,JR,0,6-2,205,93,Tallahassee,Florida
+3,Elliot,Washington II,CB,SR,0,5-11,200,90,Sarasota,Florida
+1,Branden,Strozier,CB,JR,2,6-1,190,79,Lovejoy,Georgia
+10,Misun,Kelley,CB,JR,2,5-9,185,74,Central,South Carolina
+0,Donovan,Starr,CB,SO,0,5-11,185,73,Bloomington,Illinois
+8,Corian,Gipson,CB,SO,2,6-1,195,72,Fort Worth,Texas
+25,Marcell,Gipson Jr.,CB,FR,0,5-10,175,71,Dallas,Texas
+6,Jerome,Carter III,FS,JR,0,6-1,195,82,Lake City,Florida
+18,Kylon,Griffin,FS,SR,2,5-11,200,74,Montgomery,Alabama
+11,Polo,Anderson,FS,FR,0,6-2,190,69,Spartanburg,South Carolina
+22,Corey,Myrick,SS,JR,0,6-3,200,89,Cincinnati,Ohio
+5,Ronan,Hanafin,SS,SR,0,6-3,215,79,Burlington,Massachusetts
+20,Jakarrion,Kenan,SS,FR,2,6-1,190,70,Bennettsville,South Carolina
+81,Nolan,Hauser,K,JR,0,6-1,200,86,Cornelius,North Carolina
+38,Robert,Gunn III,K,SR,2,6-0,180,71,Seminole,Florida
+89,Jack,Smith,P,SR,2,6-5,240,78,Saraland,Alabama

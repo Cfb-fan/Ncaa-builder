@@ -1,0 +1,75 @@
+# Arkansas 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jamari Hawkins, Cam Settles, Antonio Jordan, CJ Brown, Donovan Faupel
+# PR: Sutton Smith, Antonio Jordan, CJ Brown, Donovan Faupel, Shelton Lewis
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,KJ,Jackson,QB,SO,2,6-4,225,77,Montgomery,Alabama
+14,Hank,Hendrix,QB,FR,0,6-3,190,72,Fayetteville,Arkansas
+10,Cade,Trotter,QB,FR,2,6-1,189,70,Dallas,Texas
+27,Cam,Settles,HB,SO,0,5-11,209,79,Little Rock,Arkansas
+5,Sutton,Smith,HB,SR,2,5-9,196,75,Marietta,Georgia
+0,Braylen,Russell,HB,JR,0,6-1,227,73,Benton,Arkansas
+25,Markeylin,Batton,HB,FR,2,5-10,181,69,Atlanta,Texas
+21,Jasper,Parker,HB,SO,0,6-0,209,69,Gretna,Louisiana
+6,Chris,Marshall,WR,SR,2,6-3,213,85,Missouri City,Texas
+4,Ismael,Cisse,WR,JR,2,6-0,198,74,Denver,Colorado
+19,Antonio,Jordan,WR,FR,2,6-6,228,74,Warren,Arkansas
+3,CJ,Brown,WR,JR,0,6-1,195,71,Bentonville,Arkansas
+8,Donovan,Faupel,WR,SR,0,6-1,201,70,Riverside,California
+11,Monte,Harrison,WR,SO,2,6-3,222,70,Lee's Summit,Missouri
+9,Jamari,Hawkins,WR,SR,2,5-10,188,70,Mobile,Alabama
+1,Courtney,Crutchfield,WR,SO,2,6-2,187,68,Pine Bluff,Arkansas
+13,Jelani,Watkins,WR,SO,2,5-11,163,68,LaPlace,Louisiana
+85,Ty,Lockwood,TE,JR,2,6-4,246,75,Thompson's Station,Tennessee
+83,Jaden,Platt,TE,JR,2,6-5,255,73,Haslet,Texas
+32,Matt,Adcock,TE,SR,0,6-3,258,69,Raleigh,Mississippi
+47,Maddox,Lassiter,TE,JR,2,6-3,248,69,Warren,Arkansas
+75,Kavion,Broussard,LT,SO,2,6-6,312,79,New Iberia,Louisiana
+79,Josiah,Clemons,LT,FR,2,6-7,341,72,Clinton,Mississippi
+65,Aaron,Smith,LT,JR,2,6-6,288,68,Conway,Arkansas
+71,Malachi,Breland,LG,JR,2,6-5,334,80,Laurel,Mississippi
+74,Terence,Roberson Jr.,LG,SO,2,6-6,322,73,Warren,Arkansas
+53,Kash,Courtney,C,FR,2,6-4,301,78,Carthage,Texas
+52,Caden,Kitler,C,SR,2,6-3,303,74,The Colony,Texas
+50,Kobe,Branham,RG,SO,2,6-5,336,79,Fort Smith,Arkansas
+73,Brooks,Edmonson,RG,SR,2,6-4,313,74,Bryant,Arkansas
+54,Adam,Hawkes,RT,SO,2,6-6,306,79,Herriman,Utah
+64,Bryant,Williams,RT,SR,2,6-7,335,74,Lake Charles,Louisiana
+60,Jonas,Nantze,RT,SO,2,6-5,289,67,Springdale,Arkansas
+97,Quincy,Rhodes Jr.,LE,SR,0,6-6,273,79,North Little Rock,Arkansas
+88,Xadavien,Sims,LE,SO,2,6-3,308,72,Durant,Oklahoma
+90,Caleb,Bell,LE,FR,2,6-3,284,69,Alpharetta,Georgia
+9,Charlie,Collins,RE,JR,0,6-5,233,78,Pine Bluff,Arkansas
+35,Steven,Soles Jr.,RE,JR,0,6-2,237,72,Powell,Tennessee
+41,Brian,Alston,RE,JR,2,6-2,247,70,Birmingham,Alabama
+0,Hunter,Osborne,DT,JR,2,6-4,313,79,Trussville,Alabama
+91,Carlon,Jones,DT,SO,2,6-2,327,78,Bay City,Texas
+92,David,Oke,DT,SR,2,6-2,298,73,Lagos,Nigeria
+55,Antonio,Bascomb,DT,JR,2,6-3,315,73,Akron,Ohio
+99,Danny,Beale III,DT,FR,0,6-5,347,70,Vanndale,Arkansas
+28,Trajen,Odom,DT,FR,2,6-3,297,69,Inglewood,California
+25,Ja'Quavion,Smith,LOLB,JR,0,6-1,229,83,Wingate,North Carolina
+10,Wyatt,Simmons,LOLB,SO,2,6-3,226,69,Searcy,Arkansas
+44,Ben,Bogle,MLB,SR,2,6-1,226,83,Ponte Vedra,Florida
+7,Bradley,Shaw,MLB,JR,0,6-1,229,78,Hoover,Alabama
+42,Jeremy,Evans,MLB,SR,2,6-1,229,70,Tenaha,Texas
+45,Preston,Davis,MLB,SO,2,5-11,223,68,Little Rock,Arkansas
+33,Jakore,Smith,MLB,FR,0,6-0,205,68,Bryant,Arkansas
+8,Phoenix,Jackson,ROLB,SR,2,6-0,225,73,Modesto,California
+20,Joker,Johnson,CB,JR,2,6-0,195,85,Hammond,Louisiana
+6,Khmori,House,CB,JR,0,6-1,202,83,Pasadena,California
+2,Shelton,Lewis,CB,JR,2,5-11,190,79,Atlanta,Georgia
+13,Carter,Stoutmire,CB,SR,0,5-11,216,73,Plano,Texas
+17,DJ,Hairston Jr.,CB,SO,0,6-2,176,72,Starkville,Mississippi
+4,La'khi,Roland,CB,JR,0,6-2,195,72,Conley,Georgia
+3,Braydon,Lee,CB,SO,2,6-1,180,69,Upper Marlboro,Maryland
+24,Miguel,Mitchell,FS,SR,2,6-1,219,81,Oxford,Alabama
+34,Brylan,Green,FS,SR,2,5-9,180,73,Opelousas,Louisiana
+23,Ian,Williams,FS,SO,0,5-10,198,69,Cartersville,Georgia
+1,Christian,Harrison,SS,SR,2,6-0,202,79,Atlanta,Georgia
+14,Kyeaure,Magloire,SS,SR,2,6-3,210,73,Minneola,Florida
+22,Tay,Lockett,SS,FR,0,6-0,185,70,San Diego,California
+30,Max,Gilbert,K,JR,2,6-0,201,76,Memphis,Tennessee
+46,Charlie,Von Der Meden,K,SO,2,6-0,183,71,Tomball,Texas
+34,Jesse,Ehrlich,P,SR,2,6-2,200,77,Melbourne Victoria,Australia

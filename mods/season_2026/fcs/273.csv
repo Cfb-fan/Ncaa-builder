@@ -1,0 +1,70 @@
+# Marist 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Sonny,Mannino,QB,SR,0,6-5,245,70,Leesburg,Virginia
+18,Will,O'Dell,QB,SO,0,6-4,230,58,Birmingham,Alabama
+10,Marco,Lainez III,QB,SR,0,6-2,225,58,Belle Mead,New Jersey
+2,Isaiah,Simmons,HB,SR,0,5-9,180,71,Buffalo,New York
+4,Lincoln,Cardillo,HB,SR,0,5-11,220,61,Southington,Connecticut
+28,Kaden,Beard,HB,SR,0,5-10,195,58,Buford,Georgia
+22,Kenneth,Antoine,HB,JR,0,5-10,215,57,Manhattan,New York
+36,Ahmady,Dolcine,HB,FR,0,6-0,205,56,Ardsley,New York
+5,Zach,Garmont,WR,JR,0,5-11,180,69,Verona,New Jersey
+15,Reed,Shumpert,WR,SR,0,5-11,175,67,Tacoma,Washington
+14,Jayden,Taylor,WR,FR,0,5-11,175,66,Newtown,Connecticut
+7,Lance,Martinez,WR,JR,0,5-11,182,61,Tomball,Texas
+11,Reece,Beauchamp,WR,SR,0,6-3,200,61,Austin,Texas
+3,Santino,Correa,WR,SR,0,6-1,180,59,Allendale,New Jersey
+26,Jeremy,DeCaro,WR,JR,0,5-10,200,59,Milltown,New Jersey
+13,Jason,Thompson,WR,SR,0,5-10,190,58,Stevenson Ranch,California
+85,Matt,Krebbs,WR,SR,0,5-11,185,58,Philadelphia,Pennsylvania
+87,Joey,Bemis,TE,JR,0,6-5,245,61,South Windsor,Connecticut
+43,Richie,Lang,TE,JR,0,6-3,235,60,Rocky Hill,Connecticut
+86,Jake,Johnson,TE,FR,0,6-4,250,59,New Milford,New Jersey
+82,Lawson,Koch,TE,FR,0,6-6,245,59,Roswell,Georgia
+67,TJ,Surace,LT,SR,0,6-5,310,69,Garrison,New York
+57,Aiden,White,LT,FR,0,6-8,275,60,Montgomery,New York
+72,Carson,DeRoner,LG,JR,0,6-2,295,66,Millstone,New Jersey
+75,Sal,Lograsso,LG,FR,0,6-4,285,61,Prosper,Texas
+66,Brandon,Furey,C,SR,0,6-1,285,66,Belle Mead,New Jersey
+69,Max,Poysky,C,SO,0,6-3,280,61,Saint Simons Island,Georgia
+77,Ethan,Korkes,RG,JR,0,6-2,280,64,Apopka,Florida
+68,Giancarlo,Scirocco,RG,SO,0,6-3,285,61,Wayne,New Jersey
+63,Will,Aaronson,RT,SR,0,6-2,308,67,St. Johns,Florida
+78,Samuel,Morales,RT,SO,0,6-5,306,62,Manchester,New Hampshire
+53,Todd,Woodring,LE,JR,0,6-3,235,66,Wilton,Connecticut
+93,Jalen,Carpenter,LE,SR,0,6-2,240,60,Columbus,Ohio
+50,Trevor,Wilson,LE,FR,0,6-2,267,60,Springfield,Missouri
+5,Naheem,Ridore,RE,SO,0,6-4,255,66,Weymouth,Massachusetts
+11,Jake,Lisicki,RE,FR,0,6-5,240,62,Havertown,Pennsylvania
+88,Jordan,Caldwell,RE,JR,0,6-3,235,60,Clayton,North Carolina
+98,Braylen,Ricks,DT,JR,0,5-11,277,68,Yulee,Florida
+92,Sean,Coverdale,DT,SR,0,6-3,285,67,Boxborough,Massachusetts
+91,Jordan,Mendoza,DT,SR,0,6-3,278,64,Cherry Hill,New Jersey
+94,Joey,Patierno,DT,SR,0,6-2,292,63,Staatsburg,New York
+90,Isaac,Asiedu,DT,SR,0,6-2,300,62,Columbus,Ohio
+54,Nate,Furrow,LOLB,SR,0,5-10,224,71,Bel Air,Maryland
+10,Dylan,Gilmore,LOLB,SO,0,6-0,220,61,North Arlington,New Jersey
+29,Kade,Werner,MLB,SR,0,5-10,202,74,York,Pennsylvania
+44,Matt,Bonczek,MLB,SO,0,5-11,225,63,Northfield,New Jersey
+27,Stephen,Myers,MLB,JR,0,6-0,218,59,Manalapan,New Jersey
+0,Jared,Bernabei,MLB,FR,0,6-2,228,59,Lynnfield,Massachusetts
+47,Blake,Landry,MLB,FR,0,6-0,215,59,Frisco,Texas
+59,James,Kratochvil,ROLB,SR,0,6-1,225,65,Randolph,New Jersey
+28,Damian,Carrano,ROLB,SR,0,6-1,230,61,North Haven,Connecticut
+6,Miles,Harding,CB,SR,0,6-0,185,64,Newark,Delaware
+18,Chris,Barnes,CB,JR,0,5-11,170,63,Mclean,Virginia
+16,Will,Halub,CB,SR,0,5-10,187,61,Thousand Oaks,California
+2,Amare,Minggia,CB,SR,0,6-0,185,61,Lakeland,Florida
+33,Zach,Cameron,CB,JR,0,6-1,175,59,Clinton,Maryland
+31,Stiles,Harper,CB,FR,0,6-1,175,59,Charleston,South Carolina
+38,Anthony,Aquila,CB,FR,0,5-11,185,59,West Chester,Pennsylvania
+3,Tyrell,Powell,FS,JR,0,6-2,192,76,Vineland,New Jersey
+32,Jace,Williamson,FS,SO,0,5-10,197,75,Nashville,Tennessee
+37,Reggie,Bropleh Jr.,FS,FR,0,6-0,195,66,Trenton,New Jersey
+4,Jey,Rosario,FS,JR,0,6-0,190,62,Union City,New Jersey
+21,Chase,Hatton,SS,SO,0,5-11,208,76,West Chester,Pennsylvania
+42,Wayne,Adair,SS,JR,0,6-1,218,71,Franklinville,New Jersey
+1,Conor,Fitzgibbon,SS,SR,0,6-0,197,64,Monroe,New York
+20,Trevion,Adcox,SS,JR,0,6-1,190,62,San Diego,California
+46,Luke,Stenson,K,FR,0,6-0,189,70,Jacksonville,Florida
+45,Ethan,Yuska,P,JR,0,6-5,215,69,Milton,Florida

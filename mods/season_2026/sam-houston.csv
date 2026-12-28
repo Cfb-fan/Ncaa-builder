@@ -1,0 +1,75 @@
+# Sam Houston 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-24). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Conference USA teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Tim Burns Jr., Alijah Cason, Grady O'Neill, Kyan Berry-Johnson, Darrick Bledsoe III
+# PR: Tim Burns Jr., Kyan Berry-Johnson, Grady O'Neill, Darrick Bledsoe III, Jace Arnold
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Landyn,Locke,QB,SO,0,6-4,220,72,Rockwall,Texas
+9,Brett,Holloway,QB,FR,0,5-11,210,66,Melissa,Texas
+15,DJ,Bailey,QB,SO,2,5-11,220,65,DeSoto,Texas
+22,Alton,McCaskill,HB,SR,2,6-2,220,72,Conroe,Texas
+10,Landan,Brown,HB,JR,2,5-11,215,67,Denton,Texas
+6,Jerrian,Parker Jr.,HB,JR,0,5-10,210,66,Orlando,Florida
+20,MJ,Dowdy,HB,FR,0,5-11,210,65,Winder,Georgia
+25,Ah'Marion,Gaines-Smith,HB,SR,2,5-11,220,65,Fresno,California
+43,Nick,Norman,HB,SR,0,5-9,205,65,Houston,Texas
+2,Chris,Reed,WR,SR,2,6-0,195,80,Orlando,Florida
+3,Tim,Burns Jr.,WR,SR,0,5-10,170,71,Miami,Florida
+7,Grady,O'Neill,WR,SR,2,5-9,170,70,Prior Lake,Minnesota
+5,Kyan,Berry-Johnson,WR,SO,2,5-11,185,65,Chicago,Illinois
+0,Darrick,Bledsoe III,WR,JR,2,5-8,185,65,Arlington,Texas
+12,Kamari,Maxwell,WR,SO,0,6-1,195,65,Savannah,Georgia
+4,Alijah,Cason,WR,JR,0,5-10,175,65,Midlothian,Texas
+19,Konner,Dandridge,WR,FR,0,6-0,195,65,Cypress,Texas
+88,Terrence,Guillory II,WR,SO,2,5-9,170,65,Houston,Texas
+80,Matt,Smith,TE,SR,2,6-4,245,69,Needham,Massachusetts
+14,London,Deyon,TE,FR,2,6-4,235,65,Galveston,Texas
+85,Cade,Hays,TE,SO,0,6-1,235,65,Lubbock,Texas
+89,Brock,Kuhl,TE,FR,2,6-4,250,65,Lorena,Texas
+72,Myles,Joseph,LT,FR,0,6-4,315,71,Vinton,Louisiana
+57,Zo'Maryon,Bryan,LT,JR,2,6-4,315,67,Bay City,Texas
+62,Carter,Buchheit,LT,SO,2,6-2,290,65,Fort Meyers,Florida
+71,Denell,Nix Jr.,LG,SO,0,6-4,310,72,Toledo,Ohio
+50,Tr'e,Williams,LG,FR,0,6-3,320,65,Huntsville,Texas
+64,Josiah,Chenault,C,JR,2,6-2,305,73,Canton,Ohio
+52,Cam,Todd,C,SR,2,6-2,305,68,Raleigh,North Carolina
+74,Graceson,Spann,RG,FR,2,6-5,305,72,Melissa,Texas
+75,Elijah,Collins,RG,JR,0,6-4,310,67,Fort Myers,Florida
+67,Isaac,Sohn,RT,JR,2,6-5,305,73,Aledo,Texas
+66,Jimmy,Walls,RT,JR,2,6-7,300,67,Pittsburg,California
+56,Jeremiah,Edmond,RT,JR,2,6-1,300,65,Fort Myers,Florida
+1,Josh,Felton,LE,SO,2,6-3,265,76,Orlando,Florida
+48,Chauncey,Chidi,LE,SR,2,6-3,255,67,Kumasi,Ghana
+91,Caius,Coy,LE,SO,2,6-3,255,65,Jarrell,Texas
+3,Brody,Henderson,RE,SO,0,6-4,250,71,Jenks,Oklahoma
+12,Elijah,Groves,RE,SO,2,6-5,245,71,Cross Plains,Tennessee
+19,Jayden,Fry,RE,FR,2,6-3,235,65,Raleigh,North Carolina
+97,Dylan,Frazier,DT,SR,2,6-5,280,73,Celina,Texas
+10,Darien,Jackson,DT,JR,2,6-0,305,72,Los Angeles,California
+98,Justin,Terrell,DT,SO,2,6-3,310,68,Rome,Georgia
+92,Jarra,Anderson,DT,JR,2,6-3,300,66,Katy,Texas
+99,Dimitry,Nicolas,DT,SO,2,6-4,295,65,Miami,Florida
+21,Dean,Ford,LOLB,SO,2,6-1,230,75,Houston,Texas
+23,Mike,King Jr.,LOLB,SO,2,6-0,215,66,Racine,Wisconsin
+33,Brian,Bates Jr.,MLB,JR,2,6-1,230,72,Centreville,Virginia
+18,Stacy,Bey,MLB,SO,2,6-0,210,66,Fontana,California
+44,Ray,Chatham,MLB,JR,0,6-1,210,65,Houston,Texas
+42,Ca'lub,Holloway,MLB,SR,2,6-1,245,65,Fort Worth,Texas
+32,Kade,Houston,MLB,JR,2,6-1,225,65,Montgomery,Texas
+26,Tokyo,Gordon,ROLB,SR,0,6-2,215,67,Eatonville,Florida
+5,Ishmel,Atkins,CB,SR,2,6-4,200,82,Greensboro,North Carolina
+7,Caesar,Magee,CB,SR,2,6-2,195,73,New Orleans,Louisiana
+9,Jace,Arnold,CB,JR,2,5-11,185,72,Marietta,Georgia
+2,Justin,Cottrell,CB,JR,2,6-1,175,69,West Columbia,Texas
+29,Lyric,Smith,CB,SO,2,6-0,190,67,Clarendon,Texas
+20,Dravon,Wilson,CB,SO,2,5-11,190,67,New Caney,Texas
+16,Aaron,Edwards,CB,JR,0,6-3,205,65,Oklahoma City,Oklahoma
+13,Railyn,Adams,FS,SO,2,6-0,185,80,Newton,Texas
+15,Cameron,Franklin,FS,SR,2,6-2,200,67,Sweeny,Texas
+36,Marcus,Bourda Jr.,FS,FR,0,6-1,185,65,Humble,Texas
+8,Tyler,Bailey,SS,SR,2,6-0,195,73,Prosper,Texas
+4,Jalyn,Stanford,SS,JR,2,5-10,200,66,Jenks,Oklahoma
+6,Jaylon,Jones,SS,JR,0,6-1,180,65,Fresno,California
+94,Sam,Carpenter,K,JR,2,5-11,180,68,Foxborough,Massachusetts
+83,Tate,Ryan,K,SO,2,6-0,180,68,The Woodlands,Texas
+31,Cal,Joseph,P,SO,0,6-1,195,78,Melbourne Victoria,Australia

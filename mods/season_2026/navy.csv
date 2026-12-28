@@ -1,0 +1,75 @@
+# Navy 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Nick Bell, Isaiah Bryant, Casey Smith, Cayden Alula, Gus Anderson
+# PR: Charles Robinson, Isaiah Bryant, Casey Smith, Cayden Alula, Gus Anderson
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Jackson,Gutierrez,QB,JR,0,6-0,207,83,San Antonio,Texas
+5,Braxton,Woodson,QB,SR,0,6-3,215,69,Altamonte Springs,Florida
+10,Ryan,Brass,QB,SO,0,6-0,210,66,Cincinnati,Ohio
+26,Michael,Barrow,HB,JR,0,5-7,190,77,Grand Prairie,Texas
+40,Vic,Listorti,HB,SR,0,5-11,205,75,Pasadena,Maryland
+23,Charles,Robinson,HB,JR,0,6-0,191,75,Knoxville,Tennessee
+25,Isaiah,Bryant,HB,SR,0,5-9,165,71,Mount Dora,Florida
+34,Jadyn,Jones,HB,JR,0,5-11,200,70,Wyomissing,Pennsylvania
+89,Luke,Hutchison,WR,SR,0,6-0,190,71,Round Rock,Texas
+83,Truman,Brasfield,WR,FR,0,6-1,197,68,Corvallis,Oregon
+81,Casey,Smith,WR,SR,0,6-4,214,67,Annapolis,Maryland
+9,Cayden,Alula,WR,FR,0,6-0,197,66,Jupiter,Florida
+17,Gus,Anderson,WR,FR,0,5-11,190,66,Newnan,Georgia
+6,Bash,Bodily,WR,FR,0,6-5,205,66,Park City,Utah
+0,Noah,Bull,WR,SR,0,6-0,201,66,Baltimore,Maryland
+82,Akeem,Clark,WR,SO,0,6-2,200,66,District Heights,Maryland
+3,Landon,Dolhancyk,WR,SO,0,6-4,183,66,Peachtree City,Georgia
+84,Jordan,Collins,TE,SO,0,6-3,236,75,Rock Hill,South Carolina
+88,Merrick,Barlow,TE,SO,0,6-6,239,71,Newburypoint,Massachusetts
+85,Jake,Norris,TE,SR,0,6-3,230,68,Madison,Mississippi
+87,Theo,Elwell,TE,JR,0,6-5,255,67,Peachtree City,Georgia
+73,Sean,Crowley,LT,JR,0,6-4,293,76,Glen Arm,Maryland
+65,Connor,Heater,LT,JR,0,6-3,275,70,Brookfield,Ohio
+75,Hansen,Collie,LT,JR,0,6-5,279,69,San Marcos,Texas
+67,Matt,Tomaszewski,LG,SO,0,6-3,296,75,Clifton Park,New York
+66,Will,Hampton,LG,SO,0,6-5,298,69,Petal,Mississippi
+69,Cam,Nichols,C,SR,0,6-1,305,82,Charlotte,North Carolina
+63,Toran,Smith,C,JR,0,6-2,277,70,Edmond,Oklahoma
+68,Hoke,Smith II,RG,SR,0,6-3,317,77,Birmingham,Alabama
+70,Jake,Polito,RG,JR,0,6-3,295,70,Somers,New York
+77,Malcolm,Johnson,RT,SO,0,6-6,292,84,South Jordan,Utah
+56,Garison,Millsaps,RT,FR,0,6-5,270,68,Hickory,North Carolina
+61,Drew,Fontana,RT,JR,0,6-4,273,66,Pittsburgh,Pennsylvania
+93,Aiden,Lyczek,LE,JR,0,6-4,268,84,Cranberry Township,Pennsylvania
+90,Ikenna,Ozurumba,LE,SR,0,6-5,256,70,Acworth,Georgia
+78,Jaden,Brock,LE,SO,0,6-4,260,67,Suwanee,Georgia
+0,Mackenzie,Ardoin,RE,SO,0,6-4,230,66,Opelousas,Louisiana
+83,Nash,Beenen,RE,SO,0,6-2,202,66,Atlantic Beach,Florida
+44,Terrez,Boothe,RE,FR,0,6-1,200,66,Aberdeen,Maryland
+95,Griffen,Willis,DT,SR,0,6-1,280,78,Austin,Texas
+94,Xavyer,Arrington,DT,JR,0,6-0,279,75,Vero Beach,Florida
+96,Connor,Young,DT,SO,0,6-3,278,71,Pittsburgh,Pennsylvania
+97,Matt,Reyes,DT,SR,0,6-3,284,70,Friendswood,Texas
+99,Chris,Herock,DT,JR,0,6-1,266,69,Cumming,Georgia
+52,Nolan,McCamy,LOLB,SR,0,6-2,212,75,Covington,Georgia
+45,Christian,Johnson,LOLB,SO,0,6-2,225,69,Atlanta,Georgia
+58,Coleman,Cauley,MLB,SR,0,6-1,227,82,Macon,Georgia
+56,MarcAnthony,Parker,MLB,JR,0,6-0,218,81,Fredericksburg,Virginia
+53,Marcus,Bleazard,MLB,SR,0,6-0,224,70,Kennesaw,Georgia
+40,Brady,O'Connor,MLB,SO,0,6-2,232,68,Cincinnati,Ohio
+46,Noah,Beck,MLB,JR,0,6-1,233,68,Cleves,Ohio
+18,Will,Miller,ROLB,SO,0,6-3,217,74,Pinehurst,North Carolina
+14,Trent,Gillis,ROLB,SO,0,6-1,200,68,Glen Burnie,Maryland
+3,Irabonoise,Oniha,CB,SR,0,6-1,183,76,Burtonsville,Maryland
+13,Cam,Robinson,CB,SO,0,6-0,187,74,Atlanta,Georgia
+28,Bryce,Allen,CB,SR,0,5-11,181,70,Cumming,Georgia
+6,Phillip,Hamilton,CB,JR,0,5-10,175,70,Burleson,Texas
+4,Sean,Martin,CB,FR,0,5-10,195,67,Dunnellon,Florida
+10,Nick,Bell,CB,JR,0,5-10,182,66,Centerton,Arkansas
+20,Caiden,Anku,CB,FR,0,6-0,200,66,Antioch,Tennessee
+8,Aaron,Rose,FS,JR,0,6-2,194,75,Windsor Mill,Maryland
+17,Trent,Gray,FS,SO,0,6-2,186,68,Austin,Texas
+1,Seth,English,FS,SR,0,6-3,199,68,Lafayette,Indiana
+16,Giuseppe,Sessi,SS,SR,0,5-11,204,82,San Antonio,Texas
+22,Maxwell,Williams,SS,JR,0,6-0,205,72,League City,Texas
+7,Kush'i,Abraham,SS,SR,0,5-9,186,68,Fairfield Township,Ohio
+44,Nolan,Bartley,K,FR,0,6-0,172,75,Austin,Texas
+96,Archie,Esh,K,FR,0,5-10,180,69,Lenexa,Kansas
+11,Jacob,Carlson,P,JR,0,5-10,201,74,Plano,Texas

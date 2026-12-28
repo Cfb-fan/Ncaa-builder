@@ -1,0 +1,70 @@
+# Illinois State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Beckham,Pellant,QB,JR,0,6-0,195,70,Chandler,Arizona
+12,Gage,Roy,QB,SR,0,6-2,210,71,Dallas,Texas
+15,Chase,Kwiatkowski,QB,SO,0,6-2,215,62,Dyer,Indiana
+5,Victor,Dawson,HB,SR,0,5-11,225,73,Akron,Ohio
+2,Seth,Glatz,HB,SR,0,5-11,205,71,Morton,Illinois
+27,Tyler,Lofton,HB,SO,0,5-10,225,66,Crete,Illinois
+32,Anthony,Hall,HB,SR,0,6-1,235,63,Bristol,Wisconsin
+25,Albert,Gooden III,HB,FR,0,6-1,210,61,Indianapolis,Indiana
+4,Dylan,Lord,WR,JR,0,5-9,190,75,Chandler,Arizona
+18,Stevan,Gavric,WR,SO,0,6-3,195,68,Libertyville,Illinois
+3,Mar'Quan,Gary,WR,SO,0,6-0,190,68,Bloomington,Illinois
+84,Luke,Mailander,WR,JR,0,5-11,180,66,Elmhurst,Illinois
+19,Ethan,Loss,WR,SR,0,6-0,200,66,Mahtomedi,Minnesota
+1,Ian,Willis,WR,SO,0,5-9,180,64,Naperville,Illinois
+24,Andrew,Rockford,WR,SR,0,6-3,205,64,Springfield,Illinois
+80,Nick,Arogundade,WR,JR,0,6-2,190,62,Chicago,Illinois
+34,Dallas,Amos,WR,SO,0,6-0,175,62,Evanston,Illinois
+13,Alex,Herrera,TE,SR,0,6-2,240,71,Linden,California
+11,Max,Ziebarth,TE,SR,0,6-5,250,67,Hudson,Illinois
+7,Nick,True,TE,SR,0,6-5,240,66,Carpentersville,Illinois
+86,Brady,Probst,TE,SR,0,6-4,230,65,Brownsburg,Indiana
+71,Jacob,Finley,LT,SR,0,6-9,340,72,Sherman,Illinois
+50,Ivan,Erickson,LT,SR,0,6-6,280,69,Batavia,Illinois
+78,Ben,Wallace,LG,SR,0,6-5,325,72,Peoria,Illinois
+62,Hunter,Ducharme,LG,SR,0,6-5,300,70,Lockport,New York
+66,Brayden,Jellison,C,SR,0,6-4,310,75,Elkhart,Indiana
+63,Chris,Hill Jr.,C,SR,0,6-3,290,70,Braidwood,Illinois
+57,Jaden,Wedderburn,RG,SR,0,6-4,330,72,Glassboro,New Jersey
+70,Logan,Brasfield,RG,JR,0,6-3,320,68,Yorkville,Illinois
+68,Landon,Woodard,RT,SR,0,6-5,335,79,Waukesha,Wisconsin
+60,Duncan,MacDonald,RT,SR,0,6-5,315,71,Newbury,Massachusetts
+52,Mattox,Kelly,LE,SO,0,6-5,265,64,Florence,Kentucky
+53,Kevin,Michaelsen,LE,FR,0,6-5,240,62,Chicago,Illinois
+93,Jack,Bochenczak,RE,JR,0,6-5,265,64,New Lenox,Illinois
+99,Owen,Smith,RE,FR,0,6-5,265,62,Walworth,Wisconsin
+91,Ben,Harman,DT,JR,0,6-6,275,82,Stoughton,Wisconsin
+92,Travis,Jones,DT,SR,0,6-3,295,76,Herscher,Illinois
+76,Valentino,Garcia,DT,JR,0,6-3,340,69,Orlando,Florida
+98,Logan,Jellison,DT,JR,0,6-5,275,67,Elkhart,Indiana
+51,Wyatt,Boals,DT,JR,0,6-3,300,66,Middlebury,Indiana
+94,Josh,Crandall,DT,FR,0,6-4,285,64,Oregon,Illinois
+97,Aden,Cannon,DT,SR,0,6-6,270,64,Carmel,Indiana
+44,Dexter,Niekamp,LOLB,JR,0,6-3,250,82,Normal,Illinois
+35,Anthony,Corona,LOLB,SR,0,6-2,230,68,Silver Lake,Wisconsin
+46,Tye,Niekamp,MLB,SR,0,6-3,245,84,Normal,Illinois
+14,Mason,Kaplan,MLB,SR,0,6-2,235,74,Peachtree Corners,Georgia
+38,Ben,Cooper,MLB,JR,0,6-1,225,65,Des Plaines,Illinois
+26,Jamaricus,Thomas,MLB,SO,0,6-3,240,65,Birmingham,Alabama
+47,Mark,Haering,MLB,SR,0,6-1,210,64,Madison,Wisconsin
+21,Kaden,Lehew,MLB,JR,0,6-3,230,64,Arlington,Texas
+6,Solomon,Oduma,ROLB,SR,0,6-3,225,75,Fort Wayne,Indiana
+22,Nio,Espinoza,ROLB,JR,0,6-2,235,68,Charlotte,North Carolina
+8,Doreon,Dubose,CB,JR,0,5-11,170,79,St. Louis,Missouri
+10,Key,Crowell,CB,JR,0,5-11,170,78,Lebanon,Tennessee
+29,Aidan,Crews,CB,JR,0,6-0,180,64,Wildwood,Missouri
+28,Chris,Taylor,CB,SR,0,6-0,185,64,Normal,Illinois
+25,Santino,Bernabei,CB,FR,0,6-1,185,62,Park Ridge,Illinois
+12,Devin,Viola,CB,FR,0,6-0,175,62,Mukwonago,Wisconsin
+4,La'Shavion,Brown,FS,SR,0,6-2,220,76,Fairhope,Alabama
+32,Wyatt,Mueller,FS,SO,0,6-2,205,68,Quincy,Illinois
+16,Rico,Clay,FS,SO,0,6-3,195,67,Quincy,Illinois
+18,Evan,Sierra,FS,SR,0,6-0,205,65,Orlando,Florida
+3,Jordan,Coleman,SS,SR,0,6-0,195,74,Saint Peters,Missouri
+9,Rylan,Crawford,SS,SR,0,6-3,205,67,Leo,Indiana
+13,Jack,Oliver,SS,SO,0,6-3,195,67,Cincinnati,Ohio
+33,Javien,Jackson,SS,SO,0,6-1,195,64,Cincinnati,Ohio
+80,Michael,Cosentino,K,SR,0,5-7,170,68,Northbrook,Illinois
+41,Hayden,Futch,P,SR,0,6-1,205,73,Valdosta,Georgia

@@ -1,0 +1,75 @@
+# NC State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: King Mack, Joshisa Trader, Chance Robinson, Ashton Locklear, Jaren Sensabaugh
+# PR: Victor Snow, Joshisa Trader, Chance Robinson, Ashton Locklear, Jaren Sensabaugh
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,CJ,Bailey,QB,JR,0,6-6,218,80,Miami,Florida
+10,Will,Wilson,QB,SO,0,6-1,227,72,Columbia,South Carolina
+12,Tad,Hudson,QB,JR,2,6-3,227,69,Huntersville,North Carolina
+7,Davion,Gause,HB,JR,0,5-11,217,79,Opa-locka,Florida
+1,Jayden,Scott,HB,SO,2,5-10,220,76,Stockbridge,Georgia
+25,Darius,Johnson,HB,JR,2,5-10,211,73,Hendersonville,Tennessee
+20,Deandre,Desinor,HB,FR,2,5-10,186,70,Delray Beach,Florida
+24,Dylan,McCoy,HB,FR,0,5-8,210,69,Grayson,Georgia
+8,Keenan,Jackson,WR,JR,0,6-3,194,77,Waxhaw,North Carolina
+0,Victor,Snow,WR,SR,2,5-8,178,74,Webster,New York
+2,Joshisa,Trader,WR,JR,0,6-1,188,74,Hollywood,Florida
+82,Chance,Robinson,WR,SO,2,6-2,209,72,Fort Lauderdale,Florida
+6,Ashton,Locklear,WR,SR,2,6-1,185,70,Apex,North Carolina
+13,Tyran,Warren,WR,SR,0,6-3,185,70,Picayune,Mississippi
+5,Davion,Dozier,WR,JR,2,6-3,203,70,Moody,Alabama
+83,Amiri,Acker,WR,FR,0,6-2,204,69,Iva,South Carolina
+21,Je'rel,Bolder,WR,FR,2,6-0,208,68,Wingate,North Carolina
+19,Preston,Douglas,TE,SO,0,6-3,237,80,Jupiter,Florida
+86,Hunter,Provience,TE,JR,2,6-5,261,72,San Diego,California
+45,Tex,Vaughn,TE,FR,0,6-2,235,69,Kings Mountain,North Carolina
+84,Stephen,Brown,TE,FR,0,6-6,203,68,Chicago,Illinois
+62,Jimarion,McCrimon,LT,JR,2,6-5,314,79,Kissimmee,Florida
+56,Brody,Smith,LT,FR,0,6-5,303,70,Knoxville,Tennessee
+67,Henri,Paris,LT,JR,2,6-3,310,68,Kinston,North Carolina
+78,Trent,Mitchell,LG,SO,2,6-5,316,78,Gastonia,North Carolina
+52,Kage,Payne,LG,FR,2,6-2,295,71,Cincinnati,Ohio
+54,Teague,Andersen,C,SR,2,6-5,322,79,Lehi,Utah
+50,Daniel,Cruz,C,SO,2,6-3,317,72,North Richland Hills,Texas
+72,Spike,Sowells Jr.,C,SO,0,6-2,312,69,Louisville,Kentucky
+79,Kamen,Smith,RG,JR,2,6-5,330,79,Wilkesboro,North Carolina
+71,Yousef,Mugharbil,RG,SR,2,6-5,327,68,Murphy,North Carolina
+64,Rico,Jackson,RT,JR,2,6-6,316,79,Fort Lauderdale,Florida
+70,TK,Whitset,RT,FR,2,6-4,311,71,Antioch,Tennessee
+60,Joseph,Castaneda,RT,SO,2,6-2,316,67,Raeford,North Carolina
+13,Joseph,Adedire,LE,SR,2,6-3,254,78,Mansfield,Texas
+92,Chase,Bond,LE,SO,2,6-4,252,71,Massillon,Ohio
+47,Adrian,Farrow,LE,SO,0,6-3,276,71,Miami,Florida
+5,Harvey,Dyson III,RE,SR,2,6-2,257,80,Cedar Hill,Texas
+58,Elijah,Satchell,RE,FR,0,6-3,242,79,Camden,New Jersey
+42,Ke'Von,Carter,RE,SO,0,6-3,245,71,San Antonio,Texas
+88,Isaiah,Shirley,DT,JR,2,6-3,294,78,Boone,North Carolina
+90,Josiah,Victor,DT,SO,0,6-2,316,77,Loganville,Georgia
+55,KaTron,Evans,DT,SR,2,6-3,335,72,Norfolk,Virginia
+99,AJ,Prim,DT,JR,2,6-2,300,72,Foley,Mississippi
+56,Omarian,Abraham,DT,FR,2,6-1,300,70,Fort Lauderdale,Florida
+33,Ziggy,Moore,LOLB,FR,0,6-2,232,76,Pittsburgh,Pennsylvania
+31,Bailey,Benson,LOLB,FR,2,6-0,214,68,Covington,Georgia
+0,Popo,Aguirre,MLB,SR,0,6-1,235,90,Fayetteville,Georgia
+8,Da'Kaari,Nelson,MLB,JR,2,6-3,241,72,Livingston,Alabama
+35,LaCorian,Hodge,MLB,SO,0,6-2,216,71,Arlington,Texas
+52,David,Collins,MLB,JR,2,6-2,233,68,Wilmington,North Carolina
+38,Logan,Foust,MLB,SO,2,6-0,202,68,Graham,North Carolina
+44,Jordan,Moreta,ROLB,FR,0,6-1,230,71,Union City,New Jersey
+7,Brian,Nelson II,CB,JR,2,6-0,200,85,Pearland,Texas
+22,Jackson,Vick,CB,SR,2,6-0,190,81,Bailey,North Carolina
+14,Jaren,Sensabaugh,CB,SO,2,6-1,193,77,Nashville,Tennessee
+24,Michael,Tate,CB,JR,2,6-2,185,74,Jacksonville,North Carolina
+12,Caden,Gordon,CB,SO,0,6-1,192,71,Lake Worth,Florida
+10,Ty,White,CB,SO,2,5-10,190,71,Buford,Georgia
+6,Jamel,Johnson,CB,SR,2,5-11,191,69,Covington,Georgia
+2,Ronnie,Royal III,FS,SO,2,5-9,188,77,Gulf Shores,Alabama
+29,Brody,Barnhardt,FS,SO,2,6-0,190,77,Cornelius,North Carolina
+39,Tristan,Clapp,FS,FR,2,5-11,170,68,Concord,North Carolina
+3,Tristan,Teasdell,SS,SO,0,5-11,180,76,Leesburg,Virginia
+4,King,Mack,SS,SR,0,5-10,195,75,Miami,Florida
+49,Hampton,Roderick,SS,FR,2,5-10,179,68,Wilmington,North Carolina
+94,Kanoah,Vinesett,K,SR,2,6-1,203,79,Rock Hill,South Carolina
+91,Nick,Konieczynski,K,SO,2,5-11,221,70,Matthews,North Carolina
+96,Jackson,Waller,P,SO,2,6-2,202,77,Katy,Texas

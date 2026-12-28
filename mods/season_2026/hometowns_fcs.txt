@@ -1,0 +1,1097 @@
+# Home towns of FCS players the game does not know > the nearest one in the same state that it knows (by Wikipedia's coordinates)
+Adairsville, Georgia > Calhoun
+Adel, Georgia > Moultrie
+Agoura Hills, California > Thousand Oaks
+Ajax, Canada > Toronto
+Alamo, Tennessee > Humboldt
+Aliceville, Alabama > Northport
+Allegheny, Pennsylvania > Pittsburgh
+Allendale, New Jersey > Ridgewood
+Allentown, New Jersey > Mercerville
+Alligator, Mississippi > Clarksdale
+Altamonte, Florida > Altamonte Springs
+Altavista, Virginia > Timberlake
+Ambler, Pennsylvania > Horsham
+Amelia, Virginia > Bon Air
+Anderson, Missouri > Joplin
+Andover, Massachusetts > Lawrence
+Angier, North Carolina > Fuquay-Varina
+Annville, Pennsylvania > Lebanon
+Antelope, California > North Highlands
+Appomattox, Virginia > Madison Heights
+Aptos, California > Santa Cruz
+Archbald, Pennsylvania > Carbondale
+Ardsley, New York > Scarsdale
+Arlington, Washington > North Marysville
+Arroyo Grande, California > San Luis Obispo
+Arundel, Maine > Biddeford
+Asbury, New Jersey > Phillipsburg
+Ashford, Alabama > Dothan
+Ashland, Massachusetts > Framingham
+Ashland, Mississippi > Ripley
+Ashville, Pennsylvania > Altoona
+Atascadero, California > San Luis Obispo
+Atlanta, Illinois > Bloomington
+Aubrey, Texas > Denton
+Auburn, Massachusetts > Worcester
+Avenel, New Jersey > Rahway
+Avilla, Indiana > Kendallville
+Babylon, New York > West Babylon
+Baldwinsville, New York > Syracuse
+Ball Ground, Georgia > Alpharetta
+Ballston Spa, New York > Saratoga Springs
+Barnegat, New Jersey > Lakewood
+Basalt, Colorado > Aspen
+Basking Ridge, New Jersey > Morristown
+Battleboro, North Carolina > Rocky Mount
+Bayport, New York > Sayville
+Beacon Falls, Connecticut > Naugatuck
+Beaumont, California > Yucaipa
+Bedford, Massachusetts > Lexington
+Bedford, New Hampshire > Pinardville
+Bel Air, Maryland > Bel Air South
+Belfry, Kentucky > Pikeville
+Belle Mead, New Jersey > Somerset
+Belle Rose, Louisiana > Donaldsonville
+Bellevue, Iowa > Maquoketa
+Bellport, New York > East Patchogue
+Belmond, Iowa > Clear Lake
+Belvidere, Illinois > Rockford
+Berkeley Heights, New Jersey > North Plainfield
+Bethlehem, Georgia > Winder
+Billerica, Massachusetts > Chelmsford
+Bishopville, South Carolina > Hartsville
+Blackstone, Virginia > Petersburg
+Blakely, Georgia > Bainbridge
+Bloomingdale, Georgia > Garden City
+Bloomingdale, Illinois > Carol Stream
+Bluffdale, Utah > Riverton
+Bogota, New Jersey > Hackensack
+Boiling Springs, North Carolina > Shelby
+Bonaire, Georgia > Warner Robins
+Bondurant, Iowa > Altoona
+Bonne Terre, Missouri > Bellefontaine
+Boonton, New Jersey > Morristown
+Bowling Green, Missouri > Moberly
+Boxborough, Massachusetts > Marlborough
+Boyertown, Pennsylvania > Pottstown
+Braceville, Ohio > Warren
+Braidwood, Illinois > Joliet
+Brainerd, Minnesota > St. Cloud
+Brambleton, Virginia > Sterling
+Brampton, Canada > Toronto
+Brandenburg, Kentucky > Fort Knox
+Brewster, Kansas > Colby
+Brewster, Massachusetts > New Bedford
+Brick, New Jersey > Brick Township
+Brigantine, New Jersey > Atlantic City
+Brinklow, Maryland > Olney
+Brittany, Louisiana > Gonzales
+Brockton, Montana > Sidney
+Brookeville, Maryland > Olney
+Brookfield, Connecticut > Danbury
+Brookfield, Massachusetts > Worcester
+Brooklandville, Maryland > Pikesville
+Brookville, New York > Syosset
+Brookville, Ohio > Englewood
+Broussard, Louisiana > Lafayette
+Brownsville, Pennsylvania > Monessen
+Bryan, Ohio > Defiance
+Bryson City, North Carolina > Cullowhee
+Buies Creek, North Carolina > Erwin
+Bullard, Texas > Jacksonville
+Burlington, Colorado > Lamar
+Burlington, Illinois > Elgin
+Burnside, Kentucky > Somerset
+Burnsville, North Carolina > Black Mountain
+Burnt Hills, New York > Schenectady
+Burnt Ranch, California > Redding
+Butler, Georgia > Fort Valley
+Butler, New Jersey > Wayne
+Butte, Montana > Butte-Silver Bow
+Byron Center, Michigan > Cutlerville
+Calhoun Falls, South Carolina > Abbeville
+Camas, Washington > Minnehaha
+Cambridge, Canada > Toronto
+Camden, Tennessee > Waverly
+Cameron, North Carolina > Sanford
+Cameron, Texas > Temple
+Campbellton, Florida > Chattahoochee
+Canadian, Texas > Perryton
+Canal Winchester, Ohio > Blacklick Estates
+Cape Elizabeth, Maine > South Portland
+Capitol Heights, Maryland > Suitland-Silver Hill
+Carmel, New York > West Point
+Carneys Point, New Jersey > Bridgeton
+Carrollton, Mississippi > Winona
+Casey, Illinois > Charleston
+Cassville, New York > Utica
+Castle Pines, Colorado > Parker
+Castroville, Texas > Leon Valley
+Catawissa, Pennsylvania > Bloomsburg
+Cedar Grove, New Jersey > Montclair
+Center, Texas > Nacogdoches
+Centerville, Texas > Palestine
+Ceres, California > Modesto
+Chalfont, Pennsylvania > Lansdale
+Chapel Hill, Tennessee > Lewisburg
+Chapel Hill, Texas > Brenham
+Charlevoix, Michigan > Traverse City
+Charlottetown, Canada > Toronto
+Chatham, Virginia > Danville
+Cheltenham, Pennsylvania > Willow Grove
+Cheney, Washington > Spokane
+Chester, New Jersey > Morristown
+Chevy Chase, Maryland > Bethesda
+Chicoutimi, Canada > Toronto
+Chiefland, Florida > Gainesville
+China Spring, Texas > Woodway
+Chittenango, New York > Syracuse
+Church Hill, Maryland > Edgewood
+Clancy, Montana > Helena
+Clarence, Louisiana > Natchitoches
+Clarendon Hills, Illinois > Westmont
+Clarks Summit, Pennsylvania > Scranton
+Clarksville, Ohio > Wilmington
+Clayton, Delaware > Smyrna
+Clayton, New Jersey > Lindenwold
+Clinton, Massachusetts > Marlborough
+Coatesville, Indiana > Greencastle
+Cohasset, Massachusetts > Weymouth
+Colchester, Connecticut > Willimantic
+Colfax, California > Roseville
+Collegeville, Pennsylvania > Phoenixville
+Collier, Pennsylvania > Uniontown
+Collingswood, New Jersey > Camden
+Collinsville, Mississippi > Meridian
+Colonial Beach, Virginia > Quantico Station
+Columbus Junction, Iowa > Washington
+Columbus, Wisconsin > Beaver Dam
+Commerce Township, Michigan > Wixom
+Conshohocken, Pennsylvania > Norristown
+Coquitlam, Canada > Toronto
+Corcoran, California > Tulare
+Corning, New York > Elmira
+Cornwall, New York > Newburgh
+Cornwall, Vermont > Middlebury
+Corte Madera, California > San Rafael
+Cortelyou, Alabama > Jackson
+Cortlandt Manor, New York > Peekskill
+Cos Cob, Connecticut > Stamford
+Cottonwood, California > Redding
+Country Club Hills, Illinois > Homewood
+Courtland, Virginia > Franklin
+Crandall, Texas > Seagoville
+Crawford, Mississippi > West Point
+Crawford, Texas > Woodway
+Creedmoor, North Carolina > Butner
+Cresco, Iowa > Decorah
+Cresskill, New Jersey > Dumont
+Crewe, Virginia > Bon Air
+Crofton, Maryland > Bowie
+Crookston, Minnesota > Moorhead
+Cross City, Florida > Gainesville
+Cross Plains, Wisconsin > Middleton
+Crownsville, Maryland > Severna Park
+Cumberland, Rhode Island > Cumberland Hill
+Dallas, Pennsylvania > Kingston
+Damascus, Maryland > Germantown
+Danforth, Illinois > Kankakee
+Danville, New Hampshire > Exeter
+Danville, Pennsylvania > Bloomsburg
+Darnestown, Maryland > North Potomac
+Darrow, Louisiana > Donaldsonville
+Dassel, Minnesota > St. Cloud
+Dawson, Minnesota > Willmar
+Dawsonville, Georgia > Gainesville
+De Soto, Texas > DeSoto
+Deerfield, Illinois > Northbrook
+Deerfield, New York > Utica
+Defuniak Springs, Florida > Niceville
+Dekalb, Illinois > DeKalb
+Del Valle, Texas > Austin
+Delano, California > Bakersfield
+Delhi, Iowa > Manchester
+Delmar, New York > Albany
+Denver, Iowa > Waverly
+Denville, New Jersey > Morristown
+Deridder, Louisiana > DeRidder
+Desoto, Texas > DeSoto
+Diablo, California > Danville
+Diamond, Ohio > Ravenna
+Diana, Texas > Longview
+Diboll, Texas > Lufkin
+Dike, Iowa > Cedar Falls
+Dinuba, California > Visalia
+Doral, Florida > Miami Springs
+Dover Foxcroft, Maine > Old Town
+Doylestown, Pennsylvania > Horsham
+Dracut, Massachusetts > Lowell
+Dry Ridge, Kentucky > Independence
+Dumfries, Virginia > Montclair
+Dumont, Iowa > Iowa Falls
+Dundas, Virginia > Petersburg
+Durham, Pennsylvania > Easton
+Dutchtown, Louisiana > Gonzales
+East Granby, Connecticut > Windsor Locks
+East Greenwich, Rhode Island > West Warwick
+East Islip, New York > Islip
+East Rochester, New York > Rochester
+East Stroudsburg, Pennsylvania > Easton
+East Windsor, Connecticut > Southwood Acres
+Easton, Connecticut > Trumbull
+Easton, Massachusetts > Brockton
+Eaton, Colorado > Greeley
+Edgewater, Maryland > Annapolis
+Egg Harbor Township, New Jersey > Pleasantville
+El Cerrito, California > Richmond
+El Dorado, California > Citrus Heights
+El Segundo, California > Manhattan Beach
+Elberon, Virginia > Williamsburg
+Eldorado, Arkansas > El Dorado
+Elgin, Oklahoma > Fort Sill
+Elgin, Texas > Taylor
+Elizabeth, Pennsylvania > Clairton
+Elk River, Minnesota > Anoka
+Elkins Park, Pennsylvania > Willow Grove
+Elkview, West Virginia > Pinch
+Elm City, North Carolina > Wilson
+Elma, New York > Depew
+Elmore, Alabama > Millbrook
+Elon, North Carolina > Elon College
+Emporia, Virginia > Franklin
+Englewood Cliffs, New Jersey > Englewood
+Ensley, Alabama > Fairfield
+Essex, Connecticut > New London
+Estill, South Carolina > Allendale
+Etobicoke, Canada > Toronto
+Everman, Texas > Forest Hill
+Everson, Washington > Bellingham
+Evington, Virginia > Timberlake
+Excelsior, Minnesota > Minnetonka
+Exeter, Pennsylvania > Pittston
+Fairfax Station, Virginia > Burke
+Fairless Hills, Pennsylvania > Levittown
+Fairport, New York > Rochester
+Fairview, Montana > Sidney
+Falmouth, Virginia > Fredericksburg
+Farmerville, Louisiana > Claiborne
+Farmingdale, New York > South Farmingdale
+Farmington, Illinois > Peoria
+Fayette, Mississippi > Natchez
+Fenton, Missouri > Kirkwood
+Fernandina Beach, Florida > Jacksonville
+Fillmore, California > Camarillo
+Fishersville, Virginia > Waynesboro
+Flat Lick, Kentucky > Middlesborough
+Fleetwood, Pennsylvania > Reading
+Fleming Island, Florida > Lakeside
+Fletcher, North Carolina > Royal Pines
+Flora, Mississippi > Madison
+Florence, Montana > Orchard Homes
+Folkston, Georgia > St. Marys
+Ford City, Pennsylvania > Lower Burrell
+Forked River, New Jersey > Brick Township
+Forrest, Illinois > Normal
+Fort Branch, Indiana > Princeton
+Fort Deposit, Alabama > Greenville
+Fort Ransom, North Dakota > Lisbon
+Fort Valley, Virginia > Front Royal
+Fortuna, California > Redding
+Fox Lake, Illinois > Mundelein
+Fox River Grove, Illinois > Carpentersville
+Franklin Lakes, New Jersey > Hawthorne
+Franklin Park, New Jersey > North Brunswick
+Frederick, Colorado > Longmont
+Fredericksburg, Texas > Kerrville
+Fremont, Michigan > Muskegon
+Fruit Cove, Florida > Bellair
+Fryeburg, Maine > Auburn
+Gainesville, Virginia > Sudley
+Garnett, Kansas > Osawatomie
+Garrison, New York > West Point
+Garrison, Texas > Nacogdoches
+Gate City, Virginia > Bristol
+Gibsonton, Florida > Bloomingdale
+Gilbert, Louisiana > Winnsboro
+Girard, Illinois > Springfield
+Glassport, Pennsylvania > Clairton
+Glastonbury, Connecticut > Wethersfield
+Glen Head, New York > Glen Cove
+Glen, Mississippi > Corinth
+Glencoe, Minnesota > Minnetonka
+Glendale, Utah > Cedar City
+Glenolden, Pennsylvania > Darby Township
+Glenside, Pennsylvania > Willow Grove
+Glenwood, Illinois > Chicago Heights
+Glenwood, Iowa > Council Bluffs
+Gloucester City, New Jersey > Camden
+Gluckstadt, Mississippi > Madison
+Glynn, Louisiana > New Roads
+Goddard, Kansas > Wichita
+Golden Gate, Florida > East Naples
+Goshen, Utah > Payson
+Gotha, Florida > Ocoee
+Grafton, Massachusetts > Worcester
+Grafton, Ohio > North Ridgeville
+Grahamsville, New York > Middletown
+Great Mills, Maryland > St. Charles
+Greenbrier, Arkansas > Conway
+Greene, Maine > Lewiston
+Greenlawn, New York > Huntington
+Greensboro, Alabama > Marion
+Greensboro, Pennsylvania > Uniontown
+Greensburg, Louisiana > Amite City
+Greenvale, New York > Port Washington
+Greenville, Georgia > LaGrange
+Grinnell, Iowa > Newton
+Grosse Pointe Farms, Michigan > Harper Woods
+Guilderland, New York > Rotterdam
+Gum Spring, Virginia > Tuckahoe
+Gurnee, Illinois > Waukegan
+Guyton, Georgia > Garden City
+Haddon Heights, New Jersey > Cherry Hill
+Hahira, Georgia > Valdosta
+Hallock, Minnesota > Moorhead
+Hamburg, Pennsylvania > Reading
+Hamilton, Georgia > Columbus
+Hamilton, Texas > Gatesville
+Hampstead, New Hampshire > Derry
+Hampton, South Carolina > Allendale
+Hancock, Maryland > Hagerstown
+Hannah, South Carolina > Lake City
+Hapeville, Georgia > East Point
+Hardy, Virginia > Vinton
+Harmony, Florida > St. Cloud
+Harrington Park, New Jersey > Dumont
+Harrisburg, Illinois > Carbondale
+Harrison City, Pennsylvania > Jeannette
+Hartford, South Dakota > Sioux Falls
+Hasbrouck Heights, New Jersey > Lodi
+Havana, Florida > Quincy
+Hawkins, Texas > Tyler
+Hayti, South Dakota > Watertown
+Hazlet, New Jersey > Old Bridge
+Hellertown, Pennsylvania > Bethlehem
+Henrietta, Texas > Wichita Falls
+Hephzibah, Georgia > Fort Gordon
+Herscher, Illinois > Kankakee
+High Springs, Florida > Gainesville
+Highwood, Illinois > Highland Park
+Hillsboro, Ohio > Wilmington
+Hillsborough, California > San Mateo
+Hillside, Illinois > Bellwood
+Hilton, New York > Greece
+Hinckley, Ohio > North Royalton
+Hingham, Massachusetts > Weymouth
+Hinton, Iowa > Sioux City
+Ho-Ho-Kus, New Jersey > Ridgewood
+Holcomb, Kansas > Garden City
+Holliston, Massachusetts > Framingham
+Holly Hill, South Carolina > Moncks Corner
+Hollywood Hills, California > Hollywood
+Hollywood, South Carolina > North Charleston
+Homedale, Idaho > Caldwell
+Homestead, Pennsylvania > Munhall
+Honea Path, South Carolina > Belton
+Hooksett, New Hampshire > Suncook
+Hopewell Junction, New York > Poughkeepsie
+Hopkinton, Massachusetts > Framingham
+Hot Springs Village, Arkansas > Hot Springs
+Houlka, Mississippi > Houston
+Howard, South Dakota > Madison
+Howell, New Jersey > Lakewood
+Hubbardston, Massachusetts > Fitchburg
+Hubertus, Wisconsin > Germantown
+Hudson, Illinois > Normal
+Hudson, Wisconsin > Menomonie
+Hudsonville, Michigan > Jenison
+Hull, Massachusetts > Weymouth
+Humboldt, Iowa > Fort Dodge
+Hummelstown, Pennsylvania > Hershey
+Huntingdon, Pennsylvania > Altoona
+Huntington Woods, Michigan > Oak Park
+Hurley, South Dakota > Canton
+Hurtsboro, Alabama > Union Springs
+Imperial, Missouri > Arnold
+Imperial, Pennsylvania > Carnot-Moon
+Incline Village, Nevada > Crystal Bay
+Independence, Louisiana > Amite City
+Ingleside, Texas > Aransas Pass
+Inverness, Illinois > Palatine
+Iowa, Louisiana > Lake Charles
+Irwin, Pennsylvania > Jeannette
+Itasca, Illinois > Elk Grove Village
+Itta Bena, Mississippi > Greenwood
+Jackson, Missouri > Cape Girardeau
+Jarreau, Louisiana > New Roads
+Jasper, Georgia > Cartersville
+Jayess, Mississippi > McComb
+Jefferson Hills, Pennsylvania > Clairton
+Jefferson, Oregon > Albany
+Jefferson, Texas > Marshall
+Johnsburg, Illinois > Crystal Lake
+Johnston City, Illinois > Carbondale
+Johnstown, Colorado > Loveland
+Johnstown, Ohio > Westerville
+Jones, Oklahoma > Choctaw
+Jonesborough, Tennessee > Johnson City
+Jonesville, South Carolina > Union
+Junction City, Ohio > Lancaster
+Junction City, Oregon > Santa Clara
+Kaaawa, Hawaii > Kahuku
+Kamloops, Canada > Toronto
+Katonah, New York > Ossining
+Kelowna, Canada > Toronto
+Kenilworth, Illinois > Wilmette
+Kennett Square, Pennsylvania > West Chester
+Kenoza Lake, New York > Middletown
+Kentfield, California > San Rafael
+Kerkhoven, Minnesota > Willmar
+Kileen, Texas > Killeen
+Killen, Alabama > Florence
+Kimball, South Dakota > Chamberlain
+Kinder, Louisiana > Jennings
+King Of Prussia, Pennsylvania > King of Prussia
+King William, Virginia > Highland Springs
+Kingsburg, California > Hanford
+Kingstree, South Carolina > Lake City
+Kite, Georgia > Wrightsville
+Koloa, Hawaii > Kapaa
+Kona, Hawaii > Kealakekua
+Kossuth, Mississippi > Corinth
+Kutztown, Pennsylvania > Reading
+La Canada, California > Altadena
+La Grange Park, Illinois > Brookfield
+La Plata, Maryland > St. Charles
+La Salle, Illinois > Ottawa
+La Vernia, Texas > Converse
+Lafayette, California > Walnut Creek
+Laguna Beach, California > Laguna Niguel
+Lake Geneva, Wisconsin > Muskego
+Lake Havasu City, Arizona > Parker
+Lake Orion, Michigan > Auburn Hills
+Lake Tapps, Washington > Auburn
+Lake Villa, Illinois > Waukegan
+Lakeland, Georgia > Valdosta
+Lakeside, Connecticut > Torrington
+Lakeview, New York > Rockville Centre
+Lakewood Ranch, Florida > Sarasota Springs
+Land O Lakes, Florida > Greater Northdale
+Landing, New Jersey > Morristown
+Laplace, Louisiana > LaPlace
+Larchmont, New York > Mamaroneck
+Larchwood, Iowa > Sioux Center
+Larkspur, California > San Rafael
+Latham, New York > Cohoes
+Latta, South Carolina > Dillon
+Laurelton, New York > Valley Stream
+Laurelville, Ohio > Circleville
+Laveen, Arizona > Tolleson
+Levis, Canada > Toronto
+Lewisburg, Pennsylvania > Sunbury
+Lexington Park, Maryland > St. Charles
+Lexington, Georgia > Athens
+Lillington, North Carolina > Erwin
+Lincolnton, Georgia > Thomson
+Linden, California > Stockton
+Linwood, New Jersey > Pleasantville
+Lithia, Florida > Bloomingdale
+Little Egg Harbor Township, New Jersey > Atlantic City
+Little Neck, New York > Floral Park
+Live Oak, Florida > Gainesville
+Lockport, Illinois > Joliet
+Locust Fork, Alabama > Oneonta
+Logansport, Louisiana > Mansfield
+Long Valley, New Jersey > Morristown
+Loretto, Pennsylvania > Altoona
+Los Altos Hills, California > Mountain View
+Los Altos, California > Mountain View
+Los Osos, California > San Luis Obispo
+Lothian, Maryland > Annapolis
+Louisville, Ohio > Canton
+Lovettsville, Virginia > Leesburg
+Lowell, Indiana > Cedar Lake
+Lumberton, Mississippi > Wiggins
+Lumberton, New Jersey > Willingboro
+Lumberton, Texas > Beaumont
+Lusby, Maryland > St. Charles
+Lynch, Kentucky > Hazard
+Lynn Haven, Florida > Panama City
+Lynnfield, Massachusetts > Melrose
+Mabelvale, Arkansas > Bryant
+Macclenny, Florida > Lakeside
+Madison, Connecticut > East Haven
+Madison, Georgia > Monroe
+Madrid, Iowa > Boone
+Mahanoy City, Pennsylvania > Pottsville
+Mahopac, New York > Peekskill
+Mahtomedi, Minnesota > White Bear Lake
+Mahwah, New Jersey > Ridgewood
+Maidens, Virginia > Tuckahoe
+Makawao, Hawaii > Kahului
+Malverne, New York > Lynbrook
+Mamou, Louisiana > Eunice
+Manchester, Connecticut > East Hartford
+Manchester, Maryland > Westminster
+Mangham, Louisiana > Winnsboro
+Manhattan, New York > New York
+Manheim, Pennsylvania > Lancaster
+Mansfield, Massachusetts > Attleboro
+Manti, Utah > Ephraim
+Manville, New Jersey > Somerset
+Marengo, Illinois > Crystal Lake
+Maringouin, Louisiana > New Roads
+Marked Tree, Arkansas > Trumann
+Marlton, New Jersey > Cherry Hill
+Marquette, Iowa > Decorah
+Marriottsville, Maryland > Randallstown
+Marshfield, Massachusetts > Weymouth
+Marshville, North Carolina > Monroe
+Marvin, North Carolina > Weddington
+Marysville, California > Roseville
+Mascoutah, Illinois > Belleville
+Mastic, New York > Shirley
+Mathiston, Mississippi > Houston
+Maywood, New Jersey > Hackensack
+Mazomanie, Wisconsin > Middleton
+McCormick, South Carolina > Abbeville
+Mcallen, Texas > McAllen
+Mcdonough, Georgia > Griffin
+Mclean, Virginia > McLean
+Mechanicsville, Maryland > St. Charles
+Medfield, Massachusetts > Norwood
+Media, Pennsylvania > Woodlyn
+Medway, Massachusetts > Framingham
+Melfa, Virginia > Gloucester Point
+Melstone, Montana > Lockwood
+Mendenhall, Mississippi > Magee
+Mendon, Massachusetts > Framingham
+Mendota Heights, Minnesota > West St. Paul
+Menifee, California > Hemet
+Merrimack, New Hampshire > East Merrimack
+Metamora, Michigan > Lapeer
+Methuen, Massachusetts > Lawrence
+Metropolis, Illinois > Carbondale
+Metuchen, New Jersey > Edison
+Middleburg, Florida > Lakeside
+Middlebury, Indiana > Goshen
+Middlesex, New Jersey > Piscataway
+Middleton, Idaho > Caldwell
+Middletown, Maryland > Frederick
+Midland, Pennsylvania > Aliquippa
+Midlothian, Virginia > Bon Air
+Milford, Massachusetts > Framingham
+Milford, Pennsylvania > Carbondale
+Millbury, Massachusetts > Worcester
+Millersville, Maryland > Severna Park
+Millersville, Pennsylvania > Lancaster
+Millstone, New Jersey > Somerset
+Milltown, New Jersey > East Brunswick
+Milton, Canada > Toronto
+Mims, Florida > Titusville
+Minesing, Canada > Toronto
+Mission Bay, California > San Diego
+Mississauga, Canada > Toronto
+Mitchell, Nebraska > Scottsbluff
+Monclova, Ohio > Maumee
+Monona, Wisconsin > Madison
+Monroe City, Missouri > Hannibal
+Monroe, Connecticut > Shelton
+Monroe, New York > West Point
+Mont Saint-Helaire, Canada > Toronto
+Montana City, Montana > Helena
+Montgomery, Illinois > Aurora
+Montgomery, New Jersey > North Brunswick
+Montrose, New York > Peekskill
+Montross, Virginia > Fredericksburg
+Moorpark, California > Thousand Oaks
+Morganville, New Jersey > Old Bridge
+Morris Plains, New Jersey > Morristown
+Morris, Illinois > Ottawa
+Morton, Illinois > East Peoria
+Moulton, Alabama > Decatur
+Moultonborough, New Hampshire > Laconia
+Mound, Minnesota > Minnetonka
+Moundville, Alabama > Northport
+Mount Airy, Maryland > Frederick
+Mount Carmel, Illinois > Charleston
+Mount Laurel, New Jersey > Maple Shade
+Mount Vernon, Texas > Mount Pleasant
+Mountville, South Carolina > Laurens
+Mullica Hill, New Jersey > Lindenwold
+Murrells Inlet, South Carolina > Garden City
+Nahant, Massachusetts > Lynn
+Nantucket, Massachusetts > New Bedford
+Nashville, Georgia > Tifton
+Nashville, Illinois > Belleville
+Neptune Beach, Florida > Jacksonville Beach
+Neshannock, Pennsylvania > New Castle
+Nettleton, Mississippi > Verona
+New Albany, Ohio > Gahanna
+New Britain, Pennsylvania > Lansdale
+New Canaan, Connecticut > Norwalk
+New Carrollton, Maryland > Lanham-Seabrook
+New Fairfield, Connecticut > Danbury
+New Hampton, Iowa > Charles City
+New Hartford, Connecticut > Torrington
+New Hartford, New York > Utica
+New Hope, Mississippi > West Point
+New Lenox, Illinois > Joliet
+New Market, Maryland > Frederick
+New Middletown, Ohio > Struthers
+New Milford, Connecticut > Danbury
+New Oxford, Pennsylvania > Hampton
+New Prague, Minnesota > Lakeville
+New Westminster, Canada > Toronto
+New Windsor, New York > Newburgh
+Newbury, Massachusetts > Haverhill
+Newtown Square, Pennsylvania > Broomall
+Newtown, Connecticut > Bethel
+Nipomo, California > Santa Maria
+Niskayuna, New York > Schenectady
+Nokesville, Virginia > Manassas
+Nome, Texas > Beaumont
+Nooksack, Washington > Bellingham
+Norfolk, Massachusetts > Norwood
+Norridge, Illinois > Elmwood Park
+Norris, Tennessee > Clinton
+North Attleboro, Massachusetts > Attleboro
+North Barrington, Illinois > Palatine
+North Bend, Washington > Issaquah
+North Branford, Connecticut > North Haven
+North Bridgton, Maine > Auburn
+North Chili, New York > Greece
+North Hudson, Wisconsin > Menomonie
+North Kingstown, Rhode Island > Kingston
+North Liberty, Iowa > Coralville
+North Oaks, Minnesota > Shoreview
+North Port, Florida > Port Charlotte
+North Reading, Massachusetts > Woburn
+North Wales, Pennsylvania > Lansdale
+Northampton, Pennsylvania > Fullerton
+Northboro, Iowa > Shenandoah
+Northfield, Minnesota > Faribault
+Northfield, New Jersey > Pleasantville
+Norwell, Massachusetts > Weymouth
+O'Fallon, Illinois > Collinsville
+Oakhurst, New Jersey > Asbury Park
+Oakland, New Jersey > Wayne
+Oakville, Canada > Toronto
+Oceanport, New Jersey > Long Branch
+Odessa, Florida > Greater Northdale
+Ohatchee, Alabama > Southside
+Old Saybrook, Connecticut > New London
+Old Tappan, New Jersey > Dumont
+Olena, Ohio > Norwalk
+Olympia Fields, Illinois > Park Forest
+Olyphant, Pennsylvania > Dunmore
+Ona, West Virginia > Barboursville
+Opa Locka, Florida > Opa-locka
+Orangefield, Texas > Bridge City
+Orchard Park, New York > Lackawanna
+Orefield, Pennsylvania > Fullerton
+Oregon, Illinois > Rockford
+Orleans, Canada > Toronto
+Orono, Minnesota > Minnetonka
+Osyka, Mississippi > McComb
+Othello, Washington > Moses Lake
+Ottawa Hills, Ohio > Toledo
+Ottawa, Canada > Toronto
+Oxford, Massachusetts > Worcester
+Oxford, Michigan > Auburn Hills
+Oxon Hill, Maryland > Hillcrest Heights
+PG County, Maryland > Forestville
+Pacific Grove, California > Monterey
+Paintsville, Kentucky > Pikeville
+Palm Desert, California > Cathedral City
+Palmyra, Virginia > Charlottesville
+Paradise, Texas > Azle
+Paris, Illinois > Charleston
+Park Hills, Missouri > Farmington
+Parker, Texas > Plano
+Parkesburg, Pennsylvania > Coatesville
+Parkland, Florida > Coral Springs
+Parksville, Canada > Toronto
+Parlin, New Jersey > Sayreville
+Parsippany, New Jersey > Morristown
+Patchogue, New York > East Patchogue
+Patterson, New York > West Point
+Pauline, South Carolina > Spartanburg
+Paulsboro, New Jersey > Camden
+Peachtree Corners, Georgia > Duluth
+Pearl River, Louisiana > Slidell
+Peaster, Texas > Weatherford
+Peckville, Pennsylvania > Dunmore
+Pedricktown, New Jersey > Camden
+Pelham, New Hampshire > Hudson
+Pelham, New York > Mount Vernon
+Pelzer, South Carolina > Piedmont
+Pemberton, New Jersey > Willingboro
+Pembroke, Massachusetts > Brockton
+Pendleton, South Carolina > Clemson
+Penryn, California > Roseville
+Peterstown, West Virginia > Princeton
+Philipsburg, Montana > Deer Lodge
+Pierson, Florida > DeLand
+Pikeville, North Carolina > Goldsboro
+Pilot Mountain, North Carolina > King
+Pinckneyville, Illinois > Carbondale
+Pine Hill, New Jersey > Lindenwold
+Pittsford, New York > Rochester
+Plain City, Ohio > Dublin
+Plainville, Massachusetts > Attleboro
+Pleasant Hill, Iowa > Altoona
+Pleasant Ridge, Michigan > Ferndale
+Poland, Ohio > Struthers
+Pomfret, Maryland > St. Charles
+Poplarville, Mississippi > Picayune
+Port Orchard, Washington > Bremerton
+Port Saint Joe, Florida > Panama City
+Port Saint Lucie, Florida > Port St. Lucie
+Portageville, Missouri > Kennett
+Portal, Georgia > Statesboro
+Potts Camp, Mississippi > Holly Springs
+Pottsboro, Texas > Denison
+Powdersville, South Carolina > Welcome
+Prairie City, Iowa > Newton
+Prairie View, Texas > Katy
+Prentiss, Mississippi > Magee
+Prescott, Wisconsin > Menomonie
+Prince George County, Maryland > Forestville
+Princeton, Minnesota > Anoka
+Princeville, Illinois > Peoria
+Proctorville, Ohio > Ironton
+Prospect Park, Pennsylvania > Darby Township
+Prospect, Connecticut > Naugatuck
+Prosser, Washington > Sunnyside
+Providence, Utah > North Logan
+Purcellville, Virginia > Leesburg
+Putnam Valley, New York > Peekskill
+Quartz Hill, California > Lancaster
+Quebec City, Canada > Toronto
+Queens Village, New York > Floral Park
+Ramey, Minnesota > St. Cloud
+Ramseur, North Carolina > Asheboro
+Randolph, Minnesota > Lakeville
+Randolph, New Jersey > Morristown
+Rathdrum, Idaho > Hayden
+Raymond, Mississippi > Clinton
+Reading, Massachusetts > Woburn
+Red Bank, New Jersey > Long Branch
+Red Bay, Alabama > Hamilton
+Red Cloud, Nebraska > Hastings
+Red Lion, Pennsylvania > York
+Red Lodge, Montana > Laurel
+Redmond, Utah > Richfield
+Reevesville, South Carolina > Walterboro
+Reseda, California > Beverly Hills
+Richlands, North Carolina > Half Moon
+Richmond, Illinois > Crystal Lake
+Richton Park, Illinois > Park Forest
+Richton, Mississippi > Petal
+Ridgefield, Connecticut > Danbury
+Ridgeland, South Carolina > Laurel Bay
+Ridgeway, South Carolina > Dentsville
+Ridgeway, Virginia > Martinsville
+River Edge, New Jersey > New Milford
+Robbinsville, North Carolina > Cullowhee
+Rochelle Park, New Jersey > Lodi
+Rochester, Illinois > Springfield
+Rockaway, New Jersey > Morristown
+Rockville, Virginia > Tuckahoe
+Rocky Hill, Connecticut > Wethersfield
+Rogersville, Alabama > Athens
+Rollinsford, New Hampshire > Somersworth
+Rose Hill, Kansas > Derby
+Rose Hill, North Carolina > Clinton
+Rosebud, Texas > Temple
+Rosharon, Texas > Alvin
+Rossford, Ohio > Maumee
+Rowley, Massachusetts > Beverly
+Roy, Washington > Fort Lewis
+Royal Palm Beach, Florida > Wellington
+Rumson, New Jersey > Long Branch
+Runnells, Iowa > Altoona
+Rustburg, Virginia > Timberlake
+Rutland, Massachusetts > Worcester
+Rye, New York > Port Chester
+Saco, Montana > Glasgow
+Saddle Brook, New Jersey > Elmwood Park
+Saddle River, New Jersey > Ridgewood
+Sagamore Hills, Ohio > Brecksville
+Saint Bernard, Louisiana > Poydras
+Saint Clair Shores, Michigan > St. Clair Shores
+Saint Cloud, Florida > St. Cloud
+Saint Francisville, Louisiana > New Roads
+Saint Louis Park, Minnesota > St. Louis Park
+Saint Martinville, Louisiana > St. Martinville
+Saint Marys, Ohio > St. Marys
+Saint Peters, Missouri > St. Peters
+Saint Petersburg, Florida > St. Petersburg
+Saint Rose, Louisiana > St. Rose
+Saint Simons Island, Georgia > St. Simons
+Saint Stephen, South Carolina > Moncks Corner
+Salem, New Hampshire > Derry
+San Marino, California > San Gabriel
+Sanderson, Florida > Lakeside
+Sandersville, Georgia > Wrightsville
+Sandy Hook, Connecticut > Bethel
+Sandy Spring, Maryland > Olney
+Santa Clara, Utah > St. George
+Santa Claus, Indiana > Tell City
+Santa Rosa Beach, Florida > Niceville
+Scranton, Iowa > Carroll
+Seekonk, Massachusetts > Attleboro
+Sellersville, Pennsylvania > Lansdale
+Selma, Texas > Universal City
+Seneca, Kansas > Hiawatha
+Seymour, Connecticut > Ansonia
+Shallotte, North Carolina > Long Beach
+Shamong, New Jersey > Lindenwold
+Shaw, Mississippi > Cleveland
+Shawnee Mission, Kansas > Mission
+Shell, Wyoming > Greybull
+Sherman, Illinois > Springfield
+Sherwood, Oregon > Tualatin
+Shiloh, Illinois > Belleville
+Shoreham, New York > Coram
+Shorewood, Illinois > Joliet
+Shrewsbury, Massachusetts > Worcester
+Shrewsbury, New Jersey > Long Branch
+Silver Lake, Wisconsin > Kenosha
+Silverton, Oregon > Hayesville
+Slatington, Pennsylvania > Fullerton
+Sleepy Hollow, New York > Ossining
+Smithfield, Rhode Island > Greenville
+Smithfield, Virginia > Newport News
+Solon, Iowa > Coralville
+Somers Point, New Jersey > Pleasantville
+Sonoma, California > Napa
+Sorrento, Florida > Apopka
+Souderton, Pennsylvania > Lansdale
+South Dartmouth, Massachusetts > New Bedford
+South Daytona, Florida > Daytona Beach
+South Fulton, Georgia > Union City
+South Fulton, Tennessee > Union City
+South Lebanon, Ohio > Lebanon
+South Ozone Park, New York > Woodmere
+South Paris, Maine > Auburn
+South Pittsburg, Tennessee > Signal Mountain
+South River, New Jersey > East Brunswick
+South Weber, Utah > South Ogden
+South Windsor, Connecticut > East Hartford
+Southborough, Massachusetts > Marlborough
+Southington, Connecticut > Bristol
+Southwest Ranches, Florida > Pembroke Pines
+Spanish Fort, Alabama > Daphne
+Sparta, New Jersey > West Milford
+Spencer, North Carolina > Salisbury
+Spokane Valley, Washington > Opportunity
+Spring Hill, Tennessee > Columbia
+Spring Valley, Ohio > Xenia
+Springtown, Texas > Azle
+St. Catharines, Canada > Toronto
+St. James, Louisiana > Donaldsonville
+St. Lambert, Canada > Toronto
+St. Marie, Canada > Toronto
+St. Mary's, Georgia > St. Marys
+St. Matthews, South Carolina > Brookdale
+St. Thomas, Canada > Toronto
+Staatsburg, New York > Kingston
+Stanton, Tennessee > Brownsville
+Stephens City, Virginia > Winchester
+Sterling, Illinois > Freeport
+Stillwater, Canada > Toronto
+Stockholm, New Jersey > West Milford
+Stone Ridge, Virginia > Chantilly
+Stony Brook, New York > Centereach
+Storthoaks, Canada > Toronto
+Sturbridge, Massachusetts > Worcester
+Succasunna, New Jersey > Morristown
+Suffield, Connecticut > Windsor Locks
+Sugar Grove, Illinois > Aurora
+Summit County, Colorado > Evergreen
+Sumrall, Mississippi > West Hattiesburg
+Sunflower, Mississippi > Indianola
+Superior, Colorado > Louisville
+Surrey, Canada > Toronto
+Swarthmore, Pennsylvania > Woodlyn
+Sweet Water, Alabama > Thomasville
+Talco, Texas > Mount Pleasant
+Tarentum, Pennsylvania > Lower Burrell
+Tarzana, California > Beverly Hills
+Tazewell, Virginia > Marion
+Tea, South Dakota > Sioux Falls
+Tega Cay, South Carolina > Fort Mill
+Temple, Pennsylvania > Reading
+Teterboro, New Jersey > Lodi
+Third Lake, Illinois > Libertyville
+Thrall, Texas > Taylor
+Tiburon, California > San Francisco
+Tinton Falls, New Jersey > Asbury Park
+Tokio, North Dakota > Devils Lake
+Tolland, Connecticut > Storrs
+Toomsboro, Georgia > Milledgeville
+Topsfield, Massachusetts > Beverly
+Toronto, Ohio > Steubenville
+Towaco, New Jersey > Wayne
+Townville, South Carolina > Seneca
+Trinity, Alabama > Decatur
+Trois Rivieres, Canada > Toronto
+Tunica, Mississippi > Senatobia
+Turner, Maine > Lewiston
+Tyngsboro, Massachusetts > Chelmsford
+Union Grove, Alabama > Arab
+Upper Saddle River, New Jersey > Ridgewood
+Vacherie, Louisiana > Reserve
+Valley Glen, California > Burbank
+Valley Springs, California > Lodi
+Valliant, Oklahoma > Idabel
+Vauxhall, New Jersey > Maplewood
+Venetia, Pennsylvania > South Park
+Vernon Hills, Illinois > Mundelein
+Vernon, Canada > Toronto
+Vernon, Connecticut > East Hartford
+Verona, New Jersey > Montclair
+Villanova, Pennsylvania > Radnor Township
+Vineyard Haven, Massachusetts > New Bedford
+Volin, South Dakota > Yankton
+Voorhees, New Jersey > Lindenwold
+Wacissa, Florida > Tallahassee
+Wakefield, Rhode Island > Narragansett Pier
+Waldwick, New Jersey > Ridgewood
+Wales, Wisconsin > Waukesha
+Walker, Louisiana > Denham Springs
+Wall, New Jersey > Asbury Park
+Wallingford, Pennsylvania > Woodlyn
+Walls, Mississippi > Horn Lake
+Walnut, Illinois > East Moline
+Walworth, Wisconsin > Beloit
+Wappingers Falls, New York > Poughkeepsie
+Warren, New Jersey > North Plainfield
+Washington, Illinois > East Peoria
+Waterford, Virginia > Leesburg
+Watertown, Connecticut > Waterbury
+Waterville, Ohio > Perrysburg
+Wauchula, Florida > Fort Meade
+Wayland, Iowa > Washington
+Wayland, Massachusetts > Natick
+Waynesboro, Georgia > Fort Gordon
+Weatherly, Pennsylvania > Hazleton
+Webb, Alabama > Dothan
+Wellford, South Carolina > Greer
+Wellsville, Ohio > East Liverpool
+Wessington Springs, South Dakota > Huron
+West Boylston, Massachusetts > Worcester
+West Branch, Iowa > Iowa City
+West Carson, California > Carson
+West Deptford, New Jersey > Camden
+West Grove, Pennsylvania > Coatesville
+West Harrison, New York > Harrison
+West Hills, California > Simi Valley
+West Newbury, Massachusetts > Haverhill
+West Park, Florida > Hollywood
+West St. Paul, Canada > Toronto
+Westampton, New Jersey > Willingboro
+Westchester, New York > Ossining
+Westhampton Beach, New York > Shirley
+Weston, Massachusetts > Waltham
+Wharton, New Jersey > Morristown
+White Oak, Pennsylvania > McKeesport
+White Plains, Maryland > St. Charles
+Whitesboro, New York > Utica
+Wildomar, California > Hemet
+Williamstown, New Jersey > Lindenwold
+Williston Park, New York > Mineola
+Williston, Vermont > South Burlington
+Willow Park, Texas > Weatherford
+Wilton, Connecticut > Westport
+Winchester, Massachusetts > Woburn
+Windber, Pennsylvania > Johnstown
+Windermere, Florida > Winter Garden
+Windsor, California > Santa Rosa
+Wingate, Pennsylvania > University Park
+Winhall, Vermont > Springfield
+Winterset, Iowa > West Des Moines
+Winterville, North Carolina > Ayden
+Wolcott, Connecticut > Waterbury
+Wonder Lake, Illinois > Zion
+Woodbine, Georgia > Brunswick
+Woodbine, Iowa > Harlan
+Woodbridge, Canada > Toronto
+Woodbury Heights, New Jersey > Lindenwold
+Woodbury, Connecticut > Waterbury
+Woodstock, Connecticut > Storrs
+Wray, Colorado > Sterling
+Wrentham, Massachusetts > Attleboro
+Wyandanch, New York > Deer Park
+Wyckoff, New Jersey > Hawthorne
+Wynantskill, New York > Troy
+Wyndmoor, Pennsylvania > Willow Grove
+Yardley, Pennsylvania > Levittown
+Yelm, Washington > Lacey
+York, Alabama > Demopolis
+Yorktown Heights, New York > Peekskill
+Yorktown, Virginia > Gloucester Point
+Youngsville, Louisiana > Lafayette
+Youngsville, North Carolina > Wake Forest
+# by hand
+Barbers Hill, Texas > Baytown
+Bertrandville, Louisiana > New Orleans
+Braswell, Texas > Denton
+Briggs Chaney, Maryland > Silver Spring
+Bristol, Wisconsin > Kenosha
+Buffalo, Minnesota > Minneapolis
+Central York, Pennsylvania > York
+Cranberry, Pennsylvania > Pittsburgh
+Dinwiddle, Virginia > Petersburg
+Dixie, Georgia > Thomasville
+East Pennsboro, Pennsylvania > Harrisburg
+Fall City, Washington > Issaquah
+Florida, New York > Middletown
+Ft. Lauderhill, Florida > Lauderhill
+Glenwood, Maryland > Columbia
+Grayslake, Illinois > Waukegan
+Gwinnett, Georgia > Lawrenceville
+Highland, New York > Poughkeepsie
+Kapahulu, Hawaii > Honolulu
+Kennedy Heights, Louisiana > New Orleans
+Kings Mills, Ohio > Mason
+Lagrange, Illinois > Chicago
+Lake George, New York > Glens Falls
+Lake In The H, Illinois > Crystal Lake
+Lake Minneola, Florida > Orlando
+Lawrence Township, New Jersey > Trenton
+Lehigh, Florida > Lehigh Acres
+Lincolnshire, Illinois > Buffalo Grove
+Martinsville, Louisiana > New Iberia
+Mccalla, Alabama > Bessemer
+Mccomb, Mississippi > McComb
+Mcdonald, Pennsylvania > Pittsburgh
+Mckees Rocks, Pennsylvania > Pittsburgh
+Mckeesport, Pennsylvania > McKeesport
+Mckenzie, Tennessee > Jackson
+Moreno, California > Moreno Valley
+New Paltz, New York > Poughkeepsie
+Newton, Virginia > Richmond
+Northwest, District of Columbia > Washington
+O' Fallon, Missouri > O'Fallon
+Ocean Township, New Jersey > Long Branch
+Ozwitt, Michigan > Detroit
+Papakolea, Hawaii > Honolulu
+Parks, Louisiana > Lafayette
+Peters Township, Pennsylvania > Pittsburgh
+Pine Brook, New Jersey > Wayne
+Round Hill, Virginia > Leesburg
+Saint Michael, Minnesota > Minneapolis
+Sawdust, Florida > Tallahassee
+Straight Bayou, Mississippi > Greenville
+Warrington, Pennsylvania > Philadelphia
+Weber, Utah > Ogden
+West Cocoa, Florida > Cocoa
+West Philadelphia, Pennsylvania > Philadelphia
+White Oaks, Maryland > Silver Spring
+Wilkes-barre, Pennsylvania > Wilkes-Barre
+Windemere, Florida > Orlando
+Grove Heights, Minnesota > Inver Grove Hts

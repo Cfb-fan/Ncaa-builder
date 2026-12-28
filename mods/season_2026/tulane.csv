@@ -1,0 +1,75 @@
+# Tulane 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: TJ Smith, Jaylin Lucas, Maurice Turner, Garrett Mmahat, Bredell Richardson
+# PR: Jaylin Lucas, Seth Gale, Maurice Turner, Garrett Mmahat, Bredell Richardson
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Kadin,Semonza,QB,JR,2,5-11,195,73,Mission Viejo,California
+11,Trace,Johnson,QB,FR,0,6-1,194,70,Laguna Niguel,California
+9,Zeon,Gremillion,QB,SR,2,6-3,220,66,Baton Rouge,Louisiana
+0,Maurice,Turner,HB,SR,2,5-10,196,76,Nicholls,Georgia
+6,Johnnie,Daniels,HB,SR,2,5-10,209,74,Crystal Springs,Mississippi
+12,Jaylin,Lucas,HB,SR,2,5-9,174,74,Houma,Louisiana
+21,DJ,Dugar,HB,FR,2,6-1,212,66,Leander,Texas
+20,Gabe,Mocek,HB,FR,2,6-0,221,66,Lafayette,Louisiana
+2,Destyn,Hill,WR,JR,2,6-1,191,82,Algiers,Louisiana
+5,Anthony,Stephens,WR,SR,2,5-10,178,71,Springfield,Ohio
+16,Garrett,Mmahat,WR,SR,2,6-0,197,71,New Orleans,Louisiana
+8,Bredell,Richardson,WR,SO,2,6-1,197,68,Tampa,Florida
+1,Zycarl,Lewis Jr.,WR,SO,2,5-10,170,67,Venice,Florida
+17,Oliver,Mitchell Jr.,WR,SO,0,6-1,185,67,New Orleans,Louisiana
+82,KeyShaun,Coleman,WR,FR,0,6-4,200,66,Madison,Mississippi
+26,Walker,Davis,WR,SO,2,6-0,200,66,Dallas,Texas
+28,Seth,Gale,WR,SO,2,5-10,171,66,Baton Rouge,Louisiana
+19,Dawson,Johnson,TE,SO,2,6-3,232,72,Denver,Colorado
+87,Cameron,Roberts,TE,FR,2,6-5,237,69,Opa-Locka,Florida
+86,Gabe,Lovorn,TE,SO,0,6-4,241,67,Medina,Tennessee
+22,Jakson,Judge,TE,JR,2,6-1,209,66,Jacksonville,Florida
+55,Dominic,Steward,LT,SO,2,6-5,280,75,Atlanta,Georgia
+58,Ryan,Mickow,LT,JR,2,6-7,311,66,Broward County,Florida
+77,Darion,Reed,LT,JR,2,6-7,314,66,Fort Worth,Texas
+76,Gresham,Perry,LG,FR,2,6-4,322,74,Lafayette,Louisiana
+71,Riley,Rushing,LG,JR,0,6-4,322,70,Milton,Georgia
+60,Gavin,Marks,C,SO,0,6-3,297,75,Wendell,North Carolina
+75,Colin,O'Carroll,C,SO,2,6-2,291,65,Tampa,Florida
+51,John,Bock II,RG,SR,2,6-3,316,76,Fort Lauderdale,Florida
+67,Tylan,George,RG,FR,0,6-3,319,67,West Monroe,Louisiana
+78,Reese,Baker,RT,SO,2,6-5,292,75,Madison,Alabama
+52,Tristen,Fortenberry,RT,SO,2,6-6,315,69,Pascagoula,Mississippi
+59,Andre,Amos Jr.,RT,FR,0,6-5,335,65,Germantown,Tennessee
+99,Josh,Lewis,LE,FR,2,6-5,260,73,Gonzales,Louisiana
+51,Reshad,Sterling,LE,FR,2,6-3,271,70,Lutcher,Louisiana
+58,Cayden,Dees,LE,FR,0,6-3,259,68,Montgomery,Alabama
+48,Jah'rie,Garner,RE,JR,2,6-3,234,75,New Orleans,Louisiana
+40,Warren,Roberts Jr.,RE,FR,2,6-2,219,73,New Orleans,Louisiana
+10,Gerrod,Henderson,RE,SR,2,6-2,267,66,Spring,Texas
+45,Ed,Smith IV,DT,SR,2,6-3,306,82,Tuscaloosa,Alabama
+70,Kameron,Hamilton,DT,SR,2,6-4,294,75,Zachary,Louisiana
+96,Geordan,Guidry,DT,SO,2,6-2,282,72,Ruston,Louisiana
+90,Jordyn,Crites,DT,FR,0,6-7,274,69,Friendswood,Texas
+98,PaLanding,Drammeh,DT,FR,2,6-2,292,67,Hoover,Alabama
+94,Derrick,Shepard Jr.,DT,SR,2,6-3,313,67,Dayton,Ohio
+2,Dickson,Agu,LOLB,JR,2,6-2,223,84,Geismer,Louisiana
+42,Makai,Williams,MLB,SR,0,6-1,231,84,Cibolo,Texas
+13,Kajuan,Banks,MLB,SR,2,5-10,189,69,Tallahassee,Florida
+44,Jean Claude,Joseph III,MLB,JR,2,6-0,223,69,Covington,Georgia
+24,Michael,Igbinoghene,MLB,FR,2,5-10,198,66,Trussville,Alabama
+54,Jeffrey,Curtis,MLB,FR,0,5-9,199,66,River Ridge,Louisiana
+11,Dalton,Hughes,ROLB,SR,2,6-3,226,70,Tupelo,Mississippi
+12,Anthony,Rogers,CB,SO,2,5-11,176,82,Laurel,Mississippi
+5,E'zaiah,Shine,CB,SO,2,6-1,201,74,Daytona Beach,Florida
+9,LJ,Green,CB,JR,2,5-10,172,69,Montgomery,Alabama
+21,Macho,Stevenson,CB,JR,2,6-1,187,69,Shreveport,Louisiana
+22,Justin,Agu,CB,SR,2,6-2,190,66,Prairieville,Louisiana
+0,Shaun,Nicholas,CB,JR,0,6-4,196,66,Harvey,Louisiana
+36,Lawrence,Moton,CB,FR,0,6-4,186,66,Kathleen,Georgia
+7,Kevin,Adams III,FS,JR,2,5-10,195,82,Destrehan,Louisiana
+3,TJ,Smith,FS,SR,2,5-10,183,75,Arlington,Texas
+8,Joshua,Moore,FS,JR,2,6-2,202,74,League City,Texas
+6,Josh,Sims,FS,FR,2,6-0,192,66,Nashville,Tennessee
+1,Jack,Tchienchou,SS,JR,2,5-10,192,76,Atlanta,Georgia
+27,Chase,Green,SS,SO,2,5-10,200,69,Largo,Florida
+26,Dorion,Jackson,SS,JR,2,6-2,211,66,Wetumpka,Alabama
+35,Cooper,Helmke,K,FR,2,6-3,202,78,Metairie,Louisiana
+96,Jackson,Courville,K,JR,2,5-10,184,68,Centerville,Ohio
+34,William,Hudlow,P,JR,2,5-11,215,80,New Orleans,Louisiana

@@ -1,0 +1,75 @@
+# Ohio State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Legend Bey, Devin McCuin, Kyle Parker, Chris Henry Jr., Phillip Bell
+# PR: Brandon Inniss, Phillip Bell, Cam Calhoun, Kyle Parker, Chris Henry Jr.
+no,first,last,pos,class,rs,height,weight,ovr,town,state,speed
+10,Julian,Sayin,QB,SO,2,6-1,214,90,Carlsbad,California
+13,Luke,Fahey,QB,FR,0,5-11,206,87,Mission Viejo,California
+9,Tavien,St. Clair,QB,FR,2,6-4,235,74,Bellefontaine,Ohio
+25,Bo,Jackson,HB,SO,0,6-0,218,93,Cleveland,Ohio
+24,Ja'Kobi,Jackson,HB,SR,2,6-0,219,79,Pensacola,Florida
+32,Isaiah,West,HB,SO,0,5-10,222,79,Philadelphia,Pennsylvania
+2,Legend,Bey,HB,FR,0,5-10,195,75,Forney,Texas
+29,Favour,Akih,HB,FR,0,5-11,197,74,Delaware,Ohio
+4,Jeremiah,Smith,WR,JR,0,6-4,222,96,Miami Gardens,Florida,=97
+3,Devin,McCuin,WR,SR,0,6-0,195,81,Jacksonville,Texas
+5,Kyle,Parker,WR,JR,2,5-10,198,80,Allen,Texas
+15,Chris,Henry Jr.,WR,FR,0,6-5,211,78,Santa Ana,California
+7,Phillip,Bell,WR,FR,2,6-1,195,76,Mission Viejo,California
+11,Brock,Boyd,WR,FR,0,6-1,196,76,Southlake,Texas
+0,Brandon,Inniss,WR,SR,0,6-0,197,76,Hollywood,Florida
+6,Jerquaden,Guilford,WR,FR,0,6-3,195,73,Fort Wayne,Indiana
+82,David,Adolph,WR,SR,2,6-5,210,71,Dublin,Ohio
+83,Nate,Roberts,TE,SO,0,6-5,240,82,Washington,Oklahoma
+86,Mason,Williams,TE,JR,2,6-4,246,79,Mogadore,Ohio
+88,Maxence,LeBlanc,TE,SO,2,6-4,246,74,Chattanooga,Tennessee
+84,Hunter,Welcing,TE,SR,2,6-3,248,74,Deer Park,Illinois
+67,Austin,Siereveld,LT,JR,2,6-5,327,88,Liberty Township,Ohio
+74,Carter,Lowe,LT,FR,2,6-5,318,77,Toledo,Ohio
+73,Vasean,Washington,LT,SR,2,6-5,310,72,Springfield,Ohio
+51,Luke,Montgomery,LG,SR,0,6-5,313,93,Findlay,Ohio
+62,Joshua,Padilla,LG,JR,2,6-3,301,79,Huber Heights,Ohio
+75,Carson,Hinzman,C,SR,2,6-5,301,84,Hammond,Wisconsin
+68,Mason,Wilhelm,C,FR,0,6-3,309,76,Lakewood,Ohio
+76,Jake,Cook,RG,FR,2,6-4,310,83,Westerville,Ohio
+58,Gabe,VanSickle,RG,SO,2,6-5,320,78,Coopersville,Michigan
+69,Ian,Moore,RT,SO,2,6-6,315,84,New Palestine,Indiana
+70,Phillip,Daniels,RT,JR,2,6-5,312,79,Cincinnati,Ohio
+72,Deontae,Armstrong,RT,SO,2,6-7,310,73,Elyria,Ohio
+2,Kenyatta,Jackson Jr.,LE,SR,2,6-6,263,87,Hollywood,Florida
+12,Beau,Atkinson,LE,SR,2,6-6,260,78,Raleigh,North Carolina
+34,Khary,Wilder,LE,FR,0,6-4,257,78,Gardena,California
+4,Qua,Russaw,RE,JR,2,6-2,244,84,Montgomery,Alabama
+9,Zion,Grady,RE,SO,0,6-4,262,77,Enterprise,Alabama
+44,Epi,Sitanilei,RE,FR,2,6-4,258,75,Bellflower,California
+96,Eddrick,Houston,DT,JR,0,6-3,304,88,Buford,Georgia
+55,John,Walker,DT,JR,2,6-3,302,84,Kissimmee,Florida
+94,Jason,Moore,DT,JR,2,6-6,316,80,Hyattsville,Maryland
+3,James,Smith,DT,SR,0,6-3,306,78,Montgomery,Alabama
+53,Will,Smith Jr.,DT,JR,2,6-3,303,78,Dublin,Ohio
+5,Riley,Pettijohn,LOLB,SO,0,6-2,235,85,McKinney,Texas
+41,Braxton,Rembert,LOLB,FR,0,6-5,215,74,Hoschton,Georgia
+14,Christian,Alliegro,MLB,SR,0,6-4,245,84,Darien,Connecticut
+26,Payton,Pierce,MLB,JR,0,6-1,232,84,Lucas,Texas
+20,Cincere,Johnson,MLB,FR,0,6-3,237,75,Cleveland,Ohio
+23,Garrett,Stover,MLB,JR,0,6-1,228,73,Sunbury,Ohio
+33,Eli,Lee,MLB,FR,2,6-3,237,71,Akron,Ohio
+17,Tarvos,Alford,ROLB,SO,0,6-1,237,79,Port St. Lucie,Florida
+36,CJ,Sanna,ROLB,FR,0,6-2,235,73,Lewis Center,Ohio
+7,Jermaine,Mathews Jr.,CB,SR,0,5-11,195,85,Cincinnati,Ohio
+6,Devin,Sanchez,CB,SO,0,6-2,199,84,Houston,Texas
+25,Jay,Timmons,CB,FR,0,5-11,191,83,Gibsonia,Pennsylvania
+18,Cam,Calhoun,CB,JR,2,6-0,176,78,Cincinnati,Ohio
+24,Dominick,Kelly,CB,SO,0,6-2,193,77,St. Petersburg,Florida
+15,Jordan,Thomas,CB,FR,0,6-1,198,75,Oradell,New Jersey
+21,Brenten,Jones,CB,SR,2,6-2,216,75,Steubenville,Ohio
+8,Jaylen,McClain,FS,JR,0,6-0,203,88,Rahway,New Jersey
+10,Leroy,Roker III,FS,SO,2,6-0,202,77,Fort Myers,Florida
+11,Terry,Moore,FS,SR,2,6-0,200,75,Washington,North Carolina
+1,Earl,Little Jr.,SS,SR,2,6-0,203,89,Fort Lauderdale,Florida
+28,Simeon,Caldwell,SS,FR,0,6-2,210,76,Jacksonville,Florida
+16,Blaine,Bradford,SS,FR,0,6-1,212,73,Baton Rouge,Louisiana
+96,Connor,Hawkins,K,SO,2,6-1,200,89,Austin,Texas
+92,Cooper,Peterson,K,FR,0,6-0,214,76,Charlotte,North Carolina
+42,Joe,McGuire,P,JR,2,6-2,209,82,Melbourne Victoria,Australia

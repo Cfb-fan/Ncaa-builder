@@ -1,0 +1,70 @@
+# Indiana State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+18,Brady,Allen,QB,JR,0,6-6,225,70,Fort Branch,Indiana
+2,Elijah,Owens,QB,JR,0,6-2,225,69,Jacksonville,Illinois
+16,John,Bargen,QB,FR,0,6-5,195,61,Bloomington,Indiana
+25,Aaron,Ball,HB,SO,0,5-11,205,63,Chicago,Illinois
+20,Max,McCool,HB,SO,0,6-1,215,61,Newburgh,Indiana
+5,Zechariah,Prince,HB,JR,0,6-2,210,60,Cross Plains,Tennessee
+24,Manny,Ellis,HB,FR,0,5-7,170,58,St. Louis,Missouri
+3,Deion,Brown,HB,JR,0,5-9,195,58,St. Louis,Missouri
+83,Jayden,Reed,WR,FR,0,6-0,175,73,St. Louis,Missouri
+17,Keshon,Singleton,WR,SO,0,6-1,205,68,Springfield,Illinois
+14,BJ,Wuest,WR,JR,0,6-1,195,65,Danville,Indiana
+12,Torey,French,WR,SO,0,5-9,185,61,Zion,Illinois
+82,Dane,Pardridge,WR,JR,0,6-1,190,60,Dekalb,Illinois
+81,Thomas,Amankwaa,WR,SR,0,6-0,205,60,Hillsborough,New Jersey
+9,Tyler,Stewart,WR,JR,0,5-10,190,59,Gray,Georgia
+19,Willy,Suarez,WR,SO,0,5-11,195,58,Tampa,Florida
+7,Britten,Traylor,WR,JR,0,6-0,190,58,Potts Camp,Mississippi
+84,Jaylan,Johnson,TE,FR,0,6-3,225,64,Seymour,Indiana
+11,Tyler,Nansel,TE,SR,0,6-4,225,62,Bozeman,Montana
+88,Jack,Young Jr.,TE,SR,0,6-3,240,60,Champaign,Illinois
+8,Jacob,Soley,TE,FR,0,6-4,250,59,Crown Point,Indiana
+54,Zeshaun,Hudson,LT,JR,0,6-7,350,65,Clarksville,Tennessee
+77,Fernando,Garcia,LT,JR,0,6-6,270,62,Fountain Valley,California
+75,Drew,Page,LG,SR,0,6-4,310,69,Noblesville,Indiana
+51,Gabe,Winans,LG,JR,0,6-3,305,64,Paris,Illinois
+50,Prinz,Guitian,C,SR,0,6-4,300,67,Union City,New Jersey
+67,Jordan,Solofa-Fatu,C,JR,0,6-3,300,64,San Francisco,California
+72,Julian,Young,RG,JR,0,6-4,310,65,Spring Valley,California
+64,Jacek,Blaszynski,RG,JR,0,6-3,305,64,Lemont,Illinois
+69,Justice,Musser,RT,SR,0,6-5,285,66,Bristol,Tennessee
+68,Zach,Simpson,RT,JR,0,6-5,300,64,Collinsville,Mississippi
+18,Peter,Eyabi,LE,SR,0,6-2,260,67,San Diego,California
+25,Robert,Beasley,LE,SO,0,6-1,265,65,Indianapolis,Indiana
+29,Jamere,Pendleton,LE,FR,0,6-2,235,60,Chicago,Illinois
+3,Jayden,Childers,RE,SR,0,6-3,240,70,Carmel,Indiana
+6,Kolten,Gajewski,RE,SR,0,6-5,265,65,Nashville,Illinois
+35,Kaleb,Harris,RE,SO,0,6-3,255,65,Evansville,Indiana
+93,Mason,Knipp,DT,SO,0,6-2,295,67,Waterloo,Iowa
+98,Bryce,Patterson,DT,JR,0,6-3,280,66,Brownsburg,Indiana
+52,Mason,Keifer,DT,SO,0,6-2,280,64,Brownsburg,Indiana
+55,Charlie,Leota,DT,SR,0,6-2,325,61,Auckland,-
+95,Emilio,Diaz,DT,SR,0,6-1,290,60,Lancaster,Pennsylvania
+36,Alex,Rose,LOLB,JR,0,6-0,220,75,Terre Haute,Indiana
+15,DJ,Griffith,LOLB,SR,0,6-0,225,63,Louisville,Kentucky
+42,Braxton,Sampson,MLB,SR,0,6-2,225,76,Brazil,Indiana
+0,Lovell,Vereen II,MLB,JR,0,6-0,220,63,Jacksonville,Florida
+30,Kaden,Gajewski,MLB,JR,0,6-3,215,59,Nashville,Illinois
+38,Brandon,Lynch,MLB,SO,0,6-1,210,59,Mishawaka,Indiana
+43,Braydon,Durham,MLB,SO,0,6-0,220,58,Santa Claus,Indiana
+16,Micah,McNair,ROLB,SO,0,6-1,225,66,Joliet,Illinois
+41,Luke,Karras,ROLB,FR,0,6-3,220,59,Casey,Illinois
+10,Arison,Walker,CB,SO,0,5-8,175,67,Aliquippa,Pennsylvania
+9,Anthony,Walk Jr.,CB,SR,0,6-0,185,65,Detroit,Michigan
+19,Zakiese,Smith,CB,FR,0,5-10,170,63,St. Louis,Missouri
+32,Gavin,Hagan,CB,FR,0,6-1,185,60,Lockport,Illinois
+2,Jerome,Robinson,CB,SR,0,5-11,180,59,Zachary,Louisiana
+21,Desmond,Palmer,CB,FR,0,6-0,185,58,New Palestine,Indiana
+39,Ashton,Drakeford,CB,FR,0,6-2,180,58,Danville,Kentucky
+23,Xavian,Andrews,FS,SR,0,6-1,190,74,Gaithersburg,Maryland
+17,Xavier,McIntyre,FS,JR,0,5-11,195,70,Cornelius,North Carolina
+12,Nate,Lindsey-Gill,FS,SR,0,5-10,195,65,Aliquippa,Pennsylvania
+7,CJ,Davis,FS,JR,0,5-10,195,64,Fort Wayne,Indiana
+4,Nic,Yatsko,SS,SO,0,6-1,200,72,Terre Haute,Indiana
+1,Devin,Johnson,SS,SR,0,6-1,195,69,Berea,Ohio
+22,Zach,Coleman,SS,FR,0,6-1,195,64,Chicago Heights,Illinois
+11,Jorge,Valdes,SS,JR,0,6-0,195,59,Fort Wayne,Indiana
+37,Sebastian,Lopez,K,JR,0,6-2,205,70,Fort Wayne,Indiana
+27,Niko,Martinovic,P,FR,0,6-1,180,68,Bentonville,Arkansas

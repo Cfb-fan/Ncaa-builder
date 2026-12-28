@@ -1,0 +1,75 @@
+# Central Michigan 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Justin Ruffin Jr., Brock Townsend, Shawn Foster II, Nasir Williams, Matthew McKenzie
+# PR: Justin Ruffin Jr., Shawn Foster II, Tysen Campbell, Nasir Williams, Matthew McKenzie
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Jadyn,Glasser,QB,SO,2,6-3,245,70,Nokomis,Florida
+7,Angel,Flores,QB,SR,2,6-1,210,69,Casa Grande,Arizona
+10,Marcus,Beamon,QB,SR,2,6-0,210,67,Philadelphia,Mississippi
+31,Jayden,Clerveaux,HB,JR,2,5-11,220,75,Everett,Massachusetts
+43,Nick,Woodford,HB,SO,0,5-9,220,72,Macon,Georgia
+24,Vaughn,Blue,HB,JR,2,5-11,205,67,Mount Pleasant,South Carolina
+2,Brock,Townsend,HB,SO,2,6-0,215,67,Caledonia,Michigan
+47,Jayel,Harris,HB,FR,0,5-11,185,66,Cincinnati,Ohio
+20,Langston,Lewis,WR,SR,2,6-0,195,70,Savannah,Georgia
+17,Braylen,Naves,WR,FR,2,6-1,200,69,Davison,Michigan
+9,Justin,Ruffin Jr.,WR,SO,0,5-9,180,69,Buckner,Kentucky
+3,Nasir,Williams,WR,SO,2,6-1,205,67,Tallahassee,Florida
+16,Shawn,Foster II,WR,JR,2,6-0,185,65,Grand Ledge,Michigan
+81,Tayte,Vanderleest,WR,JR,2,6-4,220,65,Muskegon,Michigan
+83,Da'Shon,Febres,WR,FR,0,6-0,195,65,Oviedo,Florida
+0,Kendall,Jones,WR,SR,0,6-2,180,65,Valrico,Florida
+6,Collin,Payne,WR,SR,2,6-2,210,65,Lake Forest,California
+88,Jaden,Allen,TE,SR,2,6-3,250,70,Sewell,New Jersey
+8,Rusty,VanWetzinga,TE,JR,2,6-1,235,66,Pleasant Valley,Iowa
+44,Lucas,Hoffmeyer,TE,FR,0,6-3,235,66,Wixon,Michigan
+46,Zack,Wagner,TE,FR,0,6-4,240,66,Washington,Michigan
+69,Jacob,Booth,LT,SR,2,6-5,295,75,Swartz Creek,Michigan
+58,John,Williams,LT,SR,2,6-5,290,69,San Jose,California
+77,Jack,Nolan,LT,FR,0,6-4,260,65,Arlington Heights,Illinois
+70,Jacob,Russell,LG,JR,2,6-4,300,75,Glen Ridge,New Jersey
+59,Brady,Ploucha,LG,SR,2,6-6,315,69,Allen Park,Michigan
+55,Losini,Maka,C,SR,2,6-2,315,82,Ewa,Hawaii
+72,Trevor,Swan,C,SR,2,6-6,300,69,Gilbert,Arizona
+60,John,Iannuzzi,RG,SR,2,6-4,320,75,Belmont,Massachusetts
+66,Matthew,Nehf,RG,JR,2,6-3,300,69,DeWitt,Michigan
+56,Nic,DiSanto,RG,SR,0,6-5,320,68,Wyandotte,Michigan
+76,Martin,Koivisto,RT,SR,2,6-7,295,86,Shakopee,Minnesota
+54,Triston,Pierre,RT,FR,2,6-4,270,67,Martinsburg,West Virginia
+67,Charlie,Mandabach,RT,FR,0,6-6,260,65,Greenwood,Indiana
+1,JJ,Douglas,LE,SO,0,6-5,250,74,Janesville,Wisconsin
+32,James,Reinbold,LE,SR,2,6-4,260,68,Anchorage,Alaska
+0,D.J.,Bennett,LE,SR,2,6-5,260,67,White Springs,Florida
+5,Korver,Demma,RE,JR,2,6-3,235,74,Gretna,Nebraska
+48,Nathan,VanTimmeren,RE,JR,2,6-5,235,71,Grand Rapids,Michigan
+33,Elijah,Reynolds,RE,FR,0,6-2,230,65,Holland,Michigan
+92,Jaxon,Cherry,DT,JR,0,6-1,265,76,Woodstock,Iowa
+96,Quavion,Bird,DT,SO,2,6-1,300,73,Lake Wales,Florida
+97,Max,Van Fleet,DT,SR,2,6-4,275,68,Concord. N.H.,-
+53,Collin,Stare,DT,FR,0,6-2,265,65,Mechanicsburg,Pennsylvania
+52,Dominique,Maiava,DT,SR,2,6-2,305,65,Pago Pago American Samoa,-
+35,Mayson,Hitchens,LOLB,SR,0,6-1,225,81,Anaheim,California
+34,Drew,Esper,LOLB,FR,0,6-1,225,71,Traverse City,Michigan
+40,Brett,McCalla,MLB,SR,2,6-4,225,78,Manhattan Beach,California
+30,Antonio,Cherry Jr.,MLB,SO,0,6-1,240,67,Hopewell,Virginia
+8,Victor,Earl,MLB,SO,2,6-2,225,65,Romeo,Michigan
+36,Jeremiah,McKenzie,MLB,FR,2,6-2,210,65,Starke,Florida
+11,Xavier,White,ROLB,JR,0,6-0,235,73,Los Angeles,California
+10,Jeremiah,Alston,ROLB,JR,2,6-0,230,66,Detroit,Michigan
+4,Jaion,Jackson,CB,JR,0,5-10,170,80,East St. Louis,Illinois
+12,Donavan,Philord,CB,SO,2,5-11,190,73,Miramar,Florida
+26,Matthew,McKenzie,CB,JR,0,6-3,200,72,West Palm Beach,Florida
+20,JaJuan,Jones,CB,FR,0,6-0,200,71,Detroit,Michigan
+23,Kyle,Krebs,CB,SR,2,6-0,185,68,Denver,Colorado
+43,Kameran,Hayward,CB,FR,0,6-1,180,66,Warren,Michigan
+21,Jamari,Allen,CB,JR,2,6-0,170,65,Detroit,Michigan
+19,Darrell,Bryant Jr.,FS,SR,2,5-11,210,76,Hampton,Virginia
+17,Coen,Ali,FS,SO,0,6-2,200,71,Yorba Linda,California
+27,Tysen,Campbell,FS,SO,2,5-11,175,65,Akron,Ohio
+14,Justin,Taylor,SS,JR,2,6-0,195,82,Chicago,Illinois
+37,Colton,Benaitis,SS,FR,0,6-2,195,65,Homer Glen,Illinois
+22,Nolan,Anderson,SS,FR,2,5-10,185,65,Menomonee Falls,Wisconsin
+38,Caden,VanHuis,K,FR,2,6-2,190,68,Holland,Michigan
+47,Braxton,Doak,K,FR,0,5-11,165,68,Green River,Wyoming
+18,Declan,Duley,P,JR,2,6-2,215,72,El Paso,Illinois

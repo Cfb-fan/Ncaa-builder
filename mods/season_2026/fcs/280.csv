@@ -1,0 +1,70 @@
+# Murray State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Collin,Shannon,QB,SR,0,6-1,210,74,Sevierville,Tennessee
+3,Baxter,Wright,QB,JR,0,6-2,210,62,Gainesville,Georgia
+4,Jim,Ogle,QB,JR,0,6-2,215,62,Jacksonville,Alabama
+5,Tyrell,Campbell,HB,JR,0,5-10,205,66,London,Canada
+30,Jawaun,Northington,HB,SR,0,5-9,225,64,Louisville,Kentucky
+9,Mykel,Allen,HB,JR,0,5-9,215,60,Batesville,Mississippi
+20,Cade,Fields,HB,SR,0,6-1,220,58,Fayetteville,Arkansas
+1,Dylan,Embry,HB,SO,0,5-11,205,58,Locust Fork,Alabama
+8,Jaxon,Potter,WR,SO,0,5-10,170,72,Decatur,Alabama
+13,Trey,Firestone,WR,SR,0,6-3,200,69,Zionsville,Indiana
+6,Dimitri,Howard,WR,SO,0,5-10,175,63,Birmingham,Alabama
+0,Kyle,Vaka,WR,JR,0,6-0,185,59,Johns Creek,Georgia
+17,Trace,Corum,WR,SR,0,6-0,175,58,Knoxville,Tennessee
+7,LJ,Green,WR,JR,0,6-0,160,58,Franklin,Georgia
+83,Trenton,Walker,WR,FR,0,6-3,190,58,Villa Park,Illinois
+87,Jack,Massey,WR,SO,0,5-9,175,57,Lynn Haven,Florida
+80,Alex,Swafford,WR,SO,0,6-1,155,57,Gadsden,Alabama
+12,Ty,Brown,TE,JR,0,6-4,240,62,Woodway,Texas
+85,Brooks,Kleinpeter,TE,SO,0,6-3,240,61,Savannah,Georgia
+18,Huseyin,Simsir,TE,JR,0,6-5,270,60,Sunderland,-
+43,Liam,Fordham,TE,JR,0,6-4,230,60,Portal,Georgia
+89,Chase,Golson,TE,FR,0,6-3,225,60,Atlanta,Georgia
+55,Kynjrick,Boyd,LT,SR,0,6-5,295,67,St. Louis,Missouri
+75,Carter,Stallard,LT,SO,0,6-8,340,62,Christiansburg,Virginia
+60,Terrell,Davis,LG,SR,0,6-3,300,67,Waco,Texas
+77,Thomas,Zimbalatti,LG,SO,0,6-3,335,62,Richmond Hill,Georgia
+50,Bobby,Thompson,C,SR,0,6-1,293,66,Madison,Mississippi
+56,Graham,McLelland,C,JR,0,6-3,276,62,Waynesville,North Carolina
+65,Daz,Galloway,RG,SR,0,6-1,325,67,Madison,Mississippi
+61,AJ,Shadid,RG,SO,0,6-3,285,62,Norman,Oklahoma
+58,Brody,Phelps,RT,JR,0,6-4,310,65,Paducah,Kentucky
+63,Jacob,Darby,RT,SO,0,6-4,318,64,Nicholasville,Kentucky
+42,Cedric,Henderson,LE,SO,0,6-0,220,68,Houston,Texas
+59,Jackson,Biser,LE,SR,0,6-2,245,61,Keyser,West Virginia
+40,James,Morrow,LE,FR,0,6-3,240,60,Atlanta,Georgia
+15,Jayden,Walker,RE,SR,0,6-2,255,77,Aberdeen,Mississippi
+4,Milton,White Jr.,RE,SR,0,6-1,250,62,Tulsa,Oklahoma
+96,Jadon,Martin,RE,SO,0,6-3,255,61,Lawrenceville,Georgia
+95,Brandon,Mills,DT,SO,0,5-10,290,64,Magnolia,Texas
+90,Cameron,Daniels,DT,SO,0,6-3,300,64,Suwanee,Georgia
+44,Jackson,Veasy,DT,SR,0,5-10,290,62,Gadsden,Alabama
+97,Jerry,Martin,DT,FR,0,6-0,270,61,Smyrna,Tennessee
+57,Duke,Condie,DT,FR,0,6-0,276,60,Alpharetta,Georgia
+98,Jackson,Stein,DT,SR,0,6-1,285,60,Valencia,California
+7,Ryan,McCall,LOLB,JR,0,6-0,220,74,Madison,Mississippi
+23,Keyaan,Abdul-Rahim,LOLB,SR,0,6-0,225,62,Charlotte,North Carolina
+26,Rett,Hemphill,MLB,SO,0,6-0,215,71,Jefferson,Georgia
+5,Conlee,Crossno,MLB,JR,0,6-1,205,63,Hodgenville,Kentucky
+36,Joshua,Murphy,MLB,SO,0,6-2,210,60,Harvest,Alabama
+34,Bubba,Boone,MLB,FR,0,6-3,210,60,Webster,Florida
+24,Steven,Jones,MLB,SR,0,6-1,200,59,Gadsden,Alabama
+1,Klayton,Ingram,ROLB,SO,0,6-0,245,69,Carthage,Texas
+14,Jordan,Sonnabend,ROLB,JR,0,6-3,240,60,Bloomingdale,Georgia
+25,Amari,McGill,CB,FR,0,5-11,180,70,Alpharetta,Georgia
+12,Terry,Lewis II,CB,SR,0,6-0,175,68,Fort Worth,Texas
+6,Dominic,Girard,CB,FR,0,5-11,180,65,Mesa,Arizona
+3,DeMarkus,Boykin,CB,SO,0,6-2,175,62,Mobile,Alabama
+27,Tomorris,Green,CB,SO,0,5-9,180,61,Enterprise,Alabama
+0,Jarard,Mosely,CB,SR,0,6-2,185,61,Riviera Beach,Florida
+37,Dax,Pregeant,CB,FR,0,6-0,180,60,Laplace,Louisiana
+9,Dylan,Rowsey,FS,SR,0,6-1,200,78,Rienzi,Mississippi
+8,Brooks,Esplin,FS,SR,0,5-11,185,62,Saint George,Utah
+48,Cohen,Campbell,FS,FR,0,6-3,205,58,Radcliff,Kentucky
+2,Tay,Cline,SS,JR,0,6-1,195,69,Apopka,Florida
+32,Joshua,Crawford,SS,FR,0,6-0,190,58,Augusta,Georgia
+41,JT,Edge,SS,FR,0,5-11,190,58,Owensboro,Kentucky
+35,Tyler,Dorn,K,SO,0,6-0,180,64,Knoxville,Tennessee
+19,Spencer,Ashby,P,JR,0,6-3,230,69,Geelong,-

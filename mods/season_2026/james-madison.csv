@@ -1,0 +1,75 @@
+# James Madison 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Michael Scott, Braeden Wisloski, Miles Halbert, Jeremiah Harrison, Noah Grevious
+# PR: Michael Scott, Braeden Wisloski, Noah Grevious, Jeremiah Harrison, KJ Flowe
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,JC,Evans,QB,SO,2,6-5,232,83,Miami,Florida
+7,Camden,Coleman,QB,JR,2,6-3,225,82,Clemmons,North Carolina
+5,Arrington,Maiden,QB,SO,2,6-2,225,68,College Station,Texas
+6,George,Pettaway,HB,SR,2,5-10,200,86,Suffolk,Virginia
+34,Seth,Cromwell,HB,SR,2,5-10,220,78,Littleton,Colorado
+23,Nick,Herman,HB,SO,0,5-10,200,73,Chicago,Illinois
+21,Jackson,McCarter,HB,FR,2,5-11,205,69,Bristow,Virginia
+33,Trashon,Dye,HB,SO,2,6-0,230,68,Passaic,New Jersey
+3,Corey,Scott,WR,JR,2,5-11,175,83,Jacksonville,Florida
+10,Braeden,Wisloski,WR,SR,0,5-10,195,75,Elysburg,Pennsylvania
+17,Michael,Scott,WR,SO,0,5-9,160,74,York,Pennsylvania
+8,Jeremiah,Harrison,WR,SO,0,6-0,190,73,Charlotte,North Carolina
+11,Noah,Grevious,WR,SO,2,6-0,205,70,Charlottesville,Virginia
+12,Za'Ron,Collins,WR,JR,2,6-2,185,69,Miami,Florida
+43,Miles,Halbert,WR,FR,2,6-0,205,68,Owings,Maryland
+16,Arrion,Concepcion,WR,FR,2,5-9,180,67,Charlotte,North Carolina
+2,Jayden,Mines,WR,SR,2,5-10,180,67,Ashland,Virginia
+0,Cole,Keller,TE,SR,2,6-4,250,83,Grain Valley,Missouri
+13,KD,Mosley,TE,JR,0,6-1,240,70,Laurens,South Carolina
+82,Thatcher,Miller,TE,SR,2,6-4,260,69,Lititz,Pennsylvania
+89,Thomas,Guillemette,TE,FR,0,6-6,235,68,Lennoxville Quebec,Canada
+77,DJ,Fox,LT,SR,2,6-8,310,78,Union Grove,Wisconsin
+53,Daniel,Michel,LT,JR,2,6-6,330,72,Fort Lauderdale,Florida
+72,Kaedin,Massey,LT,SO,2,6-8,320,69,Lyndon,Kansas
+73,Evan,Bushong,LG,SO,2,6-4,320,77,Harrisburg,Pennsylvania
+58,Griffin,Hart,LG,JR,2,6-6,320,72,Leesburg,Virginia
+74,Sani,Reed,LG,FR,2,6-5,295,68,Crozet,Virginia
+60,Zach,Greenberg,C,SR,2,6-4,300,83,Livingston,New Jersey
+70,Noel,Portnjagin,C,SO,2,6-5,300,71,Karlsruhe,Germany
+56,Tyler,Brown,RG,SR,2,6-2,325,78,Jackson,Mississippi
+76,Frankie,Tinilau,RG,JR,2,6-6,310,72,Brisbane Queensland,Australia
+71,Deacon,Rawls,RT,SO,2,6-5,310,77,Elizabeth City,North Carolina
+75,Wyatt,Maines,RT,FR,2,6-5,310,70,Hollidaysburg,Pennsylvania
+78,Josh,Manecke,RT,SO,2,6-7,315,66,Downers Grove,Illinois
+9,Kei'Trone,Simpson,LE,SR,0,6-2,270,77,Dallas,Texas
+98,Turner,Schmidt,LE,SO,2,6-4,245,76,Hilliard,Ohio
+13,Ernest,Willor Jr.,LE,SO,2,6-4,260,72,Baltimore,Maryland
+8,Amar,Thomas,RE,SR,2,6-1,240,77,Upper Marlboro,Maryland
+17,Danny,Royster,RE,SR,2,6-3,240,76,Indianapolis,Indiana
+0,Mason,Purham,RE,JR,2,6-5,230,69,Hampton,Virginia
+88,Kells,Bush,DT,SR,2,6-3,305,77,New Orleans,Louisiana
+55,Rasheed,Lovelace,DT,SR,2,6-1,320,77,Pensacola,Florida
+91,Jakolbi,Wilson,DT,SR,2,6-3,335,75,Chicago,Illinois
+5,Kevin,Roberts,DT,JR,0,6-0,295,74,Apopka,Florida
+93,Mychal,McMullin,DT,JR,2,6-1,285,72,Newport News,Virginia
+15,JT,Hooten,LOLB,SO,2,6-0,220,86,Daleville,Alabama
+45,Lee,Johnson,LOLB,FR,2,6-2,225,67,Richmond Hill,Georgia
+2,Nakian,Jackson,MLB,SR,2,6-1,240,84,Stockton,California
+42,JT,Kouame-Yao,MLB,SR,2,6-0,220,72,Centreville,Virginia
+26,Jayden,Studio,MLB,SO,2,6-0,225,68,Perry,Ohio
+12,Lathan,Croley,MLB,JR,0,6-0,215,67,Miami,Florida
+40,Josiah,Perry,MLB,FR,0,5-11,215,67,Fredericksburg,Virginia
+3,Gannon,Weathersby,ROLB,SR,0,5-10,225,72,Atlanta,Georgia
+6,DJ,Kelly,CB,SO,0,6-1,185,86,Allentown,Pennsylvania
+23,Ken,Willis,CB,SR,2,5-11,185,80,Cincinnati,Ohio
+14,KJ,Flowe,CB,JR,0,5-10,180,77,Charlotte,North Carolina
+11,LaRon,Dues,CB,FR,0,5-9,180,72,Charleston,West Virginia
+27,Jamal,Olford,CB,FR,2,5-10,170,72,Wylie,Texas
+25,Terrence,Jones,CB,JR,0,6-1,195,71,Prosper,Texas
+7,Roddrey,McWilliams,CB,FR,2,6-1,190,69,Richmond,Virginia
+16,TJ,McGill,FS,JR,2,5-10,195,77,Charlotte,North Carolina
+22,Chase,Regan,FS,JR,0,6-0,200,71,Dillsburg,Pennsylvania
+30,D'Kwan,Thomas,FS,FR,0,5-10,185,67,Temple Hills,Maryland
+24,Jayon,Harvey,SS,JR,0,5-11,200,83,Indianapolis,Indiana
+31,Seth,Gathers,SS,FR,2,6-0,200,78,Walforf,Maryland
+35,Joshua,Prince,SS,SO,2,5-11,195,70,Sterling,Virginia
+5,Morgan,Suarez,K,SR,2,5-9,185,79,Wellington,Florida
+95,Baylen,Woodman,K,SO,0,6-0,190,69,Janesville,Wisconsin
+11,Patrick,Rea,P,SR,2,6-3,195,76,Melbourne Victoria,Australia

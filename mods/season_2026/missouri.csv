@@ -1,0 +1,75 @@
+# Missouri 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: DaMarion Fowlkes, Naeshaun Montgomery, Chris Graves Jr., Caleb Goodie Sr., Kensley Faustin
+# PR: DaMarion Fowlkes, Cayden Lee, Naeshaun Montgomery, Caleb Goodie Sr., Kensley Faustin
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+13,Austin,Simmons,QB,JR,2,6-4,220,88,Moore Haven,Florida
+5,Matt,Zollers,QB,SO,0,6-4,215,74,Royersford,Pennsylvania
+10,Nick,Evers,QB,SR,2,6-3,195,71,Flower Mound,Texas
+20,Jamal,Roberts,HB,JR,2,6-0,216,89,St. Louis,Missouri
+29,Ahmad,Hardy,HB,JR,0,5-10,210,76,Monticello,Mississippi
+28,Preston,Hatfield,HB,FR,0,5-9,170,72,Lee's Summit,Missouri
+31,Anthony,Favrow,HB,SR,2,5-8,198,72,San Clemente,California
+24,Xai'Shaun,Edwards,HB,SO,2,5-9,198,72,League City,Texas
+21,Malae,Fonoti,HB,SO,2,5-10,209,71,La'ie,Hawaii
+22,Max,Warner,HB,FR,0,5-9,197,71,Chicago,Illinois
+19,Cayden,Lee,WR,SR,0,5-11,180,93,Kennesaw,Georgia
+1,Donovan,Olugbode,WR,SO,0,6-2,210,85,Chicago,Illinois
+0,Naeshaun,Montgomery,WR,FR,2,6-1,190,78,Central Falls,Rhode Island
+2,Caleb,Goodie Sr.,WR,SR,0,6-1,183,73,Breaux Bridge,Louisiana
+3,DaMarion,Fowlkes,WR,SO,0,5-9,188,72,Montgomery Village,Maryland
+4,Shaun,Terry II,WR,FR,2,5-11,180,72,Ironton,Ohio
+17,Kenric,Lanier II,WR,JR,2,6-1,205,70,Decatur,Georgia
+80,Jayden,Bolton,WR,SR,2,6-2,190,69,Frisco,Texas
+11,Jabari,Brady,WR,FR,0,6-1,212,69,North Lauderdale,Florida
+87,Brett,Norfleet,TE,SR,0,6-6,255,77,O'Fallon,Missouri
+89,Jude,James,TE,SO,2,6-2,235,74,Saint Charles,Missouri
+86,Jordon,Harris,TE,SR,0,6-4,268,73,Pine Bluff,Arkansas
+88,Gavin,Hoffman,TE,SO,2,6-5,245,70,Leawood,Kansas
+70,Cayden,Green,LT,SR,0,6-5,324,93,Lee's Summit,Missouri
+75,Jack,Lange,LT,FR,2,6-8,318,74,Eureka,Missouri
+54,Josh,Atkins,LT,SR,2,6-3,315,70,Arlington,Texas
+73,Tristan,Wilson,LG,SR,2,6-4,311,82,Lebanon,Missouri
+52,Zack,Owens,LG,JR,2,6-6,330,76,McDonough,Georgia
+56,Dominick,Giudice,C,SR,2,6-3,305,88,Freehold,New Jersey
+72,Colin,Sorensen,C,JR,0,6-3,292,76,Niceville,Florida
+77,Curtis,Peagler,RG,SR,2,6-4,335,82,Demopolis,Alabama
+58,Khalief,Canty Jr.,RG,FR,0,6-4,311,73,Detroit,Michigan
+51,Luke,Work,RT,JR,0,6-6,310,81,Somerville,Tennessee
+74,Whit,Hafer,RT,SO,2,6-6,310,75,Joplin,Missouri
+66,Logan,Reichert,RT,JR,2,6-6,335,72,Kansas City,Missouri
+10,Daeden,Hopkins,LE,FR,2,6-6,250,89,Hermann,Missouri
+90,Sterling,Webb,LE,SR,2,6-1,285,75,St. Louis,Missouri
+11,Langden,Kitchen,LE,SR,0,6-6,265,75,Huntsville,Missouri
+19,Darris,Smith,RE,SR,2,6-5,265,81,Baxley,Georgia
+12,Malik,Bryant,RE,JR,2,6-2,240,75,Orlando,Florida
+13,Jaden,Jones,RE,SR,2,6-5,260,71,Montgomery,Alabama
+8,Donta,Simpson,DT,SO,0,6-4,300,84,Hollywood,Florida
+3,Marquis,Gracial,DT,SR,2,6-4,315,81,St. Louis,Missouri
+95,Jalen,Marshall,DT,SR,2,6-4,335,81,Overland Park,Kansas
+92,Jason,Dowell,DT,FR,2,6-2,295,79,Cahokia,Illinois
+57,Mark,Hensley,DT,JR,2,6-3,290,72,Labadie,Missouri
+5,Nicholas,Rodriguez,LOLB,JR,0,6-0,225,90,Miami,Florida
+0,Robert,Woodyard Jr.,MLB,SR,2,6-0,233,86,Mobile,Alabama
+6,Jeremiah,Beasley,MLB,JR,0,6-0,235,79,Belleville,Michigan
+17,Brian,Huff,MLB,SO,2,6-2,226,71,Jonesboro,Arkansas
+16,Bobby,Washington,MLB,JR,2,6-3,222,71,Miami,Florida
+33,JJ,Bush,MLB,FR,0,6-1,222,70,Mobile,Alabama
+9,Dante,McClellan,ROLB,SO,0,6-1,227,76,Canton,Ohio
+2,Sione,Laulea,CB,SR,2,6-4,200,87,Mountain View,California
+1,Chris,Graves Jr.,CB,SR,2,6-0,187,81,Fort Myers,Florida
+7,Kensley,Faustin,CB,JR,0,5-11,190,81,Naples,Florida
+21,Jahlil,Florence,CB,SR,2,6-1,192,79,San Diego,California
+24,Nick,DeLoach Jr.,CB,JR,2,6-0,190,75,Cahokia,Illinois
+14,CJ,Bass III,CB,FR,2,6-2,205,73,East St. Louis,Illinois
+20,Cameron,Keys,CB,SO,2,5-11,181,71,Panama City,Florida
+22,Elijah,Dotson,FS,SO,0,6-1,190,82,Detroit,Michigan
+4,Trajen,Greco,FS,JR,0,6-0,196,82,Buford,Georgia
+34,Jackson,Hancock,FS,SO,2,6-0,200,71,Canton,Georgia
+15,Santana,Banner,SS,JR,2,6-3,215,90,Flint,Michigan
+28,Jayden,McGregory,SS,FR,0,6-2,198,72,West Des Moines,Iowa
+18,JaDon,Blair,SS,FR,2,6-5,213,70,Winston-Salem,North Carolina
+19,Blake,Craig,K,JR,2,5-11,200,77,Kansas City,Missouri
+48,Oliver,Robbins,K,JR,0,5-10,181,72,Palm Beach Gardens,Florida
+40,Brunno,Reus,P,FR,2,6-0,206,79,Sarasota,Florida

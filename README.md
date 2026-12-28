@@ -2,8 +2,8 @@
 
 Builds a native Windows version of **NCAA Football 14** from your own Xbox 360 disc image.
 
-You provide the game. This repository holds only the builder and its own source: no game program, art, sound, rosters or anything
-else from the disc. The builder reads the game's program out of your image, translates it to C++ on your computer, and compiles
+You provide the game. This repository holds only the builder and its own source: no game program, art, sound or anything
+else from the disc, and no mods. The builder reads the game's program out of your image, translates it to C++ on your computer, and compiles
 it there. Not affiliated with or endorsed by EA, Microsoft or the NCAA.
 
 **Please don't share what it builds.** The finished `ncaa14.exe` contains the game's code, so it is for you alone. Everyone builds
@@ -26,10 +26,32 @@ their own from their own disc.
 
 Keep the disc image where it is: the game reads it while you play. If you move it, choose it again and press Build; that takes seconds.
 
+## Mods: College Football Revamped with the 2026 season, and TV scorebugs
+
+The game works without mods. If you have downloaded some, press **Add mods...** and choose the files; they then appear in the
+launcher's list. These mods are other people's work, so they are not in this repository and the builder doesn't download them: get
+them from their makers.
+
+| Mod | What to choose |
+|---|---|
+| [College Football Revamped](https://www.collegefootballrevamped.com/) V21, the **Xbox 360** version | `qkl_boot.ast` in its folder. The other five `qkl_*.ast` files and the add-ons (`DLC.rar`, or the `CFBR DLC - ...` files) have to be in that folder too |
+| A scorebug for the PS3 or Xbox 360 version (ESPN, FOX, CBS and others) | its `.zip` or `.rar`, or the `qkl_patch.ast` in it. Only its score bar, menus and fonts are used |
+
+On top of Revamped the builder puts **the 2026 season**, which is part of this repository:
+
+- real 2026 rosters for every FBS and FCS team, the 2026 conferences and schedule, and rankings by the playoff committee
+- the new FBS teams, and all 128 FCS schools, playable in Play Now and in Dynasty
+- the 12-team playoff and the 24-team FCS playoff with their brackets, and an FCS Top 25
+- FCS schools can move up to the FBS
+
+For this it paints the uniforms, fields and logos that neither Revamped nor your disc has. Those are simple designs in the schools'
+colours, not their real uniforms. It takes about ten minutes, downloads 37 MB more (ffmpeg, which does the painting) and needs about 4 GB
+of space, or 10 GB if Revamped is on another drive. Keep your downloads or delete them afterwards, as you like.
+
 ## Updating
 
 Press **Check for updates**. If there is a newer version, the builder gets its source from here and compiles only what changed.
-Saves, settings and mods stay as they are.
+Saves, settings and mods stay as they are; the 2026 season is made again if it has changed.
 
 ## What is where
 
@@ -37,7 +59,7 @@ Saves, settings and mods stay as they are.
 |---|---|
 | `NCAA Builder.exe` | the builder, for updates |
 | `game\` | the launcher, the game, `ncaa14_data` with your saves and settings |
-| `game\ncaa14_data\mods\NAME\` | mods: replacement `qkl_*.ast` files go in a folder of their own and appear in the launcher |
+| `game\ncaa14_data\mods\NAME\` | the mods you added. To remove one, delete its folder |
 | `online\` | the league server, started by "Host a league" in the launcher |
 | `build\` | tools and compiled parts. Deleting it is safe, but the next build starts from nothing |
 
@@ -49,6 +71,7 @@ Every file is checked against a fingerprint in the source before it is used.
 
 - [Python 3.13](https://www.python.org/) (embeddable package)
 - [llvm-mingw](https://github.com/mstorsjo/llvm-mingw), [CMake](https://cmake.org/) and [Ninja](https://ninja-build.org/), to compile
+- [ffmpeg](https://ffmpeg.org/), as packed by [imageio-ffmpeg](https://pypi.org/project/imageio-ffmpeg/), only when you add Revamped
 - [XenonRecomp](https://github.com/hedge-dev/XenonRecomp) and its libraries, which translate the game's program; `recomp/xenonrecomp-ncaa14.patch` has our changes
 
 ## Without the window
@@ -57,13 +80,16 @@ With Python 3.12 or newer, from a copy of this repository:
 
 ```
 python builder\build.py --root "C:\NCAA 14" --iso "D:\my disc.iso"
+python "C:\NCAA 14\build\source\builder\build.py" --root "C:\NCAA 14" --add "D:\Revamped\qkl_boot.ast"
 ```
 
 The parts: `builder/` this program, `recomp/` settings and corrections for the translation, `runtime_latest/` what the game runs on (graphics,
-sound, controllers, files, network), `launcher/`, `online/` the league server, `tools/` the disc reader.
+sound, controllers, files, network), `launcher/`, `online/` the league server, `tools/` the disc reader, `mods/` what turns
+downloaded mods into the game's format and makes the 2026 season. The rosters, results and rankings in `mods/season_2026` are public facts
+from the 2026 season; the players' ratings are our own estimates.
 
 ## License
 
 This repository's own source is under the [MIT License](LICENSE). Parts that come from other projects keep their own licenses, listed in
 [THIRD_PARTY.md](THIRD_PARTY.md); one section of `recomp/xenonrecomp-ncaa14.patch` is under the GNU GPL. The license doesn't cover
-NCAA Football 14 or the `ncaa14.exe` made from your disc: those contain the game itself and are not ours to license.
+NCAA Football 14, the mods you add, or the `ncaa14.exe` made from your disc: those contain the game itself and are not ours to license.

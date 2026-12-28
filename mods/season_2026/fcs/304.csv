@@ -1,0 +1,70 @@
+# Valparaiso 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Rowan,Keefe,QB,SR,0,6-3,205,68,Park Ridge,Illinois
+5,Noah,Ehrlich,QB,FR,0,6-1,210,57,Crown Point,Indiana
+15,Nathan,Downey,QB,FR,0,6-2,205,57,South Elgin,Illinois
+19,Cedric,Benning III,HB,JR,0,5-6,185,64,Baltimore,Maryland
+20,Michael,Rumoro,HB,SO,0,5-9,190,59,Geneva,Illinois
+24,Ashton,Allen,HB,FR,0,5-9,185,59,New Albany,Ohio
+25,Russell,Tye,HB,FR,0,5-9,205,58,Cleveland,Ohio
+32,Nathan,Foster,HB,FR,0,5-8,190,56,Leo,Indiana
+9,Chris,Gundy,WR,SR,0,5-7,170,67,Smithfield,Virginia
+13,Marty,O'Keeffe,WR,JR,0,6-2,195,66,Orland Park,Illinois
+17,Devin,Yeats,WR,SR,0,6-2,210,65,Hampshire,Illinois
+27,Micah,Mackay,WR,JR,0,6-2,235,62,Zionsville,Indiana
+14,Daniel,White,WR,SO,0,6-0,180,61,Country Club Hills,Illinois
+16,Isaac,Tran,WR,SR,0,6-0,195,60,Bothell,Washington
+18,Kam,Fouty-Koonce,WR,SO,0,6-2,190,59,Uniontown,Ohio
+1,Bryson,Winbush,WR,FR,0,5-7,170,58,Columbus,Ohio
+7,Jack,Elgin,WR,SO,0,6-4,215,58,Akron,Ohio
+11,Colin,Hayes,TE,SO,0,6-7,250,64,Bloomington,Illinois
+45,Gus,Wenning,TE,JR,0,6-1,220,60,Cross Plains,Wisconsin
+44,Dom,DiNuzzo,TE,SO,0,6-4,250,60,Wallingford,Connecticut
+82,Jackson,Crawford,TE,FR,0,6-2,245,60,Lincoln,Nebraska
+46,Cooper,Andrew,TE,FR,0,6-5,240,59,Shawnee,Kansas
+70,Noah,Kline,LT,SR,0,6-5,305,69,Loveland,Ohio
+64,Nathan,Snedegar,LT,SO,0,6-4,325,62,Westerville,Ohio
+79,Austin,Lambert,LG,JR,0,6-5,285,64,Delaware,Ohio
+66,Billy,Jack McCool,LG,FR,0,6-3,310,60,Sheridan,Wyoming
+56,Justin,Hemmersbach,C,JR,0,6-2,285,64,Morris,Illinois
+57,Michael,Biesboer,C,SO,0,6-3,280,61,Glenwood,Illinois
+63,Cooper,Bothwell,RG,JR,0,6-3,295,66,Dacula,Georgia
+58,Jorge,Benavente,RG,SO,0,6-3,290,61,Delafield,Wisconsin
+67,Brendan,Mcilvenna,RT,JR,0,6-5,305,65,Carmel,Indiana
+74,Mason,Knoch,RT,SO,0,6-4,295,62,New Haven,Indiana
+37,Caleb,Baczek,LE,FR,0,6-3,240,68,Libertyville,Illinois
+99,Emmanuel,Olojo,LE,FR,0,6-0,260,65,Chicago,Illinois
+10,Bertrand,Berry II,LE,SO,0,6-1,235,61,Gilbert,Arizona
+84,Blake,Thorp,LE,FR,0,6-1,260,60,Yorba Linda,California
+42,Alex,Goworowski,RE,SR,0,6-3,235,73,Chicago,Illinois
+15,Gabriel,Batres,RE,JR,0,6-2,230,67,Fairfield,California
+91,Garrett,Risley,RE,SR,0,6-3,260,63,Sacramento,California
+40,Nick,Johnsen,RE,SO,0,6-3,240,61,Highland,Indiana
+54,Ethan,Sather,RE,SO,0,6-1,265,60,Arlington Heights,Illinois
+98,Antony,Morris,DT,JR,0,6-3,280,65,Cincinnati,Ohio
+96,Dylan,Knezevich,DT,SO,0,6-0,275,60,Schererville,Indiana
+97,Dominic,Zienkiewicz,DT,FR,0,6-1,285,58,Niles,Illinois
+1,Max,Samuel,LOLB,JR,0,6-2,235,76,Edina,Minnesota
+33,Nathan,Harris,LOLB,FR,0,5-11,205,59,Indianapolis,Indiana
+4,Anthony,Feltrinelli,MLB,SO,0,6-1,230,71,Westfield,Indiana
+41,Micah,Markley,MLB,SO,0,6-1,235,63,West Chester,Ohio
+36,Easton,Hill,MLB,SO,0,6-0,220,59,Columbus,Ohio
+51,Skyler,Slifer,MLB,FR,0,6-0,215,59,Dayton,Ohio
+38,Tyler,McBride,MLB,FR,0,6-2,220,58,Lake Villa,Illinois
+19,Connor,Cervantes,ROLB,JR,0,6-3,210,70,Griffith,Indiana
+35,Adrian,Williams Jr.,ROLB,JR,0,6-3,240,59,Moreno Valley,California
+6,Jason,Salman,CB,JR,0,5-10,185,73,Pittsburgh,Pennsylvania
+8,O.C.,Nurse,CB,SR,0,5-10,160,68,Dumfries,Virginia
+23,Kaiser,Wilhelm,CB,FR,0,5-11,180,64,Mason,Ohio
+20,Colten,Tripp,CB,FR,0,5-10,170,60,Dripping Springs,Texas
+14,Colin,Abercrombie,CB,FR,0,6-1,185,58,North Richland Hills,Texas
+7,Cordney,Glaspie,CB,FR,0,6-0,180,58,Fort Wayne,Indiana
+9,Tyne,Vettickal,CB,FR,0,6-1,175,58,Valparaiso,Indiana
+0,Nic,Lendino,FS,JR,0,6-1,200,76,Naperville,Illinois
+5,Wyatt,Little,FS,SO,0,6-1,205,64,Fort Wayne,Indiana
+12,Donovan,Brown,FS,FR,0,6-1,195,61,Chicago Heights,Illinois
+3,Mark,Johnson,SS,SR,0,5-9,190,74,Nashville,Tennessee
+2,Nick,Beidl,SS,JR,0,5-11,210,61,Carmel,Indiana
+30,Naasir,Sanders,SS,FR,0,6-1,200,58,Chicago,Illinois
+26,Luke,Scoma,K,SO,0,5-10,180,70,Bellevue,Washington
+48,Will,Struyk,P,SO,0,6-2,210,69,Westlake Village,California

@@ -1,0 +1,70 @@
+# Youngstown State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Beau,Brungard,QB,SR,0,6-0,215,86,New Middletown,Ohio
+10,Malachi,Lewis,QB,SO,0,6-4,195,63,Montclair,New Jersey
+19,Colin,Seibert,QB,JR,0,6-4,190,63,Cleveland,Ohio
+7,Jaden,Gilbert,HB,SR,0,5-10,180,78,Elyria,Ohio
+4,Antuan,Gardner,HB,JR,0,6-0,210,69,Niles,Ohio
+0,Tahir,Mills,HB,SR,0,6-0,220,64,Chester,Pennsylvania
+24,Da'Shaun,Whatley,HB,SR,0,5-9,190,63,Cleveland,Ohio
+25,Donald,Barksdale,HB,SO,0,5-10,180,62,Homestead,Pennsylvania
+1,Lynn,Wyche-El,WR,SR,0,5-10,175,86,Detroit,Michigan
+8,Bryan,Hunt,WR,SR,0,6-0,200,72,Oak Park,Illinois
+5,Fresh,Walters,WR,SR,0,5-10,180,69,Fort Pierce,Florida
+6,Jeremiah,Sanders,WR,SO,0,6-3,185,67,Cincinnati,Ohio
+2,Dorian,Williams,WR,JR,0,6-2,215,67,Cincinnati,Ohio
+11,Lorenzo,Jenkins,WR,SR,0,6-3,185,66,Beaver Falls,Pennsylvania
+18,Connor,Smith,WR,SR,0,6-4,190,64,Shelton,Connecticut
+81,Zane,Kinsey,WR,SR,0,5-10,200,64,Wellsville,Ohio
+13,Aidan,Stephens,WR,SR,0,6-1,190,64,Braceville,Ohio
+85,Austin,Bray,TE,SR,0,6-5,255,72,Venice,Florida
+17,Alex,McDonald,TE,SR,0,6-4,250,69,Chardon,Ohio
+82,Max,Welter,TE,SO,0,6-7,245,67,Cincinnati,Ohio
+80,Maddox,Bloomgren,TE,JR,0,6-4,255,65,Dripping Springs,Texas
+78,Desmeal,Leigh,LT,SR,0,6-7,325,81,Kent,Ohio
+76,Nick,Nielsen,LT,SR,0,6-6,270,70,Warren,Michigan
+72,Mason,Ludwig,LG,SR,0,6-5,295,72,East Liverpool,Ohio
+55,Rex,Lahr,LG,JR,0,6-3,285,68,Pickerington,Ohio
+63,Isaac,Perkins,C,SR,0,6-4,305,73,Columbus,Ohio
+64,Matthew,Keeley,C,SR,0,6-3,285,71,Niles,Ohio
+67,Van,Keen,RG,SR,0,6-4,305,73,Stow,Ohio
+50,Vince,Luce,RG,JR,0,6-3,285,68,Canfield,Ohio
+62,Shane,Keenan,RT,SR,0,6-5,305,73,Toronto,Ohio
+74,Ethan,Ray,RT,JR,0,6-4,300,69,Warren,Ohio
+49,AJ,Snyder,LE,FR,0,6-2,235,67,Youngstown,Ohio
+94,Ajayi,Ajaga,LE,SR,0,6-4,240,66,Grayslake,Illinois
+48,Andrew,Dunaway,LE,JR,0,6-2,245,65,Dayton,Ohio
+8,Ebony,Curry Jr.,RE,SR,0,6-5,250,81,Hamilton,Ohio
+97,D'Shawn,Kirby,RE,SO,0,6-4,265,66,East Liverpool,Ohio
+23,Stephen,Henderson,RE,JR,0,6-2,225,65,Cleveland,Ohio
+9,Jordan,Sewell,DT,JR,0,6-1,290,78,Akron,Ohio
+95,Thomas,Jolly,DT,SR,0,6-3,305,70,Cleveland,Ohio
+90,Conlan,Greene,DT,SR,0,6-4,285,69,Irwin,Pennsylvania
+45,Michael,Wright Jr.,DT,SO,0,5-11,285,67,Massillon,Ohio
+56,Connor,Johannesen,DT,SR,0,6-4,275,66,Parsippany,New Jersey
+55,Bilal,Tucker,DT,SO,0,6-3,305,66,Columbus,Ohio
+3,Michael,Wells,LOLB,SR,0,6-3,250,75,New Castle,Pennsylvania
+13,Danny,Inglis,LOLB,JR,0,6-1,215,67,Canfield,Ohio
+5,Carston,Marshall,MLB,SR,0,6-2,215,78,Kennesaw,Georgia
+27,Lemondte,Chambers,MLB,SO,0,6-1,220,71,Middletown,Ohio
+17,Aidan,Fischer,MLB,SR,0,6-4,230,66,Diamond,Ohio
+16,Solomon,Farrell,MLB,JR,0,6-4,215,66,Cincinnati,Ohio
+53,Ethan,Coe,MLB,SR,0,5-10,215,65,Cincinnati,Ohio
+35,Graydon,Rollins,ROLB,JR,0,6-1,220,73,Elyria,Ohio
+33,Danny,Nittoli,ROLB,JR,0,6-0,220,66,Poland,Ohio
+36,Roderick,Owens Jr.,CB,FR,0,6-1,185,81,Kettering,Ohio
+22,Dev,Holman,CB,SR,0,6-2,180,79,Indianapolis,Indiana
+19,Brandon,Chambers Jr.,CB,JR,0,6-0,180,74,Farrell,Pennsylvania
+0,Jussiah,Williams-West,CB,SO,0,6-3,180,70,Dayton,Ohio
+18,Darvens,Tunis,CB,JR,0,6-1,170,70,Hillside,New Jersey
+37,Maximillian,Johnson,CB,SO,0,6-0,170,68,Middletown,Ohio
+20,Stanley,Clyne,CB,SR,0,6-2,180,68,Tipp City,Ohio
+4,Weston,Sturzinger,CB,SO,0,6-2,180,66,Sandusky,Ohio
+1,Cam,Smith,FS,SR,0,5-11,210,83,Austintown,Ohio
+14,Dominic,Julius,FS,SR,0,6-2,200,70,Philadelphia,Pennsylvania
+6,Julius,Jackson,FS,SR,0,6-1,195,66,Toledo,Ohio
+7,Raleigh,Collins III,SS,SR,0,6-3,208,76,Newark,Delaware
+2,Caleb,Taylor,SS,SR,0,6-0,200,68,Pickerington,Ohio
+21,Ross,Davidson,SS,JR,0,6-2,205,65,Salem,Ohio
+24,Andrew,Lastovka,K,SR,0,5-8,170,82,Sagamore Hills,Ohio
+42,Lachlan,Amore,P,SR,0,5-10,180,75,Brisbane,-

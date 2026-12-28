@@ -1,0 +1,75 @@
+# Colorado State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Pac-12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Mel Brown, Jackson Harper, Terrence Smith Jr., Lavon Brown, D'Angelo Hagans Jr.
+# PR: Jackson Harper, Terrence Smith Jr., Lavon Brown, D'Angelo Hagans Jr., Xavier Wimbush
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Hauss,Hejny,QB,SO,2,6-0,206,84,Aledo,Texas
+2,K'saan,Farrar,QB,FR,2,6-3,215,73,Newport News,Virginia
+3,Darius,Curry,QB,SO,2,5-10,185,66,Long Beach,California
+11,Durell,Robinson,HB,JR,2,6-0,207,76,Seat Pleasant,Maryland
+1,Mel,Brown,HB,SR,2,5-9,180,73,Stone Mountain,Georgia
+22,Cedric,Ross,HB,FR,0,5-8,170,69,Lubbock,Texas
+44,Oliver,Lundberg,HB,SO,2,5-10,200,67,Gothenburg,Sweden
+7,Malichi,Greaves,HB,FR,2,5-9,190,66,Queens,New York
+10,Tommy,Maher,WR,JR,0,5-11,185,75,Bellflower,California
+0,RJ,Vick,WR,SR,2,6-3,198,74,Raleigh,North Carolina
+6,Jackson,Harper,WR,JR,2,6-2,200,73,Simsbury,Connecticut
+15,Terrence,Smith Jr.,WR,SO,2,5-11,170,73,Aiken,South Carolina
+4,Lavon,Brown,WR,JR,2,6-0,195,67,Chatsworth,California
+12,Jaivyn,Moore,WR,JR,0,6-3,195,67,Peoria,Illinois
+81,Troy,Foster,WR,FR,0,6-2,190,67,Los Alamitos,California
+82,Daven,Amos,WR,SO,0,6-4,210,66,Pittsburg,California
+29,Brandon,Brown Jr.,WR,FR,0,5-8,150,66,Killeen,Texas
+5,Juice,Vereen,TE,JR,2,6-4,220,72,Havelock,North Carolina
+30,Dominic,Toy,TE,SO,2,6-6,225,69,Chester,Pennsylvania
+88,Nader,Chirchi,TE,JR,2,6-7,265,67,Alexandria,Virginia
+17,Brock,Camp,TE,FR,2,6-6,245,67,Columbia,Missouri
+85,Grant,Houser,TE,FR,2,6-6,230,67,Wapakoneta,Ohio
+54,Quinton,Harris,LT,SR,2,6-8,305,77,Arlington,Texas
+62,Packs,Ahovelo,LT,FR,0,6-6,320,65,Waimanalo,Hawaii
+68,Jeremiah,Costilla,LT,SO,2,6-5,300,65,Tracy,California
+76,Toriyan,Johnson,LG,JR,2,6-8,330,76,Dorchester,Massachusetts
+61,Diego,Rodriguez,LG,SO,2,6-5,290,70,Hillside,New Jersey
+65,Phillip,Ocon,C,SO,2,6-4,305,76,South Pasadena,California
+50,Jayden,Tuia,C,SO,2,6-5,298,65,Pocatello,Idaho
+73,Braden,Hales,RG,SO,2,6-5,315,76,Olathe,Kansas
+71,Zach,Smith,RG,SO,2,6-6,315,70,Highlands Ranch,Colorado
+63,John,Holthaus,RT,SO,2,6-7,315,76,Portola Valley,California
+52,Kentez,Allen,RT,FR,2,6-3,315,65,McDonough,Georgia
+70,Berlin,Lillard,RT,SO,2,6-3,340,65,Oakland,California
+10,Brandon,Kelley,LE,JR,2,6-6,235,75,Pottstown,Pennsylvania
+9,Stephon,Wright,LE,SR,2,6-5,285,70,Los Angeles,California
+92,Mukendi,Wa-Kalonji,LE,SR,2,6-4,265,69,Aurora,Colorado
+56,Kenyon,Agurs,RE,JR,2,6-4,255,75,Inglewood,California
+11,Khamani,Potts,RE,JR,2,6-4,255,70,Rochester,Michigan
+34,Trey,Dennison,RE,FR,0,6-4,210,66,Seattle,Washington
+93,Robby,Harrison,DT,SR,2,6-4,320,76,Greenwood,South Carolina
+77,Jack,Moran,DT,SO,2,6-6,280,74,Arvada,Colorado
+52,Cleto,Chol,DT,JR,2,6-6,270,70,Lynn,Massachusetts
+99,TaVeon,Robinson,DT,JR,0,6-4,310,69,Olathe,Kansas
+55,Desman,Manuel,DT,FR,0,6-1,300,68,Dallas,Texas
+95,Gabe,Jones,DT,JR,2,6-3,300,67,Dallas,Texas
+23,Jaseim,Mitchell,LOLB,SR,2,6-2,225,76,Colorado Springs,Colorado
+2,Oumar,Diomande,MLB,JR,2,6-1,230,86,Bronx,New York
+8,Antarron,Turner,MLB,SR,2,6-2,241,71,Ocala,Florida
+28,Marc,Pretto,MLB,SR,2,6-2,225,71,Montclair,New Jersey
+50,Josh,Ayers,MLB,JR,2,6-2,205,66,Parker,Colorado
+16,Ace,Brown,MLB,FR,0,6-2,215,66,Youngstown,Ohio
+27,Jaylen,King,ROLB,FR,0,6-2,185,68,Clayton,North Carolina
+17,CJ,Blocker,CB,JR,2,5-11,185,75,Houston,Texas
+6,Elijah,Brown,CB,JR,0,6-2,195,75,Los Angeles,California
+5,D'Angelo,Hagans Jr.,CB,SO,0,6-1,200,74,Las Vegas,Nevada
+29,Xavier,Wimbush,CB,FR,0,5-11,195,72,Ashburn,Virginia
+7,Jordan,Lessard,CB,SR,0,6-2,180,72,Montreal Quebec,Canada
+0,Caleb,Presley,CB,JR,2,6-0,180,71,Seattle,Washington
+33,Ty,Staples,CB,JR,2,6-1,180,67,Columbus,Ohio
+15,Tre'Shawn,Moore,FS,JR,0,6-1,190,81,Baxley,Georgia
+4,Dylan,Phelps,FS,JR,2,6-2,210,70,Las Vegas,Nevada
+13,Elijah,Mc-Cantos,FS,SR,2,6-0,190,68,Little Haiti,Florida
+1,D'Mon,Brinson,SS,SR,0,5-10,180,75,Miami,Florida
+12,Jace,Bellah,SS,SR,2,5-11,185,70,Pueblo,Colorado
+20,Jayden,Cortell,SS,JR,2,5-8,170,66,San Diego,California
+40,Kali,Nguma,K,JR,2,5-10,186,80,Mission,Texas
+36,Casey,Carr,K,FR,2,6-1,190,67,San Jose,California
+39,Nathan,Sutcliffe,P,SO,2,6-6,230,74,Buninyong Victoria,Australia

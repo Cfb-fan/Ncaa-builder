@@ -1,0 +1,75 @@
+# Rutgers 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Ben Black III, Jourdin Houston, Dyzier Carter, Vernon Allen III, Jesse Ofurie
+# PR: Jourdin Houston, Dyzier Carter, Vernon Allen III, Jesse Ofurie, DK Gilley
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Dylan,Lonergan,QB,JR,2,6-2,210,78,Snellville,Georgia
+10,AJ,Surace,QB,SO,2,6-2,210,73,Pennington,New Jersey
+6,Sean,Ashenfelder,QB,FR,2,6-1,205,68,St. Johns,Florida
+3,Antwan,Raymond,HB,JR,0,5-11,205,88,Clearwater,Florida
+9,Clay,Thevenin,HB,JR,2,5-8,195,76,Fort Lauderdale,Florida
+22,Michael,Dukes III,HB,FR,0,6-0,215,68,Detroit,Michigan
+23,Edd,Guerrier,HB,SO,2,5-8,195,68,Port Charlotte,Florida
+26,Terrell,Mitchell,HB,FR,2,5-8,200,68,Somerville,New Jersey
+8,KJ,Duff,WR,JR,0,6-6,225,88,Riverhead,New York
+2,Ben,Black III,WR,JR,0,6-0,190,73,Charlotte,North Carolina
+4,Jourdin,Houston,WR,FR,2,6-1,200,72,Bronx,New York
+0,Dyzier,Carter,WR,FR,0,5-11,185,70,Mineral,Virginia
+5,Vernon,Allen III,WR,FR,2,6-2,200,69,Baltimore,Maryland
+13,Elias,Coke,WR,FR,0,6-3,220,68,Harrisburg,Pennsylvania
+1,Famah,Toure,WR,JR,2,6-3,220,67,Pleasantville,New Jersey
+39,Salomon,Ealey,WR,FR,2,5-8,175,67,Piscataway,New Jersey
+87,Justice,Hurt,WR,JR,2,6-1,190,67,San Antonio,Texas
+11,Logan,Blake,TE,JR,2,6-6,265,74,Frenchtown,New Jersey
+85,Kam,Anthony,TE,SO,2,6-5,255,69,Fishers,Indiana
+82,Jackson,Gister,TE,SO,2,6-6,250,68,Baltimore,Maryland
+81,DJ,Howerton,TE,FR,0,6-5,245,68,Greensboro,North Carolina
+76,Dantae,Chin,LT,SR,2,6-4,320,78,Weston,Florida
+77,Kenny,Jones,LT,SO,2,6-4,315,71,Delran,New Jersey
+72,Jayden,Elijah,LT,FR,2,6-6,305,68,Matawan,New Jersey
+56,Tyler,Needham,LG,SR,2,6-4,305,78,Newton,Pennsylvania
+67,Chris,Vigna,LG,FR,2,6-5,310,70,Glen Ridge,New Jersey
+79,Justin,Cesaire,LG,SR,2,6-4,315,70,Orange,New Jersey
+73,Terrence,Salami,C,SR,2,6-2,310,78,Willingboro,New Jersey
+53,Hank,Zilinskas,C,JR,2,6-3,305,72,Englewood,Colorado
+69,Kwabena,Asamoah,RG,SR,2,6-2,310,88,Pickerington,Ohio
+57,Isaiah,Cook,RG,SR,2,6-2,310,72,Willingboro,New Jersey
+74,Moshood,Giwa,RT,JR,2,6-6,320,78,Brooklyn,New York
+54,Everett,Small,RT,SO,2,6-5,305,71,Hamilton Ontario,Canada
+68,Ryder,Langsdale,RT,SR,2,6-7,305,70,Ridgewood,New Jersey
+8,Sekou,Kromah,LE,SR,2,6-3,275,79,East Orange,New Jersey
+94,J'Dan,Burnett,LE,SR,2,6-1,255,71,Fort Worth,Texas
+42,DJ,Allen,LE,SR,2,6-7,275,69,Leo,Indiana
+11,Malachi,Davis,RE,SR,2,6-4,255,77,Holt,Michigan
+90,Farell,Gnago,RE,SO,2,6-4,270,70,Montreal,Canada
+14,RJ,Johnson Jr.,RE,FR,2,6-4,255,67,Bear,Delaware
+99,Rondo,Porter,DT,SR,2,6-0,295,81,Columbia,South Carolina
+55,Zaire,Angoy,DT,SR,2,6-3,300,77,Irvington,New Jersey
+96,Keshon,Griffin,DT,SR,2,6-4,300,71,Sicklerville,New Jersey
+92,Jermaine,Polk,DT,FR,0,6-2,295,68,Toledo,Ohio
+91,Jaedin,Lee,DT,JR,0,6-1,305,68,Chester,Virginia
+41,Sean,Allison,LOLB,SR,2,6-0,235,79,Hinsdale,Illinois
+23,Isaiah,Deloatch,LOLB,FR,2,6-0,225,66,Durham,North Carolina
+2,Moses,Walker,MLB,SR,2,6-2,230,79,Staten Island,New York
+10,Ty,Morris,MLB,SR,0,6-2,235,71,Houston,Texas
+36,Kamar,Archie,MLB,SO,0,6-1,235,67,Ewing,New Jersey
+59,Liam,Gilmore,MLB,SO,2,6-4,230,67,Medford,New Jersey
+33,John,Insinga,MLB,FR,2,6-1,230,67,Greenwich,Connecticut
+6,Abram,Wright,ROLB,JR,2,6-1,220,71,Jacksonville,Florida
+21,Devonte,Anderson,CB,FR,0,6-1,195,79,Winter Garden,Florida
+25,JJ,Conyers,CB,FR,0,6-2,180,79,Riverview,Florida
+16,Jesse,Ofurie,CB,JR,2,6-2,215,77,Salem,Massachusetts
+9,DK,Gilley,CB,SO,2,6-2,205,76,Jacksonville,Florida
+5,Bradlee,Jones,CB,SR,0,6-0,185,76,Greenwood,South Carolina
+7,Kevin,Levy,CB,SO,2,6-0,190,70,West Palm Beach,Florida
+4,Kevyn,Humes,CB,JR,0,5-11,185,69,Baltimore,Maryland
+1,Kaj,Sanders,FS,JR,0,6-1,200,75,Newark,New Jersey
+44,Tariq,Hayer,FS,FR,2,6-0,195,74,Prince George's County,Maryland
+27,Sage,Clawges,FS,JR,2,6-4,200,70,Westover,West Virginia
+20,Chris,Joines,SS,SR,0,6-2,200,77,Winston-Salem,North Carolina
+3,Latrell,Noel,SS,FR,2,6-3,210,72,Naples,Florida
+29,Sebastian,Jusma,SS,SR,2,6-1,200,68,Teaneck,New Jersey
+29,Dane,Pizzaro,K,SO,2,6-2,200,82,Bensalem,Pennsylvania
+21,Riley,McCann,K,JR,2,6-3,210,70,Gillette,New Jersey
+94,Jakob,Anderson,P,JR,0,6-2,195,76,Melbourne Victoria,Australia

@@ -1,0 +1,70 @@
+# Harvard 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+14,Charlie,Smith,QB,SO,0,6-2,205,72,Charlotte,North Carolina
+3,Dante,Torres,QB,SR,0,6-3,205,63,East Northport,New York
+15,Kise,Flannery,QB,FR,0,6-2,220,62,Dorchester,Massachusetts
+0,Xaviah,Bascon,HB,SR,0,5-9,200,69,Nahant,Massachusetts
+23,Cole,Allen,HB,SO,0,5-10,205,68,Houston,Texas
+20,Jordan,Harris,HB,SR,0,5-9,190,64,Ellicott City,Maryland
+28,Maddux,Reid,HB,JR,0,5-9,200,63,Southlake,Texas
+27,Najee,Calhoun,HB,FR,0,5-11,195,62,Forked River,New Jersey
+17,Nate,Bailey,WR,FR,0,5-8,175,77,Montclair,New Jersey
+22,Ryan,Tattersall,WR,SO,0,6-5,195,69,Wilmington,Delaware
+16,Tafari,Moe,WR,SO,0,6-3,185,67,Fort White,Florida
+83,Henry,Shoemaker,WR,FR,0,6-5,205,66,Rye,New York
+80,Camren,Ware,WR,JR,0,5-9,175,63,Windermere,Florida
+19,Brady,Blackburn,WR,JR,0,6-0,180,63,Saskatoon,Canada
+47,Hugh,Salva,WR,SR,0,6-3,190,63,Durham,Pennsylvania
+11,Isaiah,Kacyvenski Jr,WR,SR,0,5-10,180,63,Weston,Massachusetts
+88,Luke,Travaglini,WR,JR,0,5-10,175,63,Winchester,Massachusetts
+85,Teigan,Pelletier,TE,SO,0,6-6,230,74,South Paris,Maine
+5,Seamus,Gilmartin,TE,SR,0,6-4,235,69,Hillsborough,California
+42,Logan,Reaska,TE,SR,0,6-5,260,69,West Seneca,New York
+45,Ben,Alvarez,TE,JR,0,6-2,220,65,Yorkville,Illinois
+84,Sanders,Daniell,TE,JR,0,6-3,230,65,Fairhope,Alabama
+81,Henry,Anthony,TE,SO,0,6-4,230,64,Davidson,North Carolina
+77,Spencer,Doan,LT,SR,0,6-8,300,80,Lawrence,Kansas
+65,Enzo,Agostini,LT,JR,0,6-6,300,69,Parksville,Canada
+79,Max,Wang,LG,JR,0,6-4,320,70,Paris,Texas
+60,Nihaal,Rana,LG,JR,0,6-4,290,68,Toronto,Canada
+62,Derek,Thompson,C,SR,0,6-2,280,71,Danville,California
+54,Brandon,Sullivan,C,JR,0,6-2,295,68,Woburn,Massachusetts
+66,Dominik,Di Flilippo,RG,SR,0,6-3,315,72,Montreal,Canada
+56,Logan,Demchyk,RG,JR,0,6-3,285,68,West Chester,Pennsylvania
+71,Thomas,O'Brien,RT,SR,0,6-6,310,72,Reading,Massachusetts
+78,Madden,Santiago,RT,JR,0,6-5,305,69,South Daytona,Florida
+8,Josh,Fedd,LE,SR,0,6-4,250,74,Baltimore,Maryland
+97,Achilles,Anderson,LE,SO,0,6-4,260,68,Chicago,Illinois
+40,Cam,Walker,LE,JR,0,6-1,240,65,Midlothian,Virginia
+88,Stephen,Scourtis,RE,SR,0,6-4,250,75,State College,Pennsylvania
+93,Mikhal,Johnson,RE,FR,0,6-2,260,71,Ventura,California
+11,Levy,Kinlock,RE,SO,0,6-2,245,67,Plantation,Florida
+98,Jake,Darling,DT,SR,0,6-4,290,76,Boerne,Texas
+96,Brandon,Ukonu,DT,SO,0,6-2,280,70,Richmond,Texas
+59,Jacinto,Lopez,DT,SR,0,6-5,285,69,Middletown,New Jersey
+91,Conway,Zhang,DT,SR,0,6-1,280,64,Carmel,Indiana
+99,Chris,Gorman,DT,JR,0,6-4,280,64,Moorestown,New Jersey
+34,Dorsey,Benefield,LOLB,JR,0,6-1,220,81,Fayetteville,Georgia
+30,Owen,Johnson,LOLB,SR,0,6-1,225,66,Bethlehem,Pennsylvania
+35,Sean,Line,MLB,SR,0,6-0,220,82,Stockholm,New Jersey
+24,Caleb,Phillips,MLB,SR,0,6-1,220,67,Arlington,Texas
+39,Jordan,Gonzalez,MLB,SO,0,6-2,230,64,Coral Gables,Florida
+10,Mikey,Young,MLB,SO,0,6-1,210,63,Sandusky,Ohio
+41,Bryan,Harrison,MLB,FR,0,6-2,215,63,Winchester,Massachusetts
+1,Ethan,Carson,ROLB,SO,0,6-1,225,75,Murfreesboro,Tennessee
+37,Conor,Walsh,ROLB,SR,0,6-2,225,64,Charlotte,North Carolina
+15,Xaden,Benson,CB,JR,0,6-0,185,84,Atlanta,Georgia
+7,Damien,Henderson,CB,SR,0,6-0,180,83,Tampa,Florida
+0,Austin-Jake,Guillory,CB,SR,0,6-1,180,74,New Orleans,Louisiana
+9,Mekhi,Hicks,CB,SO,0,5-10,175,68,Miramar,Florida
+2,DJ,Thomas,CB,JR,0,5-11,175,68,Saint Bernard,Louisiana
+27,AJ,Lopez,CB,SR,0,6-0,170,67,Loganville,Georgia
+36,Omari,Gayles,CB,JR,0,5-9,180,66,Stockton,California
+3,Jack,Donahoe,FS,SR,0,6-3,210,80,White Plains,New York
+26,Akiel,Lomotey,FS,SO,0,6-1,210,65,Meriden,Connecticut
+16,Jourdan,Brissett,FS,SO,0,6-5,195,63,Coral Springs,Florida
+12,Teddy,Chung,SS,SO,0,6-0,190,67,Hillsborough,California
+21,Gio,Joseph,SS,FR,0,6-2,190,63,Marshfield,Massachusetts
+31,Luke,Rogers,SS,FR,0,6-3,195,63,The Plains,Virginia
+29,Kieran,Corr,K,JR,0,6-3,190,78,Winchester,Massachusetts
+95,Brian,Checkley,P,SO,0,6-2,220,73,Baltimore,Maryland

@@ -1,0 +1,70 @@
+# Georgetown 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Gavin,Beard,QB,FR,0,5-10,190,63,Aledo,Texas
+17,Jack,Johnson,QB,SO,0,6-0,193,66,Sandy,Utah
+16,Jacob,Holtschlag,QB,SR,0,6-4,232,58,Hingham,Massachusetts
+28,Clay,Ash,HB,JR,0,5-9,194,68,Leesburg,Virginia
+8,Jayden,Sumpter,HB,JR,0,5-8,199,63,Philadelphia,Pennsylvania
+31,Isaac,Ramsey,HB,SO,0,6-0,183,60,Columbia,Maryland
+27,Udechukwu,Enyeribe,HB,SR,0,5-9,180,58,Frisco,Texas
+1,Bryce,Cox,HB,SR,0,5-11,220,58,Baltimore,Maryland
+2,Hassan,Mahasin,WR,SR,0,5-11,195,66,Daly City,California
+82,Jonathan,Alexander,WR,JR,0,5-10,175,65,Wildomar,California
+13,Legend,Bernard,WR,JR,0,6-0,187,61,Chandler,Arizona
+80,Samir,Crosby,WR,FR,0,5-8,175,60,Jeannette,Pennsylvania
+88,Jayvin,Pyle-Thompson,WR,SR,0,6-2,202,60,Monaca,Pennsylvania
+3,Nicholas,Dunneman,WR,SR,0,5-10,177,59,Montclair,New Jersey
+81,Titus,Heimuli,WR,SR,0,6-2,194,59,San Clemente,California
+19,Jordan,Holmes,WR,SR,0,6-1,204,58,Yorba Linda,California
+83,Riley,Anderson,WR,JR,0,5-11,180,58,North Hudson,Wisconsin
+5,Isaiah,Grimes,TE,SR,0,6-3,230,66,Philadelphia,Pennsylvania
+87,Burke,Carroll,TE,SR,0,6-4,233,63,Washington,District of Columbia
+85,Will,Wood,TE,JR,0,6-3,226,60,Rye,New York
+93,Jackson,Lent,TE,FR,0,6-5,245,59,New York,New York
+71,Rylan,Filipe,LT,JR,0,6-5,310,65,Santa Clara,Utah
+64,Jonas,Ross,LT,SO,0,6-5,308,62,Los Angeles,California
+78,Mosiah,Talanoa,LG,SR,0,6-4,332,68,Lawndale,California
+77,Aaron,Vallin,LG,JR,0,6-4,304,64,Stafford,Virginia
+60,Juan,Rodriguez,C,JR,0,6-3,324,65,Los Angeles,California
+79,Tyler,Barrett,C,SO,0,6-2,308,62,Glade Spring,Virginia
+56,Jorge,Ruiz,RG,SR,0,6-4,299,67,New Rochelle,New York
+75,Case,Pickelman,RG,JR,0,6-4,292,64,Dallas,Texas
+67,Kyler,Dale,RT,SR,0,6-5,273,66,Los Angeles,California
+66,Stephen,Hamilton,RT,SO,0,6-4,312,62,Coral Springs,Florida
+18,Ryan,Hussey,LE,JR,0,6-3,246,68,Land O Lakes,Florida
+48,Ryan,Bannon,LE,SO,0,6-3,232,60,North Attleboro,Massachusetts
+40,Hilton,Hebert,LE,JR,0,6-3,248,59,Morgan City,Louisiana
+11,Chigozie,Oge-Evans,RE,SR,0,6-3,240,71,Oxford,-
+97,Henry,Eber,RE,SO,0,6-5,255,64,New York,New York
+96,Arinze,Maijeh,RE,SO,0,6-0,261,59,New York,New York
+91,Jordan,Atkinson,RE,JR,0,6-3,234,59,Boston,Massachusetts
+0,Dean,Mangiocavallo,DT,SO,0,6-3,295,73,Randolph,New Jersey
+55,Folu,Shobowale,DT,SO,0,6-1,313,64,Oakville,Canada
+99,Isaac,Saffold,DT,JR,0,6-1,275,63,Chicago,Illinois
+44,Mouhammed,Sow,DT,SR,0,6-0,318,60,Waldorf,Maryland
+95,Rocco,Williams,DT,FR,0,6-2,280,58,Alexandria,Virginia
+10,Cody,Pham,LOLB,SR,0,6-3,232,66,Sugar Land,Texas
+21,Joel,Mireles,LOLB,JR,0,6-1,228,61,Lawrence,Massachusetts
+51,Jack,Casey,MLB,SO,0,6-1,253,73,Springfield,Massachusetts
+6,Damon,Narcisse,MLB,JR,0,6-4,202,62,Slidell,Louisiana
+52,Kamari,Loving,MLB,JR,0,6-0,230,60,Waldorf,Maryland
+24,Rayden,Waweru,MLB,SR,0,6-0,208,59,North Andover,Massachusetts
+59,Ozzy,Diallo,MLB,SO,0,6-3,225,59,Yonkers,New York
+54,Jordan,Johnson,ROLB,SO,0,6-1,226,63,Townsend,Massachusetts
+33,Bear,Cortes,ROLB,JR,0,6-2,218,60,Chattanooga,Tennessee
+27,Quincy,Briggs,CB,SR,0,5-11,176,71,Memphis,Tennessee
+7,Wedner,Cadet,CB,SR,0,6-1,172,66,Wellesley,Massachusetts
+4,Brian,Lloyd,CB,SO,0,6-3,184,65,San Diego,California
+22,Michael,Bonsu,CB,JR,0,5-9,190,63,Worcester,Massachusetts
+37,Brayden,Humphreys,CB,FR,0,6-0,180,59,Herndon,Virginia
+25,Benjamin,Bruce,CB,JR,0,6-0,180,59,Lubbock,Texas
+30,Cameron,Berry,CB,JR,0,6-1,193,59,Arlington,Texas
+26,Ryan,McDonough,CB,FR,0,5-9,175,59,Scottsdale,Arizona
+16,Brian,Allen,FS,SO,0,5-11,200,72,Dallas,Georgia
+12,Chris,Martin,FS,JR,0,6-2,202,70,Salem,Virginia
+42,Brian,Dwyer,FS,SR,0,6-1,175,59,Winnetka,Illinois
+32,Bryson,Logan,SS,SO,0,5-11,192,72,Atlanta,Georgia
+9,Braylon,Wise,SS,SR,0,6-1,200,61,Sherman Oaks,California
+20,Armon,Richardson,SS,JR,0,6-0,189,59,Coatesville,Pennsylvania
+49,Ryan,Leff,K,SO,0,5-11,180,64,Thousand Oaks,California
+39,Josh,Leff,P,SR,0,6-0,177,69,Westlake Village,California

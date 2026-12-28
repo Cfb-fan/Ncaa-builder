@@ -1,0 +1,75 @@
+# Boise State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Pac-12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Dylan Riley, Cam Bates, Ben Ford, Quinton Brown, Jaden Mickey
+# PR: Cam Bates, Ben Ford, Quinton Brown, Jaden Mickey, Madden Soliai
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,Maddux,Madsen,QB,SR,2,5-10,210,85,American Fork,Utah
+14,Max,Cutforth,QB,JR,2,6-2,215,83,Nampa,Idaho
+10,Cash,Herrera,QB,FR,0,6-2,204,66,La Jolla,California
+0,Dylan,Riley,HB,JR,0,5-10,203,90,Moreno Valley,California
+26,Sire,Gaines,HB,SO,2,6-0,220,84,Perris,California
+22,Juelz,Goff,HB,SO,2,5-9,200,70,York,Pennsylvania
+27,Harry,Stewart III,HB,SO,2,5-10,215,70,Frisco,Texas
+30,Mariyon,Sloan,HB,FR,0,5-10,200,69,Shafter,California
+19,Rasean,Jones,WR,FR,0,6-2,215,90,Meridian,Idaho
+5,Akeem,Wright,WR,SR,0,5-11,186,77,Baltimore,Maryland
+3,Cam,Bates,WR,JR,0,5-10,180,74,Mansfield,Texas
+82,Ben,Ford,WR,SR,2,5-10,192,72,Eagle,Idaho
+25,Quinton,Brown,WR,SO,0,5-8,168,70,Argyle,Texas
+13,Darren,Morris,WR,SR,2,6-1,192,70,Baton Rouge,Louisiana
+85,Terrious,Favors,WR,FR,0,5-9,168,70,Atlanta,Georgia
+83,Qumonte,Williams Jr.,WR,SO,0,6-5,205,70,Fort Worth,Texas
+80,Romeo,Carter,WR,FR,0,6-3,203,69,San Diego,California
+88,Matt,Wagner,TE,JR,2,6-5,251,87,Prosper,Texas
+87,Keawe,Browne,TE,FR,0,6-5,243,72,Corona,California
+46,Carter,Kuchenbuch,TE,FR,2,6-5,256,71,Okanogan,Washington
+47,Kaden,Anderson,TE,SO,2,6-3,236,68,Gilbert,Arizona
+78,Tyler,Ethridge,LT,SR,0,6-3,305,80,Midlothian,Texas
+70,Kyle,Cox,LT,JR,2,6-6,307,74,Eatonville,Washington
+71,Ashton,Kershner,LT,JR,2,6-4,325,68,Martin,Tennessee
+67,Jason,Steele,LG,JR,2,6-4,313,79,Temecula,California
+69,Zander,Esty,LG,JR,2,6-4,300,74,Auburn,California
+52,Stewart,Taufa,C,FR,2,6-1,302,87,Saint George,Utah
+64,Carson,Rasmussen,C,JR,2,6-5,300,68,Meridian,Idaho
+62,Roger,Carreon,RG,SR,2,6-5,330,87,Jal,New Mexico
+59,Jameson,Perry,RG,FR,2,6-5,300,72,Meridian,Idaho
+76,Greg,Bienvenue,RG,SO,2,6-4,295,70,Mesa,Arizona
+75,Daylon,Metoyer,RT,SR,2,6-4,334,80,Hesperia,California
+74,Alma,Taleni,RT,SO,2,6-7,303,73,Coomera Queensland,Australia
+79,Connor,Warkentin,RT,SO,2,6-5,302,70,Bakersfield,California
+95,Max,Stege,LE,SR,0,6-4,265,84,Cologne,Germany
+91,Bol,Bol,LE,SO,0,6-4,248,73,Brooks Alberta,Canada
+40,De'Shawn,Toilolo,LE,FR,2,6-2,242,69,Lehi,Utah
+5,Jayden,Virgin-Morgan,RE,SR,2,6-3,257,87,San Diego,California
+51,Roman,Caywood,RE,SO,2,6-3,245,72,Holladay,Utah
+45,Markell,Bowens,RE,FR,2,6-5,245,68,Pocatello,Idaho
+92,David,Latu,DT,SR,2,6-4,325,79,Bountiful,Utah
+96,Lopez,Sanusi,DT,SO,2,6-3,310,79,Dublin,Ireland
+97,Mikaio,Edward,DT,JR,2,6-1,301,77,Kent,Washington
+99,Michael,Madrie,DT,JR,2,6-4,291,73,Argyle,Texas
+93,Ryder,Swanson,DT,FR,2,6-3,288,71,Oregon City,Oregon
+58,Deuce,Alailefaleula,DT,FR,0,6-0,295,69,Anchorage,Alaska
+1,Boen,Phelps,LOLB,JR,2,6-1,225,86,Rockford,Washington
+17,Logan,Brantley,MLB,JR,2,6-0,235,78,Denver,Colorado
+43,Jake,Ripp,MLB,SR,2,6-3,242,76,Los Gatos,California
+44,Syncere,Lambey,MLB,SO,0,6-2,232,69,Corona,California
+30,Adam,Auston,MLB,FR,0,6-1,235,68,Lawton,Oklahoma
+18,Sam,Brooks,MLB,SR,0,6-1,222,68,Jacksonville,Florida
+55,Mana,Tuioti,ROLB,SO,0,5-10,235,73,Eugene,Oregon
+8,Sherrod,Smith,CB,JR,0,6-1,195,83,East Palo Alto,California
+6,JeRico,Washington,CB,JR,2,5-9,185,81,Atlanta,Georgia
+7,Jaden,Mickey,CB,SR,2,6-0,185,79,Eastvale,California
+10,Madden,Soliai,CB,FR,0,5-9,191,79,Kahuku,Hawaii
+22,Roman,Tillmon,CB,JR,2,5-11,195,78,Independence,Missouri
+35,Trey,Tolmaire,CB,SO,2,5-11,188,72,Mission Viejo,California
+24,Tahj,Crutchfield,CB,FR,2,5-11,188,68,Eastvale,California
+4,Travis,Anderson,FS,SO,2,5-11,192,89,Mission Viejo,California
+20,Kyle,Hall,FS,JR,0,6-2,209,72,San Mateo,California
+33,Josiah,Alanis,FS,FR,2,6-1,191,69,Vancouver,Washington
+9,Derek,Ganter Jr.,SS,JR,2,6-0,210,82,Pasadena,California
+29,Arthur,de Boachie,SS,SO,0,6-0,200,71,Amsterdam The Netherlands,-
+32,Taebron,Bennie-Powell,SS,SO,2,6-1,188,68,Cincinnati,Ohio
+48,Canaan,Moore,K,FR,2,5-11,184,82,Vancouver,Washington
+35,Colton,Boomer,K,SR,2,5-10,173,70,Lake Mary,Florida
+37,Oscar,Doyle,P,SR,0,6-3,225,77,Brisbane Queensland,Australia

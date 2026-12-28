@@ -1,0 +1,70 @@
+# New Hampshire 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Brooks,Bentley,QB,SR,0,6-3,215,68,Venice,Florida
+4,Tommy,McLeish,QB,SO,0,6-4,215,67,Norfolk,Massachusetts
+12,Matt,Festa,QB,JR,0,6-2,218,57,Duxbury,Massachusetts
+23,Myles,Thomason,HB,SR,0,5-9,190,67,Montclair,New Jersey
+24,Joquez,Smith,HB,SR,0,5-8,190,65,Tampa,Florida
+29,Denzell,Gibson,HB,JR,0,5-10,223,57,Bellwood,Illinois
+26,Drew,Laplante,HB,FR,0,6-0,195,56,Plainville,Massachusetts
+27,Ty'Meere,Wilkerson,HB,FR,0,6-1,215,55,Berwick,Pennsylvania
+9,Ja'Carree,Kelly,WR,SR,0,5-8,175,69,Gainesville,Florida
+14,Ryan,Ricketti,WR,SO,0,5-10,190,67,Rocky River,Ohio
+17,Logan,Perez,WR,JR,0,6-1,188,66,Sewell,New Jersey
+6,Ty,Carlson,WR,JR,0,6-3,190,62,Oswego,Illinois
+43,Josh,Fillion,WR,SR,0,6-1,197,60,Quebec City,Canada
+19,Ryan,Blagg,WR,JR,0,6-4,205,59,Westford,Massachusetts
+81,Makhi,Jackson,WR,SR,0,6-0,200,58,Smyrna,Delaware
+40,Joe,Klein,WR,JR,0,6-1,195,57,Westwood,New Jersey
+13,Dom,Herrling,WR,SO,0,6-1,190,57,Pelham,New Hampshire
+85,Colby,Ramshaw,TE,SR,0,6-5,255,64,Londonderry,New Hampshire
+88,Drew,Danson,TE,SR,0,6-3,255,62,Wrentham,Massachusetts
+87,Jacob,Metivier,TE,SO,0,6-5,250,59,Billerica,Massachusetts
+80,Anthony,Caruso,TE,FR,0,6-4,250,58,Hampstead,New Hampshire
+75,Beau,Riley,LT,SR,0,6-7,310,67,Sebring,Florida
+64,Hogan,Bloomfield,LT,FR,0,6-6,320,59,Columbus,Ohio
+72,Ty,Miles,LG,JR,0,6-5,315,65,Londonderry,New Hampshire
+58,Nate,Cavanaugh,LG,SO,0,6-6,310,62,Ashland,Massachusetts
+74,Luke,Swaine,C,SR,0,6-4,309,67,Sebring,Florida
+63,Dillon,Epperson,C,SO,0,6-3,305,61,Marshall,Virginia
+79,Luke,Rogers,RG,JR,0,6-4,335,65,Brambleton,Virginia
+73,Anthony,DiMenna,RG,SO,0,6-6,290,61,Holbrook,New York
+77,Dominick,Laudicina,RT,JR,0,6-7,295,64,Villanova,Pennsylvania
+62,Colin,Couture,RT,FR,0,6-6,315,59,Hooksett,New Hampshire
+9,Cameron,Garner-Young,LE,SR,0,6-2,245,67,Laurel,Maryland
+1,Micah,Wing,LE,SR,0,6-4,235,62,Wilmington,Delaware
+31,Elijah,Tarlton,LE,SR,0,6-3,240,59,Chantilly,Virginia
+92,Ethan,Aghakhan,RE,SO,0,6-2,260,69,Vernon Hills,Illinois
+15,Mason,Smith,RE,FR,0,6-4,255,63,Philadelphia,Pennsylvania
+14,Rashaud,Pernell,RE,SR,0,6-4,250,61,Richmond,Virginia
+66,Chris,Campanelli,DT,SR,0,6-5,333,70,Kenoza Lake,New York
+53,Blake,Holmes,DT,FR,0,6-1,295,65,Hamilton,Ohio
+94,Chief,Ebana,DT,SO,0,6-2,285,62,Hartford,Connecticut
+90,Justin,Fevrier,DT,SR,0,6-4,307,60,Fort Lauderdale,Florida
+5,Tristen,Graham,DT,SO,0,6-3,275,59,West Philadelphia,Pennsylvania
+50,Matthew,Sopp,LOLB,SO,0,6-2,215,68,Beverly,Massachusetts
+6,Fatim,Diggs,LOLB,SO,0,6-2,230,60,Camden,New Jersey
+42,Trevor,Barry,MLB,SO,0,6-1,220,75,Elma,New York
+22,Caden,True,MLB,SO,0,6-2,235,60,Saco,Maine
+54,Brooks,Connors,MLB,FR,0,6-1,220,58,Hampton,New Hampshire
+56,Maddox,Moore,MLB,SO,0,6-1,222,58,Holly Springs,North Carolina
+49,Seamus,McDermott,MLB,FR,0,6-0,212,58,Woodstock,Connecticut
+0,Isaiah,Jones,ROLB,SO,0,6-1,220,64,Springfield,Massachusetts
+8,Jackson,Downey,ROLB,JR,0,6-2,225,59,Marblehead,Massachusetts
+21,Sean,Webb,CB,JR,0,6-0,180,74,San Diego,California
+29,Nyair,Domnie,CB,JR,0,5-9,172,64,Jersey City,New Jersey
+4,Darren,Burton II,CB,SR,0,5-9,185,63,Newark,New Jersey
+16,Da'Quan,Gonzales,CB,SR,0,5-11,190,62,Stuart,Florida
+20,Nijah,Richards,CB,SR,0,5-9,185,60,San Diego,California
+35,Ty,Boler,CB,FR,0,6-0,170,59,Cincinnati,Ohio
+13,Malik,Diaby,CB,SO,0,6-1,189,59,Tolland,Connecticut
+32,Michael,Jordan Jr.,CB,SR,0,5-10,180,59,Houston,Texas
+38,Blake,Beardall,CB,SR,0,6-2,175,59,Cody,Wyoming
+12,Jackson,Stone,FS,SR,0,6-3,211,76,Lebanon,New Hampshire
+7,Phillip,Harris,FS,SO,0,6-1,205,66,Charlotte,North Carolina
+24,Jameson,Dion,FS,SO,0,6-1,200,60,Amherst,Massachusetts
+10,Cohen,Cook,SS,SO,0,6-1,205,75,Somers Point,New Jersey
+18,Josh,Farquharson,SS,JR,0,6-1,200,60,Brampton,Canada
+11,Barry,Kleinpeter,SS,SR,0,6-2,200,59,Savannah,Georgia
+99,Lucas,Glassburn,K,SO,0,5-10,180,69,Windermere,Florida
+47,Matt,Guidebeck,P,JR,0,6-2,201,68,North Reading,Massachusetts

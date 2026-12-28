@@ -1,0 +1,75 @@
+# Colorado 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: DeKalon Taylor, JaQuail Smith, Quanell Farrakhan Jr., Ernest Campbell, Kam Perry
+# PR: DeKalon Taylor, Boo Carter, Quanell Farrakhan Jr., Ernest Campbell, Kam Perry
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+16,Isaac,Wilson,QB,SO,2,6-0,210,80,Draper,Utah
+10,Julian,Lewis,QB,FR,2,6-1,190,79,Carrollton,Georgia
+9,Richard,Young,HB,JR,2,5-11,210,78,Lehigh Acres,Florida
+23,JaQuail,Smith,HB,SO,0,5-11,170,76,Orlando,Florida
+20,DeKalon,Taylor,HB,SR,2,5-9,165,73,Longview,Texas
+26,Damian,Henderson II,HB,JR,2,6-2,205,72,Los Alamitos,California
+29,Micah,Welch,HB,JR,0,5-9,215,72,Milledgeville,Georgia
+47,Cody,Jordan,HB,FR,0,5-9,185,69,The Woodlands,Texas
+28,Cam,Newton,HB,FR,0,5-9,185,69,Prosper,Texas
+37,Leonardo,Valle,HB,FR,0,6-1,210,69,Richmond Hill,Georgia
+8,Joseph,Williams,WR,JR,0,6-2,200,88,Arlington,Texas
+3,DeAndre,Moore Jr.,WR,SR,0,6-0,190,81,Bellflower,California
+14,Quanell,Farrakhan Jr.,WR,SO,0,6-1,180,74,Houston,Texas
+4,Ernest,Campbell,WR,SO,2,5-9,145,71,Refugio,Texas
+7,Kam,Perry,WR,SR,2,5-9,170,70,Marietta,Georgia
+6,Quentin,Gibson,WR,SO,0,5-9,155,69,Fort Worth,Texas
+22,Tagert,Bardin,WR,JR,2,6-0,160,68,Durango,Colorado
+81,Braedon,Brenner,WR,FR,0,5-11,180,68,Mesa,Arizona
+13,Kaleb,Mathis,WR,JR,2,5-9,165,68,Arlington,Texas
+86,Brady,Kopetz,TE,SR,2,6-4,270,75,Portland,Oregon
+87,Charlie,Williams,TE,JR,2,6-4,245,75,Aspen,Colorado
+89,Fisher,Clements,TE,SR,2,6-7,265,71,Hattiesburg,Mississippi
+82,Ben,Gula,TE,FR,0,6-5,285,71,Weston,Florida
+85,Zach,Atkins,TE,SR,2,6-4,240,69,Olathe,Missouri
+72,Xavier,Payne,LT,FR,0,6-7,320,77,Canandaigua,New York
+55,Bo,Hughley,LT,JR,2,6-7,295,74,Fairburn,Georgia
+75,Jayven,Richardson,LT,SR,2,6-6,315,68,Gonzales,Louisiana
+51,Chauncey,Gooden,LG,FR,2,6-3,380,78,Nashville,Tennessee
+56,Phillip,Houston,LG,SR,2,6-5,280,74,McKinney,Texas
+62,Sean,Kinney,C,JR,0,6-2,305,79,Nazareth,Pennsylvania
+59,Yahya,Attia,C,SO,2,6-4,340,73,London,England
+57,Leon,Bell,RG,SR,2,6-8,330,80,Dickinson,Texas
+71,Jayvon,McFadden,RG,FR,2,6-3,295,72,Upper Marlboro,Maryland
+53,Larry,Johnson III,RT,SR,2,6-7,350,80,Savannah,Georgia
+52,Andre,Roye Jr.,RT,SR,2,6-6,295,74,District Heights,Maryland
+54,Taj,White,RT,SR,2,6-5,310,68,Jersey City,New Jersey
+53,Toby,Anene,LE,SR,2,6-4,260,86,St. Paul,Minnesota
+95,Yamil,Talib,LE,SO,2,6-2,240,77,Richardson,Texas
+27,Domata,Peko Jr.,LE,JR,0,6-4,235,70,Calabasas,California
+52,Manny,Ezeogu,RE,SO,2,6-2,240,77,Suffolk,Virginia
+56,Lamont,Lester Jr.,RE,SO,2,6-2,230,77,Ramsey,New Jersey
+45,Vili,Taufatofua,RE,SR,2,6-3,260,73,Auckland New Zealand,-
+97,Santana,Hopper,DT,SR,2,6-2,265,93,Shelby,North Carolina
+99,Dylan,Manuel,DT,JR,0,6-1,300,78,Stockbridge,Georgia
+88,Samu,Taumanupepe,DT,JR,2,6-3,375,73,Humble,Texas
+49,Quency,Wiggins,DT,SR,2,6-5,255,73,Baton Rouge,Louisiana
+93,Malachi,Brown,DT,SR,2,6-5,300,68,Milpitas,California
+17,Liona,Lefau,LOLB,SR,0,6-1,230,86,Kahuka,Hawaii
+44,Gideon,Lampron,MLB,SR,2,6-0,220,93,LaGrange,Ohio
+55,Gage,Goldberg,MLB,SO,2,6-0,210,72,Boerne,Texas
+51,Carson,Crawford,MLB,FR,0,6-4,220,69,Carthage,Texas
+50,Rodney,Colton Jr.,MLB,FR,0,6-1,225,68,Newnan,Georgia
+40,Colby,Johnson,MLB,FR,0,6-2,195,68,Sammamish,Washington
+35,Tyler,Martinez,ROLB,SR,2,6-1,220,79,Albuquerque,New Mexico
+6,Boo,Carter,CB,JR,0,5-11,200,82,Chattanooga,Tennessee
+5,RJ,Johnson,CB,JR,2,6-2,185,79,Locust Grove,Georgia
+10,Makari,Vickers,CB,JR,2,6-1,190,79,Tallahassee,Florida
+20,Cree,Thomas,CB,FR,2,6-1,190,75,Phoenix,Arizona
+13,Jason,Stokes Jr.,CB,SO,0,6-2,185,74,Pflugerville,Texas
+31,Preston,Ashley,CB,FR,0,5-11,185,70,Brandon,Mississippi
+25,Mojo,Williams Jr.,CB,FR,0,5-11,170,70,New Orleans,Louisiana
+28,Ben,Finneseth,FS,SR,2,6-2,205,79,Durango,Colorado
+4,Naeten,Mitchell,FS,JR,2,5-10,175,79,Temple,Texas
+9,Jaydan,Hardy,FS,JR,0,5-10,180,68,Lewisville,Texas
+7,Randon,Fontenette,SS,SR,0,6-2,220,93,Freeport,Texas
+26,Braylon,Edwards,SS,FR,0,5-11,180,68,Duncanville,Texas
+46,Elliott,Arnold,K,FR,2,5-10,165,76,Chattanooga,Tennessee
+38,Daniel,Gerlach,K,JR,2,6-0,160,75,Boulder,Colorado
+21,Damon,Greaves,P,SR,0,6-1,190,77,Busselton Western Australia,Australia

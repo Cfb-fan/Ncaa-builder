@@ -1,0 +1,893 @@
+# The 2026 regular season as played, without the title games (ESPN scoreboard, 2026-12-23): week, day (0 = Monday), time (minutes, Eastern), away, home.
+0,5,720,North Carolina,TCU
+0,5,900,San Jose State,USC
+0,5,930,NC State,Virginia
+0,5,1050,Jacksonville State,North Dakota State
+0,5,1110,Sacramento State,Eastern Michigan
+0,5,1140,Hawai'i,Stanford
+0,5,1140,New Mexico State,Florida State
+0,5,1320,Memphis,UNLV
+1,0,1170,SMU,Florida State
+1,3,1080,UMass,Rutgers
+1,3,1140,Akron,Wake Forest
+1,3,1140,Bethune-Cookman,UCF
+1,3,1140,Merrimack,Delaware
+1,3,1140,UAlbany,Buffalo
+1,3,1140,West Georgia,Kennesaw State
+1,3,1200,Arkansas-Pine Bluff,Missouri
+1,3,1200,Colorado,Georgia Tech
+1,3,1200,Eastern Illinois,Minnesota
+1,3,1260,Idaho,Utah
+1,3,1260,UAB,Illinois
+1,4,1110,San Jose State,Eastern Michigan
+1,4,1140,Indiana State,Purdue
+1,4,1140,North Carolina A&T,Georgia State
+1,4,1200,Long Island University,Kansas
+1,4,1200,Toledo,Michigan State
+1,4,1200,UTEP,Oklahoma
+1,4,1260,Fresno State,USC
+1,4,1260,Miami,Stanford
+1,5,720,Bryant,Army
+1,5,720,Coastal Carolina,West Virginia
+1,5,720,East Carolina,Alabama
+1,5,720,Lafayette,UConn
+1,5,720,Liberty,James Madison
+1,5,720,New Hampshire,Syracuse
+1,5,720,North Texas,Indiana
+1,5,720,Ohio,Nebraska
+1,5,720,Oregon State,Houston
+1,5,720,Tarleton State,Bowling Green
+1,5,750,Ball State,Ohio State
+1,5,750,Miami (OH),Pittsburgh
+1,5,765,Kent State,South Carolina
+1,5,780,Duquesne,Air Force
+1,5,780,SE Missouri State,Iowa State
+1,5,780,Youngstown State,Kentucky
+1,5,840,Rhode Island,Temple
+1,5,900,Tennessee State,Georgia
+1,5,930,Baylor,Auburn
+1,5,930,Boise State,Oregon
+1,5,930,Boston College,Cincinnati
+1,5,930,Furman,Tennessee
+1,5,930,Maine,Appalachian State
+1,5,930,Marshall,Penn State
+1,5,930,Texas State,Texas
+1,5,930,The Citadel,Charlotte
+1,5,930,Towson,Navy
+1,5,930,Tulane,Duke
+1,5,930,UT Rio Grande Valley,UTSA
+1,5,930,Fordham,North Dakota State
+1,5,945,Oklahoma State,Tulsa
+1,5,975,North Alabama,Arkansas
+1,5,975,Northern Illinois,Iowa
+1,5,1020,Alcorn State,Southern Miss
+1,5,1080,Norfolk State,Old Dominion
+1,5,1080,Wyoming,Colorado State
+1,5,1140,Abilene Christian,Texas Tech
+1,5,1140,Arkansas State,Memphis
+1,5,1140,Austin Peay,Vanderbilt
+1,5,1140,Charleston Southern,Georgia Southern
+1,5,1140,FIU,USF
+1,5,1140,Houston Christian,Rice
+1,5,1140,Idaho State,Utah State
+1,5,1140,Mercyhurst,New Mexico State
+1,5,1140,Missouri State,Texas A&M
+1,5,1140,Nicholls State,Kansas State
+1,5,1140,SE Louisiana,South Alabama
+1,5,1140,Sam Houston,Troy
+1,5,1140,Eastern Kentucky,Jacksonville State
+1,5,1170,Northwestern State,Louisiana Tech
+1,5,1170,ULM,Mississippi State
+1,5,1170,VMI,Virginia Tech
+1,5,1170,Western Michigan,Michigan
+1,5,1185,Florida Atlantic,Florida
+1,5,1185,Murray State,Mid Tenn State
+1,5,1200,Hampton,Maryland
+1,5,1200,Lamar,Louisiana
+1,5,1200,South Dakota State,Northwestern
+1,5,1200,Utah Tech,BYU
+1,5,1290,Northern Arizona,Arizona
+1,5,1290,Portland State,San Diego State
+1,5,1300,Clemson,LSU
+1,5,1320,Central Michigan,New Mexico
+1,5,1320,Morgan State,Arizona State
+1,5,1320,UNLV,Hawai'i
+1,5,1320,Mississippi Valley State,Sacramento State
+1,5,1350,UCLA,California
+1,5,1350,Western Kentucky,Nevada
+1,6,960,Washington State,Washington
+1,6,1170,Louisville,Ole Miss
+1,6,1170,Wisconsin,Notre Dame
+2,3,1200,Florida A&M,Miami
+2,4,1140,Norfolk State,Virginia
+2,4,1140,Richmond,NC State
+2,4,1140,Villanova,Louisville
+2,4,1170,Rutgers,Boston College
+2,4,1200,Missouri,Kansas
+2,5,720,Appalachian State,East Carolina
+2,5,720,Arizona State,Texas A&M
+2,5,720,East Tennessee State,North Carolina
+2,5,720,Howard,Indiana
+2,5,720,Oklahoma,Michigan
+2,5,720,Old Dominion,Virginia Tech
+2,5,720,Penn State,Temple
+2,5,720,USF,Army
+2,5,720,Wagner,James Madison
+2,5,720,Wake Forest,Purdue
+2,5,720,Washington State,Kansas State
+2,5,720,Wofford,Kent State
+2,5,765,Western Kentucky,Georgia
+2,5,780,Colgate,Central Michigan
+2,5,780,Holy Cross,Miami (OH)
+2,5,780,UT Martin,West Virginia
+2,5,810,Oregon,Oklahoma State
+2,5,840,Stony Brook,Ball State
+2,5,930,Alabama,Kentucky
+2,5,930,Arizona,BYU
+2,5,930,California,Syracuse
+2,5,930,Central Connecticut,Toledo
+2,5,930,Duke,Illinois
+2,5,930,Eastern Michigan,Michigan State
+2,5,930,Maryland,UConn
+2,5,930,Mississippi State,Minnesota
+2,5,930,Rice,Notre Dame
+2,5,930,Robert Morris,Akron
+2,5,930,Sacred Heart,UMass
+2,5,930,UCF,Pittsburgh
+2,5,930,ULM,UAB
+2,5,930,UTSA,Texas State
+2,5,930,Utah State,Washington
+2,5,930,Weber State,Colorado
+2,5,945,UNLV,North Texas
+2,5,960,Alabama State,Troy
+2,5,960,Mercyhurst,New Mexico
+2,5,960,Northern Colorado,Wyoming
+2,5,960,UC Davis,SMU
+2,5,975,Delaware,Vanderbilt
+2,5,1050,Campbell,Florida
+2,5,1080,Buffalo,FIU
+2,5,1080,Jacksonville State,Ohio
+2,5,1080,Memphis,Boise State
+2,5,1080,Gardner-Webb,Liberty
+2,5,1110,Monmouth,Western Michigan
+2,5,1140,Bowling Green,Nebraska
+2,5,1140,Georgia State,Kennesaw State
+2,5,1140,Illinois State,Northern Illinois
+2,5,1140,Mid Tenn State,Marshall
+2,5,1140,South Alabama,Tulane
+2,5,1140,Southern,Houston
+2,5,1140,Southern Utah,Colorado State
+2,5,1140,Tennessee,Georgia Tech
+2,5,1140,Towson,South Carolina
+2,5,1140,Tulsa,Sam Houston
+2,5,1140,West Georgia,Arkansas State
+2,5,1140,Western Carolina,Cincinnati
+2,5,1140,Lindenwood,Missouri State
+2,5,1155,San Diego State,UCLA
+2,5,1155,Western Illinois,Wisconsin
+2,5,1170,Fordham,Coastal Carolina
+2,5,1170,Iowa State,Iowa
+2,5,1170,Louisiana Tech,LSU
+2,5,1170,Navy,Florida Atlantic
+2,5,1170,Ohio State,Texas
+2,5,1170,Texas Tech,Oregon State
+2,5,1185,Charlotte,Ole Miss
+2,5,1200,Grambling,TCU
+2,5,1208,Prairie View A&M,Baylor
+2,5,1250,Southern Miss,Auburn
+2,5,1260,Cal Poly,San Jose State
+2,5,1260,Texas Southern,UTEP
+2,5,1290,Georgia Southern,Clemson
+2,5,1320,North Dakota State,Air Force
+2,5,1350,Arkansas,Utah
+2,5,1350,Montana State,Nevada
+2,5,1350,Sacramento State,Fresno State
+2,5,1380,Louisiana,USC
+2,5,1439,New Mexico State,Hawai'i
+3,3,1170,Syracuse,Pittsburgh
+3,4,1170,Miami,Wake Forest
+3,4,1200,Houston,Texas Tech
+3,4,1350,Portland State,Oregon
+3,5,690,Coastal Carolina,Delaware
+3,5,720,Akron,Minnesota
+3,5,720,Arizona State,Kansas
+3,5,720,Bowling Green,Iowa State
+3,5,720,Buffalo,Penn State
+3,5,720,Georgia,Arkansas
+3,5,720,Kent State,Ohio State
+3,5,720,Mercer,Georgia Tech
+3,5,720,North Carolina,Clemson
+3,5,720,North Texas,Texas State
+3,5,720,Tulane,Kansas State
+3,5,750,Eastern Michigan,Wisconsin
+3,5,765,NC State,Vanderbilt
+3,5,780,Wyoming,Central Michigan
+3,5,840,Maine,Boston College
+3,5,840,Southern Illinois,Illinois
+3,5,900,Temple,Toledo
+3,5,930,Duquesne,Washington State
+3,5,930,Miami (OH),Cincinnati
+3,5,930,SMU,Louisville
+3,5,930,Stonehill,UMass
+3,5,930,USC,Rutgers
+3,5,930,UTEP,Michigan
+3,5,930,Utah State,Utah
+3,5,930,Wagner,California
+3,5,940,Kentucky,Texas A&M
+3,5,960,Ball State,Liberty
+3,5,960,Louisiana Tech,Baylor
+3,5,960,Northern Iowa,Iowa
+3,5,960,Stanford,Duke
+3,5,960,Western Kentucky,Indiana
+3,5,990,SE Louisiana,ULM
+3,5,1035,Florida State,Alabama
+3,5,1055,Mississippi State,South Carolina
+3,5,1080,East Carolina,Old Dominion
+3,5,1080,FIU,Florida Atlantic
+3,5,1110,Marshall,Missouri State
+3,5,1140,Delaware State,USF
+3,5,1140,Florida,Auburn
+3,5,1140,Georgia Southern,Jacksonville State
+3,5,1140,Georgia State,UCF
+3,5,1140,Murray State,Oklahoma State
+3,5,1140,Nevada,Mid Tenn State
+3,5,1140,Ohio,South Alabama
+3,5,1140,Troy,Missouri
+3,5,1140,UConn,Southern Miss
+3,5,1140,UT Martin,Memphis
+3,5,1140,Western Michigan,Rice
+3,5,1140,Nicholls,Sam Houston
+3,5,1155,Eastern Washington,Washington
+3,5,1155,North Dakota,Nebraska
+3,5,1170,Colorado,Northwestern
+3,5,1170,LSU,Ole Miss
+3,5,1170,Michigan State,Notre Dame
+3,5,1170,New Mexico,Oklahoma
+3,5,1170,Virginia Tech,Maryland
+3,5,1170,West Virginia,Virginia
+3,5,1185,Kennesaw State,Tennessee
+3,5,1200,Arkansas State,TCU
+3,5,1200,East Texas A&M,Tulsa
+3,5,1200,UAB,Louisiana
+3,5,1200,UTSA,Texas
+3,5,1215,BYU,Colorado State
+3,5,1290,Charlotte,Appalachian State
+3,5,1320,James Madison,San Diego State
+3,5,1320,South Dakota,Boise State
+3,5,1350,Northern Illinois,Arizona
+3,5,1350,North Dakota State,Sacramento State
+3,5,1380,Fresno State,San Jose State
+3,5,1380,Montana,Oregon State
+3,5,1380,Purdue,UCLA
+4,3,1170,Liberty,Coastal Carolina
+4,4,960,Army,Temple
+4,4,1140,Howard,Rutgers
+4,4,1140,Navy,UAB
+4,4,1200,Northwestern,Indiana
+4,4,1350,Clemson,California
+4,5,720,Ball State,Kent State
+4,5,720,Bucknell,Pittsburgh
+4,5,720,Colorado,Baylor
+4,5,720,Colorado State,UTSA
+4,5,720,Illinois,Ohio State
+4,5,720,Sam Houston,Texas Tech
+4,5,720,San Diego State,Toledo
+4,5,720,Texas,Tennessee
+4,5,720,UNLV,Akron
+4,5,720,Virginia Tech,Boston College
+4,5,720,Wake Forest,Louisville
+4,5,765,South Alabama,Kentucky
+4,5,780,Lindenwood,Eastern Michigan
+4,5,810,UCLA,Maryland
+4,5,840,Northern Illinois,Georgia State
+4,5,840,Notre Dame,Purdue
+4,5,900,Central Arkansas,Florida State
+4,5,900,Hawai'i,Wyoming
+4,5,930,Boise State,Western Michigan
+4,5,930,Gardner-Webb,Marshall
+4,5,930,Iowa,Michigan
+4,5,930,New Mexico,New Mexico State
+4,5,930,Oklahoma,Georgia
+4,5,930,Ole Miss,Florida
+4,5,930,Robert Morris,Buffalo
+4,5,930,Stonehill,Ohio
+4,5,930,TCU,UCF
+4,5,930,UConn,Miami (OH)
+4,5,930,Utah,Iowa State
+4,5,930,William & Mary,Duke
+4,5,960,Houston,Georgia Southern
+4,5,960,North Carolina Central,East Carolina
+4,5,975,Vanderbilt,Auburn
+4,5,1020,Nebraska,Michigan State
+4,5,1020,USF,Bowling Green
+4,5,1020,Wisconsin,Penn State
+4,5,1080,Delaware,Virginia
+4,5,1080,Incarnate Word,Texas State
+4,5,1080,James Madison,Old Dominion
+4,5,1080,Long Island University,FIU
+4,5,1110,Central Michigan,Miami
+4,5,1110,Louisiana,Charlotte
+4,5,1140,Kansas State,Cincinnati
+4,5,1140,Kennesaw State,Arkansas State
+4,5,1140,Mercyhurst,Western Kentucky
+4,5,1140,Mid Tenn State,Jacksonville State
+4,5,1140,Oklahoma State,West Virginia
+4,5,1140,Southern Miss,Tulane
+4,5,1150,South Carolina,Alabama
+4,5,1170,Appalachian State,NC State
+4,5,1170,Arizona,Washington State
+4,5,1170,Houston Christian,North Texas
+4,5,1170,Oregon,USC
+4,5,1170,Texas A&M,LSU
+4,5,1170,Troy,Utah State
+4,5,1185,Missouri,Mississippi State
+4,5,1200,Florida Atlantic,ULM
+4,5,1200,Tulsa,Arkansas
+4,5,1260,Missouri State,SMU
+4,5,1260,Oregon State,UTEP
+4,5,1260,UMass,Sacramento State
+4,5,1320,Rice,Fresno State
+4,5,1350,Air Force,Nevada
+4,5,1350,Georgia Tech,Stanford
+4,5,1380,Minnesota,Washington
+5,3,1200,Western Kentucky,New Mexico State
+5,3,1260,North Texas,Tulsa
+5,4,1140,Liberty,Delaware
+5,4,1140,Pittsburgh,Virginia Tech
+5,4,1200,Penn State,Northwestern
+5,5,660,Memphis,Charlotte
+5,5,720,Alabama,Mississippi State
+5,5,720,Boston College,SMU
+5,5,720,Michigan,Minnesota
+5,5,720,Mid Tenn State,Kansas
+5,5,720,Navy,Air Force
+5,5,720,Notre Dame,North Carolina
+5,5,720,Stanford,Wake Forest
+5,5,720,Syracuse,UConn
+5,5,720,UCF,Houston
+5,5,720,West Virginia,Iowa State
+5,5,750,Michigan State,Wisconsin
+5,5,765,Vanderbilt,Georgia
+5,5,780,Western Michigan,Buffalo
+5,5,840,Toledo,Ball State
+5,5,930,Akron,Central Michigan
+5,5,930,Auburn,Tennessee
+5,5,930,Bowling Green,Miami (OH)
+5,5,930,California,UNLV
+5,5,930,Eastern Michigan,UMass
+5,5,930,Louisville,NC State
+5,5,930,Ohio,Kent State
+5,5,930,Ohio State,Iowa
+5,5,930,Old Dominion,Georgia State
+5,5,930,Samford,UAB
+5,5,930,Virginia,Florida State
+5,5,930,Wyoming,North Dakota State
+5,5,945,Marshall,James Madison
+5,5,950,Florida,Missouri
+5,5,960,Maryland,Nebraska
+5,5,960,UTEP,New Mexico
+5,5,975,Kentucky,South Carolina
+5,5,975,Purdue,Illinois
+5,5,1080,Oregon State,Colorado State
+5,5,1080,Texas Southern,Florida Atlantic
+5,5,1140,Arkansas,Texas A&M
+5,5,1140,BYU,TCU
+5,5,1140,Georgia Southern,Coastal Carolina
+5,5,1140,ULM,South Alabama
+5,5,1140,UTSA,Rice
+5,5,1170,Army,Louisiana Tech
+5,5,1170,Miami,Clemson
+5,5,1170,Temple,USF
+5,5,1170,Texas Tech,Colorado
+5,5,1170,Utah State,Boise State
+5,5,1170,Washington,USC
+5,5,1185,McNeese,LSU
+5,5,1200,Arkansas State,Louisiana
+5,5,1200,Indiana,Rutgers
+5,5,1290,Fresno State,Washington State
+5,5,1350,Baylor,Arizona State
+5,5,1350,Texas State,San Diego State
+5,5,1380,Cincinnati,Arizona
+5,5,1439,San Jose State,Hawai'i
+6,1,1200,Southern Miss,Troy
+6,2,1140,Jacksonville State,Kennesaw State
+6,2,1204,New Mexico State,FIU
+6,3,1140,Missouri State,Western Kentucky
+6,3,1140,Sam Houston,Liberty
+6,3,1170,South Alabama,Arkansas State
+6,3,1170,USF,UTSA
+6,4,1140,Florida State,Louisville
+6,4,1260,Iowa,Washington
+6,4,1260,Washington State,Utah State
+6,4,1260,Wyoming,San Jose State
+6,4,1350,Iowa State,BYU
+6,5,720,Arizona,West Virginia
+6,5,720,Indiana,Nebraska
+6,5,720,North Carolina,Pittsburgh
+6,5,720,Sacramento State,Bowling Green
+6,5,720,Texas A&M,Missouri
+6,5,720,Tulane,Army
+6,5,720,UCF,Oklahoma State
+6,5,720,Wake Forest,NC State
+6,5,750,Ball State,Northwestern
+6,5,765,South Carolina,Florida
+6,5,780,Old Dominion,Appalachian State
+6,5,780,Rice,East Carolina
+6,5,840,Miami (OH),UMass
+6,5,930,Buffalo,Toledo
+6,5,930,Central Michigan,Ohio
+6,5,930,Charlotte,North Texas
+6,5,930,Duke,Georgia Tech
+6,5,930,Eastern Michigan,Akron
+6,5,930,Houston,Kansas State
+6,5,930,Illinois,Michigan State
+6,5,930,Kent State,Western Michigan
+6,5,930,Ole Miss,Vanderbilt
+6,5,930,Stanford,Notre Dame
+6,5,930,Texas,Oklahoma
+6,5,930,Tulsa,Navy
+6,5,930,UCLA,Oregon
+6,5,930,Virginia Tech,California
+6,5,945,UConn,Temple
+6,5,975,Maryland,Ohio State
+6,5,975,Tennessee,Arkansas
+6,5,1080,San Diego State,Oregon State
+6,5,1140,Coastal Carolina,Marshall
+6,5,1140,LSU,Kentucky
+6,5,1140,Nevada,UTEP
+6,5,1140,North Dakota State,UNLV
+6,5,1140,UAB,Memphis
+6,5,1170,Air Force,Northern Illinois
+6,5,1170,Georgia,Alabama
+6,5,1170,Louisiana,Louisiana Tech
+6,5,1170,Syracuse,Virginia
+6,5,1170,USC,Penn State
+6,5,1200,Kansas,Utah
+6,5,1200,Minnesota,Purdue
+6,5,1210,James Madison,Georgia Southern
+6,5,1350,Boise State,Fresno State
+6,5,1350,Hawai'i,Arizona State
+7,1,1140,Delaware,Mid Tenn State
+7,1,1200,FIU,Jacksonville State
+7,2,1170,Kennesaw State,Missouri State
+7,2,1200,Western Kentucky,Sam Houston
+7,3,1170,East Carolina,UAB
+7,3,1170,Georgia Southern,Old Dominion
+7,3,1200,Colorado State,Texas State
+7,4,1170,Memphis,Tulane
+7,4,1200,Appalachian State,Coastal Carolina
+7,4,1200,Washington,Purdue
+7,5,720,Ball State,Bowling Green
+7,5,720,Charleston Southern,Clemson
+7,5,720,Cincinnati,West Virginia
+7,5,720,Florida,Texas
+7,5,720,Florida Atlantic,Army
+7,5,720,Georgia State,James Madison
+7,5,720,Kansas,Kansas State
+7,5,720,Mississippi State,LSU
+7,5,720,Northwestern,Michigan State
+7,5,720,Ohio State,Indiana
+7,5,720,Pittsburgh,Boston College
+7,5,720,Virginia,SMU
+7,5,750,Rutgers,Maryland
+7,5,780,Charlotte,Temple
+7,5,780,UMass,Buffalo
+7,5,780,The Citadel,Texas A&M
+7,5,810,Western Michigan,Central Michigan
+7,5,930,Akron,Miami (OH)
+7,5,930,Alabama,Tennessee
+7,5,930,Arizona State,Texas Tech
+7,5,930,Auburn,Georgia
+7,5,930,Georgia Tech,Virginia Tech
+7,5,930,Missouri,Ole Miss
+7,5,930,North Carolina,Duke
+7,5,930,Northern Illinois,Wyoming
+7,5,930,Penn State,Michigan
+7,5,930,Toledo,Eastern Michigan
+7,5,930,UNLV,Air Force
+7,5,990,Tulsa,Rice
+7,5,1020,Troy,Louisiana
+7,5,1080,Washington State,Oregon State
+7,5,1140,Arkansas,Vanderbilt
+7,5,1140,Arkansas State,Southern Miss
+7,5,1140,Florida State,Miami
+7,5,1140,Kent State,USF
+7,5,1140,Nevada,North Dakota State
+7,5,1140,TCU,Baylor
+7,5,1170,Elon,Stanford
+7,5,1170,Kentucky,Oklahoma
+7,5,1170,Louisville,Syracuse
+7,5,1170,Notre Dame,BYU
+7,5,1170,Oklahoma State,Houston
+7,5,1170,Wisconsin,UCLA
+7,5,1200,Louisiana Tech,ULM
+7,5,1200,Navy,UTSA
+7,5,1260,San Jose State,UTEP
+7,5,1320,Ohio,Sacramento State
+7,5,1335,Utah,Colorado
+7,5,1350,Fresno State,San Diego State
+7,5,1350,New Mexico,Hawai'i
+7,5,1350,Wake Forest,California
+7,5,1380,Nebraska,Oregon
+8,1,1140,Mid Tenn State,FIU
+8,1,1140,Missouri State,Delaware
+8,1,1170,South Alabama,Marshall
+8,2,1200,New Mexico State,Sam Houston
+8,3,1140,James Madison,Appalachian State
+8,3,1140,Liberty,Kennesaw State
+8,3,1170,East Carolina,Memphis
+8,4,1140,Duke,Virginia
+8,4,1140,UMass,UConn
+8,4,1230,Army,Tulsa
+8,4,1260,Air Force,Wyoming
+8,4,1350,NC State,Stanford
+8,5,720,California,SMU
+8,5,720,Indiana,Michigan
+8,5,720,LSU,Auburn
+8,5,720,Pittsburgh,Miami
+8,5,720,Rice,Florida Atlantic
+8,5,720,Rutgers,Northwestern
+8,5,720,Texas Tech,Cincinnati
+8,5,720,West Virginia,TCU
+8,5,720,Western Michigan,Toledo
+8,5,780,Akron,Kent State
+8,5,780,Baylor,Kansas
+8,5,780,Miami (OH),Central Michigan
+8,5,900,Oregon,Illinois
+8,5,930,BYU,UCF
+8,5,930,Boston College,Georgia Tech
+8,5,930,Bowling Green,Buffalo
+8,5,930,Hawai'i,Northern Illinois
+8,5,930,Iowa,Minnesota
+8,5,930,Michigan State,UCLA
+8,5,930,North Texas,Navy
+8,5,930,Oklahoma,Mississippi State
+8,5,930,Sacramento State,Ball State
+8,5,930,Tennessee,South Carolina
+8,5,930,Texas A&M,Alabama
+8,5,945,Kansas State,Arizona State
+8,5,960,Eastern Michigan,Ohio
+8,5,960,ULM,Troy
+8,5,1020,Louisiana,Southern Miss
+8,5,1020,Old Dominion,Louisiana Tech
+8,5,1020,San Jose State,Nevada
+8,5,1080,Boise State,Washington State
+8,5,1110,San Diego State,Colorado State
+8,5,1140,Colorado,Oklahoma State
+8,5,1140,Georgia State,Arkansas State
+8,5,1140,Virginia Tech,Clemson
+8,5,1170,Iowa State,Arizona
+8,5,1170,Ole Miss,Texas
+8,5,1170,Syracuse,North Carolina
+8,5,1170,USC,Wisconsin
+8,5,1170,Utah State,Texas State
+8,5,1170,Vanderbilt,Kentucky
+8,5,1200,UTSA,Tulane
+8,5,1335,Houston,Utah
+8,5,1340,North Dakota State,New Mexico
+9,1,1140,Delaware,Western Kentucky
+9,1,1200,Sam Houston,Missouri State
+9,2,1140,Kennesaw State,Mid Tenn State
+9,2,1200,Jacksonville State,New Mexico State
+9,3,1170,Florida Atlantic,North Texas
+9,3,1170,Troy,James Madison
+9,4,1140,Tulane,Charlotte
+9,4,1170,Baylor,UCF
+9,4,1350,Kent State,Sacramento State
+9,5,720,Arizona,Texas Tech
+9,5,720,Boston College,Duke
+9,5,720,Bowling Green,Western Michigan
+9,5,720,California,NC State
+9,5,720,Illinois,Maryland
+9,5,720,Notre Dame,Navy
+9,5,720,SMU,Syracuse
+9,5,720,UAB,USF
+9,5,720,Wisconsin,Iowa
+9,5,750,Michigan,Rutgers
+9,5,765,Auburn,Ole Miss
+9,5,780,Marshall,Old Dominion
+9,5,840,Coastal Carolina,Georgia State
+9,5,840,Kansas State,Colorado
+9,5,900,Louisiana Tech,South Alabama
+9,5,900,Temple,East Carolina
+9,5,900,UConn,Air Force
+9,5,915,Stanford,Louisville
+9,5,930,Arizona State,BYU
+9,5,930,Colorado State,Utah State
+9,5,930,FIU,Liberty
+9,5,930,Florida,Georgia
+9,5,930,Kansas,TCU
+9,5,930,Minnesota,Indiana
+9,5,930,Northwestern,Oregon
+9,5,930,Southern Miss,ULM
+9,5,930,UTEP,North Dakota State
+9,5,945,Utah,Cincinnati
+9,5,945,Virginia,Wake Forest
+9,5,960,New Mexico,San Jose State
+9,5,975,Nevada,UCLA
+9,5,975,Purdue,Penn State
+9,5,975,South Carolina,Oklahoma
+9,5,1110,Appalachian State,Georgia Southern
+9,5,1140,Clemson,Florida State
+9,5,1140,Oklahoma State,Iowa State
+9,5,1140,Washington State,San Diego State
+9,5,1170,Georgia Tech,Pittsburgh
+9,5,1170,Miami,North Carolina
+9,5,1170,Mississippi State,Texas
+9,5,1170,Ohio State,USC
+9,5,1185,Missouri,Arkansas
+9,5,1200,Army,Memphis
+9,5,1200,Washington,Nebraska
+9,5,1320,Texas State,Boise State
+9,5,1350,Northern Illinois,UNLV
+9,5,1380,Oregon State,Fresno State
+10,1,1140,Ohio,Akron
+10,1,1200,Buffalo,Miami (OH)
+10,2,1140,Ball State,UMass
+10,2,1140,Toledo,Sacramento State
+10,2,1170,Central Michigan,Eastern Michigan
+10,3,1170,UTSA,Florida Atlantic
+10,3,1200,James Madison,Southern Miss
+10,4,1140,Virginia Tech,SMU
+10,4,1170,USF,East Carolina
+10,4,1200,Nebraska,Illinois
+10,4,1260,New Mexico,Nevada
+10,4,1335,TCU,Arizona
+10,5,720,BYU,Utah
+10,5,720,Clemson,Syracuse
+10,5,720,Florida State,Boston College
+10,5,720,Iowa State,Baylor
+10,5,720,North Carolina,UConn
+10,5,720,Texas,Missouri
+10,5,720,Tulsa,Tulane
+10,5,720,UCLA,Minnesota
+10,5,750,Duke,NC State
+10,5,750,Maryland,Purdue
+10,5,765,Arkansas,Auburn
+10,5,780,Oklahoma State,Kansas State
+10,5,780,Old Dominion,Coastal Carolina
+10,5,870,Georgia State,Appalachian State
+10,5,900,Delaware,Kennesaw State
+10,5,900,Texas A&M,South Carolina
+10,5,900,ULM,Arkansas State
+10,5,930,Alabama,LSU
+10,5,930,Charlotte,UAB
+10,5,930,Cincinnati,Houston
+10,5,930,Marshall,Georgia Southern
+10,5,930,Merrimack,Wake Forest
+10,5,930,Oregon,Ohio State
+10,5,930,Penn State,Washington
+10,5,930,Temple,Navy
+10,5,930,Western Kentucky,Mid Tenn State
+10,5,945,UCF,Kansas
+10,5,960,Louisiana Tech,Troy
+10,5,960,Missouri State,FIU
+10,5,960,Northern Illinois,San Jose State
+10,5,960,Rice,North Texas
+10,5,975,Rutgers,Wisconsin
+10,5,975,Vanderbilt,Mississippi State
+10,5,1020,South Alabama,Louisiana
+10,5,1080,Boise State,Colorado State
+10,5,1095,Kentucky,Tennessee
+10,5,1140,Sam Houston,Jacksonville State
+10,5,1170,Air Force,Army
+10,5,1170,Colorado,Arizona State
+10,5,1170,Georgia,Ole Miss
+10,5,1170,Iowa,Northwestern
+10,5,1170,Louisville,Georgia Tech
+10,5,1170,Miami,Notre Dame
+10,5,1170,Michigan State,Michigan
+10,5,1185,Oklahoma,Florida
+10,5,1200,Liberty,New Mexico State
+10,5,1290,Fresno State,Utah State
+10,5,1290,Hawai'i,UTEP
+10,5,1290,West Virginia,Texas Tech
+10,5,1350,Texas State,Oregon State
+10,5,1350,Wyoming,UNLV
+11,1,1140,Kent State,Bowling Green
+11,1,1140,Western Michigan,Akron
+11,1,1200,Ohio,Miami (OH)
+11,2,1170,Buffalo,Ball State
+11,2,1170,UMass,Toledo
+11,2,1170,Sacramento State,Central Michigan
+11,3,1200,Memphis,USF
+11,3,1260,Louisiana,ULM
+11,4,1140,Florida State,Pittsburgh
+11,4,1260,Illinois,UCLA
+11,4,1335,Houston,Colorado
+11,5,720,Cincinnati,Iowa State
+11,5,720,Duke,Miami
+11,5,720,James Madison,UConn
+11,5,720,Northwestern,Ohio State
+11,5,720,Syracuse,NC State
+11,5,720,Wake Forest,SMU
+11,5,720,Wisconsin,Maryland
+11,5,750,Georgia Tech,Clemson
+11,5,750,Nebraska,Rutgers
+11,5,765,Alabama,Vanderbilt
+11,5,780,Arkansas State,Coastal Carolina
+11,5,780,East Carolina,Charlotte
+11,5,780,UAB,Temple
+11,5,840,Kansas State,TCU
+11,5,840,Kennesaw State,Sam Houston
+11,5,900,FIU,Delaware
+11,5,900,New Mexico State,Missouri State
+11,5,900,Tennessee,Texas A&M
+11,5,930,Boston College,Notre Dame
+11,5,930,California,Virginia
+11,5,930,Georgia Southern,Georgia State
+11,5,930,Jacksonville State,Western Kentucky
+11,5,930,Kansas,West Virginia
+11,5,930,Michigan,Oregon
+11,5,930,Mid Tenn State,Liberty
+11,5,930,Missouri,Georgia
+11,5,930,Nevada,Northern Illinois
+11,5,930,USC,Indiana
+11,5,960,Fresno State,Texas State
+11,5,975,Auburn,Mississippi State
+11,5,990,Tulane,Rice
+11,5,1020,Southern Miss,Louisiana Tech
+11,5,1050,Arizona State,UCF
+11,5,1050,Washington,Michigan State
+11,5,1080,Appalachian State,Marshall
+11,5,1080,Oregon State,Boise State
+11,5,1095,Florida,Kentucky
+11,5,1140,Baylor,BYU
+11,5,1140,Louisville,North Carolina
+11,5,1140,Minnesota,Penn State
+11,5,1140,San Jose State,Air Force
+11,5,1140,Troy,South Alabama
+11,5,1155,Florida Atlantic,Tulsa
+11,5,1170,Purdue,Iowa
+11,5,1170,Stanford,Virginia Tech
+11,5,1170,Texas,LSU
+11,5,1170,UNLV,New Mexico
+11,5,1185,South Carolina,Arkansas
+11,5,1260,North Texas,UTSA
+11,5,1290,Texas Tech,Oklahoma State
+11,5,1290,Utah State,San Diego State
+11,5,1320,Wyoming,UTEP
+11,5,1350,Utah,Arizona
+11,5,1365,Colorado State,Washington State
+11,5,1380,North Dakota State,Hawai'i
+11,6,780,Ole Miss,Oklahoma
+12,1,1080,Eastern Michigan,Western Michigan
+12,1,1140,Ball State,Ohio
+12,1,1140,Miami (OH),Kent State
+12,2,1140,Akron,UMass
+12,2,1170,Central Michigan,Buffalo
+12,3,1170,Rice,Temple
+12,4,1080,Iowa State,UCF
+12,4,1170,Bowling Green,Toledo
+12,4,1170,Clemson,Duke
+12,4,1200,Oregon,Michigan State
+12,4,1200,UTEP,Air Force
+12,4,1260,New Mexico,Wyoming
+12,5,720,BYU,Kansas
+12,5,720,Colorado,Cincinnati
+12,5,720,East Carolina,Army
+12,5,720,Memphis,Navy
+12,5,720,North Texas,Tulane
+12,5,720,Northwestern,Minnesota
+12,5,720,Ohio State,Nebraska
+12,5,720,Syracuse,Boston College
+12,5,720,Vanderbilt,Florida
+12,5,720,Wake Forest,Georgia Tech
+12,5,720,Wisconsin,Purdue
+12,5,720,Wofford,Ole Miss
+12,5,750,North Carolina,Virginia
+12,5,780,Houston,West Virginia
+12,5,780,Tennessee Tech,Mississippi State
+12,5,780,Western Kentucky,Liberty
+12,5,840,Charlotte,Tulsa
+12,5,840,Chattanooga,Alabama
+12,5,840,Mid Tenn State,Sam Houston
+12,5,840,Missouri State,Jacksonville State
+12,5,870,Iowa,Illinois
+12,5,870,ULM,Appalachian State
+12,5,870,USF,Florida Atlantic
+12,5,900,Coastal Carolina,Louisiana
+12,5,900,Delaware,New Mexico State
+12,5,900,FIU,Kennesaw State
+12,5,930,Arkansas,Texas
+12,5,930,Indiana,Washington
+12,5,930,LSU,Tennessee
+12,5,930,NC State,Florida State
+12,5,930,Old Dominion,UConn
+12,5,930,Rutgers,Penn State
+12,5,930,Samford,Auburn
+12,5,930,Texas Tech,Baylor
+12,5,930,UCLA,Michigan
+12,5,945,Texas A&M,Oklahoma
+12,5,960,Georgia Southern,Troy
+12,5,960,Georgia State,Marshall
+12,5,960,Northern Illinois,North Dakota State
+12,5,960,South Alabama,Southern Miss
+12,5,1080,Washington State,Texas State
+12,5,1095,Maryland,USC
+12,5,1140,Arizona,Kansas State
+12,5,1140,Arkansas State,Louisiana Tech
+12,5,1140,UNLV,San Jose State
+12,5,1140,Virginia Tech,Miami
+12,5,1170,Colorado State,Fresno State
+12,5,1170,Georgia,South Carolina
+12,5,1170,Kentucky,Missouri
+12,5,1170,Pittsburgh,Louisville
+12,5,1170,SMU,Notre Dame
+12,5,1170,Stanford,California
+12,5,1200,UTSA,UAB
+12,5,1260,Utah,TCU
+12,5,1290,San Diego State,Boise State
+12,5,1350,Hawai'i,Nevada
+12,5,1350,Oklahoma State,Arizona State
+12,5,1350,Utah State,Oregon State
+13,1,1140,Kent State,Eastern Michigan
+13,1,1140,Miami (OH),Western Michigan
+13,3,1200,TCU,Texas Tech
+13,4,720,Buffalo,Akron
+13,4,720,Mississippi State,Ole Miss
+13,4,720,Toledo,Ohio
+13,4,720,Tulsa,UTSA
+13,4,728,Nebraska,Iowa
+13,4,900,Appalachian State,South Alabama
+13,4,930,Florida,Florida State
+13,4,930,North Dakota State,San Jose State
+13,4,930,Temple,Memphis
+13,4,990,Air Force,New Mexico
+13,4,1170,Minnesota,Wisconsin
+13,4,1170,Texas,Texas A&M
+13,4,1260,West Virginia,Utah
+13,5,720,Boston College,Miami
+13,5,720,Central Michigan,Ball State
+13,5,720,Louisiana Tech,Georgia Southern
+13,5,720,Louisville,Kentucky
+13,5,720,Michigan,Ohio State
+13,5,720,NC State,North Carolina
+13,5,720,Navy,Charlotte
+13,5,720,Notre Dame,Syracuse
+13,5,720,UConn,Wyoming
+13,5,750,Illinois,Northwestern
+13,5,765,LSU,Arkansas
+13,5,780,Florida Atlantic,East Carolina
+13,5,780,Kennesaw State,Western Kentucky
+13,5,780,Marshall,ULM
+13,5,780,Southern Miss,Old Dominion
+13,5,840,Army,Rice
+13,5,840,Coastal Carolina,James Madison
+13,5,840,Kansas State,Iowa State
+13,5,840,Louisiana,Georgia State
+13,5,840,New Mexico State,Mid Tenn State
+13,5,840,Sam Houston,FIU
+13,5,840,UCF,Colorado
+13,5,840,Liberty,Missouri State
+13,5,900,Troy,Arkansas State
+13,5,900,Virginia,Virginia Tech
+13,5,910,South Carolina,Clemson
+13,5,930,Cincinnati,BYU
+13,5,930,Duke,Wake Forest
+13,5,930,Georgia Tech,Georgia
+13,5,930,Jacksonville State,Delaware
+13,5,930,UMass,Bowling Green
+13,5,930,Penn State,Maryland
+13,5,930,SMU,Stanford
+13,5,930,Tulane,USF
+13,5,930,USC,UCLA
+13,5,930,UTEP,Northern Illinois
+13,5,960,UAB,North Texas
+13,5,975,Michigan State,Rutgers
+13,5,975,Oklahoma,Missouri
+13,5,1080,Boise State,Colorado State
+13,5,1095,Kansas,Oklahoma State
+13,5,1110,San Diego State,Washington State
+13,5,1140,Purdue,Indiana
+13,5,1140,Tennessee,Vanderbilt
+13,5,1170,Auburn,Alabama
+13,5,1170,Pittsburgh,California
+13,5,1170,Washington,Oregon
+13,5,1260,Arizona State,Arizona
+13,5,1260,Nevada,UNLV
+13,5,1290,Baylor,Houston
+13,5,1290,Texas State,Utah State
+13,5,1320,Oregon State,Fresno State
+13,5,1380,Sacramento State,Hawai'i
+14,5,900,Navy,Army

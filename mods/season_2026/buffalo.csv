@@ -1,0 +1,75 @@
+# Buffalo 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Phillip Folmar, Terrance Shelton Jr., Dwayne Early Jr., Jaylen Andrews, Mikey Crawford
+# PR: Miles Greer, Phillip Folmar, Ronnell Davis, Dwayne Early Jr., Jaylen Andrews
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Jason,Wright,QB,FR,2,6-2,200,71,Chesterfield,Virginia
+15,Mason,Cumbie,QB,JR,2,6-1,205,68,Hopewell,Virginia
+16,Elijah,Holmes,QB,JR,2,6-1,215,68,Charlotte,North Carolina
+4,Messiah,Burch,HB,JR,2,5-9,195,88,Staten Island,New York
+25,Terrance,Shelton Jr.,HB,JR,0,5-11,215,70,Franklin,Wisconsin
+0,Nino,Hill,HB,FR,2,5-10,216,67,Canton,Ohio
+26,Chase,Enlow,HB,FR,0,5-9,195,66,Manalapan,New Jersey
+21,Devare,Mathis,HB,JR,2,5-11,202,66,Buffalo,New York
+6,Chance,Morrow,WR,SR,2,6-4,192,86,Charlotte,North Carolina
+3,Patrick,Clacks III,WR,SO,2,6-0,195,70,Hobart,Indiana
+11,Dwayne,Early Jr.,WR,FR,2,6-4,200,70,Springfield,Massachusetts
+2,Jaylen,Andrews,WR,JR,0,6-1,181,69,Williamsport,Pennsylvania
+1,Phillip,Folmar,WR,FR,2,5-9,180,66,Morristown,New Jersey
+8,Jasaiah,Gathings,WR,SR,2,6-1,190,66,Statesville,North Carolina
+88,Aaron,Clark,WR,FR,0,5-11,190,65,Philadelphia,Pennsylvania
+83,Jack,Eskridge,WR,FR,0,5-6,146,65,Buffalo,New York
+9,Alvin,Jones III,WR,FR,2,5-11,182,65,Chesapeake,Virginia
+5,Clint,Walker,TE,SR,2,6-2,242,82,Goshen,Indiana
+87,Trevor,Wilson,TE,SR,2,6-2,240,66,Park Hills,Kentucky
+85,Aiden,Howard,TE,FR,0,6-4,232,66,Binghamton,New York
+89,Nick,Leonard,TE,SO,2,6-3,245,66,Victor,New York
+59,Gabriel,Arena,LT,JR,2,6-4,292,75,Harrisburg,Pennsylvania
+71,Caleb,Watts,LT,FR,2,6-5,305,67,Prince George,Virginia
+64,Jacob,Merritt,LT,SR,2,6-6,305,66,Northville,Michigan
+76,Nathan,Natoli,LG,SR,2,6-6,305,75,Olney,Maryland
+60,Val,Kondratenko,LG,SO,2,6-5,295,68,Rochester,New York
+74,Nino,Francavilla,C,SO,2,6-2,305,86,Toronto Ontario,Canada
+55,Thomas,Barr,C,FR,2,6-3,300,80,Havertown,Pennsylvania
+78,Joe,Crocker,RG,JR,2,6-6,325,75,Ascot,England
+69,Jackson,Bellamy,RG,SO,2,6-4,350,68,Ancaster Ontario,Canada
+51,Tyrone,Davis,RT,SO,2,6-4,295,74,Syracuse,New York
+77,Jackson,Davenport,RT,FR,2,6-5,282,67,Darien,Connecticut
+79,Cam,Davis,RT,FR,0,6-5,295,65,Newark,Ohio
+11,Will,Clark,LE,SO,2,6-3,250,78,Crown Point,Indiana
+17,Logan,Goodwin,LE,JR,0,6-4,245,74,West Chester,Pennsylvania
+49,Aiden,Anderson,LE,FR,0,6-1,235,65,Orlando,Florida
+15,Sedrick,Vessah,RE,JR,0,6-2,242,78,Chambersburg,Pennsylvania
+16,Caleb,Oliver,RE,JR,0,6-2,240,68,Deltona,Florida
+34,Preston,Lunsford,RE,FR,0,6-2,230,65,Newark,Ohio
+97,Christopher,Climes,DT,FR,2,6-1,285,80,LaBelle,Pennsylvania
+99,Cornell,Evans,DT,SR,2,6-0,295,80,Baltimore,Maryland
+88,Rex,Stinchcomb,DT,FR,2,6-2,295,72,Herndon,Virginia
+55,Mason,Nickel,DT,SO,2,6-1,285,67,Midland,Michigan
+95,Stantavious,Smith,DT,JR,2,6-1,285,66,Albany,Georgia
+44,Zach,Bergmann,LOLB,SR,2,6-3,237,79,Rogersville,Missouri
+13,Joey,Cheshire,LOLB,SR,2,6-0,235,66,Lakeland,Florida
+1,SaVeon,Brown,MLB,SR,2,6-1,215,85,Harvey,Illinois
+2,Stevie,Bracey,MLB,SR,2,6-0,235,74,Atlanta,Georgia
+21,Bradley,Bisselele,MLB,FR,2,6-0,233,66,Montreal Quebec,Canada
+52,Jack,Garbolino,MLB,FR,0,6-1,227,65,North Brunswick,New Jersey
+32,Matthew,Heininger,MLB,FR,0,6-1,220,65,Rochester,New York
+33,Jordan,Owens,ROLB,JR,2,6-0,230,71,Endwell,New York
+19,Mathew,Hilty,ROLB,SR,2,5-11,220,65,Apollo,Pennsylvania
+6,Miles,Greer,CB,SR,0,5-10,195,85,Springfield,Virginia
+0,Kobi,Blackwell,CB,SO,2,5-8,185,78,Buford,Georgia
+5,Mikey,Crawford,CB,SO,2,6-0,185,78,Pittsburgh,Pennsylvania
+3,Oliver,Bridges,CB,SR,2,6-2,215,69,Potomac,Maryland
+9,Keontez,Bradley,CB,JR,2,6-2,190,68,Mansfield,Ohio
+23,Xavier,Leonard,CB,SO,2,5-11,200,67,Atlanta,Georgia
+27,Davion,Coffee,CB,SO,2,5-9,197,65,Rochester,New York
+4,Ronnell,Davis,FS,SO,2,6-0,200,83,Philadelphia,Pennsylvania
+38,Dylan,Cleary,FS,FR,0,5-11,195,65,Ellicott City,Maryland
+10,Jamiere,Munson,FS,JR,2,5-10,190,65,Rochester,New York
+7,John,Keough,SS,JR,0,6-0,200,80,Macedonia,Ohio
+26,Zae,Jennings,SS,JR,0,6-0,190,65,Cincinnati,Ohio
+14,Jonathan,Rousseau,SS,FR,2,6-0,192,65,Coconut Creek,Florida
+31,Oliver,Hautanen,K,FR,2,5-11,190,78,Colleyville,Texas
+96,Zach,McGowan,K,SR,2,6-1,203,68,Tonawanda,New York
+90,Ethan,Stumpf,P,SO,2,6-2,206,82,Park Ridge,Illinois

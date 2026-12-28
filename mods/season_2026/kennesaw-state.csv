@@ -1,0 +1,75 @@
+# Kennesaw State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-24). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Conference USA teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Davis Bryson, Triston Morgan, Javon Rogers, Navelle Dean, Kody Jones
+# PR: Brayden Munroe, Jordan Holmes, Javon Rogers, Davis Bryson, Navelle Dean
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Landon,Varnes,QB,SO,0,6-0,197,77,Brandon,Mississippi
+1,Rickie,Collins,QB,JR,2,6-2,222,72,Baton Rouge,Louisiana
+3,Skyler,Williams,QB,FR,2,6-1,233,65,Warner Robins,Georgia
+24,Boogie,Woods III,HB,SO,2,5-10,197,82,Jacksonville,Florida
+6,Latrelle,Murrell,HB,JR,2,5-11,215,68,Douglasville,Georgia
+21,Triston,Morgan,HB,SR,0,5-9,190,66,Atlanta,Georgia
+20,Celley,Davis,HB,FR,0,6-0,196,65,Memphis,Tennessee
+26,Devin,Ingram,HB,SO,2,5-8,188,65,Stone Mountain,Georgia
+13,Dylan,Gary,WR,SR,2,6-3,215,82,Suwanee,Georgia
+11,Brayden,Munroe,WR,SR,0,6-3,201,73,Parker,Colorado
+15,Javon,Rogers,WR,SO,2,6-0,170,70,Montevallo,Alabama
+9,Davis,Bryson,WR,SR,2,5-9,190,69,Woodbridge,Virginia
+7,Navelle,Dean,WR,JR,2,6-0,200,67,Columbus,Georgia
+84,Keon,Davis,WR,JR,0,6-1,185,65,Atlanta,Georgia
+4,Zion,Booker,WR,SR,0,5-10,186,65,Charlotte,North Carolina
+16,Dylan,Green,WR,FR,0,6-3,185,65,Kennesaw,Georgia
+85,Kayden,Miller,WR,FR,2,6-2,190,65,Atlanta,Georgia
+19,Reed,Jesiolowski,TE,JR,0,6-3,223,70,Brandon,Mississippi
+17,Gerard,Bullock Jr.,TE,SR,2,6-1,230,65,Nashville,Tennessee
+88,Jamari,Harrold,TE,SO,0,6-2,234,65,Milwaukee,Wisconsin
+82,Darren,Pinkard,TE,FR,0,6-4,230,65,Jefferson,Georgia
+56,JaDarious,Lee,LT,SR,2,6-4,302,74,Nashville,Tennessee
+77,Enrico,Maghelli,LT,FR,0,6-5,300,65,Cancun,Mexico
+54,Eseosa,Aigbokhae,LT,FR,2,6-5,312,65,McDonough,Georgia
+75,Precious,Ekeh,LG,JR,2,6-3,325,74,Elmont,New York
+59,Jamiel,Williams,LG,FR,2,6-4,286,66,Rome,Georgia
+55,Mateo,Guevara,C,SR,2,6-4,317,82,Flowery Branch,Georgia
+69,Chase,Stevens,C,SO,2,6-3,318,67,Vero Beach,Florida
+51,Mike,Wallace Jr.,RG,SO,0,6-2,323,73,Tupelo,Mississippi
+62,Darius,Neals,RG,SO,2,6-4,339,67,Ellenwood,Georgia
+76,Nikola,Milovac,RT,JR,2,6-6,317,74,Indjija,Serbia
+71,ZaMario,Woodgett,RT,FR,2,6-5,301,66,Smyrna,Georgia
+50,Anthony,Cater Jr.,RT,FR,0,6-3,292,65,Powder Springs,Georgia
+55,Ugonna,Nwoha,LE,SR,2,6-3,260,80,Austell,Georgia
+33,Montra,Sanford,LE,JR,0,6-4,260,67,Charleston,Mississippi
+47,Charlie,Robinson,LE,JR,2,6-3,250,65,Monroe,Louisiana
+6,Marcus,Patterson,RE,SR,2,6-3,264,73,Crestview,Florida
+46,Jeremy,Greaves Jr.,RE,SR,0,6-1,245,69,Clewiston,Florida
+31,Kai,Russell,RE,SR,2,6-1,256,69,Charlotte,North Carolina
+56,Zay,Wilson,RE,FR,0,6-2,230,68,Jonesboro,Arkansas
+96,Jaiden,Grimes,DT,JR,0,6-2,290,86,Marietta,Georgia
+92,Jackson,Cooper,DT,SO,0,6-4,310,72,Tuscaloosa,Alabama
+15,Devin,Morgan,DT,SR,2,6-1,283,68,Upper Marlboro,Maryland
+53,AJ,Miller,DT,JR,2,6-3,273,67,Rock Hill,South Carolina
+90,Jonathan,Keys,DT,SO,0,6-0,285,65,Laurel,Mississippi
+99,Nasir,Smith,DT,SO,2,6-2,272,65,Lawrenceville,Georgia
+18,Josh,Anglin,LOLB,JR,0,5-11,220,74,Buford,Georgia
+44,Baron,Hopson,MLB,SR,2,6-1,222,82,Leesburg,Georgia
+11,Tywon,Christopher,MLB,SO,2,6-0,221,80,Thomasville,Georgia
+16,Alfred,Thomas,MLB,JR,0,6-1,230,68,Orlando,Florida
+36,Taiwo,Ogundele,MLB,FR,2,6-0,211,65,Canton,Georgia
+42,Omari,Stephenson,MLB,FR,0,6-0,210,65,Boston,Georgia
+28,Karson,Moss,ROLB,SO,0,6-0,215,66,Opelika,Alabama
+5,Tay'vion,Lawson,CB,SO,0,6-2,199,86,Jacksonville,Florida
+20,Tyler,Hallum,CB,SR,2,6-0,187,73,Marietta,Georgia
+12,Kody,Jones,CB,SR,2,5-11,195,73,Memphis,Tennessee
+7,Luke,Evans,CB,JR,2,6-2,188,73,Coral Springs,Florida
+10,Ethan,Tookes,CB,JR,2,6-2,197,67,Jacksonville,Florida
+27,Jordan,Holmes,CB,FR,0,5-10,175,65,Pike Road,Alabama
+2,Tony,Williams Jr.,CB,FR,2,6-1,200,65,Miami,Florida
+13,Cam,Miller,FS,SR,2,6-1,215,80,Memphis,Tennessee
+0,Perry,Fisher,FS,SR,2,6-3,202,72,Tallahassee,Florida
+3,Jecari,Bryson,FS,SR,2,6-2,220,65,Rock Hill,South Carolina
+9,Isaac,Paul,SS,JR,2,6-0,175,76,Panama City,Florida
+4,Alexander,Ford,SS,SR,2,6-0,190,68,Antioch,Tennessee
+38,Maliki,Wright,SS,FR,2,5-11,195,65,Orlando,Florida
+89,Daniel,Kinney,K,FR,2,5-11,211,75,Knoxville,Tennessee
+39,Leo,Attard,K,FR,0,6-0,190,68,Milton,Georgia
+34,Matt,McKenzie,P,SR,2,6-0,219,72,Sydney NSW,Australia

@@ -1,0 +1,75 @@
+# San Jose State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Mountain West teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Dominique McKenzie, Isaiah Carlson, Cooper Hoch, Anthony Ivey, Greco Carrillo
+# PR: Anthony Ivey, Jase Nix, Cooper Hoch, Dominique McKenzie, Greco Carrillo
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Luke,Weaver,QB,SR,2,6-3,210,72,Manteca,California
+5,Daniel,Rolovich,QB,FR,0,6-4,210,68,Novato,California
+8,Robert,McDaniel,QB,FR,2,6-2,205,67,Hughson,California
+6,Jabari,Bates,HB,SR,2,5-7,180,77,Compton,California
+20,Viliami,Teu,HB,JR,2,5-10,210,70,East Palo Alto,California
+21,Isaiah,Carlson,HB,JR,2,6-2,220,66,Seattle,Washington
+24,Sir,Autry,HB,FR,2,5-10,170,66,San Diego,California
+28,Aaron,Cox Jr.,HB,FR,0,5-11,205,66,Fresno,California
+1,Carson,Clark,WR,FR,0,5-9,170,86,Los Angeles,California
+2,Jerry,McClure,WR,JR,2,6-1,195,72,Coronado,California
+13,Cooper,Hoch,WR,JR,2,6-3,200,70,Costa Mesa,California
+4,Dominique,McKenzie,WR,SO,2,5-11,180,70,St. George,Utah
+10,Anthony,Ivey,WR,SR,2,5-11,190,69,Lancaster,Pennsylvania
+9,Jase,Nix,WR,FR,2,5-9,170,67,San Marcos,California
+7,Tama,Amisone,WR,SO,0,5-11,185,66,Kapolei,Hawaii
+0,Jordan,Anderson,WR,SO,2,5-11,170,66,Inglewood,California
+11,Malachi,Riley,WR,JR,2,6-1,170,65,Moreno Valley,California
+83,Kamaehu,Kaawalauole,TE,JR,2,6-4,225,71,'Ewa Beach,Hawaii
+88,Ryan,Boultwood,TE,JR,2,6-3,230,66,Upland,California
+82,Braiden,Bachich-Dixon,TE,FR,2,6-4,210,66,San Rafael,California
+84,Max,Friedman,TE,SO,2,6-5,225,66,Merced,California
+56,Simeon,Afalava,LT,SR,0,6-3,285,75,Moreno Valley,California
+70,Ikinasio,Tupou,LT,SO,2,6-6,280,68,Palo Alto,California
+65,Johnny,Notarianni,LT,FR,0,6-3,280,65,Hesperia,California
+72,Lavaka,Taukeiaho,LG,SR,2,6-2,320,75,South Jordan,Utah
+54,Daniel,Moleni,LG,SR,2,6-2,290,70,West Valley City,Utah
+77,Daniel,Tuliau,C,FR,2,6-3,305,73,Long Beach,California
+78,David,Perez,C,SO,2,6-2,290,68,Downey,California
+62,Tyler,Chen,RG,JR,2,6-2,280,75,Rancho Cucamonga,California
+66,Kamuela,Wilhelm,RG,FR,0,6-6,290,66,Kailua,Hawaii
+76,Manuel,Serna,RT,SO,2,6-5,295,74,Pittsburg,California
+63,Brian,Tapu,RT,FR,2,6-5,315,67,South Auckland New Zealand,-
+67,Keenan,Parks,RT,FR,0,6-4,230,65,Loveland,Colorado
+45,Jeremiah,Tuiileila,LE,FR,2,6-3,255,83,Sacramento,California
+89,Etu,Finau,LE,SR,2,6-4,245,69,Oakland,California
+92,Noa,Siaosi,LE,JR,0,6-2,270,67,Vacaville,California
+90,Jayland,McGlothen,RE,JR,0,6-2,280,83,Las Vegas,Nevada
+57,Justin,Stearns,RE,SR,2,6-2,250,78,San Diego,California
+48,Dejon,Roney,RE,SR,2,6-1,295,67,Rancho Cucamonga,California
+51,Solomone,Langi,DT,SR,0,6-0,295,74,Provo,Utah
+91,Auma,Jennings,DT,FR,0,6-0,310,69,Long Beach,California
+42,Ian,Shewell,DT,SR,2,6-3,280,66,Gilbert,Arizona
+3,Naseri,Danielson,LOLB,JR,2,6-0,220,81,Stockton,California
+6,Ethan,Powell,LOLB,SR,2,6-2,230,75,San Bernadino,California
+99,Nate,Lewis,LOLB,SR,2,6-5,260,69,Carmichael,California
+4,Dylan,Lee,MLB,JR,2,6-1,230,86,French Camp,California
+53,Brady,Van Bennekum,MLB,JR,2,6-2,215,68,Santa Clarita,California
+56,Sirr,Bible,MLB,FR,2,6-2,240,65,Long Beach,California
+11,Champ,Kapanui,MLB,FR,2,6-1,215,65,Henderson,Nevada
+26,Viliami,Lotoaniu,MLB,FR,0,6-2,230,65,Antioch,California
+7,Aizik,Mahuka,ROLB,JR,0,6-3,225,75,Mililani,Hawaii
+24,Malakai,Hoeft,ROLB,SR,2,6-2,220,69,Belmont,California
+19,Cayden,Woolwine,ROLB,SO,2,6-1,210,67,San Marcos,California
+32,Caleb,Womack,CB,SR,2,5-10,180,81,Santa Cruz,California
+14,Jayden,Robertson,CB,JR,0,5-11,170,76,Las Vegas,Nevada
+10,Greco,Carrillo,CB,SO,2,5-9,170,73,Sacramento,California
+5,Kejuan,Bullard Jr.,CB,SR,2,6-1,200,69,Watts,California
+0,Isaiah,Buxton,CB,SO,2,6-0,170,68,San Diego,California
+8,Runye,Norton,CB,SR,0,5-10,170,65,Jacksonville,Florida
+28,Cole,Gholar,CB,FR,0,5-10,185,65,Vallejo,California
+39,Tuli,Amosa,FS,SO,0,5-10,200,79,'Ewa Beach,Hawaii
+13,Pierce,Walker,FS,SO,2,5-10,190,67,Keizer,Oregon
+27,Jackson,Barton,FS,SO,2,5-11,175,65,Phoenix,Arizona
+1,Brian,Dukes Jr.,SS,SR,2,6-3,215,75,Spring Valley,California
+21,Charles,Cox III,SS,SR,0,6-0,190,68,Concord,California
+2,Maliki,Crawford,SS,JR,2,6-4,190,65,Oxnard,California
+36,Trajan,Sinatra,K,JR,0,5-11,190,79,San Jose,California
+99,Mathias,Brown,K,JR,0,6-0,170,68,Fullerton,California
+49,Trent,Carrizosa,P,SR,2,6-4,235,73,San Jose,California

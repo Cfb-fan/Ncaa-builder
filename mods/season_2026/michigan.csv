@@ -1,0 +1,75 @@
+# Michigan 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Bryson Kuzdzal, Channing Goodwin, Salesi Moa, Travis Johnson, Smith Snowden
+# PR: Salesi Moa, Andrew Marsh, Channing Goodwin, Travis Johnson, Smith Snowden
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+19,Bryce,Underwood,QB,SO,0,6-4,230,75,Detroit,Michigan
+14,Tommy,Carr,QB,FR,0,6-4,195,75,Saline,Michigan
+16,Brayden,Fowler,QB,SR,2,6-3,212,70,Aledo,Texas
+5,Savion,Hiter,HB,FR,0,5-11,212,79,Louisa,Virginia
+23,Jordan,Marshall,HB,SO,2,5-10,220,74,West Chester,Ohio
+24,Bryson,Kuzdzal,HB,JR,2,5-11,205,73,Ada,Michigan
+25,Micah,Ka'apana,HB,SO,2,5-10,192,69,Waianae,Hawaii
+26,Donovan,Johnson,HB,FR,2,6-0,220,69,Savannah,Georgia
+6,JJ,Buchanan,WR,SO,0,6-4,218,80,Henderson,Nevada
+3,Andrew,Marsh,WR,SO,0,6-1,192,78,Fulshear,Texas
+12,Salesi,Moa,WR,FR,0,6-2,186,75,Ogden,Utah
+9,Channing,Goodwin,WR,SO,2,6-1,192,71,Charlotte,North Carolina
+13,Travis,Johnson,WR,FR,0,6-3,185,71,Chesapeake,Virginia
+20,Jaylen,Pile,WR,FR,0,6-0,196,71,Grapevine,Texas
+0,Kendrick,Bell,WR,JR,2,6-2,202,69,Kansas City,Missouri
+10,Jaime,Ffrench Jr.,WR,FR,2,6-2,185,69,Jacksonville,Florida
+22,Braydon,Alford,WR,SO,2,5-8,180,69,Dublin,Ohio
+42,Jalen,Hoffman,TE,JR,2,6-3,247,76,Lake Braddock,Virginia
+80,Hogan,Hansen,TE,SO,2,6-6,240,74,Medina,Washington
+18,Mason,Bonner,TE,FR,0,6-7,229,72,Lakewood,Colorado
+88,Deakon,Tonielli,TE,JR,2,6-6,240,70,Oswego,Illinois
+77,Blake,Frazier,LT,SO,2,6-6,302,80,Austin,Texas
+65,Andrew,Babalola,LT,FR,2,6-6,305,73,Overland Park,Kansas
+60,Brooks,Bahr,LT,JR,2,6-6,315,69,Lake Forest,Illinois
+71,Evan,Link,LG,JR,2,6-6,313,80,Burke,Virginia
+96,Manuel,Beigel,LG,SO,2,6-5,307,74,Frankfurt,Germany
+53,Jake,Guarnera,C,SO,2,6-3,315,80,Ponte Vedra Beach,Florida
+67,Houston,Torres,C,FR,2,6-4,310,73,Waimanalo,Hawaii
+70,Brady,Norton,RG,JR,2,6-4,310,80,Mission Viejo,California
+55,Nathan,Efobi,RG,JR,2,6-4,303,75,Cumming,Georgia
+54,Andrew,Sprague,RT,SO,2,6-7,310,80,Kansas City,Missouri
+78,Marky,Walbridge,RT,FR,0,6-6,300,72,Hanover,Massachusetts
+58,Malakai,Lee,RT,FR,0,6-7,359,69,Kaneohe,Hawaii
+90,John Henry,Daley,LE,JR,2,6-5,252,88,Alpine,Utah
+41,Tariq,Boney,LE,FR,0,6-1,243,74,Washington,District of Columbia
+88,Lugard,Edokpayi Jr.,LE,SO,2,6-7,263,70,Bowie,Maryland
+8,Dom,Nichols,RE,SO,2,6-5,245,79,Frederick,Maryland
+93,Benny,Patterson III,RE,FR,2,6-1,257,74,Newburgh,Indiana
+37,Julius,Holly,RE,FR,2,6-3,234,69,Alpharetta,Georgia
+17,Enow,Etta,DT,JR,2,6-5,328,81,Keller,Texas
+95,Trey,Pierce,DT,SR,0,6-2,310,80,Evergreen Park,Illinois
+9,Cam,Brandt,DT,SR,0,6-3,270,74,Chatsworth,California
+91,Jonah,Lea'ea,DT,JR,2,6-5,290,74,San Mateo,California
+99,Bobby,Kanka,DT,FR,2,6-4,295,71,Howell,Michigan
+44,Nathaniel,Staehling,LOLB,SR,2,6-3,241,80,Baxter,Minnesota
+13,Aisea,Moa,LOLB,SR,2,6-2,235,74,North Ogden,Utah
+18,Troy,Bowles,MLB,JR,2,6-0,224,86,Tampa,Florida
+30,Max,Alford,MLB,SR,2,6-2,235,74,Park City,Utah
+49,Adam,Bazzi,MLB,SO,2,5-10,220,69,Rochester Hills,Michigan
+33,Kaden,Catchings,MLB,FR,0,6-1,220,69,Jackson,Mississippi
+23,Markel,Dabney,MLB,FR,0,6-0,241,69,Chesterfield,Virginia
+4,Chase,Taylor,ROLB,SO,0,6-2,222,78,Stockbridge,Georgia
+12,Nathaniel,Owusu-Boateng,ROLB,SO,0,6-1,216,72,Hyattsville,Maryland
+0,Jyaire,Hill,CB,JR,2,6-2,190,85,Kankakee,Illinois
+10,Zeke,Berry,CB,SR,2,5-11,188,80,Pittsburg,California
+3,Smith,Snowden,CB,SR,0,5-10,188,80,Lehi,Utah
+26,Jeremiah,Earby,CB,SR,2,6-2,186,74,East Palo Alto,California
+2,Shamari,Earls,CB,SO,0,6-2,195,72,Chester,Virginia
+24,Jamarion,Vincent,CB,FR,0,6-2,169,71,Waco,Texas
+16,Jo'Ziah,Edmond,CB,SO,2,6-1,185,70,Indianapolis,Indiana
+7,Chris,Bracy,FS,JR,2,6-1,200,88,Mobile,Alabama
+25,Mason,Curtis,FS,JR,0,6-4,215,73,Nashville,Tennessee
+5,Jacob,Oden,FS,SO,2,6-0,195,70,Detroit,Michigan
+1,Rod,Moore Jr.,SS,SR,2,5-11,190,80,Clayton,Ohio
+6,Jordan,Young,SS,SO,0,5-11,193,72,Monroe,North Carolina
+31,Nico,Andrighetto,SS,SR,2,5-9,195,69,Mountain View,California
+99,Trey,Butkowski,K,SO,0,5-11,179,75,Orlando,Florida
+97,Jacob,Baggett,K,FR,0,6-1,190,71,Charlotte,North Carolina
+33,Cam,Brown,P,SO,0,6-3,185,78,Coolangatta Queensland,Australia

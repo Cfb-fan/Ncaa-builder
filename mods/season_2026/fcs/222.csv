@@ -1,0 +1,70 @@
+# The Citadel 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Nick,Billoups,QB,SR,0,6-1,200,66,San Clemente,California
+7,Quentin,Hayes,QB,JR,0,6-2,200,63,Enterprise,Alabama
+12,Xavier,Hill,QB,FR,0,5-10,190,57,Kennesaw,Georgia
+5,Gavin,Garcia,HB,SR,0,5-8,195,72,Catawissa,Pennsylvania
+44,Sebastien,Boyle,HB,SO,0,5-11,215,61,Scottsbluff,Nebraska
+22,Israel,Benjamin,HB,SR,0,5-9,205,60,Phoenix,Arizona
+38,Michael,Lorino,HB,SR,0,6-0,200,58,Birmingham,Alabama
+28,Olando,Kamara,HB,SR,0,5-10,205,57,Reynoldsburg,Ohio
+82,Damir,Abdullah,WR,SR,0,6-5,225,63,Los Angeles,California
+4,Braylon,Knauth,WR,JR,0,5-8,175,62,Orlando,Florida
+6,Ismael,Zamor,WR,SR,0,6-0,195,62,Everett,Massachusetts
+21,Abijah,Webb,WR,SO,0,5-11,220,59,Townville,South Carolina
+9,Derek,Kee,WR,SR,0,6-4,215,58,Trenton,Tennessee
+84,Eli,Calhoun,WR,JR,0,6-4,205,57,Winston-Salem,North Carolina
+19,Nick,Armentano,WR,JR,0,5-8,180,57,Westport,Connecticut
+81,Isaiah,Johnson,WR,FR,0,6-3,210,57,Burlington,Kentucky
+83,Drew,Spires,WR,SO,0,6-1,190,57,Winnsboro,South Carolina
+89,Whit,Hobgood,TE,SR,0,6-4,230,64,Charleston,South Carolina
+48,Cameron,Sutton,TE,SO,0,6-3,245,59,Lexington,South Carolina
+80,Noah,Lucas,TE,FR,0,6-5,250,59,Hopkins,South Carolina
+85,Jude,Claborn,TE,FR,0,6-4,240,59,Charleston,South Carolina
+53,Miles,Robinson,LT,JR,0,6-5,330,65,Tyrone,Georgia
+56,Brock,Hundley,LT,JR,0,6-6,280,62,Kingstree,South Carolina
+75,Darwin,Murillo,LG,SR,0,6-4,310,67,Garland,Texas
+77,Tyler,Heggins-Hill,LG,JR,0,6-4,300,63,Raleigh,North Carolina
+63,Nico,Pena,C,SR,0,6-1,310,67,Bradenton,Florida
+62,Mike,Lengi,C,JR,0,6-1,300,63,Montreal,Canada
+73,David,Henry,RG,SR,0,6-2,295,66,Golden Gate,Florida
+60,Brady,Pickett,RG,SO,0,6-3,310,62,Myrtle Beach,South Carolina
+70,Owen,Jebson,RT,SR,0,6-5,290,66,College Station,Texas
+58,Andrew,Tumbleston,RT,SO,0,6-4,315,62,Summerville,South Carolina
+46,Andrew,Jackson,LE,SO,0,6-2,230,67,Charleston,South Carolina
+54,Nick,Porada,LE,SR,0,6-2,245,61,Wayne,New Jersey
+97,Tucker,Witte,LE,FR,0,6-2,250,58,Tampa,Florida
+5,Maurice,Bonneau Jr.,RE,SR,0,6-1,245,69,Rock Hill,South Carolina
+94,Terrance,Wells Jr.,RE,SO,0,6-3,235,61,Irmo,South Carolina
+91,Chris,Benton,RE,SR,0,6-0,250,59,Haines City,Florida
+10,D'Angelo,Sheppard,DT,SR,0,6-0,295,70,Savannah,Georgia
+52,Beau,Shugarts,DT,SR,0,6-2,280,68,Evans,Georgia
+98,David,Alexander,DT,SR,0,6-3,285,65,Atlanta,Georgia
+96,Brandan,Green,DT,SO,0,6-2,330,60,Monroe,Georgia
+99,Trevor,Duncan,DT,JR,0,6-5,285,60,Knoxville,Tennessee
+93,Eli,Shereshovech,DT,SR,0,6-5,300,60,Arlington Heights,Illinois
+34,Jalen,Wright,LOLB,SR,0,6-0,225,75,Birmingham,Alabama
+41,Isaiah,Richardson,LOLB,JR,0,6-5,230,60,Suwanee,Georgia
+2,Zyion,Brown,MLB,SR,0,6-0,240,76,Lorain,Ohio
+26,Joshua,Saddler,MLB,SR,0,6-5,245,61,Columbia,South Carolina
+57,Robert,Mallard III,MLB,JR,0,6-0,240,58,Charleston,South Carolina
+42,Dru,Darby,MLB,FR,0,6-2,215,58,Roebuck,South Carolina
+47,Daniel,Turpin,MLB,SO,0,6-0,220,58,Decatur,Georgia
+22,Boyce,Bankhead,ROLB,SR,0,6-1,220,62,Columbia,South Carolina
+1,Tim,Miller Jr.,ROLB,SR,0,6-0,235,59,Summerville,South Carolina
+20,Khaleb,Bridges,CB,JR,0,5-10,175,72,Atlanta,Georgia
+18,Zeb,Stroup,CB,SR,0,6-2,185,67,Mount Airy,North Carolina
+29,DK,McGruder,CB,SR,0,6-2,175,63,Natchez,Mississippi
+23,JJ,Fludd,CB,FR,0,6-1,180,62,North Charleston,South Carolina
+27,Anthony,Turnbow,CB,FR,0,5-11,185,60,Chapin,South Carolina
+3,Jabraivon,Woodard,CB,JR,0,6-0,175,59,Conway,South Carolina
+4,Jordan,Thomas,CB,JR,0,5-9,180,58,Augusta,Georgia
+12,J'hari,Mosley,FS,SO,0,6-0,200,75,Shelby,North Carolina
+17,Tre',McLeod,FS,SR,0,6-1,190,66,Darlington,South Carolina
+11,Peyton,Betts,FS,SO,0,5-11,190,63,Irmo,South Carolina
+25,Chase,Davis,FS,SR,0,6-0,205,60,Tuscaloosa,Alabama
+8,Savionne,Rogers,SS,SO,0,6-0,205,69,New Orleans,Louisiana
+32,Temarcus,Elam,SS,JR,0,6-0,205,64,Augusta,Georgia
+24,Nikolas,Mirabella,SS,JR,0,6-0,210,61,Tampa,Florida
+90,Evan,Kiely,K,JR,0,6-4,210,67,Turlock,California
+1,Landon,Mare,P,FR,0,6-2,185,62,Concord,North Carolina

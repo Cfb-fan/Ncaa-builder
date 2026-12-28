@@ -1,0 +1,75 @@
+# Marshall 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Xayvion Bradshaw, De'Andre Tamarez, Chris Culliver, Adrian Norton, Josh Pierre-Louis
+# PR: Josiah McLaurin, Judah Price, De'Andre Tamarez, Chris Culliver, Adrian Norton
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Carlos,Wilson,QB,SR,2,6-2,225,74,Atlanta,Georgia
+1,Zion,Turner,QB,SR,2,6-1,212,68,Miami,Florida
+4,Khalil,Wilkins,QB,SO,2,6-4,211,65,Washington,District of Columbia
+10,Judah,Price,HB,JR,2,5-9,178,75,Sophia,West Virginia
+6,Jo'Shon,Barbie,HB,SR,2,5-9,188,72,Harvey,Louisiana
+21,TJ,Lester,HB,SO,0,5-9,205,70,Milton,Georgia
+22,Anthony,Quinn Jr.,HB,FR,2,6-0,196,65,Fayetteville,North Carolina
+5,Xayvion,Bradshaw,WR,JR,2,5-10,166,72,Bluefield,Virginia
+20,Owen,Sweeney,WR,SO,2,6-3,204,69,Roanoke,Virginia
+0,De'Andre,Tamarez,WR,SR,2,5-11,172,69,Overtown,Florida
+3,Chris,Culliver,WR,JR,2,6-1,195,68,Maiden,North Carolina
+2,Adrian,Norton,WR,SR,0,6-0,199,68,Huber Heights,Ohio
+15,Josiah,McLaurin,WR,SO,2,6-1,186,65,Roseboro,North Carolina
+18,Justin,Haggerty,WR,JR,2,5-9,169,65,Welch,West Virginia
+9,Christian,Hamilton,WR,JR,2,5-11,186,65,Harrisburg,North Carolina
+16,Jalyn,Abercrombie,WR,FR,2,5-11,183,65,Huntington,West Virginia
+24,Aiden,Burke,WR,FR,0,6-0,182,65,Matewan,West Virginia
+81,Toby,Payne,TE,SR,2,6-4,237,72,Poca,West Virginia
+80,Shawn,Rouse,TE,JR,2,6-3,244,66,Milton,West Virginia
+85,Tracy,Stephens,TE,JR,2,6-4,242,65,Columbia,South Carolina
+86,Brandon,Hettwer,TE,FR,2,6-4,234,65,Charlotte,North Carolina
+76,Tariq,Montgomery,LT,SR,2,6-6,312,75,Akron,Ohio
+67,Jack,Laird,LT,FR,2,6-6,314,67,Columbia,South Carolina
+65,Parker,Brault,LT,FR,2,6-2,286,65,Palatine,Illinois
+73,Robby,Martin,LG,SO,2,6-4,304,74,Huntington,West Virginia
+78,Xavier,Bausley,LG,SR,2,6-4,318,66,South Charleston,West Virginia
+56,Andrew,Dudley,C,FR,2,6-3,292,73,Tucson,Arizona
+57,Logan,Greer,C,JR,2,6-2,287,69,Pittsburgh,Pennsylvania
+59,Evan,Ferguson,RG,SR,2,6-2,297,75,Huntington,West Virginia
+66,Eli,Kaufman,RG,FR,2,6-4,300,67,Wadsworth,Ohio
+70,Jalen,Slappy,RT,SR,2,6-4,312,83,Columbus,Ohio
+77,Isaac,Clary,RT,JR,2,6-7,337,69,Gallipolis,Ohio
+62,Marwan,Diab,RT,SO,2,6-3,286,65,Burke,Virginia
+58,Braydin,Ward,LE,JR,2,6-6,258,74,Montgomery,West Virginia
+24,Jacarius,Clayton,LE,SR,2,6-5,241,68,Tupelo,Mississippi
+95,Donovan,Garrett,LE,SO,2,6-2,210,65,Huntington,West Virginia
+7,Kelvon,McBride,RE,JR,2,6-2,242,77,Mobile,Alabama
+55,Cole,Funderburk,RE,FR,2,6-3,244,71,Suwanee,Georgia
+21,Keydel,Painter,RE,JR,2,6-3,243,65,Norfolk,Virginia
+44,Kenyatta,Hardge,DT,SO,2,6-1,293,81,Lexington,Kentucky
+49,Mekhi,Lockhart,DT,FR,2,6-4,296,73,Winter Park,Florida
+97,Nate,Blanc,DT,FR,0,6-2,290,70,Montreal Quebec,Canada
+52,Mikailin,Warren,DT,JR,2,6-4,380,68,Baltimore,Maryland
+92,Cam,Chmura,DT,SO,2,6-3,298,67,Wexford,Pennsylvania
+5,Javae,Gilmore,LOLB,SR,2,6-4,221,75,Amite,Louisiana
+16,Kendell,Anderson,LOLB,JR,2,6-1,208,68,Silver Springs,Maryland
+27,Cannon,Lewis,MLB,SO,2,6-2,230,76,Barboursville,West Virginia
+10,Chason,Clark,MLB,JR,0,6-2,207,68,Starke,Florida
+40,Ryan,Ayers,MLB,SR,2,6-1,203,65,Memphis,Michigan
+31,Brysen,Davies,MLB,FR,0,5-11,200,65,Newnan,Georgia
+25,Andrew,Hamad,MLB,SO,0,5-11,209,65,Fairfax,Virginia
+6,Jalen,Marshall,ROLB,SR,2,6-2,224,74,Hiram,Georgia
+33,Andre,Parker,ROLB,FR,0,5-11,202,65,Cincinnati,Ohio
+2,Charles,McCartherens,CB,JR,2,5-10,183,79,Kennesaw,Georgia
+9,Brayden,Hall,CB,SR,2,5-10,181,76,Chicago,Illinois
+11,Josh,Pierre-Louis,CB,SR,2,5-11,182,74,West Palm Beach,Florida
+8,Eddie,Pleasant III,CB,JR,2,5-11,185,72,Tampa,Florida
+4,Philipp,Davis,CB,JR,2,6-1,194,68,Lake Wales,Florida
+19,Zah,Jackson,CB,SO,2,5-10,190,67,Huntington,West Virginia
+37,Atley,Cowan,CB,SO,2,6-2,192,65,Wheeling,West Virginia
+0,Caleb,Clark-Glover,FS,JR,2,5-11,187,81,Springdale,Ohio
+32,Pete,Schuh,FS,SR,2,5-10,187,68,Montvale,New Jersey
+28,Aumad,Edwards,FS,FR,2,5-10,168,65,Villa Hills,Kentucky
+17,Daytione,Smith,SS,SR,2,6-0,190,79,East Highland Park,Virginia
+3,Terrente,Hinton,SS,SR,2,6-2,203,73,Mobile,Alabama
+15,Tristan,Lester,SS,FR,0,5-9,190,71,Alpharetta,Georgia
+41,Jorge,Diaz Nicolas,K,FR,2,6-4,228,76,Madrid,Spain
+90,Samuel,Guiden Krebs,K,FR,0,6-0,216,68,Laois,Ireland
+91,Cooper,Heimbach,P,FR,0,6-0,188,77,Wheelersburg,Ohio

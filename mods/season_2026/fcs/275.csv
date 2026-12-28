@@ -1,0 +1,70 @@
+# Merrimack 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,AJ,Hairston Jr,QB,SO,0,6-3,215,68,Pompano Beach,Florida
+7,Cole,Meehan,QB,JR,0,6-2,190,61,Brigantine,New Jersey
+13,Michael,O'Connor,QB,SO,0,6-3,190,57,Easton,Maryland
+34,Matthias,Latham,HB,SR,0,5-10,190,67,Salem,New Hampshire
+6,DeMarcus,McElroy,HB,SR,0,5-9,195,62,Youngstown,Ohio
+0,Galamama,Mulbah,HB,SR,0,6-1,220,61,Fairless Hills,Pennsylvania
+40,Ty,Yocum,HB,SR,0,6-0,240,57,Clayton,North Carolina
+49,George,Percy,HB,SR,0,6-1,230,57,Marblehead,Massachusetts
+5,Austin,Palmer,WR,JR,0,6-3,190,70,Upper Marlboro,Maryland
+10,Stephon,Patrick,WR,SR,0,6-0,190,64,Newbury,Massachusetts
+1,Kenyon,Massey,WR,SO,0,5-10,180,63,Roselle,New Jersey
+2,Cooper,Lehman,WR,SO,0,6-0,170,62,Naperville,Illinois
+11,Ethan,Crite,WR,SR,0,6-2,185,59,Kennesaw,Georgia
+14,Bryce,Goulet,WR,JR,0,5-10,170,59,Tyngsboro,Massachusetts
+3,Dennis,Morgan,WR,JR,0,6-1,195,58,Baltimore,Maryland
+4,Jalen,McDonald,WR,SR,0,5-11,180,58,Laurel,Maryland
+19,Nick,Almanzar,WR,JR,0,5-10,190,57,Haverhill,Massachusetts
+18,Andrew,Korkosz,TE,SO,0,6-7,240,62,Glenwood,Maryland
+88,Jake,Petrow,TE,JR,0,6-3,210,59,Chicago,Illinois
+42,Dean,Pullman,TE,SO,0,6-3,240,59,Worcester,Massachusetts
+87,Landen,Lilly,TE,SO,0,6-4,235,59,Annapolis,Maryland
+61,Tommy,Dickinson,LT,SR,0,6-4,305,67,Collegeville,Pennsylvania
+55,Ra'Qui,Martin,LT,SO,0,6-5,305,63,Plainfield,New Jersey
+68,Lukas,Donahue,LG,JR,0,6-3,310,65,Wyndmoor,Pennsylvania
+79,Logan,Wylie,LG,JR,0,6-2,300,63,St. Johns,Florida
+76,Chris,Leonardo,C,SR,0,6-3,285,67,Attleboro,Massachusetts
+65,TJ,Richardson,C,JR,0,6-0,290,63,Hingham,Massachusetts
+62,Lakeem,Steele,RG,JR,0,6-3,300,66,Williamstown,New Jersey
+66,Mike,Bowman,RG,JR,0,6-2,280,62,Cheshire,Connecticut
+74,Dustin,Coldrey,RT,SR,0,6-4,300,66,Ottawa,Canada
+73,Nick,Caruso,RT,JR,0,6-3,290,63,Ocean Township,New Jersey
+46,Logan,Graham,LE,JR,0,6-2,240,68,Pedricktown,New Jersey
+19,Adrian,Rufo,LE,SR,0,6-1,230,61,Needham,Massachusetts
+33,Trent,Taylor,LE,SO,0,6-2,210,59,Clinton,Maryland
+8,Dwayne,Green Jr,RE,SO,0,6-1,240,70,Baltimore,Maryland
+41,J.P.,Methodius,RE,SO,0,6-2,235,61,Largo,Maryland
+47,Shaheed,Armstrong,RE,SO,0,6-2,225,60,Salisbury,Maryland
+93,Brian,Guerrero,RE,FR,0,6-2,240,59,Joppa,Maryland
+6,Bryce,Warrick,DT,SR,0,6-0,275,68,Springfield,Massachusetts
+90,Bryce,Ricks,DT,SR,0,6-1,325,67,Gaithersburg,Maryland
+0,Kendall,Carter,DT,JR,0,6-2,270,63,White Plains,Maryland
+16,Justyce,Hathaway,DT,SR,0,6-0,275,60,Worcester,Massachusetts
+94,Darrell,Hamilton,DT,JR,0,5-11,300,60,Buffalo,New York
+15,Will,Claude,LOLB,JR,0,6-1,210,71,Framingham,Massachusetts
+13,Jerrium,Berry Jr,LOLB,SO,0,6-3,225,62,Washington,District of Columbia
+17,Micah,Green,MLB,SR,0,5-11,234,69,Indianapolis,Indiana
+11,Markeith,Hogan,MLB,JR,0,6-0,210,65,Columbia,Maryland
+30,Will,Granger,MLB,JR,0,6-3,215,58,Omaha,Nebraska
+57,Kayden,Mills,MLB,SO,0,6-0,220,58,Attleboro,Massachusetts
+56,Max,Poirier,MLB,SO,0,6-1,225,58,Wellesley,Massachusetts
+5,Rajahn,Cooper,ROLB,SR,0,6-0,220,70,Tinton Falls,New Jersey
+2,Jacob,Wilson,ROLB,SO,0,6-1,215,60,New Carrollton,Maryland
+3,Bertin,Placide,CB,SR,0,6-0,175,70,Cresskill,New Jersey
+14,Xavier,Maple,CB,JR,0,6-0,182,64,Laurel,Maryland
+9,Garret,Jackson,CB,JR,0,5-10,170,61,Gaithersburg,Maryland
+12,Justin,Wallace,CB,SO,0,5-9,175,61,Washington,District of Columbia
+43,Makai,Young,CB,SR,0,6-0,185,60,White Plains,New York
+21,Corday,Bethel,CB,SO,0,5-8,165,60,Baltimore,Maryland
+20,Kasir,Hicks,CB,SO,0,5-8,160,59,Baltimore,Maryland
+22,Trent,Brown,CB,JR,0,6-0,182,59,Crownsville,Maryland
+7,Danny,Simms,FS,SR,0,6-2,205,75,Stamford,Connecticut
+4,Juice,Ricks,FS,SR,0,5-11,195,66,Washington,District of Columbia
+26,Sean,Robertson,FS,JR,0,6-0,190,59,Ashburn,Virginia
+1,Kamden,Wyatt,SS,SR,0,5-11,190,67,Philadelphia,Pennsylvania
+18,Crawford,Cantave,SS,SR,0,6-0,190,61,Wrentham,Massachusetts
+36,Tylor,Hunter,SS,FR,0,6-2,190,58,Plainfield,New Jersey
+83,Mike,Ryan,K,SR,0,5-11,160,73,Haverhill,Massachusetts
+97,Guytano,Bartolomeo,P,SO,0,5-11,170,62,Old Tappan,New Jersey

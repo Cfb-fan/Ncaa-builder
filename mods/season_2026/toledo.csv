@@ -1,0 +1,75 @@
+# Toledo 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Bryson Hammer, Adjatay Dabbs, Daryl Barnett Jr., Autavius Ison, Terrell Crosby Jr.
+# PR: Bryson Hammer, Cooper Rusk, Autavius Ison, Daryl Barnett Jr., Terrell Crosby Jr.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,John Alan,Richter,QB,SR,2,6-3,225,86,Gray,Georgia
+7,Khamoni,Robinson,QB,JR,2,6-1,195,74,Monroe,North Carolina
+11,Walter,Moses,QB,FR,2,6-4,190,69,Perry,Ohio
+22,CJ,Miller,HB,SR,2,5-11,230,82,Gadsden,Alabama
+8,Connor,Walendzak,HB,SR,0,5-11,208,80,Perrysburg,Ohio
+4,Autavius,Ison,HB,JR,2,5-11,190,74,Atlanta,Georgia
+20,Corey,Smith,HB,SO,2,5-10,175,66,Milwaukee,Wisconsin
+23,Noah,Sanders,HB,FR,2,5-11,170,66,Franklin,Michigan
+3,Adjatay,Dabbs,WR,JR,2,6-0,170,86,Greeneville,Tennessee
+12,Bryson,Hammer,WR,JR,2,5-11,180,76,Fremont,Ohio
+19,Daryl,Barnett Jr.,WR,SO,2,6-2,195,73,Toledo,Ohio
+5,Terrell,Crosby Jr.,WR,SR,2,5-10,182,69,St. Petersburg,Florida
+1,Rico,Bond,WR,SO,2,6-1,177,68,St. Louis,Missouri
+10,Seth,Elchert,WR,FR,0,6-3,190,67,Findlay,Ohio
+85,Anthony,Simpson,WR,SR,2,5-11,186,67,Hartford,Connecticut
+9,Kalvin,Gilbert Jr.,WR,JR,0,6-4,181,66,Jacksonville,Florida
+13,Cooper,Rusk,WR,SR,2,5-10,190,66,Macedonia,Ohio
+43,Sam,Lee,TE,SR,2,6-6,238,72,Toledo,Ohio
+81,Ethan,Malafa,TE,SR,2,6-6,250,67,Cincinnati,Ohio
+88,Jacob,Newell,TE,SR,2,6-4,245,67,Springfield,Oregon
+87,Tucker,Kelleher,TE,SO,0,6-5,245,67,Alpharetta,Georgia
+70,Nick,Thomas,LT,SR,2,6-4,311,77,East Orange,New Jersey
+62,Christian,Medlock,LT,JR,2,6-5,304,70,Homewood,Illinois
+65,Stephen,Gales,LT,SR,2,6-6,290,66,Alliance,Ohio
+74,Ahmad,Carwise,LG,SO,2,6-5,300,82,Piedmont,South Carolina
+73,Jonathan,Harder,LG,SR,2,6-4,330,77,Delaware,Ohio
+60,Jake,Grimm,LG,SO,2,6-4,295,69,Gahanna,Ohio
+50,Luke,Rector,C,JR,2,6-3,300,80,Valdese,North Carolina
+56,Jacob,Kropchak,C,SO,2,6-4,296,69,Rochester Hills,Michigan
+78,Dylan,Senda,RG,JR,2,6-5,303,76,Livonia,Michigan
+69,Dominic,Johnson,RG,SO,2,6-3,290,69,Ocala,Florida
+71,Matt,Hofer,RT,SO,2,6-5,288,86,Valparaiso,Indiana
+72,Brian,Mahoney III,RT,JR,0,6-7,316,70,Duxbury,Massachusetts
+67,Cade,Wilhelmi,RT,FR,2,6-5,290,67,Berkley,Michigan
+0,Andrew,Zock,LE,JR,0,6-2,250,88,Citra,Florida
+21,Ben,Sahakian,LE,SR,2,6-3,245,70,Mount Prospect,Illinois
+85,Josh,Lee,LE,SR,2,6-6,238,68,Toledo,Ohio
+90,Zach,Johnson,RE,SO,0,6-3,240,82,Ocala,Florida
+2,Ezra,Odinjor,RE,JR,2,6-3,240,75,Kennesaw,Georgia
+92,Tommy,Huss,RE,JR,2,6-3,227,69,Lambertville,Michigan
+96,Nathaniel,Chandler,DT,JR,2,6-4,269,79,Smyrna,Delaware
+52,Lucas,Pipkin,DT,JR,0,6-2,285,76,Cranberry Township,Pennsylvania
+99,Caden,Camese,DT,SR,2,6-1,285,71,Bellevue,Nebraska
+95,Wayne,Peart II,DT,SO,2,6-4,265,68,Pembroke Pines,Florida
+98,Micah,Fils-Aime,DT,FR,0,5-11,275,66,Naples,Florida
+10,Julian,Fox,LOLB,JR,2,6-1,220,86,Cordele,Georgia
+30,Hayden,Roy,LOLB,FR,0,6-1,200,65,Lyons,Georgia
+44,Isaac,Zay,MLB,SO,2,6-3,225,84,Fort Wayne,Indiana
+19,Isaac,Prince,MLB,SR,2,6-0,215,76,Snellville,Georgia
+13,Kari,Jackson,MLB,SO,2,6-1,238,68,West Bloomfield,Michigan
+31,Maddox,Arnold,MLB,FR,2,6-2,225,66,Cincinnati,Ohio
+29,Jordan,Fox,MLB,FR,0,5-11,223,65,Cordele,Georgia
+5,Damon,Ollison II,ROLB,SR,2,6-0,224,70,Akron,Ohio
+23,Israel,Petite,CB,SO,2,5-11,170,84,Macedonia,Ohio
+4,Donovan,Watkins,CB,JR,0,5-11,180,77,Winnsboro,South Carolina
+25,Tyrell,Russell,CB,FR,2,5-11,175,75,Columbus,Ohio
+8,KJ,Thomas,CB,SO,0,5-11,180,74,Conyers,Georgia
+1,Cam,Jones,CB,JR,0,5-11,190,69,Reading,Pennsylvania
+11,Hyajah,Miller,CB,SO,2,6-2,175,68,North Lauderdale,Florida
+15,Michael,Ezirim,CB,SO,2,6-1,183,66,Dublin,Ohio
+7,Armorion,Smith,FS,SR,2,6-1,212,82,River Rouge,Michigan
+22,Nicholas,Thompson,FS,JR,2,6-2,206,81,Fort Wayne,Indiana
+27,Ziiyahn,Blair,FS,FR,0,6-2,199,66,Akron,Ohio
+17,Kaleb,Hutchinson,SS,SR,2,6-0,185,76,Augusta,Georgia
+12,Mo,Conteh,SS,SR,2,6-0,190,70,Columbus,Ohio
+39,Dylan,Hohler,SS,JR,2,6-4,196,66,Huron,Ohio
+93,Reice,Griffith,K,SR,0,5-11,170,76,Pace,Florida
+39,Anthony,Ruggles,K,FR,2,5-9,170,68,Youngstown,Ohio
+47,Markus,Meincke,P,SO,2,6-7,220,74,Hamburg,Germany

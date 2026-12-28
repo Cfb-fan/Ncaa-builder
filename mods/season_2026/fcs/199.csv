@@ -1,0 +1,70 @@
+# Idaho 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Joshua,Wood,QB,SR,0,6-3,215,79,Graham,Washington
+1,Israel,Carter,QB,SR,0,6-1,200,62,Corona,California
+14,Sawyer,Teeney,QB,SO,0,5-11,192,62,Silverton,Oregon
+7,Damonte,Bias,HB,JR,0,5-11,185,68,Lawndale,California
+37,Hayden,Kincheloe,HB,SR,0,5-10,235,65,Homedale,Idaho
+28,Ferrari,Miller,HB,JR,0,5-10,225,64,Oakland,California
+24,Kenny,Golston,HB,FR,0,6-0,216,62,Valliant,Oklahoma
+25,Carlos,Matheney,HB,SR,0,5-10,212,61,Olympia,Washington
+89,Ryan,Jezioro,WR,JR,0,6-3,210,76,Peoria,Arizona
+4,Tony,Harste,WR,JR,0,5-11,175,74,Puyallup,Washington
+10,Nolan,McWilliams,WR,SO,0,5-10,180,69,Auburn,Washington
+11,Zack,Card,WR,SR,0,5-9,170,67,Brentwood,California
+2,Lonyatta,Alexander Jr.,WR,SR,0,6-3,210,67,Auburn,Washington
+15,Daveon,Superales,WR,SO,0,6-1,190,64,Graham,Washington
+19,Markel,Taylor,WR,JR,0,6-2,170,63,Sacramento,California
+8,Jackson,Weng,WR,SR,0,6-2,220,62,Orange,California
+6,Trais,Higgins,WR,SR,0,5-11,200,62,Nampa,Idaho
+88,Gus,Donnerberg,TE,JR,0,6-3,225,72,West Linn,Oregon
+81,Noah,West-Baranco,TE,JR,0,6-4,230,70,Nampa,Idaho
+13,Chance,Bogan,TE,SR,0,6-3,235,65,Tacoma,Washington
+18,Jayden,Homuth,TE,SR,0,6-7,230,64,Burnsville,Minnesota
+68,Charlie,Vliem,LT,SR,0,6-8,295,72,Duvall,Washington
+54,Alex,Green,LT,SR,0,6-6,290,70,Coeur d'Alene,Idaho
+52,Kiegan,Henson,LG,SR,0,6-5,300,71,Meridian,Idaho
+70,Zach,Penner,LG,SR,0,6-4,298,70,Eagle,Idaho
+67,Tyler,Skinner,C,SR,0,6-4,315,72,Moscow,Idaho
+55,Austin,Leykam,C,SR,0,6-2,285,69,Lake Oswego,Oregon
+71,Howard,Stedford,RG,SR,0,6-4,320,72,Meriden,Connecticut
+50,Layton,Vining,RG,SR,0,6-2,290,70,Peoria,Arizona
+73,Nathan,Pritchard,RT,SR,0,6-5,317,72,Auburn,Washington
+77,Kaden,Haeckel,RT,JR,0,6-5,310,68,Peoria,Arizona
+99,Luke,Teskey,LE,SR,0,6-2,250,72,New Westminster,Canada
+14,Kai,Richardson,LE,JR,0,6-4,255,65,Puyallup,Washington
+10,Jamarion,Augustus,LE,SR,0,6-3,240,64,Montgomery,Alabama
+41,Mason,Krahn,RE,SO,0,6-2,245,75,Nampa,Idaho
+16,Javen,Augustus,RE,SR,0,6-4,240,66,Montgomery,Alabama
+37,Ocean,Taufa,RE,FR,0,6-3,265,65,St. George,Utah
+45,Mitchel,Jaskowiak,DT,SR,0,6-3,275,80,Glencoe,Minnesota
+98,Hikifo'Ou,Maile,DT,SR,0,6-3,330,72,Oakland,California
+97,Frederick,Lujan III,DT,SR,0,6-1,280,68,Chino Hills,California
+55,Ma'ake,Apo,DT,SO,0,6-4,340,65,Orem,Utah
+33,Julian,Lee,DT,SR,0,6-6,292,64,Lacey,Washington
+43,Nikko,Speer,LOLB,SO,0,6-2,230,73,Camas,Washington
+11,Darrell,Gipson Jr.,LOLB,JR,0,6-1,240,67,Lacey,Washington
+44,Cruz,Hepburn,MLB,SR,0,6-1,225,78,Lewiston,Idaho
+0,Davon,Donaldson,MLB,SR,0,6-2,225,68,Elk Grove,California
+52,Jack,Giannini,MLB,SO,0,6-0,205,63,Eagle,Idaho
+34,Geovoney,Burks,MLB,FR,0,6-1,215,62,Portland,Oregon
+36,Ta'ulelei,Mareko,MLB,FR,0,6-1,215,62,Lacey,Washington
+42,Ryder,Bordner,ROLB,SR,0,6-1,225,70,Boise,Idaho
+38,Nash,O'Kelley,ROLB,FR,0,6-2,210,63,Boise,Idaho
+5,Mika,Roberson,CB,JR,0,5-11,185,71,Graham,Washington
+7,Aaron,Kinsey,CB,JR,0,5-11,180,71,Spokane,Washington
+23,Jerry,Allen III,CB,FR,0,6-2,180,66,Spokane,Washington
+18,Deion,Gunn,CB,JR,0,5-11,180,66,Center Point,Alabama
+2,Ishaan,Daniels,CB,JR,0,5-10,175,64,Bellevue,Washington
+39,Jacob,Skobis,CB,SR,0,5-8,174,64,Downey,California
+22,Sha'Heem,Taylor,CB,JR,0,6-2,170,63,Moreno,California
+4,Khaled,Rawls,FS,SR,0,5-10,190,74,Walls,Mississippi
+27,Luca,Moore,FS,FR,0,6-0,185,71,Anacortes,Washington
+6,Tyrane,Stewart,FS,SR,0,5-11,190,70,Osyka,Mississippi
+12,Brody,Michael,FS,SO,0,6-0,205,66,Queen Creek,Arizona
+15,Zach,Wusstig,SS,SR,0,6-1,200,74,Jefferson,Oregon
+3,Hysan,Dalton,SS,SR,0,6-2,190,70,Athens,Georgia
+20,Daemon,Fagan,SS,SR,0,6-3,190,66,Fort Lauderdale,Florida
+21,Isiah,Bivins,SS,JR,0,6-1,200,65,Monterey,California
+48,Owen,Forsman,K,JR,0,6-0,200,77,Rathdrum,Idaho
+89,Tyler,Kinsman,P,JR,0,6-5,245,65,Nampa,Idaho

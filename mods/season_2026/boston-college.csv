@@ -1,0 +1,75 @@
+# Boston College 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: TJ Green, Javarius Green, Chandler Jordan, Dawson Pough, Landon Wright
+# PR: Charlie Comella, Javarius Green, Cameron Martinez, Dawson Pough, Landon Wright
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Mason,McKenzie,QB,JR,2,6-1,200,74,Caledonia,Michigan
+15,Grayson,Wilson,QB,FR,2,6-3,210,71,North Little Rock,Arkansas
+11,Femi,Babalola,QB,FR,0,6-4,230,68,Brentwood,Tennessee
+24,Bo,MacCormack,HB,SO,0,5-10,200,78,Westford,Massachusetts
+23,Evan,Dickens,HB,JR,2,5-10,195,72,Marietta,Georgia
+29,Mekhi,Dodd,HB,FR,2,6-0,210,70,Mattapan,Massachusetts
+2,Nolan,Ray,HB,JR,2,6-0,210,69,Southfield,Michigan
+33,Anthony,Ferrucci,HB,JR,2,5-7,195,68,Fisher,Indiana
+4,Javarius,Green,WR,SO,2,5-10,205,73,Shelby,North Carolina
+8,Johnathan,Montague Jr.,WR,SO,2,6-2,210,73,Zebulon,North Carolina
+3,Dawson,Pough,WR,SO,0,6-0,205,73,Leesburg,Virginia
+9,Landon,Wright,WR,SO,2,6-0,180,70,Fresno,California
+16,Nedrick,Boldin Jr.,WR,FR,2,5-11,185,69,West Palm Beach,Florida
+1,Jaedn,Skeete,WR,JR,2,6-2,200,69,West Roxbury,Massachusetts
+80,Reed,Swanson,WR,JR,2,6-6,210,67,Glen Gardner,New Jersey
+5,Jackson,Wade,WR,JR,2,6-0,180,67,Dallas,Georgia
+82,DJ,Biggins,WR,FR,0,6-0,170,67,Windsor,Connecticut
+48,Zeke,Moore,TE,SR,0,6-1,245,74,Roswell,Georgia
+84,Brady,Clough,TE,SO,2,6-3,240,69,Scarborough,Maine
+85,Kaelan,Chudzinski,TE,SO,0,6-3,240,68,Needham,Massachusetts
+86,Danny,Edgehille,TE,SO,2,6-5,255,68,Franklin,Massachusetts
+63,Veguer,Jean-Jumeau,LT,SO,2,6-9,315,77,Nashville,Tennessee
+53,Trevon,Humphrey,LT,SR,2,6-5,310,73,Greensboro,North Carolina
+75,Pape,Abdoulaye Sy,LT,SO,2,6-7,320,69,Dakar,Senegal
+55,Robert,Smith IV,LG,SO,0,6-4,315,77,Cleveland,Ohio
+50,Owen,Snively,LG,SR,2,6-4,305,73,Fremont,New Hampshire
+77,Michael,Crounse,C,JR,2,6-4,315,78,Schnecksville,Pennsylvania
+57,DJ,Williams,C,FR,2,6-2,300,70,Yonkers,New York
+52,Judah,Pruitt,RG,SO,2,6-4,315,77,Orange,New Jersey
+51,Amir,Johnson,RG,JR,2,6-4,320,72,Burlington,New Jersey
+71,Kristian,Phillips,RT,SR,2,6-4,315,78,Conyers,Georgia
+70,Reggie,Jackson,RT,JR,2,6-5,295,72,Orlando,Florida
+78,Souleye,Diawara,RT,SO,2,6-9,340,66,Lanham,Maryland
+56,E'Lla,Boykin,LE,JR,0,6-3,255,80,Mount Olive,North Carolina
+8,Onye,Nwosisi,LE,SR,2,6-4,260,77,Indianapolis,Indiana
+98,Israel,Oladipupo,LE,SO,0,6-3,250,67,Indianapolis,Indiana
+13,Demetrius,Ballard,RE,SO,2,6-6,260,79,New Kensington,Pennsylvania
+4,Kris,Jones,RE,SO,2,6-2,245,76,Stafford,Virginia
+41,Favor,Bate,RE,JR,0,6-2,250,71,Lanham,Maryland
+59,Micah,Amedee,DT,SO,0,6-3,280,76,Brockton,Massachusetts
+88,Cameron,McGee,DT,FR,0,6-3,310,74,Grayson,Georgia
+55,Christian,Hudson,DT,SO,0,6-1,295,73,Daytona Beach,Florida
+90,KJ,Sampson,DT,JR,2,6-3,305,71,New Bern,North Carolina
+6,Chris,Marable Jr.,DT,JR,2,6-3,305,70,Hilton Head Island,South Carolina
+36,Bodie,Kahoun,LOLB,SO,2,6-2,225,76,Roanoke,Virginia
+54,Juan,Zabal,LOLB,SR,2,6-1,225,69,Mexico City,Mexico
+1,Anthony,Palano,MLB,SO,2,6-1,230,88,Arlington Heights,Illinois
+42,Kemori,Dixon,MLB,SO,2,6-1,225,73,Danville,Virginia
+20,Justin,Medlock,MLB,SR,2,6-0,220,69,Houston,Texas
+37,Callen,Beveridge,MLB,FR,0,6-3,215,67,Concord,Massachusetts
+44,Palaie,Faoa,MLB,JR,2,6-1,225,67,'Ewa Beach,Hawaii
+28,Zacari,Thomas,ROLB,SO,0,6-0,215,70,Gray,Georgia
+5,Marcus,Upton,CB,SO,0,6-1,200,86,Sicklerville,New Jersey
+32,Charlie,Comella,CB,SO,2,6-1,190,85,Wellesley,Massachusetts
+14,Ashton,Cunningham,CB,SO,0,5-9,170,76,Tulsa,Oklahoma
+3,Max,Tucker,CB,SR,0,5-11,190,74,Hyde Park,Massachusetts
+19,Marcelous,Townsend,CB,FR,2,5-11,180,70,Dallas,Georgia
+23,Michael,Mankaka,CB,SR,2,6-0,190,69,Laurens,South Carolina
+29,Cameron,Martinez,CB,SR,2,5-10,190,69,Muskegon,Michigan
+10,Syair,Torrence,CB,SO,2,5-10,195,69,Syracuse,New York
+17,Da'Jon,Green,CB,FR,0,6-1,195,68,Choctaw,Oklahoma
+7,Carter,Davis,FS,JR,2,6-1,195,77,Baltimore,Maryland
+18,Kameron,Howard,FS,JR,2,5-11,195,71,Clinton,Maryland
+35,Chandler,Jordan,FS,SO,0,6-4,220,67,Suwanee,Georgia
+2,KP,Price,SS,SR,0,6-2,205,88,Baltimore,Maryland
+0,TJ,Green,SS,SO,0,5-11,180,70,Granville,Ohio
+99,Luca,Lombardo,K,SR,2,6-0,180,81,Westport,Connecticut
+30,Sam,Stone,K,JR,2,6-0,170,70,Austin,Texas
+96,Bryce,LaFollette,P,SR,2,6-3,210,76,Chesapeake Beach,Maryland

@@ -1,0 +1,75 @@
+# Pittsburgh 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Justin Cook, Cam Sapp, Censere Lee, Bryce Yates, Tony Kinsler
+# PR: Cataurus Hicks, Cam Sapp, Censere Lee, Bryce Yates, Tony Kinsler
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Mason,Heintschel,QB,SO,0,6-2,215,87,Oregon,Ohio
+15,Holden,Geriner,QB,SR,2,6-3,215,74,Savannah,Georgia
+16,Corey,Dailey,QB,FR,0,6-6,200,73,Seguin,Texas
+26,Damon,Ferguson Jr.,HB,FR,0,5-11,190,81,Gwynn Oak,Maryland
+11,La'Vell,Wright,HB,SR,2,5-11,215,74,Louisville,Kentucky
+9,Ja'Kyrian,Turner,HB,SO,0,5-9,195,74,Wildwood,Florida
+5,Justin,Cook,HB,SR,2,5-10,175,72,Harrisburg,Pennsylvania
+27,Jaylin,Brown,HB,FR,2,5-10,210,70,Orlando,Florida
+3,Cataurus,Hicks,WR,JR,2,5-10,185,82,Miami,Florida
+7,Malik,Knight,WR,SR,2,6-1,185,74,Fort Lauderdale,Florida
+10,Censere,Lee,WR,SR,2,5-11,170,74,Clearwater,Florida
+4,Bryce,Yates,WR,SO,0,6-0,185,73,Colonial Heights,Virginia
+2,Tony,Kinsler,WR,SO,0,5-11,175,70,Daytona Beach,Florida
+87,Demetrice,McCray,WR,FR,0,6-0,205,70,Clermont,Florida
+84,Cam,Sapp,WR,FR,2,5-10,175,69,Miami,Florida
+83,Dylan,Wester,WR,FR,0,5-9,175,69,Palmetto,Florida
+22,Bryan,Hamilton,WR,FR,0,5-11,165,69,Tampa,Florida
+86,Carson,Kent,TE,SR,2,6-4,250,79,Milton,Georgia
+49,Jordan,Fields,TE,FR,2,6-4,265,71,Houston,Texas
+17,Elijah,Lagg,TE,SR,0,6-2,235,71,Mountain Home,Arkansas
+88,Wyatt,Villarreal,TE,FR,0,6-5,230,69,Celina,Texas
+74,Netinho,Olivieri,LT,SR,2,6-4,310,80,Newton,Massachusetts
+51,Jiavani,Cooley,LT,SO,2,6-4,315,73,Erie,Pennsylvania
+63,Ty,Banco,LT,JR,2,6-0,320,68,Washington,Pennsylvania
+53,Kendall,Stanley,LG,SR,2,6-5,305,80,Charlotte,North Carolina
+68,Torian,Chester,LG,FR,2,6-4,310,72,Albany,Georgia
+71,Ryan,Carretta,C,JR,2,6-5,320,80,Galena,Ohio
+66,Keith,Gouveia,C,SR,2,6-4,305,74,Stephen's City,Virginia
+55,BJ,Williams,RG,SR,0,6-4,320,80,Lawrenceville,Georgia
+56,Keylen,Davis,RG,SR,2,6-2,325,74,Indianapolis,Indiana
+72,Isaiah,Montgomery,RG,SR,2,6-4,300,72,Virginia Beach,Virginia
+70,Ryan,Baer,RT,SR,2,6-7,325,85,Eastlake,Ohio
+58,Mason,Lindsay,RT,SO,2,6-6,320,73,Hyattsville,Maryland
+60,Akram,Elnagmi,RT,FR,2,6-6,315,66,Loughborough,England
+2,Isaiah,Neal,LE,JR,2,6-2,250,79,Washington,District of Columbia
+5,Zach,Crothers,LE,SO,2,6-4,265,75,Westin,Florida
+20,Josh,Pittman,LE,FR,0,6-3,240,71,Suffolk,Virginia
+8,Jaeden,Moore,RE,JR,2,6-4,250,80,Hanford,California
+44,Jimmy,Scott,RE,SR,2,6-3,265,79,Cheektowaga,New York
+58,Reston,Lehman,RE,FR,0,6-4,235,68,McMurray,Pennsylvania
+11,Nick,James,DT,SR,2,6-2,295,88,Prattville,Alabama
+55,Sean,FitzSimmons,DT,SR,2,6-3,300,79,Monaca,Pennsylvania
+16,Eliyt,Nairne,DT,JR,2,6-1,290,73,Charlotte,North Carolina
+9,Jeremiah,Warren,DT,JR,2,6-2,305,73,Belleville,Michigan
+76,Lincoln,Hoke,DT,FR,0,6-2,285,70,Sewickley,Pennsylvania
+93,Ty,Yuhas,DT,SO,2,6-3,285,69,Munhall,Pennsylvania
+0,Braylan,Lovelace,LOLB,SR,0,6-2,225,85,Leechburg,Pennsylvania
+32,Jeremiah,Marcelin,MLB,SO,2,6-2,235,86,Opa-locka,Florida
+7,DeMarco,Ward,MLB,JR,2,6-1,230,77,Duluth,Georgia
+52,Abe,Ibrahim,MLB,SR,2,6-1,225,73,Bridgeville,Pennsylvania
+37,Davin,Brewton,MLB,SO,2,6-0,230,72,Neptune,New Jersey
+19,Jayden,Bonsu,MLB,JR,2,6-2,215,70,Hillside,New Jersey
+24,Cameron,Lindsey,MLB,SO,2,6-1,210,70,Aliquippa,Pennsylvania
+10,Alex,Sanford Jr.,ROLB,SR,0,6-1,235,81,Oxford,Mississippi
+6,Raion,Strader,CB,SR,0,6-0,190,88,Pittsburgh,Pennsylvania
+3,Shawn,Lee Jr.,CB,SO,0,5-10,180,80,Harrisburg,Pennsylvania
+21,Shadarian,Harrison,CB,JR,2,6-1,200,73,Lakeland,Florida
+25,Kentrail,McRae Jr.,CB,FR,0,6-2,175,71,Clearwater,Florida
+4,Rashan,Murray,CB,SR,2,6-2,185,70,Pittsburgh,Pennsylvania
+22,Zion,Ferguson,CB,SO,2,6-1,180,69,Atlanta,Georgia
+23,Kanye,Thompson,CB,SR,2,6-0,170,69,McKeesport,Pennsylvania
+12,Cruce,Brookins,FS,JR,2,6-0,205,85,Pittsburgh,Pennsylvania
+15,Tony,Forney,FS,FR,0,6-1,195,73,Decatur,Georgia
+26,Allen,Bryant,FS,SO,2,6-0,180,70,Pahokee,Florida
+14,Josh,Guerrier,SS,SO,0,5-10,185,78,Ocoee,Florida
+17,Cole,Woodson,SS,FR,2,6-1,210,72,Haymarket,Virginia
+48,Antonio,Chadha,K,SR,2,5-9,200,84,Bryn Mawr,Pennsylvania
+94,Carter,Genchi,K,FR,0,5-10,160,71,Powder Springs,Georgia
+98,Gabe,Russo,P,JR,2,6-0,235,77,Montgomery,Alabama

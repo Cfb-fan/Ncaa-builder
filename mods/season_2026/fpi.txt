@@ -1,0 +1,16 @@
+# ESPN Football Power Index, updated 2026-12-22 (after the first playoff round), best first. Names as in the game's TEAM table.
+# "-" = a team this game does not have.
+Georgia, Notre Dame, Texas, Ohio State, Miami, Alabama, Wake Forest, LSU, Indiana, Utah
+Oregon, Tennessee, Ole Miss, Texas Tech, BYU, Iowa, USC, Louisville, Oklahoma, Nebraska
+Arizona, Florida, Missouri, Northwestern, Houston, Auburn, Oklahoma State, Penn State, Wisconsin, Duke
+Baylor, Texas A&M, UCLA, Kentucky, Washington, South Carolina, Boise State, North Carolina, SMU, Kansas
+Virginia, TCU, Texas State, New Mexico, Michigan, Illinois, Clemson, James Madison, Florida State, Oregon State
+Georgia Southern, Iowa State, Liberty, Arizona State, Mississippi State, UCF, Pittsburgh, Arkansas, Cincinnati, Vanderbilt
+Colorado, West Virginia, Kansas State, North Texas, Memphis, Virginia Tech, Michigan State, Fresno State, Syracuse, North Dakota State
+Minnesota, NC State, Tulsa, Air Force, Purdue, UTSA, Louisiana Tech, Maryland, UConn, Army
+UNLV, Toledo, Louisiana, Utah State, Jacksonville State, Georgia Tech, Boston College, USF, Stanford, Navy
+Rutgers, Washington State, San Diego State, Florida Atlantic, East Carolina, California, Western Michigan, Miami (OH), Georgia State, Nevada
+Appalachian State, Tulane, Delaware, Ohio, Kennesaw State, Buffalo, South Alabama, Wyoming, Hawai'i, UAB
+Temple, San Jose State, Arkansas State, Central Michigan, FIU, Coastal Carolina, Southern Miss, Marshall, Colorado State, Troy
+Rice, Western Kentucky, Old Dominion, Mid Tenn State, UMass, Missouri State, New Mexico State, Eastern Michigan, Bowling Green, Charlotte
+Northern Illinois, Ball State, Sam Houston, Akron, ULM, Kent State, UTEP, Sacramento State

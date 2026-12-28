@@ -1,0 +1,75 @@
+# Illinois 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Aidan Laughery, Murphy Clement, Mac Resetich, Ty Robinson, Brayden Trimble
+# PR: Mac Resetich, Eddie Kasper, Ty Robinson, Brayden Trimble, Nate Cichy
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,Katin,Houser,QB,SR,2,6-3,225,85,Anaheim,California
+2,Carson,Boyd,QB,FR,2,6-0,190,73,St. Louis,Missouri
+12,Dane,Eisenmenger,QB,FR,0,6-4,215,70,Tolono,Illinois
+21,Aidan,Laughery,HB,SR,2,5-11,200,81,Gibson City,Illinois
+23,Jordan,Anderson,HB,SR,2,6-4,240,75,Naperville,Illinois
+5,Ca'Lil,Valentine,HB,JR,0,5-11,205,73,Hayward,California
+24,Javari,Barnett,HB,FR,0,6-1,235,72,Tampa,Florida
+31,Murphy,Clement,HB,SO,2,6-0,215,71,Martinsburg,West Virginia
+17,Collin,Dixon,WR,JR,2,6-1,215,93,Tallmadge,Ohio
+13,Hudson,Clement,WR,SR,2,6-1,215,79,Martinsburg,West Virginia
+10,Ty,Robinson,WR,SR,2,6-4,205,75,Aurora,Colorado
+11,Brayden,Trimble,WR,FR,2,6-1,195,75,Mt. Zion,Illinois
+19,Nate,Cichy,WR,FR,0,6-1,195,71,Mount Prospect,Illinois
+80,Eddie,Kasper,WR,SR,2,5-10,170,71,Burlington,Wisconsin
+6,Jershaun,Newton,WR,FR,2,6-0,215,71,St. Petersburg,Florida
+3,Kenyon,Alston,WR,FR,0,6-2,195,69,Orlando,Florida
+8,Jacob,Eberhart,WR,FR,0,6-4,220,69,St. Louis,Missouri
+86,Christian,Abney,TE,SR,0,6-6,260,76,Zionsville,Indiana
+83,Kaden,Feagin,TE,SR,0,6-3,260,74,Atwood,Illinois
+88,Davin,Stoffel,TE,JR,2,6-6,265,71,Mosinee,Wisconsin
+87,BJ,Thurman,TE,SO,0,6-4,235,70,Berkeley,California
+71,Nathan,Knapik,LT,SO,2,6-7,300,80,Kennewick,Washington
+72,Christian,Martin,LT,JR,2,6-7,310,75,St. Rose,Louisiana
+51,Alfred,Washington,LT,JR,2,6-7,310,69,Pensacola,Florida
+70,Maika,Matelau,LG,SO,0,6-3,305,79,Upland,California
+78,Eddie,Tuerk,LG,SO,2,6-4,315,74,La Grange,Illinois
+59,Jake,Renfro,C,SR,2,6-4,320,81,Mokena,Illinois
+74,Zafir,Stewart,C,SO,2,6-6,325,74,Philadelphia,Pennsylvania
+75,Brandon,Henderson,RG,SR,0,6-5,320,81,East St. Louis,Illinois
+52,Champ,Smith,RG,FR,0,6-6,330,72,Fort Pierce,Florida
+66,Brandon,Hansen,RT,JR,0,6-6,320,80,Mundelein,Illinois
+65,Dezmond,Schuster,RT,SR,2,6-5,330,75,Gonzales,Louisiana
+57,Zach,Barrett,RT,SO,2,6-3,295,68,Orland Park,Illinois
+52,Pat,Farrell,LE,JR,2,6-5,285,79,Oak Lawn,Illinois
+24,Will,Holmes,LE,JR,0,6-4,260,78,Detroit,Michigan
+51,Parker,Crim,LE,FR,0,6-3,270,69,Lima,Ohio
+4,Daniel,Brown,RE,SR,2,6-1,255,80,Kansas City,Missouri
+43,Joe,Barna,RE,JR,0,6-4,280,79,Wheaton,Illinois
+40,Ean,Rhea,RE,SR,2,6-2,240,75,Glade Spring,Virginia
+18,Mason,Muragin,RE,JR,2,6-4,250,74,Macomb,Michigan
+54,Demetrius,John,RE,SO,2,6-3,295,73,Columbus,Ohio
+90,Carter,Janki,DT,SR,2,6-5,295,80,Redding,Connecticut
+96,Darrell,Prater,DT,SR,2,6-3,310,74,Fort Payne,Alabama
+92,Deon,Williams,DT,SO,0,6-2,305,69,Las Vegas,Nevada
+91,Cameron,Brooks,DT,FR,2,6-3,305,69,Chicago,Illinois
+56,Guillermo,Gallardo,DT,SR,2,6-3,315,69,Bloomington,Illinois
+26,Ismael,Kante,LOLB,SR,2,6-2,240,85,Brooklyn Park,Minnesota
+10,James,Kreutz,MLB,SR,2,6-2,240,86,Lake Forest,Illinois
+8,Cameron,Thomas,MLB,FR,0,6-0,220,71,Cincinnati,Ohio
+33,Grant,Beerman,MLB,SO,0,6-5,240,71,West Chester,Ohio
+45,Robert,Edmonson,MLB,JR,2,6-2,240,71,Houston,Texas
+30,Tony,Williams,MLB,FR,0,5-11,235,69,Jacksonville,Florida
+38,Jack,Paris,ROLB,FR,2,6-2,225,72,River Forest,Illinois
+6,Juice,Clarke,CB,SR,0,6-1,185,88,Fort Myers,Florida
+1,Xavier,Scott,CB,SR,2,5-11,195,80,Palm Beach Gardens,Florida
+5,Jakwon,Morris,CB,JR,0,6-0,185,79,Tupelo,Mississippi
+22,Deuce,Fillmore,CB,SR,2,5-11,190,74,Biloxi,Mississippi
+32,Tywan,Cox,CB,FR,2,5-10,190,72,Miami,Florida
+3,Nick,Hankins Jr.,CB,FR,0,6-0,205,71,Belleville,Illinois
+20,Almirian,Thomas,CB,FR,0,5-11,180,71,Fort Myers,Florida
+16,Tanner,Heckel,FS,JR,0,5-11,195,81,Lyndon,Kansas
+0,Mac,Resetich,FS,SR,0,6-0,210,75,Spring Valley,Illinois
+9,Lavon,Williams,FS,SR,2,5-10,195,71,San Antonio,Texas
+7,Matthew,Bailey,SS,SR,2,6-2,225,90,Moline,Illinois
+21,Ben,Clawson,SS,SR,2,6-0,210,74,Arlington Heights,Illinois
+13,Xanai,Scott,SS,FR,2,5-11,210,69,Riviera Beach,Florida
+37,Ethan,Moczulski,K,SR,2,5-11,195,83,Spokane,Washington
+27,Lucas,Osada,K,SO,2,6-1,195,71,Charlottesville,Virginia
+81,Lars,Rau,P,SO,2,6-3,195,78,Novato,California

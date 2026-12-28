@@ -1,0 +1,70 @@
+# Morgan State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Cameron,Edge,QB,SR,0,6-2,230,71,Clayton,Delaware
+11,Ade,Olanegan,QB,JR,0,6-1,210,62,Washington,District of Columbia
+6,Tahj,Smith,QB,SR,0,6-1,200,58,Fredericksburg,Virginia
+1,Keith,Jenkins Jr.,HB,SR,0,6-0,195,69,Gainesville,Virginia
+8,Jordan,Barnett,HB,SR,0,5-11,235,60,Fredericksburg,Virginia
+2,Marquez,Spells,HB,SR,0,5-10,180,58,Summerville,South Carolina
+22,Dorian,Harris,HB,JR,0,6-0,195,58,Tappahannock,Virginia
+20,Randall,Nauden,HB,SO,0,5-11,200,57,Olympia Fields,Illinois
+0,Joseph,Towler,WR,JR,0,6-0,180,69,Washington,District of Columbia
+15,Justin,Perry,WR,SO,0,6-0,180,69,Amelia,Virginia
+3,Quavel,Thornton,WR,SR,0,5-7,165,61,Baltimore,Maryland
+4,Joseph,Kennerly Jr.,WR,SR,0,5-8,170,59,Deerfield Beach,Florida
+14,Dante,Archie,WR,SO,0,5-11,175,58,Katy,Texas
+12,Malique,Leatherbury,WR,JR,0,5-9,160,58,Salisbury,Maryland
+84,Maxim,Copeland,WR,SO,0,5-10,175,58,Windsor,Connecticut
+7,Jahlun,Flud,WR,SR,0,6-1,175,58,Monroe,Georgia
+81,Seth,Parker,WR,JR,0,5-10,190,58,Powder Springs,Georgia
+16,Malachi,Bryant,TE,SO,0,6-3,220,66,Owings Mills,Maryland
+9,Alex,Simmons,TE,JR,0,6-3,230,64,Brooklyn,New York
+18,James,Davis III,TE,FR,0,6-2,215,60,Jacksonville,Florida
+87,Elijah,Stevenson,TE,FR,0,6-4,210,59,Durham,North Carolina
+45,Nick,Williams,TE,FR,0,6-3,280,59,Philadelphia,Pennsylvania
+53,Adorain,Favors,LT,SR,0,6-7,300,67,Athens,Georgia
+75,Kadin,Johnson,LT,JR,0,6-7,305,64,Ashburn,Virginia
+62,Alec,Washington,LG,SR,0,6-4,325,67,Hyattsville,Maryland
+56,Matthew,McDonald,LG,JR,0,6-6,300,63,Durham,North Carolina
+58,Shane,Marks,C,SR,0,6-2,295,66,Bowie,Maryland
+54,Cameron,Ross,C,JR,0,6-0,290,63,Waldorf,Maryland
+74,Daniel,Casillas Jr.,RG,SR,0,6-2,315,67,Kissimmee,Florida
+67,Elijah,Sow,RG,JR,0,6-4,270,62,Columbia,Maryland
+76,Daniel,Ahanonu,RT,JR,0,6-5,335,66,Oakland,California
+79,Evan,Cooke,RT,JR,0,6-6,320,64,Germantown,Maryland
+93,Donta,Jenkins Jr.,LE,SO,0,6-3,230,67,Plant City,Florida
+18,Christian,Ose-Afiana,LE,FR,0,6-0,255,60,Lanham,Maryland
+91,Anthony,Ngansi,LE,FR,0,6-5,260,58,Columbia,Maryland
+9,Donovan,Moyer,RE,SO,0,6-3,255,76,Silver Spring,Maryland
+10,Shawn,Phillips,RE,SR,0,6-5,265,60,Baltimore,Maryland
+95,Adrian,Littleton,RE,SO,0,6-0,255,60,District Heights,Maryland
+8,Jordan,Jeudy,DT,SR,0,6-2,290,72,Broward County,Florida
+52,Kristopher,Boyd,DT,SR,0,6-5,345,67,Washington,District of Columbia
+99,Anthony,Chuman,DT,SO,0,6-1,330,65,Laurel,Maryland
+44,Justin,Dutton,DT,JR,0,6-3,335,64,Baltimore,Maryland
+5,DeMarion,McCoy,DT,JR,0,6-3,285,62,Bridgeton,New Jersey
+0,Arturo,Mattocks,LOLB,SR,0,6-1,205,69,Montgomery Village,Maryland
+33,Dylan,Davis,LOLB,JR,0,6-2,215,62,Owings Mills,Maryland
+1,Darius,Jones,MLB,SO,0,6-1,215,71,Baltimore,Maryland
+98,Kaosisochuk,Ukiwe,MLB,FR,0,6-4,235,62,Pomfret,Maryland
+50,Keith,Joseph-Clark,MLB,SR,0,5-11,210,59,Silver Spring,Maryland
+40,Nasir,Smith,MLB,SO,0,6-0,210,59,Washington,District of Columbia
+15,Tavorian,Copeland,MLB,JR,0,6-3,205,59,Appomattox,Virginia
+11,Mike,Hastie,ROLB,SO,0,6-3,225,65,Douglasville,Georgia
+25,Jalen,Scarver,ROLB,SO,0,6-4,230,61,Jacksonville,Florida
+21,Dantonio,Hackworth Jr.,CB,SR,0,6-1,175,66,Houston,Texas
+2,Joshua,Narh,CB,JR,0,5-11,175,65,Glenn Dale,Maryland
+38,James,Gamble V,CB,FR,0,6-1,180,64,Baltimore,Maryland
+29,Darius,Searles,CB,SO,0,6-2,180,61,Great Mills,Maryland
+24,Cosmos,Ennis Jr.,CB,SO,0,6-2,180,61,Jacksonville,Florida
+16,Blake,Hiligh,CB,JR,0,6-0,190,60,Alexandria,Virginia
+7,Luke,Hill,CB,SO,0,5-11,180,59,Temple Hills,Maryland
+26,Michael,Dahn,CB,SR,0,5-8,170,59,Waldorf,Maryland
+6,Raquane,Matthews,FS,JR,0,5-11,195,71,Lanham,Maryland
+4,Justin,Mcilwain,FS,JR,0,6-0,195,67,Upper Marlboro,Maryland
+20,Josiah,Blake,FS,SR,0,6-4,190,63,Springdale,Maryland
+19,Bryce,Djossou,SS,JR,0,5-11,195,69,Waldorf,Maryland
+13,Aki,Harvey,SS,SR,0,6-3,190,66,Columbia,Maryland
+12,Jayden,Jackson,SS,SR,0,6-2,190,62,Paramount,California
+48,Alex,Amaya,K,SO,0,5-10,235,67,Hyattsville,Maryland
+85,Shane,Messenger,P,SR,0,6-0,200,69,Alexandria,Virginia

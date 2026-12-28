@@ -1,0 +1,75 @@
+# Liberty 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-24). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Conference USA teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jaylon Coleman, Jon Monteiro, Refeno Vangates, Izaiah Guy, Ronald Moore Jr.
+# PR: Makai Jackson, Darius Copeland, Rashawn Cunningham, Jon Monteiro, Jiquavious Marshall
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Deshawn,Purdie,QB,SO,2,6-4,228,83,Baltimore,Maryland
+15,Ethan,Vasko,QB,SR,2,6-3,220,72,Chesapeake,Virginia
+13,Jaylen,Henderson,QB,SR,2,6-3,227,69,Los Angeles,California
+4,Kam,Davis,HB,SO,2,5-10,224,86,Albany,Georgia
+0,Jaylon,Coleman,HB,SO,0,5-9,155,80,Houma,Louisiana
+11,Terron,Kellman,HB,SR,2,5-8,210,74,Clinton,Maryland
+7,Peyton,Jones,HB,JR,2,5-10,195,74,Norfolk,Virginia
+6,Kanye,Udoh,HB,JR,2,6-1,220,70,Mays Landing,New Jersey
+2,Makai,Jackson,WR,SR,2,6-0,200,86,Levittown,Pennsylvania
+3,Jamari,Person,WR,JR,2,6-1,200,78,Nashville,Tennessee
+1,Darius,Copeland,WR,JR,2,6-0,195,75,Birmingham,Alabama
+12,Rashawn,Cunningham,WR,SO,2,6-2,205,72,Inman,South Carolina
+10,Jon,Monteiro,WR,SO,2,6-2,200,70,Randolph,Massachusetts
+8,Nasir,Newkirk,WR,FR,2,6-2,185,70,Greensboro,North Carolina
+9,Bryce,Randolph,WR,FR,2,5-11,180,70,Wesley Chapel,Florida
+19,Refeno,Vangates,WR,SR,2,5-11,195,68,Miami,Florida
+16,Eric,Smith,WR,SO,2,5-9,170,68,Richmond,Virginia
+87,LaKelsey,Johnson Jr.,TE,SR,2,6-3,248,80,DeSoto,Texas
+88,Zeke,Wimbush,TE,JR,2,6-2,235,72,Ashburn,Virginia
+48,Caleb,Ryan,TE,SR,2,6-2,240,71,Bellingham,Washington
+17,Bo,Burklow,TE,JR,2,6-2,250,68,Brentwood,Tennessee
+51,D.J.,Geth,LT,JR,2,6-3,295,86,Spartanburg,South Carolina
+59,Brandon,Edozie,LT,FR,2,6-6,275,72,Woodbridge,Virginia
+70,Austin,Anderson,LT,SR,2,6-4,300,68,Bowling Green,Kentucky
+60,Joep,Engbers,LG,JR,2,6-4,305,82,Oak Park,Illinois
+76,Gabe,Smith,LG,FR,2,6-5,300,72,Milton,Georgia
+61,Aaron,Fenimore,C,JR,2,6-1,295,86,Sharpsburg,Georgia
+63,Daniel,Schiffert,C,FR,0,6-3,295,71,Bethlehem,Pennsylvania
+53,Alex,Birchmeier,RG,JR,2,6-5,300,80,Ashburn,Virginia
+72,Val,Erickson,RG,SR,2,6-5,320,74,Chicago,Illinois
+58,Jude,Foster,RG,SO,2,6-3,290,70,Baton Rouge,Louisiana
+56,Christian,Williams,RT,SR,2,6-4,310,82,Missouri City,Texas
+52,Kevin,Evehe,RT,SO,0,6-6,296,72,Randallstown,Maryland
+66,Erwil,Anthony Jr.,RT,SR,2,6-4,285,68,Kannapolis,North Carolina
+91,Michael,Floyde,LE,SO,2,6-3,245,78,Las Vegas,Nevada
+11,Lorenzo,Payne,LE,JR,0,6-1,245,74,Apopka,Florida
+56,Samuel,Cohen,LE,SO,0,6-3,245,69,Richmond,Virginia
+8,Brenton,Williams,RE,JR,2,6-3,260,86,Opelika,Alabama
+30,Ethan,Crisp,RE,JR,2,6-3,235,73,Mount Juliet,Tennessee
+95,Jeffrey,Hairston Jr.,RE,FR,2,6-3,225,71,Rocky Mount,Virginia
+15,Markus,Clark,DT,SR,2,6-1,295,82,Hoover,Alabama
+97,Mike,Jarvis,DT,SR,2,6-4,295,79,Medford,New Jersey
+94,Nathan,Pirolli,DT,JR,2,6-3,285,78,Huntersville,North Carolina
+88,Kam,Cullins,DT,SO,0,6-4,270,74,North Cobb,Georgia
+44,Joe,Strickland,DT,SR,2,6-4,290,71,Indianapolis,Indiana
+33,Aidan,Vaughan,LOLB,SR,2,6-3,220,81,Wixom,Michigan
+22,Kyle,Ferm,LOLB,SO,2,6-3,232,69,Los Angeles,California
+1,Derrell,Farrar,MLB,SR,2,6-1,225,86,Loganville,Georgia
+9,Deuce,Spurlock,MLB,SR,2,6-0,225,75,Madison,Alabama
+6,Dillano,Glaud,MLB,SO,2,6-3,220,73,Clearwater,Florida
+19,Jayden,Whaley,MLB,SO,2,6-2,185,69,James Island,South Carolina
+34,Ellis,Alloway,MLB,FR,0,6-1,210,68,Fort Walton Beach,Florida
+4,Micah,Pollard,ROLB,SR,2,6-2,235,73,Jacksonville,Florida
+7,Izaiah,Guy,CB,SR,2,6-2,200,79,Ocala,Florida
+5,Elijah,Hopkins,CB,SR,2,5-10,195,79,Ocala,Florida
+2,Jiquavious,Marshall,CB,SO,2,6-4,180,78,Macon,Georgia
+21,Ashton,McShane,CB,SO,2,5-11,194,77,Dallas,Texas
+23,Myke,Gunn,CB,FR,2,6-3,180,76,Auburn,Alabama
+10,Ronald,Moore Jr.,CB,SO,2,5-11,195,74,Griffin,Georgia
+16,Tyrell,Gainey,CB,JR,2,6-1,175,73,Orlando,Florida
+13,Jeremiah,Vessel,FS,JR,2,5-11,190,78,Baton Rouge,Louisiana
+3,Ashton,Whitner,FS,SR,2,5-11,196,73,Greenville,South Carolina
+29,Tony,Arnett,FS,FR,0,6-1,180,68,Phenix City,Alabama
+0,D-Icey,Hopkins,SS,SR,2,5-11,195,82,Macon,Georgia
+17,Jayden,Davis,SS,JR,2,6-1,180,74,Suwanee,Georgia
+25,Jaleel,Parker,SS,FR,0,5-11,205,69,Fayetteville,North Carolina
+42,Chase,Reeves,K,FR,0,6-2,190,84,Granite City,Illinois
+39,Carson,Jones,K,FR,0,5-10,170,70,Franklinville,North Carolina
+49,Sam,Crossan,P,SO,2,6-3,260,77,Bear,Delaware

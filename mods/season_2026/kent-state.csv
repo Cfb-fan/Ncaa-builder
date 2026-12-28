@@ -1,0 +1,75 @@
+# Kent State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Da'Realyst Clark, Brandon White, Brendyn Smith, Ardell Banks, Jay Jay Etheridge
+# PR: Wayne Harris, Da'Realyst Clark, Brendyn Smith, Ardell Banks, Jay Jay Etheridge
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Dru,DeShields,QB,JR,2,6-2,195,70,Beloit,Ohio
+2,Nolan,Good,QB,FR,2,6-2,200,66,Avon,Ohio
+10,Ethan,Thanthanavong,QB,SO,0,6-0,205,65,Lithopolis,Ohio
+22,Brandon,White,HB,FR,0,5-8,190,71,Euclid,Ohio
+5,Jakorion,Caffey,HB,SO,2,5-11,220,67,Avon,Ohio
+0,Mason,King,HB,SR,2,6-2,215,66,Centralia,Illinois
+33,Ayden,Harris,HB,SO,2,5-8,205,65,Exton,Pennsylvania
+26,Dylan,Armentrout,HB,SO,0,5-9,200,65,Carroll,Ohio
+6,Wayne,Harris,WR,SO,2,5-9,165,86,Huntington,West Virginia
+8,Da'Realyst,Clark,WR,SR,2,5-10,160,70,Lima,Ohio
+1,Ardell,Banks,WR,JR,2,6-4,195,68,Massillon,Ohio
+85,Brendyn,Smith,WR,FR,0,5-9,160,66,York,Pennsylvania
+3,Jay Jay,Etheridge,WR,JR,0,5-10,150,65,Cincinnati,Ohio
+86,Matthew,Maxey,WR,FR,2,5-10,165,65,Avon,Ohio
+80,Teaunn,Hunter,WR,FR,2,6-0,180,65,Huber Heights,Ohio
+81,Zymir,Reed,WR,FR,0,6-1,200,65,Middletown,Ohio
+87,William,Bierfeldt,WR,FR,0,6-2,185,65,Westlake,Ohio
+18,Hunter,Hopperton,TE,SR,2,6-2,255,69,Streetsboro,Ohio
+89,Terik,Mulder,TE,SR,2,6-5,250,66,Lexington,Kentucky
+45,Tommy,Arnold,TE,JR,2,6-0,220,65,Wadsworth,Ohio
+11,Zy'aire,Fletcher,TE,FR,2,6-4,245,65,Springfield,Ohio
+56,Moustafa,Daoud,LT,FR,2,6-6,300,72,Des Moines,Iowa
+70,Hudson,Chasko,LT,SR,2,6-5,300,68,Encino,California
+78,Tyler,Meadows,LT,SO,0,6-8,340,66,West Chester Township,Ohio
+54,Dustyn,Morell,LG,SR,2,6-4,290,74,Lapeer,Michigan
+77,Rico,Steele,LG,SO,2,6-3,300,66,Pittsburgh,Pennsylvania
+50,Ben,Midea,C,JR,0,6-2,320,73,Medina,Ohio
+66,Quinten,Young,C,FR,0,6-1,280,65,Strongsville,Ohio
+72,Cecil,Wilson,RG,JR,2,6-4,320,74,Lakeville,Minnesota
+55,Jaxon,Dunn,RG,SO,2,6-3,320,67,Brunswick,Ohio
+76,Mofe,Adewole,RT,SR,2,6-3,275,74,Ellicott City,Maryland
+58,Colin,Prichard,RT,FR,0,6-5,260,65,Mentor,Ohio
+71,Liam,Dalton,RT,FR,0,6-4,315,65,Hilliard,Ohio
+5,Thomas,Aden,LE,SR,2,6-1,275,73,Lakewood,Ohio
+59,Eckley,Bridges,LE,FR,0,6-1,260,65,Hamilton,Ohio
+83,Garrett,Long,LE,FR,2,6-3,235,65,Columbus,Indiana
+31,Jacob,Broach,RE,FR,0,6-3,190,65,Cincinnati,Ohio
+98,Bryce,Faulk,RE,JR,2,6-1,235,65,Mason,Ohio
+93,Daiveon,Taylor,RE,FR,0,6-2,225,65,Moon Township,Pennsylvania
+8,Josue,Cordoba,DT,SO,2,6-4,320,76,Plainfield,New Jersey
+0,Darian,Blachewicz,DT,SO,0,6-2,300,72,Millville,New Jersey
+52,Aiden,Burgess,DT,SO,2,6-2,300,70,Hanover,Maryland
+11,Camdon,Wilborn,DT,SO,2,6-1,285,66,Cincinnati,Ohio
+95,Anthony,Adams III,DT,FR,0,5-10,275,65,Long Grove,Illinois
+10,Hayden,Dawahare,LOLB,JR,2,6-4,245,80,Lexington,Kentucky
+44,Antonio,Bottiggi,LOLB,SO,2,6-2,255,72,Painesville,Ohio
+4,Rocco,Nicholl,MLB,SR,2,6-5,245,77,Philadelphia,Pennsylvania
+32,Trey,Rubinstein,MLB,SO,0,6-3,225,72,Napoleon,Ohio
+20,Rafael,Terrero Jr.,MLB,FR,2,6-3,220,66,Emmaus,Pennsylvania
+24,Tanner,Mintz,MLB,FR,2,6-0,220,65,Akron,Ohio
+28,Brodyn,Bishop,MLB,SO,2,6-1,205,65,Carrol,Ohio
+33,Jaihien,Roy,ROLB,SO,2,6-2,245,80,Centreville,Maryland
+15,Sayed,Abuhamdeh,ROLB,JR,2,6-1,230,67,North Royalton,Ohio
+1,A'tiq,Muhammad,CB,SR,2,6-3,200,73,Rockford,Illinois
+22,Davion,Pritchard,CB,SO,2,6-0,175,72,Youngstown,Ohio
+14,Tyler,Bivens,CB,SR,2,5-11,170,67,Ann Arbor,Michigan
+7,Angelo,Stockstill,CB,JR,2,6-3,180,67,Chicago,Illinois
+27,Lennox,Lemon,CB,FR,0,6-1,180,65,Massillon,Ohio
+21,TeJuan,Barbour,CB,FR,0,6-3,170,65,Columbus,Ohio
+23,Ezekiel,Castex,CB,FR,2,5-10,175,65,Sacramento,California
+18,Norey,Johnson,FS,SR,2,6-3,200,73,Cincinnati,Ohio
+2,Joel,Cordoba,FS,SO,0,6-3,190,72,Plainfield,New Jersey
+19,DJ,Barnes,FS,SR,0,5-8,170,67,Tallahassee,Florida
+3,Derrick,Jackson III,SS,SO,0,6-0,210,72,Detroit,Michigan
+25,Martell,Buchanan,SS,SO,2,6-1,175,67,Stillwell,Kansas
+38,Clinton,Robinson,SS,SO,2,6-0,205,65,Pittsburgh,Pennsylvania
+49,Tommy,Newcomb,K,SO,2,5-11,185,69,LaGrange,Illinois
+96,Sean,Leonard,K,FR,2,6-3,230,68,Xenia,Ohio
+97,Jake,Stoeckel,P,FR,2,6-1,190,71,Sydney NSW,Australia

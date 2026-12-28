@@ -1,0 +1,75 @@
+# South Carolina 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jaquel Holman, Nyck Harbor, Donovan Murph, Malik Clark, Damarcus Leach
+# PR: Vicari Swain, Donovan Murph, Sequel Patterson, Nyck Harbor, Malik Clark
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+16,LaNorris,Sellers,QB,JR,2,6-3,238,83,Florence,South Carolina
+12,Cutter,Woods,QB,FR,2,6-3,215,74,Anderson,South Carolina
+15,Lucian,Anderson III,QB,JR,2,6-3,216,71,Athens,Georgia
+21,Jabree,Coleman,HB,FR,2,6-1,215,79,Darby Township,Pennsylvania
+28,Matt,Fuller,HB,SO,2,5-11,221,79,Jesup,Georgia
+4,Isaiah,Augustave,HB,JR,2,6-0,215,75,Naples,Florida
+22,Jawarn,Howell,HB,JR,2,6-1,222,72,Mooresville,North Carolina
+10,Christian,Clark,HB,SO,2,5-11,216,71,Phoenix,Arizona
+3,Mazeo,Bennett Jr.,WR,JR,0,5-10,185,80,Greenville,South Carolina
+83,DJ,Black,WR,SR,2,6-2,205,77,Inman,South Carolina
+8,Nyck,Harbor,WR,SR,0,6-5,239,77,Washington,District of Columbia
+6,Donovan,Murph,WR,SO,0,6-2,199,76,Irmo,South Carolina
+13,Malik,Clark,WR,FR,2,6-2,195,72,Rock Hill,South Carolina
+0,Lex,Cyrus,WR,FR,2,5-10,185,72,Harrisburg,Pennsylvania
+23,Sequel,Patterson,WR,FR,0,5-11,180,72,Charlotte,North Carolina
+84,Charly,Mullaly,WR,JR,2,6-0,185,70,East Fishkill,New York
+18,Stone,Furrey,WR,FR,0,5-10,181,70,Irmo,South Carolina
+87,Brady,Hunt,TE,SR,2,6-5,251,77,Muncie,Indiana
+44,Maurice,Brown II,TE,SR,0,6-4,250,74,Upper Marlboro,Maryland
+5,Mike,Tyler,TE,SO,0,6-4,245,70,Columbia,South Carolina
+80,Max,Drag,TE,JR,2,6-4,248,70,Chapin,South Carolina
+65,Jacarrius,Peak,LT,SR,2,6-4,305,81,Valdosta,Georgia
+72,Shed,Sarratt Jr.,LT,SO,0,6-4,318,74,Gaffney,South Carolina
+75,Dayne,Arnett,LT,SR,2,6-5,300,69,Grand Haven,Michigan
+52,Hank,Purvis,LG,JR,0,6-5,330,81,Wichita,Kansas
+51,Ebubedike,Nnabugwu,LG,JR,2,6-2,310,75,Baltimore,Maryland
+67,Vincent,Chen,LG,JR,0,6-7,330,71,DeLand,Florida
+62,Nolan,Hay,C,SR,2,6-3,328,81,Katy,Texas
+50,Carter,Miller,C,SR,2,6-2,311,76,Fort Worth,Texas
+69,Emmanuel,Poku,RG,SR,2,6-5,320,81,Charlotte,North Carolina
+58,Markee,Anderson,RG,JR,2,6-2,320,75,Roebuck,South Carolina
+77,Darius,Gray,RT,FR,0,6-3,302,79,Chesterfield,Virginia
+64,Neff,Giwa,RT,FR,0,6-7,305,72,Cashel,Ireland
+79,Armando,Nieves,RT,SR,2,6-6,315,69,Phoenix,Arizona
+6,Dylan,Stewart,LE,JR,0,6-5,250,88,Washington,District of Columbia
+40,Anthony,Addison,LE,FR,2,6-4,230,81,Sumter,South Carolina
+55,Julian,Walker,LE,FR,0,6-6,255,73,Irmo,South Carolina
+39,Caleb,Herring,RE,SR,0,6-5,245,80,Newnan,Georgia
+10,George,Wilson Jr.,RE,SR,2,6-5,240,75,Virginia Beach,Virginia
+27,Drew,Collins,RE,SO,2,6-2,246,70,Birmingham,Alabama
+13,Tomiwa,Durojaiye,DT,SR,2,6-4,291,84,Philadelphia,Pennsylvania
+99,Gabriel,Dindy,DT,SR,2,6-3,310,79,Lakeland,Florida
+65,Noah,Clark,DT,FR,0,6-5,345,77,Durham,North Carolina
+97,Kelby,Collins,DT,SR,0,6-4,285,77,Birmingham,Alabama
+33,Troy,Pikes,DT,JR,2,6-3,293,75,Atlanta,Georgia
+90,Aiden,Harris,DT,FR,0,6-2,286,72,Shellman,Georgia
+17,Justin,Okoronkwo,LOLB,JR,0,6-3,230,88,Munich,Germany
+0,Fred,Johnson,MLB,JR,0,6-3,241,90,Norfolk,Virginia
+7,Shawn,Murphy,MLB,SR,2,6-3,233,77,Manassas,Virginia
+24,Keenan,Britt,MLB,FR,0,6-0,238,70,Oxford,Alabama
+15,Donovan,Darden,MLB,SO,0,6-4,240,70,Havelock,North Carolina
+32,A.J.,Holloway,MLB,FR,2,6-2,232,70,Buford,Georgia
+34,Jamian,Risher Jr.,ROLB,SR,2,6-1,238,75,Varnville,South Carolina
+1,Gerald,Kilgore,CB,SR,2,6-0,208,80,Eatonton,Georgia
+4,Vicari,Swain,CB,JR,2,6-0,193,80,Carrollton,Georgia
+19,Damarcus,Leach,CB,SO,0,6-3,201,79,Abbeville,South Carolina
+8,Judge,Collier,CB,SR,0,6-2,206,78,Rock Hill,South Carolina
+12,Quay'sheed,Scott,CB,JR,0,5-11,208,76,Marion,South Carolina
+20,Ethan,Johnson,CB,SR,0,6-0,190,74,Huntersville,North Carolina
+28,Kosci,Barnes,CB,FR,0,6-2,209,71,Greensboro,North Carolina
+9,David,Bucey,FS,JR,0,6-0,214,80,Savannah,Georgia
+5,Kendall,Daniels Jr.,FS,SO,0,6-4,213,74,Norfolk,Virginia
+43,Tony,Brown,FS,FR,2,6-1,195,69,Charleston,South Carolina
+31,Peyton,Williams,SS,SR,2,6-0,214,85,Heath,Texas
+14,J'Zavien,Currence,SS,FR,0,6-4,215,73,Rock Hill,South Carolina
+18,Jaquel,Holman,SS,SO,0,6-1,214,69,Blackville,South Carolina
+32,Malik,Orsan,K,FR,2,6-1,210,82,St. Louis,Missouri
+27,Upton,Bellenfant,K,SR,2,6-0,180,71,Murfreesboro,Tennessee
+24,Mason,Love,P,SO,2,6-0,195,79,Riverside,Missouri

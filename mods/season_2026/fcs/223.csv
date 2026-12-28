@@ -1,0 +1,70 @@
+# Towson 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Jacob,Davis,QB,FR,0,6-3,195,71,New Palestine,Indiana
+13,Andrew,Indorf,QB,SO,0,6-1,195,73,Miami,Florida
+15,Myles,Fulton,QB,SR,0,6-4,210,58,Severn,Maryland
+3,Kemarrion,Battles,HB,SO,0,5-10,190,67,Sawdust,Florida
+7,Tristen,Kenan,HB,JR,0,5-10,195,65,Baltimore,Maryland
+6,Xavier,Pugh,HB,JR,0,5-10,210,60,Raleigh,North Carolina
+26,Kahseim,Phillips,HB,SO,0,5-8,170,57,Philadelphia,Pennsylvania
+23,JaVon,Ford II,HB,FR,0,5-11,195,56,Jacksonville,Florida
+0,Aaron,Enterline,WR,SO,0,6-2,185,72,Manheim,Pennsylvania
+2,Cleveland,Charlton,WR,SO,0,6-5,160,68,New York,New York
+14,Jacob,Zollar,WR,SO,0,5-10,155,64,Richmond,Virginia
+12,Jarvis,Jones,WR,JR,0,6-2,185,63,Jersey City,New Jersey
+1,Jashaun,Amin,WR,JR,0,5-11,160,61,Chesterfield,Virginia
+10,Mason,Cunningham,WR,SR,0,5-10,175,60,Arlington,Virginia
+89,Amari,N'namdi-Hall,WR,SR,0,5-8,160,59,Pikesville,Maryland
+81,Cody,Szymansky,WR,FR,0,6-0,190,58,Salem,New Hampshire
+27,Bryan,Ngouzo,WR,FR,0,6-2,195,57,Rockville,Maryland
+11,Peyton,Faulkner,TE,JR,0,6-4,245,66,Pittsburgh,Pennsylvania
+80,CJ,Schaeffer,TE,JR,0,6-3,260,64,Waterford,Virginia
+87,Xavier,Colbert,TE,FR,0,6-3,225,60,Hagerstown,Maryland
+44,Luke,Baldwin,TE,SO,0,6-4,220,60,Teterboro,New Jersey
+86,Benny,Adams,TE,FR,0,6-6,230,60,Clarkston,Michigan
+52,RJ,Adams,LT,SR,0,6-4,335,69,Woodbridge,Virginia
+55,Michael,Williams,LT,SO,0,6-6,310,62,Upper Marlboro,Maryland
+71,Josh,Gaffney,LG,SR,0,6-3,315,68,York,Pennsylvania
+72,Aidan,Johnson,LG,JR,0,6-3,310,64,Olney,Maryland
+56,Lennon,Cox,C,SR,0,6-2,280,66,Salisbury,Maryland
+63,Dillon,Jones,C,JR,0,6-1,240,62,Severn,Maryland
+74,KJ,Brooks,RG,SR,0,6-3,290,67,Olney,Maryland
+69,Ian,Miller,RG,JR,0,6-3,300,64,Washington,District of Columbia
+64,Joden,Nelson,RT,SR,0,6-4,280,66,York,Pennsylvania
+75,Ashton,Booker,RT,SO,0,6-4,340,62,Olney,Maryland
+93,Jordan,Sampson,LE,SR,0,6-4,230,61,Severn,Maryland
+17,Jerald,James,LE,FR,0,6-2,220,59,Miami,Florida
+22,Weston,Woodard,RE,SO,0,6-5,260,67,Lynchburg,Virginia
+29,Salif,Nikiema,RE,SR,0,6-2,230,59,Newark,New Jersey
+19,Trey,Adams,DT,SO,0,6-1,275,72,Rome,Georgia
+40,Shamir,Boyd,DT,JR,0,6-2,290,67,Voorhees,New Jersey
+90,Zion,Copeland,DT,FR,0,6-3,285,66,Virginia Beach,Virginia
+97,Hayden,Loveless,DT,FR,0,6-1,290,66,Culpeper,Virginia
+44,Asaiah,Hamond,DT,SO,0,6-5,275,63,Baltimore,Maryland
+50,Nicholas,Miano,DT,FR,0,6-4,270,61,Poughkeepsie,New York
+99,Zack,Philpott,DT,FR,0,6-1,295,60,Edgewater,Maryland
+45,Zach,Dantzlerward,DT,JR,0,6-4,285,60,Purcellville,Virginia
+96,Dennious,Jackson,DT,SR,0,6-3,355,60,Augusta,Georgia
+91,Breyden,Byrd,DT,SR,0,6-4,270,59,Elberon,Virginia
+15,Seth,Chestnut,LOLB,FR,0,6-1,225,69,Sanderson,Florida
+18,Matthieu,Longa,LOLB,SR,0,6-1,210,63,Gaithersburg,Maryland
+8,Jaydyn,Johnson,MLB,SR,0,6-1,225,72,Charleston,West Virginia
+10,Seth,Hampton,MLB,SR,0,5-11,215,66,Alabaster,Alabama
+11,Destin,Simmons,MLB,SO,0,6-5,235,61,Fort Washington,Maryland
+41,Michael,Peters,MLB,SO,0,6-0,175,60,Springdale,Maryland
+55,Isaiah,Yates,MLB,SO,0,6-1,205,59,Baltimore,Maryland
+0,Ben,Kumpon,ROLB,SO,0,6-1,220,68,Avondale,Pennsylvania
+9,Chris,Koffi,ROLB,SO,0,6-1,225,63,Hyattsville,Maryland
+13,Myles,Johnson,CB,SR,0,5-11,175,74,Upper Marlboro,Maryland
+1,Marquis,Cooper,CB,SR,0,5-11,185,72,Queens,New York
+21,Kyron,Grayson,CB,FR,0,6-0,175,65,Franklin Park,New Jersey
+12,Cody,Williams,CB,SO,0,6-0,180,63,Camp Springs,Maryland
+33,Ashton,Siwald,CB,JR,0,6-1,180,61,Church Hill,Maryland
+7,Eddie,Jackson III,CB,SR,0,6-0,170,61,Richmond,Virginia
+20,Will,Ennis,CB,SR,0,6-0,175,60,Millersville,Maryland
+4,TJ,Sands,FS,SO,0,6-2,190,76,Orlando,Florida
+3,Bryan,Lodge,FS,JR,0,6-3,200,68,West Park,Florida
+2,Zakaa,Brown,SS,JR,0,6-1,180,70,Newark,New Jersey
+6,TJ,Turner,SS,FR,0,6-2,190,58,Windsor Mill,Maryland
+98,Zaydaan,Faridi,K,FR,0,5-10,200,69,Clarksburg,Maryland
+34,Owen,Scheihing,P,FR,0,6-4,200,62,Towson,Maryland

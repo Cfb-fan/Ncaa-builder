@@ -1,0 +1,70 @@
+# Alcorn State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,Jaylon,Tolbert,QB,SR,0,6-2,175,78,Fort Lauderdale,Florida
+13,Bryan,Wilson,QB,JR,0,5-11,200,58,Eastvale,California
+19,Achilles,Ringo,QB,SO,0,6-3,215,58,Pine Bluff,Arkansas
+7,Fredrick,Robertson,HB,SO,0,5-8,196,73,New Orleans,Louisiana
+20,Ernest,Temple,HB,SR,0,6-1,215,65,Chicago,Illinois
+22,Carl,McDonald Jr.,HB,SO,0,5-8,180,59,Natchez,Mississippi
+23,Joshua,Tate,HB,FR,0,5-10,195,58,Detroit,Michigan
+29,Anthony,Morgan,HB,FR,0,5-10,215,58,Ashland,Mississippi
+10,Armon,Wright,WR,SO,0,5-8,180,67,Charlotte,North Carolina
+5,Tyree,Kelly,WR,SR,0,6-3,205,67,Cairo,Georgia
+14,Elijah,Griffin,WR,SR,0,6-4,215,66,St. Louis,Missouri
+81,Jamarr,Ebron,WR,SR,0,5-8,162,64,Washington,District of Columbia
+8,Damien,Jones,WR,SR,0,5-11,185,64,Del Valle,Texas
+2,Malachi,Augustus,WR,FR,0,6-0,190,64,Houston,Texas
+0,Omarion,Blakes,WR,JR,0,5-11,192,61,Shaw,Mississippi
+3,Jamar,Kaho Jr,WR,SR,0,6-4,195,60,Natchez,Mississippi
+1,Kareem,Burke,WR,SR,0,6-0,175,59,Jacksonville,Florida
+6,Caleb,Anderson,TE,SR,0,6-4,230,62,Brandon,Mississippi
+17,Nolan,Chambers,TE,JR,0,6-1,195,62,Jacksonville,Florida
+52,Jordan,Towns,LT,SR,0,6-5,320,68,Glendale,California
+70,Abe,Diallo,LT,JR,0,6-6,305,65,Seffner,Florida
+67,Cameran,Rogers,LG,JR,0,6-4,330,67,Theodore,Alabama
+73,Shar'Dez,Taylor,LG,JR,0,6-4,312,65,Vicksburg,Mississippi
+51,Landen,Sewell,C,SR,0,6-0,295,67,Natchez,Mississippi
+66,Kriston,Edwards,C,SO,0,6-0,345,63,Jackson,Mississippi
+58,Jaden,Nguyen,RG,SR,0,6-3,315,68,Austin,Texas
+74,Jackson,Pickett,RG,JR,0,6-4,300,64,Decatur,Georgia
+62,Jaden,Bryant,RT,SR,0,6-4,344,68,Norfolk,Virginia
+75,Atamai,Matau,RT,SO,0,6-4,345,63,Milpitas,California
+15,Eric,Thomas Jr.,LE,JR,0,6-3,245,62,Columbus,Mississippi
+11,Kenyen,McKanstry,LE,JR,0,6-4,215,61,Tuscaloosa,Alabama
+16,Emanuel,Robinson,LE,JR,0,6-3,235,60,Newton,Mississippi
+10,Kyshawn,Kimble,RE,JR,0,6-1,250,64,Olive Branch,Mississippi
+46,Antoine,Washington,RE,SR,0,6-4,240,61,Hollandale,Mississippi
+90,Montaine,Bonner,RE,JR,0,6-2,250,60,Oxford,Mississippi
+97,William,Harry,RE,JR,0,6-3,230,60,Poplarville,Mississippi
+98,Kenneth,Andrews,DT,SR,0,6-3,285,72,Clinton,Mississippi
+0,Gideon,Spottsville,DT,SR,0,6-4,270,67,Baton Rouge,Louisiana
+88,Deshawn,Palmer,DT,SR,0,6-2,310,65,Cleveland,Mississippi
+99,Teddy,Roby,DT,JR,0,6-4,360,64,New Hope,Mississippi
+40,Landon,Carson,DT,JR,0,6-1,275,63,Frisco,Texas
+95,Tony,Deloach,DT,SR,0,6-2,295,62,Macon,Mississippi
+45,Dillon,Crowell,LOLB,SR,0,6-1,215,72,Glen,Mississippi
+8,Jayden,Davis,LOLB,SO,0,6-1,224,65,Alabaster,Alabama
+33,Mahamadou,Diarra,MLB,SR,0,6-0,208,75,Memphis,Tennessee
+31,Jakel,Irving,MLB,SO,0,6-3,228,66,Natchez,Mississippi
+22,Ayindae,Pugh,MLB,FR,0,6-0,215,62,Mobile,Alabama
+30,Laquon,Whisenhunt,MLB,FR,0,5-11,225,60,Jackson,Alabama
+48,Jonaven,Hill,MLB,SR,0,6-0,225,60,Richmond,California
+13,Jordan,Daniel,ROLB,JR,0,6-3,217,67,San Antonio,Texas
+3,Kaidon,Whidby,ROLB,JR,0,6-0,210,63,Mcdonough,Georgia
+1,Timothy,Jasper,CB,SR,0,6-0,185,77,Little Rock,Arkansas
+2,Tayvion,Haney,CB,SR,0,6-1,180,69,Little Rock,Arkansas
+4,Jaylen,McRoy,CB,JR,0,5-10,187,68,Shaw,Mississippi
+21,Ricardo,Butler,CB,SR,0,5-10,180,64,Alligator,Mississippi
+6,Patrick,Kince Jr.,CB,SR,0,6-2,190,62,Shaw,Mississippi
+27,Jaeden,Spelmon,CB,FR,0,6-0,165,62,Houston,Texas
+20,Tyreke,Snow,CB,SR,0,6-1,183,62,Newton,Mississippi
+5,Geoffreyy,McKelton,CB,SR,0,6-1,185,60,Pahokee,Florida
+29,Ernest,Lyons,CB,SO,0,6-0,180,60,New Orleans,Louisiana
+25,Elijah,Ruffin,FS,SR,0,6-1,190,73,Philadelphia,Mississippi
+26,Kameron,Brown,FS,JR,0,5-10,190,66,Prentiss,Mississippi
+38,Devin,Tribble,FS,SO,0,5-10,190,60,Heidelberg,Mississippi
+7,Brent,Barnes,SS,SR,0,6-2,195,68,Birmingham,Alabama
+23,Xavier,Kately,SS,SR,0,6-1,200,62,Martinsville,Louisiana
+28,Jermaine,McRoy,SS,JR,0,5-10,195,60,Shaw,Mississippi
+37,Kenyon,Bowyer,K,SR,0,5-10,190,72,Sacramento,California
+12,Demetrion,Duvall,P,JR,0,5-11,185,69,Akron,Ohio

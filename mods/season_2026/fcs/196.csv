@@ -1,0 +1,70 @@
+# Fordham 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Gunnar,Smith,QB,SR,0,6-5,210,64,Lake Mary,Florida
+15,Crew,Colon,QB,FR,0,6-2,210,57,Middletown,New York
+10,Thomas,Rosso,QB,JR,0,6-3,205,58,Palos Verdes Estates,California
+25,Jamell,James,HB,SR,0,5-11,215,69,Youngstown,Ohio
+13,Yohan-Li,Louis,HB,SO,0,6-0,197,67,Boynton Beach,Florida
+34,Jacob,Rodriguez,HB,SR,0,5-9,195,59,Jersey City,New Jersey
+23,Vinny,Rugai,HB,SR,0,6-0,190,58,Chicago,Illinois
+14,Taariq,Denson,HB,FR,0,5-9,195,57,Upper Marlboro,Maryland
+5,Ricky,Gonzalez II,WR,SR,0,6-0,200,69,San Antonio,Texas
+21,Nodin,Tracy,WR,SR,0,6-0,195,65,Imperial,Pennsylvania
+4,KJ,Reed,WR,SR,0,6-0,180,63,Mission Viejo,California
+88,Andrew,Bond,WR,SR,0,5-11,187,60,Lexington,South Carolina
+7,Alec,Hughes,WR,SR,0,6-2,195,59,Round Hill,Virginia
+80,Michael,Donegan,WR,SR,0,5-11,180,59,Oak Lawn,Illinois
+27,Judah,Ofori-Ansah,WR,SO,0,5-10,185,58,Bowie,Maryland
+18,Austen,Kivler,WR,JR,0,6-2,200,58,Chatham,New Jersey
+81,Zach,Madison,WR,JR,0,6-3,200,58,Ho-Ho-Kus,New Jersey
+84,John,Morris,TE,SO,0,6-4,240,65,Wyckoff,New Jersey
+24,Chris,Tuck II,TE,SR,0,6-3,245,63,Bronx,New York
+86,Jake,Kucera,TE,JR,0,6-4,250,61,North Haledon,New Jersey
+89,Dallas,Reece,TE,JR,0,6-2,198,60,Jersey City,New Jersey
+71,Owen,Duetsch,LT,SR,0,6-8,305,67,Summit,New Jersey
+72,Cooper,LaFond,LT,JR,0,6-8,330,65,Englewood,New Jersey
+56,Collin,Gerger,LG,SR,0,6-4,300,67,Oak Lawn,Illinois
+55,Adam,Yevchak,LG,JR,0,6-4,305,64,Neptune,New Jersey
+51,Ryan,Blum,C,SR,0,6-1,295,67,Chandler,Arizona
+64,Dylan,Haines,C,SR,0,6-4,285,65,Harrison,New York
+61,Thomas,Cornett,RG,SR,0,6-4,295,67,Palm Beach Gardens,Florida
+52,Cole,Morgan,RG,JR,0,6-4,288,63,Chester,New Jersey
+68,Colin,Van Rooy,RT,SR,0,6-5,300,67,Strongsville,Ohio
+78,Will,Smith,RT,SO,0,6-5,305,64,Mississauga,Canada
+45,Tyler,Davis,LE,SO,0,6-2,227,69,Brooklyn,New York
+95,Kevin,Nizolek,LE,SR,0,6-3,250,63,Madison,Connecticut
+35,Cole,Nelson,LE,JR,0,6-3,235,62,Clinton,Massachusetts
+46,Lorenzo,Riddick,RE,SO,0,6-4,225,70,Hempstead,New York
+42,Jakub,Mwangelwa,RE,JR,0,6-3,245,66,Chicago,Illinois
+96,James,Dunnemann II,RE,SO,0,6-5,245,62,Montclair,New Jersey
+43,Owen,Theoharides,RE,JR,0,6-3,235,60,Wilton,Connecticut
+90,Tiu,Afalava,DT,JR,0,6-2,285,67,Baldwin Park,California
+50,Brian,Oliver Jr.,DT,FR,0,6-3,295,66,West Haven,Connecticut
+98,Colby,Spencer,DT,SR,0,6-4,285,65,Pembroke,Massachusetts
+10,Jovan,George,DT,JR,0,6-2,300,61,Kearny,New Jersey
+77,Carter,Hess,DT,JR,0,6-2,294,60,Hancock,Maryland
+27,AJ,Revella,LOLB,FR,0,6-2,232,69,Montvale,New Jersey
+56,Sean,Maguire,LOLB,SR,0,6-1,215,60,Glen Mills,Pennsylvania
+12,Andrew,Osmun,MLB,SR,0,6-1,225,77,Spring Grove,Pennsylvania
+38,Alex,Fiala,MLB,JR,0,6-2,195,63,Westport,Connecticut
+20,Christian,Black,MLB,JR,0,6-2,230,59,Warren,New Jersey
+41,Hayden,Tumminia,MLB,SO,0,5-11,220,59,Milton,Georgia
+9,Tavian,Fenderson,MLB,SO,0,6-2,225,59,Hudson,New Hampshire
+32,Jaylen,Dawson,ROLB,JR,0,6-2,225,66,Goodyear,Arizona
+39,Justin,Fontana,ROLB,SR,0,6-2,225,60,Sparta,New Jersey
+4,Kemaury,Tye,CB,FR,0,5-11,175,75,Cincinnati,Ohio
+14,Josiah,Crawford,CB,FR,0,6-0,180,60,Middletown,Delaware
+30,Brayden,DeVaul,CB,SO,0,5-11,184,59,Washington,District of Columbia
+17,Deron,Hall,CB,SO,0,5-11,185,59,San Antonio,Texas
+31,Michel,Vespi,CB,SO,0,5-11,185,59,Montvale,New Jersey
+8,Camaul,King,CB,FR,0,6-0,180,58,Goulds,Florida
+19,Boogie,Owens,FS,JR,0,6-2,195,74,Willow Park,Texas
+15,Justin,Johnson,FS,SR,0,6-2,195,70,Carlsbad,California
+11,Johnny,Schmitt,FS,JR,0,6-1,190,66,Chicago,Illinois
+2,Joshua,Kabaka,FS,JR,0,6-3,195,60,Rochester,New York
+1,Drew,Minich,SS,JR,0,6-2,200,72,Cincinnati,Ohio
+0,Krystian,Pothel,SS,SO,0,5-11,205,68,Andover,Massachusetts
+6,Alonzo,Riddick,SS,SO,0,6-2,190,62,Hempstead,New York
+3,Mathani,Paul-Swinson,SS,SR,0,6-0,195,60,Baltimore,Maryland
+99,Bennett,Henderson,K,JR,0,6-0,180,66,Pittsburgh,Pennsylvania
+83,Michael,Hartshorn,P,JR,0,6-0,180,69,Clarks Summit,Pennsylvania

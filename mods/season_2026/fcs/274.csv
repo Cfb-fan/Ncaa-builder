@@ -1,0 +1,70 @@
+# Mercyhurst 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Alex,Gevaudan,QB,JR,0,6-3,195,64,Pittsburgh,Pennsylvania
+10,Tyler,Tusai,QB,SO,0,6-4,230,56,Cleveland,Ohio
+11,Anthony,Wolter,QB,JR,0,6-1,215,56,Lancaster,California
+24,Ethen,Knox,HB,JR,0,6-0,210,63,Cranberry,Pennsylvania
+2,Jameir,Gamble,HB,SO,0,5-10,190,59,Canton,Ohio
+9,Emanuel,Fincher,HB,SR,0,5-10,200,58,McKinney,Texas
+21,Byron,Cardwell Jr.,HB,SR,0,6-0,220,57,San Diego,California
+22,Ryan,Miller,HB,SR,0,5-11,200,56,Erie,Pennsylvania
+23,Dylan,Evans,WR,SR,0,6-3,195,68,Orchard Park,New York
+4,Amare,Lattimore,WR,JR,0,5-9,170,64,Dayton,Ohio
+1,Evan,Van Dyke,WR,JR,0,6-2,190,62,Orlando,Florida
+5,Jason,Woods,WR,JR,0,5-7,160,59,Lorton,Virginia
+7,Christian,MacDonald,WR,SR,0,6-3,205,58,Charlotte,North Carolina
+8,Jeremy,Yancey,WR,SR,0,6-5,215,58,Buffalo,New York
+15,Ethan,Holbrook,WR,SR,0,6-0,195,57,Avon,Ohio
+17,Shakile,Ferguson,WR,JR,0,5-11,175,57,Johnstown,Pennsylvania
+19,Wakeem,Page Jr.,WR,SR,0,5-10,185,57,Erie,Pennsylvania
+6,Sha'lik,Hampton,TE,SO,0,6-5,270,68,Charleston,West Virginia
+25,Camden,Lewis,TE,SO,0,6-4,240,61,Mckeesport,Pennsylvania
+83,Ashton,Wilson,TE,SR,0,6-4,240,60,Columbus,Ohio
+0,Colin,Melendez,TE,JR,0,6-3,243,58,Jamestown,New York
+85,Anthony,Budak,TE,JR,0,6-4,210,58,Niles,Ohio
+78,Eugene,Avei,LT,SR,0,6-6,389,66,Victorville,California
+65,Navi,Arretche,LT,JR,0,6-4,320,62,Ceres,California
+69,Titus,Yepez,LG,SR,0,6-3,295,65,Bakersfield,California
+77,Sawyer,Prementine,LG,SO,0,6-3,310,62,Cleveland,Ohio
+52,Samuel,Petros,C,SR,0,6-2,295,65,Ashtabula,Ohio
+55,Colin,Bruno,C,SO,0,6-2,315,60,North Huntingdon,Pennsylvania
+56,Dylan,Ellenberger,RG,SR,0,6-3,280,64,Erie,Pennsylvania
+58,Carter,Wilson,RG,JR,0,6-3,290,61,Fort Wayne,Indiana
+73,Blake,Hoegler,RT,SR,0,6-4,325,66,Solon,Ohio
+74,Luke,Figueroa,RT,JR,0,6-3,310,62,Oakland,California
+9,Lucien,Griffin,LE,SO,0,6-4,245,62,Williston,Vermont
+59,Harrison,Snyder,LE,SR,0,6-3,240,57,Berwick,Pennsylvania
+41,James,Graham V,LE,SO,0,6-3,245,57,Mount Airy,Maryland
+3,Zacchaeus,Dixon,RE,JR,0,6-3,255,69,Zion,Illinois
+99,Mason,Mudd,RE,SO,0,6-5,260,57,Louisville,Kentucky
+83,Jacob,Clulow,RE,JR,0,6-3,230,57,Bradenton,Florida
+17,Colin,Scharriter,DT,SR,0,6-0,280,65,White Oak,Pennsylvania
+19,Shanard,Lo-Ray,DT,SR,0,6-2,280,63,Pompano Beach,Florida
+55,Ramon,McAndrews,DT,SR,0,6-4,305,61,Akron,Ohio
+98,Chase,Somers,DT,JR,0,6-2,270,59,Huntingdon,Pennsylvania
+97,Matias,Ortiz Jr.,DT,SR,0,6-2,270,58,Flagstaff,Arizona
+93,Khalil,Jackson,DT,SR,0,6-1,290,58,Montgomery,Alabama
+0,Teddy,McDuffie Jr.,LOLB,JR,0,6-4,230,70,Buffalo,New York
+24,Kaleb,Platz,LOLB,SO,0,6-1,235,61,Pittsburgh,Pennsylvania
+14,Jeff,Leavell,MLB,SR,0,6-1,220,70,Hamburg,New York
+30,Elijah,Binakonsky,MLB,SR,0,6-1,225,62,Jeannette,Pennsylvania
+11,Patrick,Carter,MLB,JR,0,6-3,225,60,Mendham,New Jersey
+10,Corey,Cobb Jr.,MLB,SO,0,5-11,225,59,Detroit,Michigan
+1,Timmy,Fleischood,MLB,SR,0,6-2,215,59,Reading,Pennsylvania
+28,Broderick,Washington,MLB,SR,0,6-0,200,58,Morgantown,West Virginia
+4,Jake,Miller,ROLB,SR,0,6-1,225,67,Allegheny,Pennsylvania
+5,Jaiden,Allos,ROLB,SO,0,6-2,215,60,West Bloomfield,Michigan
+8,Braylon,Beckwith,CB,JR,0,6-0,170,74,Canal Winchester,Ohio
+13,Jayonn,Saunders,CB,SO,0,5-11,175,73,Cincinnati,Ohio
+23,Daylan,Pringle,CB,SO,0,6-1,170,68,Akron,Ohio
+37,Dajaun,Webb,CB,FR,0,5-11,165,64,Pittsburgh,Pennsylvania
+7,Jean,Cloutier,CB,SR,0,5-10,180,63,Mont Saint-Helaire,Canada
+2,Anez,Jordan,CB,SR,0,5-11,170,63,Pittsburgh,Pennsylvania
+6,Adonis,Marshall,CB,JR,0,6-0,170,62,Massillon,Ohio
+12,Mark,Hawkins Jr.,FS,JR,0,6-4,190,72,Washington,District of Columbia
+26,Will,Espy,FS,FR,0,5-11,195,57,Detroit,Michigan
+21,Cioni,Kaeo-Cruz,FS,JR,0,5-10,190,57,San Francisco,California
+18,Camariyon,Bridges,SS,SR,0,6-1,190,60,Erie,Pennsylvania
+29,Brennan,Moore,SS,SO,0,5-11,195,57,Vandergrift,Pennsylvania
+47,Rocco,Marcantonio,K,FR,0,5-10,185,64,Pittsburgh,Pennsylvania
+90,Garrett,McGuire,P,JR,0,5-11,170,67,Erie,Pennsylvania

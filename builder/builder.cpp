@@ -32,7 +32,7 @@ namespace
     const wchar_t kPythonHost[] = L"www.python.org", kPythonPath[] = L"/ftp/python/3.13.17/python-3.13.17-embed-amd64.zip";
     const char kPythonHash[] = "9e35319bffedab8b36ad44d8f377cb4f1733bcec257a0b6d04d94f01486ddb38";
 
-    enum { ID_ISO = 100, ID_ISO_PICK, ID_ROOT, ID_ROOT_PICK, ID_BUILD, ID_UPDATE, ID_PLAY, ID_LOG, ID_BAR, ID_STATUS, ID_LIST, ID_HEAD, ID_SUB, ID_LABEL1, ID_LABEL2, ID_NOTE };
+    enum { ID_ISO = 100, ID_ISO_PICK, ID_ROOT, ID_ROOT_PICK, ID_BUILD, ID_UPDATE, ID_PLAY, ID_LOG, ID_BAR, ID_STATUS, ID_LIST, ID_HEAD, ID_SUB, ID_LABEL1, ID_LABEL2, ID_NOTE, ID_MODS };
     enum { WM_LINE = WM_APP + 1, WM_ENDED };        // from the worker: a line of build.py (std::string*), its exit code
 
     HWND g_wnd;
@@ -42,6 +42,7 @@ namespace
     HANDLE g_job = nullptr;
     std::wstring g_result;                          // the last @error, @done, @latest or @new
     bool g_quiet = false;                           // looking for updates at the start: no message boxes
+    bool g_adding = false;                          // mods, not the game
 
     HWND Item(int id) { return GetDlgItem(g_wnd, id); }
     std::wstring Text(int id)
@@ -239,11 +240,13 @@ namespace
         SetWindowTextW(Item(ID_BUILD), g_busy && !g_quiet ? L"Stop" : L"Build");
         EnableWindow(Item(ID_BUILD), !g_quiet);
         EnableWindow(Item(ID_UPDATE), !g_busy && built);
+        EnableWindow(Item(ID_MODS), !g_busy && built);
         EnableWindow(Item(ID_PLAY), (!g_busy || g_quiet) && built);
     }
     void Start(const std::wstring& what, bool quiet = false)
     {
         g_busy = true; g_stop = false; g_quiet = quiet; g_result.clear();
+        g_adding = what.rfind(L"--add", 0) == 0;
         if (!quiet)
         {
             SetWindowTextW(Item(ID_LIST), L"");
@@ -305,9 +308,17 @@ namespace
             SetWindowTextW(Item(ID_STATUS), (L"Ready to play (version " + rest + L").").c_str());
             Say(L"The game is built. Press Play to start it.\n\nKeep your disc image where it is: the game reads it while you play.", MB_ICONINFORMATION);
         }
+        else if (kind == L"@added")
+        {
+            std::wstring names = rest;
+            for (size_t i; (i = names.find(L'|')) != std::wstring::npos;) names.replace(i, 1, L"\n");
+            SendMessageW(Item(ID_BAR), PBM_SETPOS, 1000, 0);
+            SetWindowTextW(Item(ID_STATUS), L"Added.");
+            Say(L"Added:\n" + names + L"\n\nPress Play and choose it in the launcher's list.", MB_ICONINFORMATION);
+        }
         else if (stopped)
         {
-            SetWindowTextW(Item(ID_STATUS), L"Stopped. Build goes on where it was.");
+            SetWindowTextW(Item(ID_STATUS), g_adding ? L"Stopped. Add the mod again to finish it." : L"Stopped. Build goes on where it was.");
         }
         else
         {
@@ -337,6 +348,37 @@ namespace
         return ok;
     }
 
+    // the files of mods, each in quotes
+    std::wstring PickMods()
+    {
+        std::wstring out;
+        IFileOpenDialog* d = nullptr;
+        if (FAILED(CoCreateInstance(CLSID_FileOpenDialog, nullptr, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&d)))) return out;
+        DWORD o = 0;
+        d->GetOptions(&o);
+        d->SetOptions(o | FOS_FORCEFILESYSTEM | FOS_FILEMUSTEXIST | FOS_ALLOWMULTISELECT);
+        d->SetTitle(L"Choose the mods you downloaded: a scorebug's file, or qkl_boot.ast in Revamped's folder");
+        const COMDLG_FILTERSPEC f[] = { { L"Mods", L"*.zip;*.rar;*.7z;*.ast" }, { L"All files", L"*.*" } };
+        d->SetFileTypes(2, f);
+        IShellItemArray* a = nullptr;
+        if (SUCCEEDED(d->Show(g_wnd)) && SUCCEEDED(d->GetResults(&a)))
+        {
+            DWORD n = 0;
+            a->GetCount(&n);
+            for (DWORD k = 0; k < n; k++)
+            {
+                IShellItem* i = nullptr;
+                if (FAILED(a->GetItemAt(k, &i))) continue;
+                PWSTR p = nullptr;
+                if (SUCCEEDED(i->GetDisplayName(SIGDN_FILESYSPATH, &p))) { out += L" \"" + std::wstring(p) + L"\""; CoTaskMemFree(p); }
+                i->Release();
+            }
+            a->Release();
+        }
+        d->Release();
+        return out;
+    }
+
     void Command(int id, int code)
     {
         std::wstring p;
@@ -362,7 +404,7 @@ namespace
         }
         else if (id == ID_BUILD && g_busy)
         {
-            if (Say(L"Stop building? What is done so far is kept.", MB_YESNO | MB_ICONQUESTION) == IDYES && g_busy) { g_stop = true; TerminateJobObject(g_job, 1); }
+            if (Say(g_adding ? L"Stop adding the mod?" : L"Stop building? What is done so far is kept.", MB_YESNO | MB_ICONQUESTION) == IDYES && g_busy) { g_stop = true; TerminateJobObject(g_job, 1); }
         }
         else if (id == ID_BUILD)
         {
@@ -371,6 +413,10 @@ namespace
             else Start(L"");
         }
         else if (id == ID_UPDATE) Start(L"--check");
+        else if (id == ID_MODS)
+        {
+            if (const std::wstring m = PickMods(); !m.empty()) Start(L"--add" + m);
+        }
         else if (id == ID_PLAY)
         {
             const std::wstring g = Text(ID_ROOT) + L"\\game";
@@ -404,7 +450,7 @@ namespace
         at(ID_BAR, 0, w, S(16)); y += S(26);
         const int bottom = r.bottom - pad - S(34);
         at(ID_LIST, 0, w, std::max(S(40), bottom - y - S(12))); y = bottom;
-        at(ID_LOG, 0, b, S(34)); at(ID_UPDATE, b + S(8), S(160), S(34));
+        at(ID_LOG, 0, S(90), S(34)); at(ID_UPDATE, S(98), S(140), S(34)); at(ID_MODS, S(246), S(110), S(34));
         at(ID_PLAY, w - 2 * b - S(8), b, S(34)); at(ID_BUILD, w - b, b, S(34));
     }
     void Fonts()
@@ -448,6 +494,7 @@ namespace
             make(ID_LIST, L"EDIT", L"", WS_VSCROLL | ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL, WS_EX_CLIENTEDGE);
             make(ID_LOG, L"BUTTON", L"Open log", WS_TABSTOP);
             make(ID_UPDATE, L"BUTTON", L"Check for updates", WS_TABSTOP);
+            make(ID_MODS, L"BUTTON", L"Add mods...", WS_TABSTOP);
             make(ID_PLAY, L"BUTTON", L"Play", WS_TABSTOP);
             make(ID_BUILD, L"BUTTON", L"Build", WS_TABSTOP | BS_DEFPUSHBUTTON);
             SendMessageW(Item(ID_BAR), PBM_SETRANGE32, 0, 1000);
@@ -490,7 +537,7 @@ namespace
         case WM_GETMINMAXINFO:
         {
             const UINT dpi = GetDpiForWindow(wnd);
-            ((MINMAXINFO*)lp)->ptMinTrackSize = { MulDiv(540, int(dpi), 96), MulDiv(500, int(dpi), 96) };
+            ((MINMAXINFO*)lp)->ptMinTrackSize = { MulDiv(620, int(dpi), 96), MulDiv(500, int(dpi), 96) };
             return 0;
         }
         case WM_CTLCOLORSTATIC:

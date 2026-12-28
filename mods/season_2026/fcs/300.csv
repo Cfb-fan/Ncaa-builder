@@ -1,0 +1,70 @@
+# Tennessee State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,Daylin,Lee,QB,SR,0,6-2,225,66,Shelby,North Carolina
+10,Byron,McNair,QB,SR,0,6-0,176,58,St. Louis,Missouri
+2,Marcelis,Tate,QB,SO,0,6-3,205,57,Neptune Beach,Florida
+15,Brenton,Paul,HB,FR,0,5-9,190,62,Denham Springs,Louisiana
+29,Jerimiah,Treadaway,HB,SO,0,5-9,195,60,Pearland,Texas
+21,Trevor,Pearson,HB,JR,0,5-10,210,58,Montgomery,Alabama
+6,Zach,Simmons-Brown,HB,SO,0,5-11,178,57,Phenix City,Alabama
+22,Deuce,Walker,HB,SO,0,5-11,205,56,Glendale,Arizona
+14,Cam,Bulluck,WR,JR,0,6-3,185,72,Phenix City,Alabama
+9,Brock,Montgomery,WR,JR,0,6-2,204,66,Columbia,Tennessee
+0,Jayden,Guy,WR,SO,0,5-11,175,64,Murfreesboro,Tennessee
+5,Anthony,Taylor,WR,SO,0,5-9,172,61,San Diego,California
+4,Dylan,Rodd,WR,SR,0,5-8,165,60,Naples,Florida
+83,Daion,Gaston,WR,JR,0,6-2,200,59,St. Louis,Missouri
+17,Jaden,Jones,WR,SO,0,6-0,180,58,Memphis,Tennessee
+3,Tyson,Edwards,WR,JR,0,6-2,199,58,Nashville,Tennessee
+18,Carlos,Orr-Gillespie,WR,SO,0,6-1,185,57,Etowah,Tennessee
+87,Francisco,Pratts III,TE,SR,0,6-2,240,66,New London,Connecticut
+8,Aaron,Duncan II,TE,JR,0,6-2,235,62,Woodbridge,Virginia
+26,Johnothan,Moore,TE,JR,0,5-11,217,60,Smyrna,Tennessee
+90,Patrick,Walker,TE,SO,0,6-0,245,59,St. Petersburg,Florida
+89,Jamorris,Smith,TE,FR,0,6-4,210,59,Nashville,Tennessee
+73,Joel,Van-Tagoe,LT,SR,0,6-6,325,67,Oklahoma City,Oklahoma
+78,Parker,Harden,LT,SO,0,6-5,315,62,Pickerington,Ohio
+55,Breon,Brown,LG,JR,0,6-4,295,64,Richmond,Virginia
+71,Jackson,Howell,LG,SO,0,6-4,300,62,Trussville,Alabama
+60,Darien,Farmer,C,JR,0,6-0,290,64,Aurora,Illinois
+58,Carlos,Pardo,C,SO,0,6-3,295,61,Norman,Oklahoma
+77,Lookman,Balogun,RG,SR,0,6-4,340,67,Boston,Massachusetts
+54,Conner,Speller,RG,SO,0,6-0,305,62,Sumter,South Carolina
+75,Augustus,Thuston,RT,SO,0,6-4,320,63,Chanute,Kansas
+72,Donovan,Thompson,RT,SO,0,6-4,300,62,Lawrenceville,Georgia
+5,Brandon,Collins,LE,SO,0,6-2,250,67,Nashville,Tennessee
+31,Terence,Carpenter II,LE,SR,0,6-3,222,62,Memphis,Tennessee
+30,Richard,Garrett,LE,SR,0,6-3,240,59,Jacksonville,Florida
+18,Jaylon,Price,RE,SR,0,6-3,220,77,Sunflower,Mississippi
+12,DaShawn,Carter,RE,JR,0,6-2,235,64,Glassport,Pennsylvania
+91,Khy'Lek,Jarrett,RE,JR,0,6-4,208,61,Hamilton,Ohio
+0,Bryce,Gray,DT,SO,0,6-0,295,75,Belleville,Illinois
+2,Vertonio,Weatherton,DT,JR,0,6-1,300,66,Los Angeles,California
+4,Marlon,Huff,DT,JR,0,6-3,285,65,Delray Beach,Florida
+97,Xavier,Byars,DT,SO,0,6-0,280,61,Brownsville,Tennessee
+96,Keenland,Lyons,DT,JR,0,6-1,310,61,Sardis,Mississippi
+50,Joshua,Green,DT,SO,0,6-1,280,60,North Little Rock,Arkansas
+55,Camron,Douglas,DT,SR,0,6-2,256,59,Brownsville,Tennessee
+25,Sammy,Taylor,LOLB,JR,0,6-2,225,67,Nashville,Tennessee
+36,Kayvon,Henderson,LOLB,SR,0,6-1,210,60,Antioch,Tennessee
+33,Epoki,Fakaosi,MLB,SR,0,5-11,215,73,San Jose,California
+11,Matthew,Wilson,MLB,SO,0,6-1,245,62,Tampa,Florida
+16,Justin,Logan,MLB,JR,0,6-2,235,60,Kennesaw,Georgia
+45,Zachariah,Lee,MLB,SO,0,6-4,226,58,Nashville,Tennessee
+6,Devyn,Curtis,ROLB,SR,0,6-2,240,66,Nashville,Tennessee
+40,Javen,Edmiston,ROLB,FR,0,5-11,210,60,Lawrenceburg,Tennessee
+14,Rymen,Mosley,CB,FR,0,5-9,165,70,Bradenton,Florida
+13,Jalen,LaBranche,CB,SO,0,5-8,160,70,Miami,Florida
+9,Byron,Davis,CB,JR,0,6-1,195,63,Nashville,Tennessee
+20,Jakobe,Freeman,CB,SO,0,5-11,195,63,Memphis,Tennessee
+10,Syncere,Safeeullah,CB,JR,0,6-3,174,61,Nashville,Tennessee
+21,Tyree,Begne,CB,FR,0,5-9,175,59,Loganville,Georgia
+49,Syrus,Satterwhite,CB,JR,0,5-11,190,59,Nolensville,Tennessee
+8,Brendan,Hale,FS,SR,0,6-1,180,72,Orange,California
+19,Joshua,Reese,FS,SO,0,6-3,205,64,Nashville,Tennessee
+3,Mikeece,Jones,FS,SR,0,6-0,185,62,Nashville,Tennessee
+1,Kaiki,Baker,SS,SO,0,6-3,201,67,Nashville,Tennessee
+7,Taeshawn,Jefferson,SS,SO,0,5-10,190,63,Memphis,Tennessee
+28,KeShaun,Johnson,SS,FR,0,5-10,190,60,Birmingham,Alabama
+46,Preston,Hurless,K,FR,0,5-7,155,64,Allen,Texas
+41,Davion,Moore,P,SR,0,5-11,220,69,Sterling,Virginia

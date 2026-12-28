@@ -1,0 +1,75 @@
+# Penn State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Zay Robinson, Cam Wallace, Koby Howard, Ethan Black, Josiah Zayas
+# PR: Zay Robinson, Xxavier Thomas, Koby Howard, Ethan Black, Josiah Zayas
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Rocco,Becht,QB,SR,2,6-1,208,86,Wesley Chapel,Florida
+7,Alex,Manske,QB,FR,2,6-3,210,74,Algona,Iowa
+10,Connor,Barry,QB,SR,2,6-1,211,71,Vienna,Virginia
+26,Cam,Wallace,HB,JR,2,5-9,206,81,Mount Vernon,Georgia
+21,Carson,Hansen,HB,SR,0,6-2,216,80,Lakeville,Minnesota
+1,James,Peoples,HB,JR,0,5-10,214,75,San Antonio,Texas
+25,Quinton,Martin Jr.,HB,SO,2,6-1,212,74,Belle Vernon,Pennsylvania
+36,Amar'e,Glover,HB,FR,0,6-0,205,70,Middletown,Delaware
+0,Chase,Sowell,WR,SR,2,6-3,203,84,Humble,Texas
+4,Brett,Eskildsen,WR,JR,0,6-1,198,76,Frisco,Texas
+2,Zay,Robinson,WR,FR,2,5-11,186,76,Des Moines,Iowa
+6,Koby,Howard,WR,SO,0,5-11,203,76,Pensacola,Florida
+82,Ethan,Black,WR,JR,2,5-9,178,72,Davidsville,Pennsylvania
+8,Karon,Brookins,WR,FR,2,6-5,205,72,Pennsauken,New Jersey
+9,Amarion,Jackson,WR,FR,0,6-2,192,72,Omaha,Nebraska
+31,Logan,Cunningham,WR,SR,2,5-8,183,70,Belle Vernon,Pennsylvania
+15,Keith,Jones Jr.,WR,SO,2,6-4,197,69,New Orleans,Louisiana
+18,Benjamin,Brahmer,TE,SR,0,6-7,250,85,Pierce,Nebraska
+87,Andrew,Rappleyea,TE,JR,2,6-4,242,80,Millbrook,New York
+84,Gabe,Burkle,TE,SR,2,6-6,247,73,Cedar Rapids,Iowa
+89,Finn,Furmanek,TE,JR,2,6-3,251,73,State College,Pennsylvania
+78,Malachi,Goodman,LT,FR,2,6-6,330,80,Bloomfield,New Jersey
+71,Garrett,Sexton,LT,SO,2,6-6,315,75,Hartland,Wisconsin
+67,Henry,Boehme,LT,JR,2,6-5,285,72,Birmingham,Alabama
+70,Trevor,Buhr,LG,JR,2,6-4,318,81,Washington,Missouri
+76,Hunter,Albright,LG,FR,2,6-5,326,74,Hollidaysburg,Pennsylvania
+51,Brock,Riker,C,SO,2,6-4,291,81,Brock,Texas
+54,Vaea,Ikakoula,C,FR,2,6-3,326,74,Laie,Hawaii
+52,Dominic,Rulli,C,SR,2,6-3,298,73,Burlington,Kentucky
+50,Cooper,Cousins,RG,JR,0,6-6,320,81,Erie,Pennsylvania
+65,Jim,Fitzgerald,RG,SR,2,6-7,337,76,Severna Park,Maryland
+68,Anthony,Donkoh,RT,JR,2,6-5,334,88,Aldie,Virginia
+77,Owen,Aliciene,RT,FR,2,6-7,303,74,Cheshire,Connecticut
+55,Chimdy,Onoh,RT,JR,2,6-5,320,72,Baltimore,Maryland
+33,Alexander,McPherson,LE,SO,0,6-6,254,79,Stuart,Florida
+1,Ikenna,Ezeogu,LE,SR,2,6-5,273,77,Blue Springs,Missouri
+10,Caleb,Bacon,LE,SR,2,6-4,242,76,Lake Mills,Iowa
+19,Yvan,Kemajou,RE,SO,0,6-3,252,79,Burtonsville,Maryland
+89,Jackson,Ford,RE,FR,0,6-4,264,72,Phoenixville,Pennsylvania
+90,Liam,Andrews,RE,SO,2,6-4,276,71,Brookline,Massachusetts
+92,Siale,Taupaki,DT,SR,2,6-4,326,81,East Oakland,California
+99,Keanu,Williams,DT,SR,2,6-5,317,81,Clovis,California
+39,Ty,Blanding,DT,JR,2,6-1,301,75,Bronx,New York
+91,Armstrong,Nnodim,DT,SO,2,6-2,310,75,Mesquite,Texas
+98,Dallas,Vakalahi,DT,JR,0,6-2,326,74,West Valley,Utah
+13,Tony,Rojas,LOLB,JR,2,6-2,236,90,Fairfax,Virginia
+26,Cam,Smith,LOLB,FR,2,6-0,222,73,Salem,New Jersey
+8,Kooper,Ebel,MLB,SR,0,6-4,233,86,Hartley,Iowa
+9,Cael,Brezina,MLB,JR,0,6-3,233,74,Downers Grove,Illinois
+25,Alex,Tatsch,MLB,SO,0,6-3,235,73,Latrobe,Pennsylvania
+32,John,Klosterman,MLB,SR,2,5-11,223,72,Iowa City,Iowa
+45,Josh,Banks,MLB,FR,0,6-1,200,69,Hollidaysburg,Pennsylvania
+31,Marcus,Neal Jr.,ROLB,JR,0,6-1,216,75,Kansas City,Missouri
+2,Audavion,Collins,CB,SR,2,5-11,183,88,Covington,Georgia
+5,Daryus,Dixson,CB,SO,0,6-0,184,85,Perris,California
+17,Josiah,Zayas,CB,FR,0,6-2,205,79,Piscataway,New Jersey
+16,Donte,Nastasi,CB,JR,2,5-10,169,75,State College,Pennsylvania
+35,Tyler,Armstead,CB,SO,2,6-1,177,74,Canonsburg,Pennsylvania
+24,Ibn,McDaniels,CB,SO,2,6-3,202,74,Elizabeth,New Jersey
+0,Jahmir,Joseph,CB,FR,2,6-0,190,73,Nyack,New York
+7,Zion,Tracy,FS,SR,0,5-11,184,81,Hempstead,New York
+4,Jeremiah,Cooper,FS,SR,2,6-0,188,77,El Paso,Texas
+28,Bryson,Williams,FS,FR,0,6-4,188,71,Omaha,Nebraska
+3,Jamison,Patton,SS,SR,0,6-2,206,81,Des Moines,Iowa
+21,Vaboue,Toure,SS,SO,2,6-1,209,74,Pleasantville,New Jersey
+12,Xxavier,Thomas,SS,FR,2,5-11,180,70,Canonsburg,Pennsylvania
+94,Ryan,Barker,K,JR,2,6-2,191,82,Newark,Delaware
+98,Matthew,Parker,K,FR,2,6-0,224,72,York,Pennsylvania
+38,Nathan,Tiyce,P,SO,0,6-5,232,79,Gerringong NSW,Australia

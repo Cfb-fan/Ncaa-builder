@@ -1,0 +1,75 @@
+# Cincinnati 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Zylan Perry, Zion Johnson, Larenzo Fenner, Isaiah Johnson, Elijah Jones
+# PR: Zylan Perry, Cade Wolford, Larenzo Fenner, Isaiah Johnson, Elijah Jones
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,JC,French IV,QB,SR,2,6-1,205,84,Roswell,Georgia
+10,Liam,O'Brien,QB,SR,2,6-0,210,72,Boulder,Colorado
+5,Samaj,Jones,QB,SO,2,5-11,217,69,Philadelphia,Pennsylvania
+3,Cole,Tabb,HB,SO,2,5-8,200,90,Fort Walton Beach,Florida
+6,Gi'Bran,Payne,HB,SR,2,5-10,208,78,Cincinnati,Ohio
+7,Zylan,Perry,HB,SR,2,5-11,210,73,Franklin,Louisiana
+13,Zion,Johnson,HB,FR,2,5-8,192,72,Covington,Georgia
+25,James,Lewis,HB,JR,0,6-0,200,69,Bloomfield,Indiana
+11,JV,Gibson,WR,SR,2,6-2,208,78,Opelousas,Louisiana
+9,Malachi,Henry,WR,JR,2,6-0,205,75,Van Buren,Arkansas
+2,Larenzo,Fenner,WR,JR,2,6-2,183,74,Independence,Missouri
+0,Isaiah,Johnson,WR,JR,0,5-11,184,74,Fort Walton Beach,Florida
+14,Elijah,Jones,WR,SO,2,5-11,195,70,Norristown,Pennsylvania
+80,Jalen,Williams,WR,FR,0,6-5,220,70,Bloomington,Indiana
+8,Cade,Wolford,WR,SO,2,5-10,195,70,Jackson,Ohio
+18,Giyahni,Kontosis,WR,FR,2,6-1,205,69,Beltsville,Maryland
+20,Joshua,Smith,WR,FR,0,6-5,205,68,Columbus,Ohio
+87,Gavin,Grover,TE,JR,0,6-6,255,77,Lewis Center,Ohio
+85,Lyviel,Waters,TE,SO,2,6-2,245,71,Cincinnati,Ohio
+82,Ka'Maurri,Smith,TE,FR,2,6-5,252,69,Dayton,Ohio
+83,Devyn,Zahursky,TE,SO,2,6-4,247,69,Berea,Ohio
+74,Joe,Cotton,LT,SR,2,6-6,320,80,Sioux Falls,South Dakota
+63,Zac,Clarke,LT,SO,2,6-6,312,73,Plainfield,Illinois
+69,JP,Schrieber,LT,SO,2,6-2,305,67,Berwyn,Pennsylvania
+50,Evan,Tengesdahl,LG,JR,2,6-3,325,88,Dayton,Ohio
+73,Aiden,Pastoriza,LG,SO,2,6-6,315,73,Jackson,Michigan
+77,Taran,Tyo,C,SR,2,6-3,325,80,Greenville,Ohio
+61,Nathan,Zappitelli,C,FR,0,6-3,295,71,Mentor,Ohio
+66,Xavier,Lozowicki,RG,JR,2,6-5,320,93,Ridley Park,Pennsylvania
+79,Luke,Collins,RG,FR,0,6-5,305,71,Gahanna,Ohio
+71,Judea,Milon,RT,SR,2,6-4,300,88,Killeen,Texas
+72,Nolan,Latulippe,RT,JR,2,6-8,310,74,Aylmer Quebec,Canada
+75,Marcus,McGregor,RT,FR,2,6-3,312,66,West Des Moines,Iowa
+91,Drew,Logan,LE,SR,2,6-4,270,79,North Canton,Ohio
+16,Jaylon,White-McClain,LE,SR,2,6-4,265,73,Virginia Beach,Virginia
+54,Thomas,Johnson,LE,SR,2,6-3,255,71,Lawndale,California
+3,Antwan,Peek Jr.,RE,SR,2,6-1,223,90,Cincinnati,Ohio
+10,Patrick,Bauer,RE,JR,2,6-3,235,83,Mount Prospect,Illinois
+17,Brian,Simms III,RE,JR,2,6-3,240,74,Baltimore,Maryland
+5,Marqavious,Saboor,RE,JR,0,5-11,190,73,Decatur,Georgia
+95,Josh,Hough,DT,SR,2,6-2,335,79,Beaver Falls,Pennsylvania
+4,Marquaze,Parker,DT,JR,0,6-3,270,78,West Memphis,Arkansas
+99,Jonathan,Rulo,DT,FR,0,6-1,320,74,Belleville,Illinois
+26,Cam,Roetherford,DT,SR,2,6-3,280,73,Detroit,Michigan
+92,Elijah,Gunn,DT,JR,2,6-0,307,70,LaGrange,Georgia
+22,Jonathan,Thompson,LOLB,SR,2,6-2,228,89,Columbus,Ohio
+36,Evan,Weinberg,LOLB,FR,0,6-3,230,69,Springboro,Ohio
+9,Damaine,Wilson,MLB,SO,2,6-3,235,81,Pompano Beach,Florida
+12,Filip,Maciorowski,MLB,JR,2,6-3,235,73,Carol Stream,Illinois
+33,George,Leibold,MLB,SO,2,6-1,220,72,Sarasota,Florida
+44,Montay,Weedon,MLB,JR,0,6-0,217,69,Silver Spring,Maryland
+45,Jaxon,Newton,MLB,FR,0,6-3,210,68,Anniston,Alabama
+31,Simeon,Coleman,ROLB,JR,0,5-11,225,83,Seat Pleasant,Maryland
+0,Jacob,Finley,CB,SR,2,6-0,190,83,Birmingham,Alabama
+8,Kenny,Worthy,CB,SO,2,6-0,188,83,Buckeye,Arizona
+14,KK,Meier,CB,SR,2,6-0,205,73,Lubbock,Texas
+6,Zay,Johnson,CB,SO,2,6-2,185,72,Clinton,South Carolina
+25,Daniel,James,CB,SO,2,5-10,183,69,Powder Springs,Georgia
+29,Kameron,Hurst,CB,FR,0,6-0,166,68,St. Louis,Missouri
+21,Jamarion,McKinney,CB,FR,0,6-2,195,68,Greenville,South Carolina
+18,Jasper,Beeler,FS,SR,0,6-1,194,88,Farmington,Michigan
+20,CJ,Crite,FS,FR,2,6-1,207,71,Lincoln County,Georgia
+7,Ty,Goodwill,FS,JR,0,6-3,195,68,Prichard,Alabama
+2,MJ,Cannon,SS,SR,2,6-3,213,86,Evanston,Illinois
+30,D'Angelo,Hutchinson,SS,SR,2,6-3,200,73,St. Petersburg,Florida
+19,CJ,Jones,SS,FR,2,5-9,195,69,Chicago,Illinois
+99,Stephen,Rusnak,K,SR,2,6-0,185,76,Clarkston,Michigan
+93,Max,Lemasters,K,JR,2,5-6,175,70,Cincinnati,Ohio
+31,Max,Fletcher,P,SR,2,6-6,190,77,Melbourne Victoria,Australia

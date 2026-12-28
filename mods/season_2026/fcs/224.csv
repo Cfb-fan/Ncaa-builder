@@ -1,0 +1,70 @@
+# UC Davis 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Treynor,Cleeland,QB,SO,0,6-2,225,72,Vancouver,Washington
+12,Jackson,Kollock,QB,FR,0,6-4,225,59,Laguna Beach,California
+14,Axel,Eason,QB,SO,0,6-3,215,59,Agoura Hills,California
+20,Jordan,Fisher,HB,SR,0,5-8,180,79,Portland,Oregon
+19,Matteo,Perez,HB,SR,0,5-8,185,62,Novato,California
+34,Kai,Acia,HB,SR,0,5-10,195,60,Loomis,California
+38,Mason,Walsh,HB,SO,0,5-10,200,59,Carlsbad,California
+24,Coby,Herman,HB,FR,0,5-10,190,58,Encinitas,California
+8,Samuel,Gbatu Jr.,WR,SR,0,5-10,185,82,Temecula,California
+22,Laviel,Pickett,WR,SR,0,6-4,205,68,Redlands,California
+3,Zach,Jones,WR,SR,0,5-9,180,65,Daly City,California
+1,Xzavior,Guess,WR,SO,0,5-9,185,62,Huntington Beach,California
+13,Tyler,Hennessy,WR,SO,0,5-10,185,61,Garden Grove,California
+9,Scott,Nixon,WR,SR,0,6-2,200,61,Sacramento,California
+6,LaDanian,Streets,WR,JR,0,6-0,190,60,Fresno,California
+4,Greer,Arthur,WR,JR,0,6-1,195,59,Tiburon,California
+16,Jackson,Fay,WR,FR,0,5-10,175,59,Manteca,California
+0,Edward,Khutsishvili,TE,SO,0,6-4,225,72,Anaheim,California
+23,Winston,Williams,TE,SR,0,6-4,245,65,Lemoore,California
+15,Jordan,Rogers,TE,SO,0,6-3,220,62,Kentfield,California
+86,Franz,Pohlman,TE,SR,0,6-6,235,62,Santa Cruz,California
+80,Jake,Houseworth,TE,SO,0,6-3,225,61,Fortuna,California
+75,Henry,Fanua,LT,SR,0,6-5,340,69,San Jose,California
+60,AJ,Hasson,LT,SO,0,6-5,310,64,Davis,California
+55,David,Main,LG,SR,0,6-4,295,68,Los Alamitos,California
+63,Roice,Cleeland,LG,SO,0,6-3,300,63,Vancouver,Washington
+58,David,Porotesano,C,JR,0,6-3,300,66,Oceanside,California
+72,Tyler,Keehn,C,SO,0,6-3,285,63,Novato,California
+67,Jayden,Montanez,RG,JR,0,6-4,290,67,Los Angeles,California
+66,Jezniah,Thurston,RG,JR,0,6-3,290,65,Beaumont,California
+52,Zaire,Collier,RT,SR,0,6-4,320,69,Antelope,California
+62,Jace,Denning,RT,SO,0,6-5,285,63,San Francisco,California
+56,Julius,Ray,LE,SR,0,6-2,250,65,Palmdale,California
+51,Tom,Sackinsky,LE,SR,0,6-2,255,61,Rocklin,California
+54,Ben,Honebein,LE,FR,0,6-3,240,60,Kailua,Hawaii
+7,Jaden,Few,RE,SO,0,6-5,250,69,Ventura,California
+91,Joey,Carrillo,RE,SR,0,6-4,250,63,Lafayette,California
+94,Corbin,Wade,RE,FR,0,6-5,245,60,Lakewood,Colorado
+90,Trent,Carrade,DT,SR,0,6-3,280,69,San Rafael,California
+93,Julian,Fernandez,DT,SO,0,6-6,295,69,Corcoran,California
+97,Devin,Huegel,DT,SO,0,6-4,275,65,Redding,California
+92,Rayne,Mayo Jr.,DT,JR,0,6-2,320,65,San Jose,California
+95,Jake,Williams,DT,JR,0,6-3,300,62,Temecula,California
+98,Ike,Ikegbu,DT,SR,0,6-2,295,62,Sacramento,California
+15,Jackson,Sievers,LOLB,JR,0,6-0,220,68,Mission Viejo,California
+5,Grant,Garretson,LOLB,SR,0,6-4,235,63,Chico,California
+39,Porter,Connors,MLB,SR,0,6-1,220,77,Pleasant Grove,Utah
+2,Macray,Madruga,MLB,SR,0,6-3,235,65,San Ramon,California
+9,Cory,McEnroe,MLB,SO,0,6-1,225,62,Thousand Oaks,California
+13,Thomas,McCormick,MLB,JR,0,5-10,190,62,Encinitas,California
+22,Charlie,Allen,MLB,SR,0,6-2,200,62,Novato,California
+44,Nick,Afato,ROLB,SR,0,6-1,220,68,Marysville,California
+31,Sam,Goligoski,ROLB,JR,0,6-3,225,63,San Mateo,California
+23,Brayden,Rosa,CB,SO,0,5-8,180,77,Santa Clara,California
+11,Drew,Cofield,CB,SO,0,6-1,170,74,Thousand Oaks,California
+26,Jeremiah,Brown,CB,SO,0,5-10,170,65,Moreno Valley,California
+24,Kameron,Totton,CB,SO,0,5-10,180,65,Sacramento,California
+6,Trey,Carr,CB,SR,0,5-10,155,63,Fresno,California
+10,Drew,Faulkner,CB,SO,0,5-10,185,62,Los Angeles,California
+19,Boston,Stovall,CB,SR,0,5-8,160,61,Inglewood,California
+1,Hayden,John,FS,JR,0,6-1,200,76,Anacortes,Washington
+21,Teeg,Slone,FS,JR,0,6-1,190,65,Rocklin,California
+4,Rex,Connors,FS,SR,0,6-1,210,62,Pleasant Grove,Utah
+3,Ty,Richardson,SS,SR,0,6-0,190,74,Menlo Park,California
+32,Albert,Richardson,SS,FR,0,5-10,190,62,Hanford,California
+12,William,Fowler,SS,SR,0,6-1,190,62,Fresno,California
+88,Robert,Meyer,K,SO,0,6-3,180,72,Colfax,California
+36,Dylan,Mauro,P,JR,0,6-1,195,70,Allen,Texas

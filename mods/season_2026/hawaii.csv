@@ -1,0 +1,75 @@
+# Hawai'i 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Mountain West teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Cam Barfield, Tama Uiliata, Devin Alves, Audric Harris, Carson Brown
+# PR: Tama Uiliata, Titan Lacaden, Devin Alves, Audric Harris, Carson Brown
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Micah,Alejado,QB,SO,2,5-10,180,70,Las Vegas,Nevada
+10,Bjorn,Jurgensen,QB,FR,2,6-3,200,68,Orlando,Florida
+16,Hazyn,Botelho,QB,FR,0,6-0,170,65,Kane'ohe,Hawaii
+0,Cam,Barfield,HB,SR,2,5-7,190,74,Las Vegas,Nevada
+1,DeVon,Rice,HB,SO,2,5-9,180,72,Las Vegas,Nevada
+26,Sitani,Mikaele,HB,SO,2,5-11,230,66,Waiahole,Hawaii
+31,Noah,Bartley,HB,SR,0,5-9,220,66,Wai'anae,Hawaii
+30,James,Fiame,HB,SO,2,5-8,175,66,'Ewa Beach,Hawaii
+22,Titan,Lacaden,WR,FR,2,5-6,175,83,Kapolei,Hawaii
+6,Kainoa,Carvalho,WR,FR,2,5-6,165,73,La'ie,Hawaii
+11,Devin,Alves,WR,SR,2,6-3,195,71,Melbourne,Florida
+2,Audric,Harris,WR,JR,0,6-1,190,71,Bellflower,California
+3,Carson,Brown,WR,SR,2,6-2,200,70,Des Moines,Iowa
+18,Blaze,Kamoku,WR,SR,0,5-6,185,70,Kapolei,Hawaii
+8,Tama,Uiliata,WR,SO,2,5-11,195,70,Waipahu,Hawaii
+83,Josiah,Fetui,WR,SO,2,6-3,185,67,Honolulu,Hawaii
+17,Nick,Delgadillo,WR,JR,2,6-0,190,66,Wai'anae,Hawaii
+7,Tre',Griffiths,WR,SO,2,6-3,205,66,Keller,Texas
+9,Devon,Tauaefa,TE,SR,2,6-5,230,71,Honolulu,Hawaii
+81,Frank,Abreu,TE,FR,2,6-4,235,66,Kula,Hawaii
+46,Matthew,Bailiff,TE,JR,2,6-1,235,66,Kaysville,Utah
+88,Anthony,Hickman,TE,SO,0,6-3,235,66,Las Vegas,Nevada
+56,Boogie,Henderson,LT,SO,2,6-4,310,74,Los Angeles,California
+55,Jay,Tauala-Harris,LT,SO,2,6-3,290,68,Long Beach,California
+74,Vainuupo,Fanuaea,LT,FR,0,6-4,275,65,Nanakuli,Hawaii
+73,Lipe,Moala,LG,JR,2,6-6,345,75,Riverside,California
+75,Khalil,Walker,LG,SR,2,6-5,300,70,Canton,Ohio
+57,Ethan,Spencer,C,SR,2,6-2,300,75,Kailua,Hawaii
+62,Lautaimi,Manuma,C,SO,2,6-3,300,68,'Ewa Beach,Hawaii
+79,Judah,Kaio,RG,SR,2,6-3,305,75,Kane'ohe,Hawaii
+58,Denaris,DeRosa Jr.,RG,SR,2,6-3,285,70,Redwood City,California
+52,Dean,Briski,RT,SR,2,6-5,305,75,Pago Pago American Samoa,-
+77,Uluaki,Taukiuvea,RT,FR,2,6-5,300,67,West Valley City,Utah
+53,Kawika,Hallums,RT,FR,0,6-2,295,65,'Aiea,Hawaii
+51,Lesterlaise,Lagafuaina,LE,JR,2,6-4,245,74,Nu'uuli American Samoa,-
+10,Ka'eo,Akana,LE,SR,2,6-3,245,69,Honolulu,Hawaii
+20,Noah,Wily,LE,SO,2,6-3,240,69,Laie,Hawaii
+91,Josh,Sagapolutele,RE,JR,2,6-0,255,74,Waimanalo,Hawaii
+56,Spencer,Elliott,RE,SR,0,6-3,255,69,Bend,Oregon
+26,Nazaiah,Caravallo,RE,SO,2,6-2,235,67,'Ewa Beach,Hawaii
+9,Adam,Tomczyk,RE,SR,2,6-3,255,66,Long Beach,California
+52,Luther,McCoy,DT,SR,2,6-5,270,74,St. Johns,Florida
+95,Geoffrey,Speight Jr.,DT,SR,0,6-1,280,74,McDonough,Georgia
+99,Ozzy,Pollard,DT,SO,0,6-4,300,72,Carmel,Indiana
+88,Elijah,Williams,DT,JR,2,6-3,300,68,Birmingham,Alabama
+97,Jordan,Lynch,DT,SO,2,6-3,290,65,College Station,Texas
+11,Jamih,Otis,LOLB,SR,0,5-11,220,83,Las Vegas,Nevada
+12,Wynden,Ho'ohuli,MLB,SR,2,6-3,240,79,Mililani,Hawaii
+7,Julian,Smith,MLB,JR,2,6-0,210,69,Bakersfield,California
+18,Zaden,Mariteragi,MLB,FR,2,6-1,230,66,Kahuku,Hawaii
+43,Alika,Cavaco-Amoy,MLB,SO,2,6-0,215,65,Waimanalo,Hawaii
+47,Kingston,Costales,MLB,FR,2,5-11,210,65,Wai'anae,Hawaii
+8,Matteus,Ioane,ROLB,SO,0,6-2,225,67,Wahiawa,Hawaii
+4,Elijah,Palmer,CB,SR,0,5-8,185,77,Las Vegas,Nevada
+0,Jeremiah,Hughes,CB,JR,0,6-0,180,77,Las Vegas,Nevada
+13,Elijah,Gipson,CB,SR,0,6-0,170,74,Los Angeles,California
+5,Jaylon,Edmond,CB,SO,2,5-10,170,73,Long Beach,California
+6,Zion,Allen,CB,SR,2,6-1,175,69,Stockton,California
+27,Jahren,Altura,CB,FR,0,5-10,175,65,Honolulu,Hawaii
+34,Brayton,Correa,CB,FR,0,5-10,185,65,Honolulu,Hawaii
+25,Matagi,Thompson,FS,SR,2,6-2,190,75,Honolulu,Hawaii
+3,Joenel,Figueroa,FS,SR,0,6-0,190,69,Lawrence,Massachusetts
+21,Makana,Meyer,FS,JR,2,5-9,185,68,Waipahu,Hawaii
+2,Kona,Moore,SS,SR,2,6-0,190,76,Kapolei,Hawaii
+14,Riis,Weber,SS,JR,2,6-1,200,68,Kailua,Hawaii
+24,Kodi,DeCambra,SS,JR,2,5-11,190,65,Honolulu,Hawaii
+98,Sean,Olvera-Harle,K,JR,0,6-0,205,74,San Juan Capistrano,California
+16,Hudson,Borsari,K,FR,0,5-10,175,68,Las Vegas,Nevada
+47,Gehrig,Heil,P,FR,2,6-1,195,73,Phoenix,Arizona

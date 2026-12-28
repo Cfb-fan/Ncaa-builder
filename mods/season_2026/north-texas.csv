@@ -1,0 +1,75 @@
+# North Texas 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Keenan Jackson Jr., Adarion Nettles, Kyle Koch, Dalton Carnes, Corri Milliner
+# PR: Dalton Carnes, Kyle Koch, Corri Milliner, Chase Canada, Jaden Allen
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Tayven,Jackson,QB,SR,2,6-4,209,84,Greenwood,Indiana
+16,James,Tyre,QB,JR,2,5-8,171,70,Suwanee,Georgia
+10,Ziondre,Williams,QB,FR,0,5-11,178,68,Pine Bluff,Arkansas
+1,Jahiem,White,HB,JR,2,5-7,190,88,York,Pennsylvania
+29,Brendon,Haygood,HB,FR,2,5-10,190,74,Wylie,Texas
+4,Nick,Osho,HB,SR,2,6-1,217,69,Burnaby British Columbia,Canada
+36,Keenan,Jackson Jr.,HB,FR,2,5-10,173,67,Haltom City,Texas
+20,Adarion,Nettles,HB,FR,0,5-8,186,67,Arlington,Texas
+13,Justin,Stevenson,WR,JR,2,6-2,195,86,Philadelphia,Pennsylvania
+80,Baron,Tipton,WR,SO,2,6-5,207,75,Coppell,Texas
+14,Kyle,Koch,WR,SO,2,6-2,198,73,Dripping Springs,Texas
+11,Dalton,Carnes,WR,SR,2,5-9,173,72,College Station,Texas
+0,Corri,Milliner,WR,JR,2,6-2,164,72,Alexander City,Alabama
+6,Josiah,Martin,WR,SO,2,5-11,167,69,Corinth,Texas
+19,Grayson,O'Bara,WR,SR,2,6-1,191,68,Argyle,Texas
+3,TJ,Chukwurah,WR,SR,2,5-11,200,68,Arlington,Texas
+8,Shandon,King,WR,JR,2,6-2,185,67,Houston,Texas
+7,Max,Reese,TE,SR,2,6-2,249,85,Chicago,Illinois
+17,Brec,Long,TE,SR,0,6-4,231,70,Copan,Oklahoma
+88,Victor,Aderungboye,TE,SO,2,6-3,244,69,Missouri City,Texas
+89,Jerious,Singletary,TE,FR,0,6-4,237,67,Huntsville,Texas
+71,Johnny,Williams IV,LT,JR,2,6-7,329,86,Macon,Georgia
+77,Caden,Voltaire,LT,FR,0,6-7,314,69,Cape Coral,Florida
+62,Amarion,Berry,LT,SO,2,6-2,301,66,Rowlett,Texas
+64,Roberto,Rodriguez,LG,FR,2,6-5,303,76,Pasadena,Texas
+66,Willie,Goodacre,LG,SO,2,6-5,326,71,Denton,Texas
+57,Chandler,Strong,C,SR,2,6-1,289,78,Warner Robins,Georgia
+61,Drew,Cunningham,C,SO,2,6-4,302,71,Southlake,Texas
+68,Keon,Johnson,RG,JR,2,6-4,376,86,Akron,Ohio
+50,Jahzari,Priester,RG,JR,2,6-6,322,72,Chesapeake,Virginia
+53,Dylan,Shaw,RG,JR,2,6-4,330,70,Corpus Christi,Texas
+72,Neto,Umeozulu,RT,SR,2,6-4,315,78,Allen,Texas
+73,Julio,Madero IV,RT,SO,2,6-4,327,71,Odessa,Texas
+74,Francisco,Adams,RT,FR,0,6-6,290,65,Flower Mound,Texas
+91,Davion,Rhodes,LE,SR,2,6-2,251,86,Camilla,Georgia
+98,Curlee,Thomas IV,LE,SR,2,6-4,264,73,Fort Worth,Texas
+11,Steven,Curtis,LE,JR,2,6-5,260,68,Palm Beach,Florida
+10,David,Onuoha,RE,SR,2,6-1,236,84,Aberdeen,New Jersey
+42,Brayden,Knox,RE,SO,0,6-3,257,79,Oklahoma City,Oklahoma
+6,Udoka,Ezeani,RE,SR,2,6-1,224,72,Richmond,Texas
+15,Justin,Benton,DT,JR,2,6-0,296,77,Atlanta,Georgia
+58,Nolan,Clark,DT,SR,2,6-2,309,77,Glen Rock,New Jersey
+93,Terrell,Washington,DT,JR,0,6-1,314,70,Lynchburg,Virginia
+44,Dylan,Williams,DT,FR,0,6-1,299,69,Duncanville,Texas
+88,Wesley,Hudson,DT,JR,2,6-3,297,69,Lancaster,Texas
+7,Aaron,Alexander,LOLB,SR,2,6-1,232,81,Belleville,Michigan
+36,Jaden,Manning,LOLB,SO,0,6-1,235,67,Mansfield,Texas
+3,Zakye,Barker,MLB,SR,2,5-11,229,85,Norcross,Georgia
+34,Brenden,Reese,MLB,SO,0,6-2,236,78,Longview,Texas
+30,Chantz,Johnson,MLB,JR,2,6-1,235,68,Fort Pierce,Florida
+40,Kailer,Pettijohn,MLB,FR,0,6-0,200,67,McKinney,Texas
+45,Kenton,Allen,MLB,SR,2,6-2,225,66,Riverside,California
+17,Cedric,Roberts,ROLB,JR,0,6-1,225,74,Fort Valley,Georgia
+24,Peyton,Taylor,CB,JR,2,5-11,167,84,Aurora,Colorado
+16,BJ,Allen Jr.,CB,SR,0,6-0,199,77,Aledo,Texas
+5,Chase,Canada,CB,SR,0,5-11,191,77,Hahnville,Louisiana
+19,Jaden,Allen,CB,SO,2,5-10,171,73,Aledo,Texas
+1,Keshawn,Davila,CB,SR,0,6-1,169,71,Tampa,Florida
+12,Tyson,Wilson,CB,JR,0,5-11,181,70,Gilmer,Texas
+9,Cameren,Jenkins,CB,JR,2,6-1,202,70,Lewisville,Texas
+4,CJ,Coombes,FS,JR,2,6-1,207,86,Bellefonte,Delaware
+21,Jason,Cross Jr.,FS,SO,2,6-1,183,73,Pittsburgh,Pennsylvania
+13,Graham,Gillespie,FS,SR,2,6-1,196,67,Cypress,Texas
+0,Brandon,Jones,SS,SO,0,5-9,183,81,Houston,Texas
+14,Bryce,Garza,SS,FR,2,6-2,200,72,Wolfforth,Texas
+22,Julian,Knox Sr.,SS,SO,2,6-3,213,67,Fort Worth,Texas
+90,Dominic,De Freitas,K,SO,0,6-0,186,81,Nappanee,Indiana
+48,Michael,Taylor II,K,FR,0,5-8,182,68,Houston,Texas
+37,Ian,Ratliff,P,JR,2,5-11,183,75,Humble,Texas

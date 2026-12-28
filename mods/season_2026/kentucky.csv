@@ -1,0 +1,75 @@
+# Kentucky 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Ja'Kayden Ferguson, DJ Miller, Jason Patterson, Nic Anderson, Shane Carr
+# PR: Brock Coffman, Ty Bryant, DJ Miller, Nic Anderson, Shane Carr
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Kenny,Minchey,QB,JR,2,6-2,211,83,Hendersonville,Tennessee
+10,Callum,Wither,QB,SR,2,6-4,217,74,Toronto Ontario,Canada
+9,Matt,Ponatoski,QB,FR,0,6-1,205,70,Cincinnati,Ohio
+1,CJ,Baxter,HB,JR,2,6-1,227,81,Boynton Beach,Florida
+26,Jason,Patterson,HB,SO,2,5-10,204,78,Sneads,Florida
+2,Jovantae,Barnes,HB,SR,2,6-0,211,76,Las Vegas,Nevada
+0,Martels,Carter Jr.,HB,FR,2,6-0,205,70,Paducah,Kentucky
+29,Jordan,Colbert,HB,JR,0,6-2,215,70,Merced,California
+19,Kenny,Darby,WR,FR,0,6-1,180,83,Bossier City,Louisiana
+5,Ja'Kayden,Ferguson,WR,SO,0,6-2,184,76,Houston,Texas
+7,DJ,Miller,WR,SO,0,6-3,208,76,St. Louis,Missouri
+4,Nic,Anderson,WR,SR,2,6-4,208,74,Katy,Texas
+6,Shane,Carr,WR,JR,0,6-2,185,72,Bakersfield,California
+12,Brock,Coffman,WR,FR,2,6-0,181,72,Lexington,Kentucky
+83,Prince,Jean,WR,FR,0,6-1,187,72,Valdosta,Georgia
+18,Xavier,Daisy,WR,JR,0,6-3,212,69,Norcross,Georgia
+13,Denairius,Gray,WR,FR,0,6-2,181,69,Hollywood,Florida
+81,Willie,Rodriguez,TE,JR,0,6-4,249,88,Taylor Mill,Kentucky
+87,Henry,Boyer,TE,SR,2,6-6,270,74,Chicago,Illinois
+8,Mikkel,Skinner,TE,FR,2,6-4,234,73,Greer,South Carolina
+85,Elijah,Brown,TE,SR,2,6-6,263,69,Dayton,Ohio
+53,Lance,Heard,LT,SR,0,6-6,325,90,Bonita,Louisiana
+67,Mark,Robinson,LT,JR,0,6-5,328,75,Altamonte Springs,Florida
+70,Rob,Fogler,LT,JR,2,6-7,325,69,Cincinnati,Ohio
+73,Olaus,Alinen,LG,JR,2,6-6,329,81,Pori,Finland
+57,Jordan,Knox,LG,JR,2,6-2,329,75,Rock Hill,South Carolina
+72,Coleton,Price,C,SR,2,6-3,308,88,Bowie,Texas
+75,Hayes,Johnson,C,SO,2,6-4,310,74,Campbellsville,Kentucky
+77,Tegra,Tshabola,RG,SR,2,6-3,329,90,West Chester,Ohio
+55,Aba,Selm,RG,SO,2,6-4,327,74,Independence,Kentucky
+78,Cameron,Jones,RG,JR,2,6-6,335,72,Weirton,West Virginia
+71,Malachi,Wood,RT,JR,2,6-8,329,81,Richmond,Kentucky
+89,Max,Anderson,RT,SO,2,6-5,311,74,Frisco,Texas
+74,Jermiel,Atkins Jr.,RT,FR,2,6-8,329,70,Dayton,Ohio
+90,Mi'Quise,Grace,LE,SR,2,6-4,271,88,Cincinnati,Ohio
+6,Ahmad,Breaux,LE,JR,0,6-3,278,74,Ruston,Louisiana
+97,Tyler,Thomas,LE,JR,2,6-5,260,71,Mobile,Alabama
+53,Ben,Reeves,RE,SO,2,6-2,242,69,Edgewood,Kentucky
+94,Tavion,Gadson,DT,JR,2,6-5,303,84,Savannah,Georgia
+7,Jamarrion,Harkless,DT,JR,2,6-3,346,80,Lexington,Kentucky
+91,Jaden,Williams,DT,SR,2,6-4,290,75,Inglewood,California
+93,Kalen,Edwards,DT,SO,0,6-4,335,73,Dyersburg,Tennessee
+96,Dominic,Wiseman,DT,SR,2,6-2,298,72,Davenport,Iowa
+0,Elijah,Barnes,LOLB,FR,2,6-1,244,84,Dallas,Texas
+15,Cedric,Works,LOLB,SO,0,6-5,247,79,Lexington,Kentucky
+8,Lorenzo,Cowan,LOLB,SO,2,6-3,250,74,Savannah,Georgia
+22,Grant,Godfrey,MLB,JR,2,6-3,240,88,Suwanee,Georgia
+25,Tavion,Wallace,MLB,SO,0,6-1,241,73,Jesup,Georgia
+4,Antwan,Smith,MLB,JR,0,6-3,226,71,Atlanta,Georgia
+32,Devin,Smith,MLB,SO,2,6-0,231,70,Brunswick,Georgia
+17,Justyn,Hartley,MLB,FR,0,6-1,192,69,Hoover,Alabama
+2,Sam,Greene,ROLB,JR,2,6-2,251,80,Washington,District of Columbia
+9,Alex,Afari Jr.,ROLB,SR,2,6-2,227,75,Cincinnati,Ohio
+20,Terhyon,Nichols,CB,JR,0,5-11,194,82,Cincinnati,Ohio
+3,Aaron,Gates,CB,JR,2,6-0,199,80,Moreland,Georgia
+12,Hasaan,Sykes,CB,JR,0,6-0,192,80,Tucker,Georgia
+21,Nasir,Addison,CB,SR,0,6-0,204,74,Irvington,New Jersey
+19,Kevis,Thomas,CB,SR,0,6-0,181,74,Valdosta,Georgia
+27,Isaiah,McMillian,CB,FR,0,6-1,176,73,Katy,Texas
+28,Demarcus,Gardner,CB,FR,2,6-0,177,70,Cedartown,Georgia
+5,Jordan,Castell,FS,SR,0,6-2,211,88,Orlando,Florida
+13,Cyrus,Reyes,FS,JR,0,6-1,192,74,Katy,Texas
+16,Jesse,Anderson III,FS,JR,2,6-0,185,71,Fort Lauderdale,Florida
+14,Ty,Bryant,SS,SR,0,6-0,196,88,Lexington,Kentucky
+10,Dyllon,Williams,SS,FR,2,6-2,191,72,Demopolis,Alabama
+26,Andrew,Purcell,SS,FR,2,5-10,201,69,Enterprise,Alabama
+88,Adam,Zouagui,K,SR,0,5-11,191,84,Reston,Virginia
+91,Jacob,Kauwe,K,SO,2,6-1,216,72,Billings,Montana
+93,Wilson,Berry,P,SR,2,6-4,206,79,Maribyrnong Victoria,Australia

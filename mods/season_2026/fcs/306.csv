@@ -1,0 +1,70 @@
+# West Florida 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Ty'ray,Davis,QB,SO,0,6-3,205,74,Orlando,Florida
+10,Donovan,Leary,QB,SR,0,6-2,215,66,Sicklerville,New Jersey
+14,Cannon,Cowhey,QB,FR,0,6-3,185,60,Tallahassee,Florida
+0,Markel,Townsend,HB,JR,0,5-8,185,68,Columbia,South Carolina
+21,Kei'Shawn,Smith,HB,SO,0,5-8,170,64,Bradenton,Florida
+8,TJ,Lane,HB,JR,0,5-10,205,62,Middleburg,Florida
+9,Preston,Godfrey,HB,JR,0,5-8,190,61,Fairhope,Alabama
+26,Roosevelt,Miller,HB,FR,0,5-8,175,61,Zephyrhills,Florida
+5,Tyshon,Mansell,WR,JR,0,6-1,185,70,Bluffton,South Carolina
+81,Luc,Carroll,WR,FR,0,6-2,190,67,Miami,Florida
+7,Gage,Armbruster,WR,JR,0,6-2,175,66,Corcoran,California
+12,Jakari,Mozelle,WR,SR,0,6-4,195,64,Hampton,Virginia
+3,Xakery,Wiedner,WR,JR,0,5-10,185,63,Pace,Florida
+15,Oliver,Van Dyke,WR,JR,0,6-2,195,63,Winter Park,Florida
+2,Brite,Cannon,WR,SO,0,5-8,175,62,Parkland,Florida
+25,Cole,Shaw,WR,JR,0,6-2,195,61,Thomasville,Georgia
+6,Furious,Hoskins,WR,JR,0,6-2,190,61,Las Vegas,Nevada
+80,Jake,Robinette,TE,SR,0,6-6,245,69,Bradenton,Florida
+13,Tyler,Dostin,TE,SR,0,6-3,240,65,Danville,Indiana
+18,Avery,Giddens,TE,SR,0,6-4,250,65,Fort White,Florida
+84,Channing,Clabaugh,TE,JR,0,6-4,240,63,Melbourne,Florida
+71,Ryan,Shine,LT,JR,0,6-7,310,69,Mobile,Alabama
+65,Jonathan,Thames,LT,JR,0,6-7,295,67,Elmore,Alabama
+52,Camaar,Epps,LG,SR,0,6-4,270,69,Newark,New Jersey
+74,Labron,Baldwin,LG,JR,0,6-3,300,67,Pensacola,Florida
+51,Levi,Gould,C,SR,0,6-2,290,70,Lexington,South Carolina
+60,Nick,Perry,C,JR,0,6-2,285,66,Morris,Illinois
+55,Darian,Anderson,RG,SR,0,6-3,325,71,Lakeland,Florida
+69,Tom,Luther,RG,SR,0,6-3,265,67,Fairfax,Virginia
+64,Teddy,Smith,RT,SR,0,6-4,295,70,Mims,Florida
+63,Tony,Perez,RT,JR,0,6-3,310,68,Aptos,California
+7,Ty,Conze,LE,FR,0,6-0,260,71,Tampa,Florida
+19,Eli,Webb,LE,SR,0,6-2,260,67,Fairhope,Alabama
+11,Markel,James,LE,JR,0,6-3,235,64,Wacissa,Florida
+98,Illyas,Fuavai,LE,JR,0,6-2,260,63,Pensacola,Florida
+33,Howard,Craft,LE,JR,0,6-3,245,62,Cocoa,Florida
+1,Byron,Puryear,RE,SR,0,6-4,250,81,Chicago,Illinois
+15,Christian,Ware-Terry,RE,SR,0,5-10,265,70,Port Saint Lucie,Florida
+2,Will,Fennema,RE,SR,0,6-3,255,66,Grand Rapids,Michigan
+93,Aidan,Dark,RE,SR,0,6-2,240,63,Niceville,Florida
+9,Adam,Aiken,RE,SR,0,6-3,245,63,Raleigh,North Carolina
+99,Jamarion,Stevenson,DT,SO,0,6-2,285,71,Madison,Florida
+40,Patrick,Hisatake,DT,SR,0,6-5,270,66,Kalihi,Hawaii
+91,Antwuan,Hampton,DT,SO,0,5-10,270,63,Ocala,Florida
+3,Travell,Wright,LOLB,SR,0,5-11,215,73,Cleveland Heights,Ohio
+41,Jaden,Hood,LOLB,SR,0,5-11,230,63,Tuscaloosa,Alabama
+14,Cameron,Anderson,MLB,SO,0,6-0,200,77,Jacksonville,Florida
+17,Demontrae,Gaston,MLB,SO,0,6-1,215,65,Pensacola,Florida
+12,Remington,Roberts,MLB,JR,0,6-2,225,62,Fort Lauderdale,Florida
+45,Ricky,Cooper,MLB,JR,0,6-0,205,62,Port Saint Lucie,Florida
+28,Troy,Ford,MLB,SO,0,6-2,225,62,Savannah,Georgia
+5,Carson,Ratliff,ROLB,SO,0,6-0,205,73,Mobile,Alabama
+30,Devin,Wright,ROLB,SR,0,6-1,225,63,Navarre,Florida
+0,Roderick,Webb,CB,SR,0,5-10,185,72,Newport News,Virginia
+6,Noah,Gibson,CB,SR,0,6-2,170,70,Jacksonville,North Carolina
+4,A'Khoury,Lyde,CB,SR,0,5-9,185,68,Paterson,New Jersey
+24,Cherron,Holt Jr.,CB,SR,0,6-0,175,66,Hickory,North Carolina
+25,David,Awuah,CB,SR,0,5-10,185,63,East Stroudsburg,Pennsylvania
+26,Brian,Hooks,CB,JR,0,6-0,150,63,Jacksonville,Florida
+27,Lumpy,DeWeese,CB,JR,0,6-0,180,62,Gulf Breeze,Florida
+10,Jamari,Dickens,FS,JR,0,6-3,195,71,Wildwood,Florida
+29,David,Law-Mortimer,FS,SR,0,5-8,170,68,Fort Lauderdale,Florida
+16,Nathaniel,Lyons Jr.,FS,FR,0,6-0,190,62,Pace,Florida
+21,Kenyan,Hunter,SS,JR,0,5-9,190,70,Guyton,Georgia
+47,Brady,Manning,SS,SO,0,5-10,185,62,Oviedo,Florida
+35,Vondarius,Lane Jr.,SS,FR,0,6-2,190,62,Lake City,Florida
+28,Reid,Grek,K,SO,0,6-0,195,74,Tampa,Florida
+19,Michael,Shine,P,SR,0,6-0,160,73,Mobile,Alabama

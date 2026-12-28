@@ -1,0 +1,70 @@
+# SE Missouri State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Braylen,Ragland,QB,SR,0,6-0,207,67,Memphis,Tennessee
+6,Chance,Wilson,QB,SR,0,6-1,208,67,Owasso,Oklahoma
+4,Johnny,Weber,QB,JR,0,6-4,224,60,Kenosha,Wisconsin
+0,Khyair,Spain,HB,JR,0,5-6,207,75,Lilburn,Georgia
+29,Tyrell,Reed Jr.,HB,SR,0,5-8,205,68,Topeka,Kansas
+22,Payton,Brown,HB,JR,0,6-0,218,61,Hillsboro,Missouri
+15,Cole,Ruble,HB,SR,0,5-9,203,61,Imperial,Missouri
+36,Brandon,Brigham,HB,JR,0,5-9,211,60,Flossmoor,Illinois
+5,John,Anthony Jr.,WR,SR,0,6-3,207,70,Chicago,Illinois
+11,Jobe,Bryant,WR,SO,0,5-11,195,67,Park Hills,Missouri
+16,Khylen,Harris-Norman,WR,SO,0,5-10,185,66,Atlanta,Georgia
+17,Tristin,Purnell,WR,JR,0,6-1,195,64,Mathiston,Mississippi
+3,Demetrius,Pearce,WR,JR,0,6-3,201,63,Copperas Cove,Texas
+84,Anthony,Westervelt,WR,SR,0,6-2,203,63,Imperial,Missouri
+9,Bryson,Burns,WR,SR,0,6-1,195,61,Clarksville,Tennessee
+2,Jack,Clinkenbeard,WR,SR,0,5-10,195,61,Springfield,Missouri
+80,Adrian,Fox,WR,JR,0,6-2,215,60,Jackson,Missouri
+89,Clayton,Leonard,TE,SR,0,6-3,252,66,Danforth,Illinois
+45,Andrew,Civey,TE,SR,0,6-3,250,64,Bonne Terre,Missouri
+43,Nolan,Reed,TE,SR,0,6-3,250,63,Bonne Terre,Missouri
+42,CJ,Uhl,TE,SO,0,6-7,260,62,Republic,Missouri
+77,Rashad,Turner,LT,SR,0,6-4,327,70,St. Louis,Missouri
+62,Toby,Moore,LT,JR,0,6-3,315,67,Anderson,Missouri
+76,Wilbert,Phillips,LG,SR,0,6-3,328,70,Jefferson City,Missouri
+66,AJ,Larry,LG,JR,0,6-1,337,67,Portageville,Missouri
+60,Demoni,Taylor,C,SR,0,6-3,305,70,Radcliff,Kentucky
+70,Ethan,Hatton,C,SR,0,6-1,292,68,Memphis,Tennessee
+50,Jalen,Nettles,RG,SR,0,6-3,321,70,Canton,Mississippi
+65,Hudson,Brewer,RG,SO,0,6-1,310,66,Arnold,Missouri
+71,Chris,Farrell,RT,SR,0,6-4,303,70,Lisle,Illinois
+73,Trey,Gibbs,RT,SR,0,6-2,290,68,Jenks,Oklahoma
+95,Titus,Miller,LE,JR,0,6-2,285,65,Mission Viejo,California
+75,Koda,Miller,LE,SO,0,5-9,248,61,Crete,Illinois
+93,Ashton,Jones,RE,JR,0,6-0,275,73,Louisville,Kentucky
+91,Quran,Moore,RE,FR,0,5-11,284,61,Merrillville,Indiana
+98,Timothy,Maxson,DT,JR,0,6-0,290,72,New Orleans,Louisiana
+96,Ayize,Martin,DT,SR,0,6-3,322,70,Walnut,Illinois
+92,Adam,Camphor,DT,SO,0,6-0,305,66,Merrillville,Indiana
+94,Antione,Keefer Jr.,DT,JR,0,6-1,295,65,Memphis,Tennessee
+90,Tavarious,Elliott,DT,SO,0,5-11,306,63,Memphis,Tennessee
+41,KJ,McRae,LOLB,JR,0,6-2,225,71,Covington,Georgia
+51,Robert,Dover,LOLB,JR,0,6-2,236,67,Mountain Home,Arkansas
+9,LJ,Minner Jr.,MLB,SR,0,5-10,227,74,Ferguson,Missouri
+8,Josiah,Raven,MLB,JR,0,5-11,223,67,Tallahassee,Florida
+16,Jeremy,Walton,MLB,SR,0,6-1,253,63,Gurnee,Illinois
+0,Tymere,Burton,MLB,SR,0,6-1,227,63,Atlanta,Georgia
+46,Ian,Williams,MLB,SO,0,5-11,231,62,Mayfield,Kentucky
+21,Terrelle,Elmore,MLB,JR,0,6-2,222,62,Gary,Indiana
+57,Matthew,McAulay,MLB,SO,0,6-1,220,62,Lexington,South Carolina
+32,Alijah,Cota,MLB,SR,0,6-1,232,62,Manteca,California
+25,Cole,Dutkovich,ROLB,SR,0,6-0,230,70,Naperville,Illinois
+33,Demarcus,King Jr.,ROLB,FR,0,6-2,223,64,Hallandale,Florida
+7,David,Jones,CB,SR,0,5-11,195,82,Baton Rouge,Louisiana
+1,Adrian,Patterson,CB,SR,0,5-10,187,73,Wichita,Kansas
+24,Josh,Stone,CB,JR,0,5-10,183,66,Atlanta,Georgia
+18,Justus,Johnson,CB,SR,0,6-1,187,65,St. Louis,Missouri
+37,Pervis,Brunson,CB,SR,0,5-8,190,63,Skokie,Illinois
+35,Khalik,Boothe,CB,SR,0,5-9,195,62,Batesville,Mississippi
+31,Isaac,Brown,CB,SO,0,6-1,195,62,Union,Kentucky
+23,DJ,Delmore,FS,SR,0,5-11,197,79,Baton Rouge,Louisiana
+28,Cyler,Christmas,FS,SR,0,5-10,195,72,Saint James,Louisiana
+26,Jayden,Smitherman,FS,SO,0,5-10,185,64,Brentwood,Tennessee
+10,Jalen,Wheeler,FS,SR,0,5-11,189,63,Columbus,Ohio
+6,Nehemiah,Scott,SS,SR,0,5-11,206,77,Richmond,Virginia
+12,Malik,Baker,SS,SR,0,6-1,207,66,Cleveland,Ohio
+13,EJ,Fisk,SS,SR,0,5-9,188,64,Tupelo,Mississippi
+17,Justin,Keller,K,SR,0,5-11,190,78,Shawnee Mission,Kansas
+30,Teagan,Cobb,P,SR,0,6-2,218,72,Rose Hill,Kansas

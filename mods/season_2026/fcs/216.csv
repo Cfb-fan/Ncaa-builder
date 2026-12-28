@@ -1,0 +1,70 @@
+# SE Louisiana 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Kyle,Lowe,QB,SR,0,5-10,195,67,Collierville,Tennessee
+15,Issac,Mooring III,QB,JR,0,6-4,220,59,Houston,Texas
+14,Casey,Avrard,QB,SR,0,6-2,215,59,New Orleans,Louisiana
+33,Chad,Elzy Jr.,HB,SO,0,5-10,215,66,Belle Rose,Louisiana
+3,Deantre,Jackson,HB,SR,0,5-9,170,64,New Orleans,Louisiana
+5,Calvin,Smith Jr.,HB,SO,0,5-11,215,63,New Orleans,Louisiana
+30,Zane,Hooper,HB,SR,0,6-0,240,58,Denham Springs,Louisiana
+39,Eugene,Foulcard,HB,SR,0,5-8,170,58,Franklin,Louisiana
+9,Dkhai,Joseph,WR,JR,0,5-10,160,76,Reserve,Louisiana
+4,Tristan,Goodly,WR,SR,0,6-0,175,64,Westlake,Louisiana
+2,Landon,Ibieta,WR,SR,0,5-11,200,62,Mandeville,Louisiana
+17,Kentrell,Prejean,WR,SR,0,5-8,160,60,Lafayette,Louisiana
+82,Desmen,Jefferson,WR,FR,0,5-10,175,59,Ferriday,Louisiana
+19,Blake,Smith,WR,FR,0,5-8,160,59,Austin,Texas
+83,Khai,Prean,WR,SR,0,6-0,190,59,Belle Rose,Louisiana
+86,AD,Washington,WR,JR,0,5-10,160,59,Saint Francisville,Louisiana
+81,A'san,Johnson,WR,SO,0,6-4,190,59,Slidell,Louisiana
+88,Lonnie,Shinn,TE,SO,0,6-5,235,67,Columbus,Mississippi
+85,Adyn,Wilkinson,TE,JR,0,6-4,235,62,Baton Rouge,Louisiana
+42,Beau,Perez,TE,JR,0,6-5,250,61,New Orleans,Louisiana
+84,Jeremiah,Moss,TE,SO,0,6-6,230,60,Poplarville,Mississippi
+89,Hayden,Ray,TE,FR,0,6-3,280,60,Denham Springs,Louisiana
+80,Charlie,Grewe,TE,FR,0,6-5,215,60,South Bend,Indiana
+60,Ilias,Rida,LT,SR,0,6-7,290,67,Hamburg,-
+67,Zachery,Williamson,LT,SO,0,6-5,315,63,Denham Springs,Louisiana
+78,Logan,Potter,LG,SR,0,6-5,320,70,Covington,Louisiana
+68,Aaron,McMillian,LG,SR,0,6-4,275,66,Lufkin,Texas
+63,Corin,Boudreaux,C,SR,0,6-1,310,68,New Orleans,Louisiana
+56,Noah,Trepagnier,C,JR,0,6-2,280,64,Reserve,Louisiana
+65,Riley,Whitten,RG,SR,0,6-2,310,68,Belle Chasse,Louisiana
+76,Damien,Reed,RG,JR,0,6-2,295,65,Iowa,Louisiana
+66,Carson,Dillashaw,RT,SR,0,6-6,305,68,Moody,Alabama
+73,Isaiah,Hayes,RT,JR,0,6-4,310,65,Clearwater,Florida
+40,Evan,Aubrey,LE,JR,0,6-4,240,72,Orleans,Canada
+48,James,Harris,LE,JR,0,6-2,265,63,Oak Grove,Louisiana
+92,Etison,Pholo,LE,SO,0,6-2,260,60,Ottawa,Canada
+45,Khalid,Moore,RE,SR,0,6-2,240,75,Poplarville,Mississippi
+32,Max,Elkman,RE,SR,0,6-6,240,64,Dallas,Texas
+99,Otto,Brewer III,RE,JR,0,6-3,245,60,Gulf Shores,Alabama
+54,Amiree,Alexander,DT,JR,0,6-2,280,72,Reserve,Louisiana
+90,Peyton,Anderson,DT,SR,0,6-3,285,70,Brittany,Louisiana
+91,Gabe,Whittington,DT,SR,0,6-0,285,64,Pearl River,Louisiana
+98,Gage,Brown,DT,FR,0,6-3,290,62,Covington,Louisiana
+97,Louis,Gendron,DT,JR,0,6-3,275,60,Levis,Canada
+34,Trace,Carter,LOLB,JR,0,6-1,215,76,Ocean Springs,Mississippi
+44,Gabe,Copeland,LOLB,JR,0,6-2,235,64,Beverly,Massachusetts
+22,Carter,Hanberry,MLB,JR,0,6-0,215,73,Geismar,Louisiana
+10,Jordan,Okoye,MLB,SR,0,6-1,215,65,Baton Rouge,Louisiana
+0,Jirrea,Johnson Jr.,MLB,SR,0,5-11,210,60,New Orleans,Louisiana
+38,Tanner,Spears,MLB,SO,0,6-0,200,60,Amite,Louisiana
+43,Jackson,Casanova,MLB,SO,0,6-1,220,60,Crowley,Louisiana
+7,Jake,Dalmado,ROLB,SR,0,6-0,205,73,Mandeville,Louisiana
+50,Stiles,Guidry,ROLB,JR,0,6-1,240,63,Amite,Louisiana
+24,Carter,Byrd,CB,SO,0,6-1,180,76,Gulf Shores,Alabama
+11,CJ,Fraser,CB,SR,0,6-0,180,74,Chesapeake,Virginia
+16,Dayshawn,McGee,CB,JR,0,6-2,185,64,Biloxi,Mississippi
+20,Mike,Mitchell,CB,SR,0,5-11,175,63,Plaquemine,Louisiana
+12,Carlando,Crump,CB,SR,0,6-1,185,61,Senatobia,Mississippi
+31,Lennis,Finister Jr.,CB,SO,0,6-0,180,61,Metairie,Louisiana
+39,Kyrin,Gray,CB,SR,0,5-11,170,60,New Orleans,Louisiana
+21,Kenneth,Ford,FS,JR,0,6-3,190,77,Baltimore,Maryland
+1,Zay,Franks,FS,SR,0,6-3,200,70,Magee,Mississippi
+36,Jacob,Black,FS,JR,0,6-1,200,61,New Orleans,Louisiana
+25,Richard,McKneely,SS,SR,0,6-0,190,74,Baton Rouge,Louisiana
+23,Zack,Vicknair,SS,SR,0,6-0,200,63,Laplace,Louisiana
+46,Jared,Campbell,SS,JR,0,6-1,190,60,Laplace,Louisiana
+29,Drew,Talley,K,SO,0,5-10,170,66,Covington,Louisiana
+46,Jack,Hunter,P,SR,0,6-3,215,70,Scottsdale,Arizona

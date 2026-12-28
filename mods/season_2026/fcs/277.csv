@@ -1,0 +1,70 @@
+# Monmouth 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+13,Frankie,Weaver,QB,SO,0,6-5,215,73,New Market,Maryland
+18,Brad,Seiss,QB,FR,0,6-4,220,59,Manchester,Maryland
+12,Evan,Budinger,QB,FR,0,6-4,205,59,Clayton,Delaware
+3,Elijah,Jennings,HB,SO,0,5-9,180,76,Pennsauken,New Jersey
+28,Kenny,Smith Jr.,HB,FR,0,5-10,190,74,Sicklerville,New Jersey
+25,Greg,Randall,HB,SO,0,6-1,205,58,Madison,New Jersey
+49,Justin,Griffin,HB,FR,0,5-10,180,58,Passaic,New Jersey
+45,Josh,Calixte,HB,FR,0,5-11,210,58,Oakhurst,New Jersey
+7,Tra,Neal,WR,JR,0,6-1,180,81,Frederick,Maryland
+0,Gavin,Nelson,WR,SR,0,6-0,180,74,Reisterstown,Maryland
+14,Christian,Harrison,WR,JR,0,6-0,195,67,Temple Hills,Maryland
+81,Mike,Schumacher Jr,WR,SR,0,6-1,180,60,Philadelphia,Pennsylvania
+10,Keshawn,Mister,WR,SO,0,6-1,190,59,Baltimore,Maryland
+19,Caleb,Newsome,WR,SO,0,6-0,175,59,Nazareth,Pennsylvania
+38,Kendall,Dorsey,WR,FR,0,6-2,185,59,Randallstown,Maryland
+33,Brayden,Pross,WR,FR,0,6-0,180,59,Bel Air,Maryland
+34,Heath,Reinhardt,WR,FR,0,5-9,180,59,Wall,New Jersey
+82,Greg,Genross,TE,SR,0,6-7,235,69,Bronx,New York
+88,Marcus,Middleton,TE,JR,0,6-3,235,67,Germantown,Maryland
+86,Burke,Mickelsen,TE,JR,0,6-4,235,63,Redmond,Utah
+84,Shane,Garrett,TE,JR,0,6-2,240,62,Ocean Township,New Jersey
+70,Reed,Collins,LT,SR,0,6-5,310,69,Jacksonville,Florida
+77,Josh,Duran,LT,JR,0,6-6,305,65,Paterson,New Jersey
+79,Alec,Grijalva,LG,SR,0,6-4,305,69,Leesburg,Virginia
+61,Collin,Goetter,LG,SO,0,6-4,295,64,Warrington,Pennsylvania
+65,Kevin,Shriner,C,SR,0,6-1,300,68,Cranford,New Jersey
+72,Kyle,Cameron,C,FR,0,6-3,315,62,Ambler,Pennsylvania
+74,Michael,Petito,RG,JR,0,6-3,325,67,Woodbury Heights,New Jersey
+78,Sean,Sokolowski,RG,SO,0,6-4,290,63,Erie,Pennsylvania
+73,Matt,Fries,RT,SR,0,6-5,295,68,Cranford,New Jersey
+71,Moses,Gakodi,RT,SO,0,6-5,315,64,Laurel,Maryland
+99,Jahide,Lesaine Jr.,LE,JR,0,6-5,260,68,Clayton,New Jersey
+43,Jake,Davis,LE,SR,0,6-3,240,65,Wall,New Jersey
+94,Malachi,Ramnath,LE,FR,0,6-3,255,60,York,Pennsylvania
+4,Hunter,Watson,RE,SO,0,6-5,260,74,Linwood,New Jersey
+44,Donovan,Dyson,RE,JR,0,6-2,235,66,Bowie,Maryland
+97,Rashee,Bell,RE,SO,0,6-3,260,60,Vineland,New Jersey
+8,JJ,Lewis,DT,SR,0,6-3,280,73,Middletown,Ohio
+90,Brendan,Bigos,DT,SR,0,6-3,290,70,Red Bank,New Jersey
+92,Bryce,Rooks,DT,SR,0,6-0,295,67,Warren,New Jersey
+93,Keisean,Wilson,DT,SR,0,6-2,295,65,Streetsboro,Ohio
+50,Avery,Barnes,DT,SO,0,6-2,285,63,Neptune,New Jersey
+58,Mandel,Pettiford Jr,DT,FR,0,6-1,285,62,Mays Landing,New Jersey
+5,Charlie,Sasso,LOLB,SR,0,6-0,230,73,Wall,New Jersey
+11,Ryan,Alexander,LOLB,JR,0,6-1,200,63,Brooklyn,New York
+1,Ryan,Russo,MLB,SR,0,6-2,230,77,Harrisburg,Pennsylvania
+27,Spencer,Kishbaugh,MLB,JR,0,6-3,225,65,Berwick,Pennsylvania
+53,Jaylen,Carter,MLB,FR,0,6-4,230,60,Stafford,Virginia
+51,Chris,Ulmer,MLB,FR,0,6-3,225,60,New Britain,Pennsylvania
+45,Jah,Reid,MLB,FR,0,6-1,190,60,Newark,New Jersey
+52,Mounir,Keshen,ROLB,SO,0,6-2,245,71,Burlington,New Jersey
+35,Destin,Hill,ROLB,SO,0,6-3,205,61,Laurel,Maryland
+22,Christian,Palmer Jr,CB,SO,0,6-1,185,69,Philadelphia,Pennsylvania
+24,Zac,Ricci,CB,JR,0,5-11,175,62,Egg Harbor City,New Jersey
+47,Shaheed,Thomas,CB,SR,0,5-10,185,61,Egg Harbor City,New Jersey
+34,Anthony,Brown Jr.,CB,SO,0,5-11,160,60,New Brunswick,New Jersey
+37,Korry,Pitts Jr,CB,FR,0,6-0,185,60,Pittsburgh,Pennsylvania
+41,Isaiah,Grier,CB,FR,0,6-0,180,60,Lawrenceville,New Jersey
+2,Jaeden,Jones,FS,JR,0,6-0,200,77,Colonia,New Jersey
+21,Omar,Ibrahim,FS,JR,0,6-1,195,72,Union,New Jersey
+31,Amori,McNeil,FS,FR,0,6-0,200,68,Brooklyn,New York
+17,Trey,McLeer,FS,SR,0,5-11,195,62,Mullica Hill,New Jersey
+26,Donovan,Fey,SS,JR,0,6-2,205,75,Delran,New Jersey
+23,Mir,Haskett,SS,SO,0,5-11,195,69,Coatesville,Pennsylvania
+20,Hasson,Manning Jr,SS,SR,0,5-11,190,66,Elizabeth,New Jersey
+33,Alexander,Williams,SS,FR,0,6-2,195,61,Springfield,Massachusetts
+32,Sky,Sholder,K,SO,0,5-10,190,72,Voorhees,New Jersey
+9,Luke,Schabel,P,SR,0,6-1,200,71,Landing,New Jersey

@@ -1,0 +1,75 @@
+# USC 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Ethan Feaster, Tanook Hines, Deshonne Redeaux, Zacharyus Williams, Tron Baker
+# PR: Trent Mosley, Zacharyus Williams, Tanook Hines, Tron Baker, Alex Graham
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+14,Jayden,Maiava,QB,SR,2,6-4,230,93,Palolo,Hawaii
+15,Jonas,Williams,QB,FR,0,6-1,220,75,Frankfort,Illinois
+7,Sam,Huard,QB,SR,2,6-1,205,72,Bellevue,Washington
+8,King,Miller,HB,SO,2,6-0,225,85,Calabasas,California
+2,Waymond,Jordan,HB,SR,0,5-10,210,80,Pensacola,Florida
+27,Riley,Wormley,HB,FR,2,5-9,190,73,Euless,Texas
+22,Shahn,Alston,HB,FR,0,5-10,220,73,Painesville,Ohio
+6,Deshonne,Redeaux,HB,FR,0,5-10,205,71,Westlake Village,California
+4,Trent,Mosley,WR,FR,0,5-10,180,85,Rancho Santa Margarita,California
+17,Kayden,Dixon-Wyatt,WR,FR,0,6-2,200,81,Santa Ana,California
+16,Tanook,Hines,WR,SO,0,6-0,190,77,Houston,Texas
+0,Zacharyus,Williams,WR,SO,2,6-2,200,77,Carson,California
+85,Tron,Baker,WR,FR,0,6-0,200,73,Long Beach,California
+1,Ethan,Feaster,WR,FR,0,6-1,190,73,DeSoto,Texas
+10,Corey,Simms,WR,SO,0,6-3,205,73,St. Louis,Missouri
+9,Terrell,Anderson,WR,JR,0,6-2,200,71,Greensboro,North Carolina
+80,Luc,Weaver,WR,FR,0,6-2,215,70,Sherman Oaks,California
+19,Mark,Bowman,TE,FR,0,6-5,245,90,Santa Ana,California
+88,Taniela,Tupou,TE,FR,2,6-3,255,74,Carmichael,California
+84,Tucker,Ashcraft,TE,JR,2,6-5,260,73,Seattle,Washington
+24,Carson,Tabaracci,TE,SR,2,6-1,230,73,Park City,Utah
+72,Elijah,Paige,LT,JR,2,6-7,315,88,Phoenix,Arizona
+51,Vlad,Dyakonov,LT,FR,0,6-6,295,73,Folsom,California
+79,Elijah,Vaikona,LT,FR,2,6-8,360,71,London,England
+56,Kannon,Smith,LG,FR,0,6-4,310,80,Littleton,Colorado
+60,Kaylon,Miller,LG,SO,2,6-0,305,75,Calabasas,California
+73,Tobias,Raymond,C,JR,2,6-6,310,82,Ventura,California
+52,Willi,Wascher,C,FR,2,6-2,310,74,Bellevue,Washington
+77,Alani,Noa,RG,SR,0,6-3,315,82,Sacramento,California
+66,Breck,Kolojay,RG,FR,0,6-7,310,73,Bradenton,Florida
+74,Justin,Tauanuu,RT,SO,2,6-6,310,81,Huntington Beach,California
+70,Aaron,Dunn,RT,FR,2,6-7,310,74,Spanish Fork,Utah
+62,Travis,Leonard,RT,SO,2,5-11,275,69,Long Beach,California
+94,Luke,Wafle,LE,FR,0,6-6,265,88,Princeton,New Jersey
+10,Braylan,Shelby,LE,SR,0,6-5,260,79,Friendswood,Texas
+95,Jadyn,Ramos,LE,FR,2,6-4,250,77,Houston,Texas
+1,Kameryn,Crawford,RE,JR,0,6-5,255,83,Mobile,Alabama
+18,Zuriah,Fisher,RE,SR,2,6-4,265,78,Aliquippa,Pennsylvania
+49,Simote,Katoanga,RE,FR,0,6-5,275,73,Rancho Santa Margarita,California
+91,Alex,VanSumeren,DT,SR,2,6-2,300,84,Bay City,Michigan
+97,Jide,Abasiri,DT,JR,0,6-5,280,83,Prior Lake,Minnesota
+4,Jahkeem,Stewart,DT,SO,0,6-5,295,77,New Orleans,Louisiana
+45,Jaimeon,Winfield,DT,FR,0,6-3,320,75,Richardson,Texas
+88,Floyd,Boucard,DT,SO,0,6-3,315,75,Montreal Quebec,Canada
+52,Tomuhini,Topui Jr.,DT,FR,0,6-3,320,74,Santa Ana,California
+17,Deven,Bryant,LOLB,JR,2,5-11,230,86,Carson,California
+26,Elijah,Newby,LOLB,SO,2,6-3,235,75,Cheshire,Connecticut
+8,Desman,Stephens II,MLB,JR,0,6-3,250,86,Clarkston,Michigan
+14,Ta'Mere,Robinson,MLB,JR,2,6-3,240,78,Pittsburgh,Pennsylvania
+22,Talanoa,Ili,MLB,FR,0,6-3,235,74,Kahuku,Hawaii
+41,Ryan,O'Connell,MLB,SR,2,6-1,230,73,Fairfield,Connecticut
+58,GianCarlo,Rufo,MLB,SR,0,6-2,230,73,Honolulu,Hawaii
+15,Jadyn,Walker,ROLB,SO,2,6-2,240,77,Portage,Michigan
+0,Jontez,Williams,CB,SR,2,5-10,200,84,Starke,Florida
+27,Chasen,Johnson,CB,SO,2,6-1,195,83,Sanford,Florida
+7,Alex,Graham,CB,FR,2,6-0,195,82,Detroit,Michigan
+9,Kennedy,Urlacher,CB,JR,0,5-11,200,82,Chandler,Arizona
+25,Marcelles,Williams,CB,SO,2,5-11,190,78,Carson,California
+2,Elbert,Hill IV,CB,FR,0,5-10,190,75,Akron,Ohio
+21,RJ,Sermons,CB,FR,2,6-1,190,74,San Bernardino,California
+16,Prophet,Brown,FS,SR,2,5-11,190,85,Sacramento,California
+31,Madden,Riordan,FS,FR,0,5-10,180,75,Chatsworth,California
+29,Joshua,Holland II,FS,FR,0,6-1,185,73,Bellflower,California
+6,Christian,Pierce,SS,SR,0,6-1,205,85,Fontana,California
+30,Marquis,Gallegos,SS,SO,2,6-0,195,77,North Hollywood,California
+36,Peyton,Dyer,SS,FR,0,6-0,200,73,Chattanooga,Tennessee
+45,Caden,Chittenden,K,SO,2,5-10,190,83,Las Vegas,Nevada
+93,William,Weisberg,K,FR,2,6-3,190,72,Sherman Oaks,California
+35,Lachlan,Carrigan,P,SO,0,6-3,205,80,Melbourne Victoria,Australia

@@ -1,0 +1,70 @@
+# Austin Peay 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Chris,Parson,QB,JR,0,5-11,210,79,Brentwood,Tennessee
+9,Matthew,Wilson,QB,SO,0,6-0,215,60,Rock Hill,South Carolina
+4,Karson,Gordon,QB,SO,0,6-1,180,60,Missouri City,Texas
+11,Courtland,Simmons,HB,JR,0,5-11,206,70,Madison,Tennessee
+6,Kaden,Williams,HB,JR,0,5-7,181,67,Thibodaux,Louisiana
+26,Corey,Richardson,HB,JR,0,5-8,175,62,Fayetteville,Georgia
+10,Isaiah,Groves,HB,FR,0,5-11,198,61,Cross Plains,Tennessee
+31,Robert,Bailey,HB,SR,0,5-10,212,60,Shelbyville,Tennessee
+19,Marvin,Sims,WR,SR,0,5-11,180,79,Miami,Florida
+15,Denver,Harper,WR,FR,0,5-8,161,74,Fort Mitchell,Alabama
+8,Jaden,Robinson,WR,JR,0,6-1,205,68,Santa Rosa Beach,Florida
+7,Nate,Garnett Jr.,WR,SR,0,5-8,167,61,Auburndale,Florida
+17,Chance,Fitzgerald,WR,JR,0,6-1,196,61,Nashville,Tennessee
+82,Xzavier,Webber,WR,FR,0,5-9,180,61,West Point,Mississippi
+81,Isaac,Kareem-Maman,WR,FR,0,5-10,177,60,Lawrenceville,Georgia
+85,Jabari,Cathey,WR,JR,0,6-1,190,60,Nashville,Tennessee
+22,Braylon,Harmon,WR,SO,0,5-8,183,60,Sevierville,Tennessee
+13,Jackson,Head,TE,SR,0,6-1,231,72,Woodstock,Georgia
+89,Ben,Marshall,TE,JR,0,6-4,239,64,Murfreesboro,Tennessee
+86,Nate,Weyand,TE,JR,0,6-2,239,62,Austin,Texas
+80,Julien,Randolph III,TE,JR,0,6-4,227,62,Purcellville,Virginia
+55,Kenneth,Smith Jr,LT,SR,0,6-6,309,70,San Antonio,Texas
+79,Obadiah,Obasuyi,LT,JR,0,6-6,319,67,Alpharetta,Georgia
+72,Joshua,Sales Jr.,LG,SR,0,6-5,300,77,South Bend,Indiana
+69,Solomon,Ortiz,LG,SR,0,6-3,298,68,Phoenixville,Pennsylvania
+56,Jeff,Burton,C,SR,0,6-3,300,69,Detroit,Michigan
+62,Stratton,Smith,C,SR,0,6-1,289,68,Oxford,Mississippi
+74,Saidou,Ba,RG,SR,0,6-4,305,70,Memphis,Tennessee
+77,Zak,Bowden,RG,SR,0,6-3,272,67,Chicago,Illinois
+71,Kyler,Gibson,RT,SR,0,6-5,301,69,Munford,Alabama
+73,Joshua,Miller,RT,JR,0,6-4,313,67,Richmond,Virginia
+12,Kelton,Crisp,LE,SO,0,6-1,233,78,Gallatin,Tennessee
+11,Demoris,Jenkins,LE,JR,0,6-3,257,68,Huntersville,North Carolina
+33,Joshua,Lloyd,LE,SO,0,6-1,239,63,Pompano Beach,Florida
+18,David,Portu,RE,SR,0,6-2,246,79,Fort Myers,Florida
+81,Malik,Denkins,RE,SR,0,6-1,239,73,Cincinnati,Ohio
+7,Kendyle,Ball,RE,SR,0,6-1,236,64,Nashville,Tennessee
+13,Kendal,Howard,RE,SO,0,6-3,245,62,Roanoke,Virginia
+93,RJ,Jackson,DT,SO,0,6-0,280,73,Detroit,Michigan
+45,Al,Sandifer,DT,SR,0,6-0,273,70,Greenwood,Mississippi
+8,Chris,Brown,DT,SR,0,5-11,283,68,Mcdonough,Georgia
+51,Antori,Hamilton,DT,JR,0,5-10,298,67,Knoxville,Tennessee
+98,Makendy,Jean,DT,JR,0,6-2,295,61,Naples,Florida
+29,Canaan,Williams,LOLB,SR,0,6-0,218,72,Waldorf,Maryland
+38,Rase,Jones,LOLB,JR,0,6-0,224,61,Laurel,Mississippi
+34,Eli,Jones,MLB,SR,0,6-1,245,77,Knoxville,Tennessee
+23,Keith,Charney,MLB,SR,0,6-1,228,69,Windber,Pennsylvania
+32,Robert,Lee,MLB,FR,0,5-11,225,61,Wildwood,Florida
+39,Jason,Grier Jr,MLB,FR,0,6-1,224,61,Cartersville,Georgia
+42,Kingston,Johnson,MLB,FR,0,6-1,209,61,Olena,Ohio
+14,Jefferson,Desca,ROLB,SR,0,6-1,231,72,Ottawa,Canada
+43,Xavier,Ellison,ROLB,JR,0,6-1,222,61,Queens,New York
+5,Justin,Wimpye,CB,SR,0,5-10,160,75,Cincinnati,Ohio
+26,Ta'Ron,Haile,CB,SO,0,6-1,183,73,Millville,New Jersey
+6,Deandre,Creary,CB,SR,0,5-10,171,71,Marietta,Georgia
+15,Tywan,Royal,CB,SR,0,6-0,178,70,Norcross,Georgia
+20,Luke,Williams,CB,SO,0,5-10,165,67,Naperville,Illinois
+9,Quan,Peterson,CB,SR,0,6-0,186,66,Rock Hill,South Carolina
+28,Jahvi,Jarmon,CB,FR,0,5-11,171,65,Cincinnati,Ohio
+36,Caleb,King,CB,SR,0,5-11,185,63,Selma,Texas
+19,Ja,Payton,CB,JR,0,5-10,184,62,Gulfport,Mississippi
+3,Markell,Redding,FS,JR,0,5-11,188,77,Pensacola,Florida
+4,Caleb,Merritt,FS,SR,0,6-0,188,74,St. Louis,Missouri
+48,Brock,Adams,FS,FR,0,5-11,193,61,Mableton,Georgia
+22,Trevor,Hardy,SS,SR,0,6-1,188,76,Alabaster,Alabama
+41,Kahlil,Tate,SS,JR,0,6-0,192,62,Chicago,Illinois
+36,Hamilton,DiBoyan,K,JR,0,5-11,177,76,Alpharetta,Georgia
+49,Logan,Leftrick,P,SR,0,5-11,213,72,Springfield,Tennessee

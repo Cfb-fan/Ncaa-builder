@@ -1,0 +1,70 @@
+# North Dakota 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Jerry,Kaminski,QB,SR,0,6-2,213,78,Sun Prairie,Wisconsin
+8,Javance,Johnson,QB,SR,0,6-4,215,61,Oakland,California
+15,Jack,Sulik,QB,JR,0,6-5,221,61,Burlington,Wisconsin
+6,Charles,Langama,HB,SO,0,5-8,204,75,Maple Grove,Minnesota
+4,Matt,Lawson,HB,JR,0,5-10,198,71,Hoffman Estates,Illinois
+31,Griffin,Broderick,HB,SO,0,6-0,233,62,Minot,North Dakota
+21,Colton,Brunell,HB,JR,0,6-0,215,62,Columbus,Wisconsin
+24,Tyler,Zdon,HB,FR,0,5-8,190,59,Fox Lake,Illinois
+2,Deng,Deng,WR,JR,0,6-4,224,81,Tokio,North Dakota
+11,Cameron,Weir,WR,SO,0,5-9,163,74,Fort Lauderdale,Florida
+5,Korey,Tai,WR,SR,0,5-11,185,73,Glen Ellyn,Illinois
+88,Sam,Strandell,WR,SR,0,6-3,221,66,Grand Forks,North Dakota
+3,Caleb,Goodloe,WR,JR,0,6-1,202,64,St. Petersburg,Florida
+83,Vuciri,Hakim,WR,SR,0,6-4,207,61,Fargo,North Dakota
+13,Kristen,Hoskins,WR,SR,0,5-9,168,61,Alexandria,Minnesota
+9,Maurice,Densmore Jr.,WR,JR,0,5-11,188,61,Chicago,Illinois
+14,Jimmie,Maxson III,WR,SO,0,6-4,209,61,Crete,Illinois
+81,Hunter,Kallstrom,TE,JR,0,6-4,250,69,Kerkhoven,Minnesota
+84,Nathan,Hromadka,TE,SO,0,6-6,235,66,Maple Grove,Minnesota
+40,Haydn,Stay,TE,SR,0,6-4,267,65,Princeton,Minnesota
+80,Watson,Hafer,TE,SR,0,6-4,238,65,West Plains,Missouri
+67,Liam,Becher,LT,SR,0,6-7,317,74,Iowa City,Iowa
+77,Mark,Bussan,LT,JR,0,6-7,323,67,Prairie City,Iowa
+76,Ayden,Teeter,LG,SR,0,6-6,320,71,Brownsville,Pennsylvania
+70,Matthew,Schoenecker,LG,SR,0,6-6,294,69,New Prague,Minnesota
+62,Ben,Buxa,C,SR,0,6-3,306,78,Lake Mills,Wisconsin
+72,William,Stobbe,C,JR,0,6-2,293,67,West Des Moines,Iowa
+51,Caleb,Olson,RG,SR,0,6-3,306,70,Fort Ransom,North Dakota
+63,Isaac,Cariveau,RG,JR,0,6-3,304,67,Detroit Lakes,Minnesota
+79,Trace,Thaden,RT,SR,0,6-7,306,78,Omaha,Nebraska
+74,Tyler,Thaden,RT,JR,0,6-6,295,67,Elkhorn,Nebraska
+0,Lance,Rucker,LE,SR,0,6-3,244,70,Omaha,Nebraska
+13,Kaden,Vig,LE,SR,0,6-6,275,67,Hallock,Minnesota
+19,Ty,Vig,LE,FR,0,6-6,236,62,Hallock,Minnesota
+94,Braden,Mohr,RE,SR,0,6-3,254,83,Farmington,Minnesota
+22,Brody,Thornton,RE,SO,0,6-5,245,67,Menomonie,Wisconsin
+15,Erick,Paye,RE,JR,0,6-4,258,65,Grand Forks,North Dakota
+99,Kylyn,Macklin,DT,SR,0,6-3,276,72,Cincinnati,Ohio
+75,Tyler,Henry,DT,SR,0,6-2,272,72,Houston,Texas
+97,Logyn,Eckheart,DT,SR,0,6-2,306,68,Glenwood,Iowa
+95,Kefa,Pereira,DT,SR,0,6-1,305,65,San Antonio,Texas
+61,Wyatt,Bell,DT,JR,0,6-3,301,62,Rogers,Minnesota
+7,Micheal,Devereaux,LOLB,SR,0,6-1,236,78,El Reno,Oklahoma
+10,Jakob,Starcevic,LOLB,FR,0,6-2,224,62,Kindred,North Dakota
+11,Ethan,Boll,MLB,SR,0,6-1,227,80,Crookston,Minnesota
+18,Mason,Miller,MLB,JR,0,6-2,235,63,Colorado Springs,Colorado
+36,Pierre,Allen Jr.,MLB,SO,0,6-2,224,62,Lincoln,Nebraska
+26,Jack,Vyhnalek,MLB,FR,0,6-3,215,61,Seward,Nebraska
+28,Jackson,Gronewold,MLB,FR,0,6-3,210,61,Farmington,Illinois
+34,Nate,Appleget,ROLB,FR,0,6-3,225,65,Lincoln,Nebraska
+43,Gabe,Anderson,ROLB,SO,0,6-3,229,62,Hinton,Iowa
+27,Grant,Noland,CB,SO,0,6-0,186,82,Kearney,Missouri
+12,Henry,Theobald,CB,JR,0,6-0,187,65,Sioux Falls,South Dakota
+14,Travis,Hines II,CB,JR,0,6-0,181,63,Papillion,Nebraska
+24,Jayden,Jones,CB,JR,0,5-11,188,62,Chicago,Illinois
+9,Tyler,Erkman,FS,SR,0,6-1,195,78,Lake Zurich,Illinois
+4,Evan,Kludt,FS,SO,0,6-3,189,75,Alexandria,Minnesota
+3,Jonnie,Wiltshire,FS,SR,0,5-11,190,71,Woodbridge,Virginia
+6,Mason,McFarland,FS,JR,0,5-10,198,66,Elk Grove,California
+31,Jy,Martin,FS,SR,0,5-10,190,65,Clover,South Carolina
+21,Marquis,Edmond,FS,SR,0,6-1,194,64,Baltimore,Maryland
+20,Ben,Kamara,SS,SR,0,6-4,200,76,Philadelphia,Pennsylvania
+8,Grant,Tylutki,SS,SO,0,5-9,190,74,Cold Spring,Minnesota
+5,Sam,Ostrenga,SS,JR,0,5-11,197,69,Sun Prairie,Wisconsin
+2,Avery,Dixon,SS,SR,0,6-1,201,66,Milwaukee,Wisconsin
+35,Avery,Scott,SS,SR,0,6-0,190,65,Newport News,Virginia
+37,Sawyer,Riffle,K,FR,0,6-1,205,66,Brainerd,Minnesota
+85,Luke,Silvernale,P,SR,0,6-0,201,72,Grand Rapids,Michigan

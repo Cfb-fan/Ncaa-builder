@@ -1,0 +1,75 @@
+# Miami (OH) 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Scoop Smith, Lynel Williams, Quintin Simmons, Braylon Isom, Toney Coleman Jr.
+# PR: Lynel Williams, Maleek Huggins, Scoop Smith, Braylon Isom, Toney Coleman Jr.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+16,David,McComb,QB,FR,2,6-4,220,80,Edmond,Oklahoma
+11,Drew,Bellisari,QB,FR,0,6-3,190,75,Columbus,Ohio
+6,Caleb,Heavner,QB,SR,2,6-2,220,69,Denison,Texas
+9,D'Shawntae,Jones,HB,SO,2,5-10,225,75,Cleveland,Ohio
+0,Rodney,Nelson,HB,JR,2,5-8,179,75,Owings,Maryland
+20,Cade,Yacamelli,HB,SR,2,6-0,219,67,Trafford,Pennsylvania
+21,Lazaro,Rogers,HB,SO,0,5-10,200,66,Fort Myers,Florida
+25,Ike,Steward,HB,FR,0,5-11,225,66,Muskegon,Michigan
+1,Maleek,Huggins,WR,SR,2,5-11,180,82,Bradenton,Florida
+8,Damarion,Witten,WR,SO,2,6-3,206,71,Cleveland,Ohio
+10,Lynel,Williams,WR,JR,2,5-9,177,70,University Park,Illinois
+24,Scoop,Smith,WR,FR,0,5-5,150,70,Pittsburgh,Pennsylvania
+18,Braylon,Isom,WR,SO,2,6-3,217,69,Saginaw,Michigan
+84,Tristan,Reed,WR,FR,0,6-5,180,66,Washington,Pennsylvania
+87,Leo,Scheidler,WR,SR,2,6-1,195,66,Lake Forest,Illinois
+3,Quintin,Simmons,WR,FR,2,6-1,170,66,Cincinnati,Ohio
+82,Andrew,Bjorson,WR,FR,2,6-1,205,66,Hinsdale Ill.,-
+15,Christian,Ross,TE,JR,2,6-4,225,71,Midland City,Alabama
+81,Brendan,Loftus,TE,FR,2,6-6,210,68,Glenview,Illinois
+89,Brayden,Boeing,TE,FR,2,6-5,231,66,Cincinnati,Ohio
+44,Noam,Butbul,TE,FR,2,6-0,224,66,Calabasas,California
+51,Eric,Smith,LT,SR,2,6-6,306,86,Fairmont,West Virginia
+71,Lucas,Barnes,LT,FR,2,6-8,304,68,Canton,Michigan
+77,Shaun,Shahu,LT,SR,2,6-7,305,66,Livonia,Michigan
+61,Andrew,Lowry,LG,JR,2,6-8,310,75,Newmarket Ontario,Canada
+73,Brandon,Lawhorn Moore,LG,SR,2,6-6,311,70,Vandergrift,Pennsylvania
+56,Mitchell,Butler,C,JR,2,6-4,290,75,Meridian,Mississippi
+55,Ayden,Annarino,C,FR,2,6-3,298,68,Pickerington,Ohio
+70,Jacob,Schorsch,RG,SO,2,6-5,300,75,Cincinnati,Ohio
+78,Devontae,Armstrong,RG,SO,2,6-5,314,68,Elyria,Ohio
+66,Dominik,Kosznicki,RG,FR,0,6-5,260,67,Clinton Township,Michigan
+54,Evan,Malcore,RT,SR,2,6-6,305,82,Sun Prairie,Wisconsin
+59,Mohamed,Bangoura,RT,FR,0,6-7,235,67,Westerville,Ohio
+58,Max,Hauck,RT,FR,0,6-3,290,65,Avon,Ohio
+20,Zhaiylen,Scott,LE,SO,2,6-1,240,83,Cedar Hill,Texas
+35,Tyler,Dikos,LE,JR,2,6-1,226,69,Westfield,Indiana
+5,Devin,Bell,LE,SO,2,6-1,236,68,Akron,Ohio
+43,Grant,Lyons,RE,SR,2,6-3,242,82,Cincinnati,Ohio
+32,James,Schott,RE,SR,2,6-4,246,69,Greenwood,Indiana
+49,Anthony,Ludington,RE,FR,2,6-4,234,66,Indianapolis,Indiana
+92,Roosevelt,Andrews III,DT,JR,2,6-1,255,86,Barberton,Ohio
+4,Brach,Rice,DT,SO,2,6-1,260,75,Covington,Kentucky
+52,Marcus,Moore,DT,JR,2,6-1,310,74,Massillon,Ohio
+99,OJ,Alexander,DT,SO,2,6-2,291,70,Scarborough Ontario,Canada
+97,William,Goodvine III,DT,SO,2,6-1,279,68,Westfield,Indiana
+96,Carmine,Orozco,DT,FR,2,6-4,308,67,South Bend,Indiana
+15,Blayne,Myrick,LOLB,SR,2,6-3,236,80,Fairhope,Alabama
+3,Malcolm,McCain,MLB,JR,2,6-1,230,86,Snellville,Georgia
+8,CJ,Young,MLB,JR,2,6-0,215,77,Strongsville,Ohio
+11,Brock,Uihlein,MLB,JR,2,6-1,226,73,Lake Forest,Illinois
+37,Vito,McConnell,MLB,FR,2,6-3,221,67,Massillon,Ohio
+33,Harrison,Brewster,MLB,FR,2,6-1,214,66,Delaware,Ohio
+14,Luke,Myers,ROLB,SR,2,6-1,215,69,Miamisburg,Ohio
+0,Amariyun,Knighten,CB,SR,2,6-0,174,86,Hollywood,Florida
+24,Mychal,Yharbrough,CB,SR,0,6-2,199,75,Belleville,Michigan
+21,Toney,Coleman Jr.,CB,JR,0,6-1,185,72,Eufaula,Alabama
+12,Kaleb,Martin,CB,JR,0,6-0,170,71,Cleveland,Tennessee
+25,Mitch,Bolden,CB,JR,2,6-0,206,68,West Chester,Ohio
+18,Isaiah,Rollins,CB,FR,2,6-0,172,67,Indianapolis,Indiana
+44,Jake,Britt,CB,FR,0,6-0,197,66,Cincinnati,Ohio
+1,Dillon,Tatum,FS,SR,2,5-11,210,75,Farmington Hills,Michigan
+26,Eli,Coppess,FS,SR,2,6-1,213,69,Pickerington,Ohio
+28,Leo,Colombi,FS,SO,2,6-3,213,66,Chardon,Ohio
+17,Ben,Minich,SS,JR,2,6-0,197,74,West Chester,Ohio
+13,Desmon,Yharbrough,SS,FR,2,6-3,207,70,Inkster,Michigan
+6,Jermaine,Agee,SS,SO,2,5-11,181,68,Cleveland,Ohio
+38,Kellan,McLaughlin,K,JR,2,5-10,174,70,Louisville,Kentucky
+31,Brady,Stidham,K,FR,0,5-10,170,68,Loveland,Ohio
+34,Pierse,Stainton,P,SR,2,6-1,190,76,Sarasota,Florida

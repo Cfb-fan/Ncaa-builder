@@ -1,0 +1,70 @@
+# San Diego 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Dom,Nankil,QB,SR,0,6-0,175,72,Chula Vista,California
+5,CJ,Ceron,QB,JR,0,6-0,185,59,Whittier,California
+10,Nathan,Brown,QB,SR,0,6-2,215,59,Pleasant Ridge,Michigan
+4,Adam,Criter,HB,SR,0,6-3,205,75,Downers Grove,Illinois
+0,Omar,Mbakwe,HB,SO,0,5-10,165,63,Coppell,Texas
+8,Zamar,Reese,HB,FR,0,5-11,188,60,San Marcos,California
+28,Robert,Tucker III,HB,SR,0,5-8,200,58,San Diego,California
+45,John,Lim,HB,SO,0,5-10,190,58,Cypress,California
+3,Elijah,Taylor,WR,SR,0,6-0,190,75,Phoenix,Arizona
+17,Cole,Monach,WR,SR,0,6-1,185,74,San Juan Capistrano,California
+81,Christopher,Hall,WR,JR,0,5-11,175,66,Redding,California
+22,Yosei,Takahashi,WR,SR,0,5-7,170,63,Osaka,-
+82,Luke,Morgan,WR,FR,0,6-0,190,60,Sammamish,Washington
+6,Alex,Whitman,WR,SR,0,6-2,195,59,London,-
+13,Casey,Carlesimo,WR,JR,0,6-2,185,59,Seattle,Washington
+80,Roan,Martinez,WR,JR,0,6-2,186,59,Tempe,Arizona
+12,Evan,Hiremath,WR,JR,0,6-0,185,59,X,-
+48,Carter,Pruitt,TE,JR,0,6-3,210,65,Phoenix,Arizona
+46,Travis,Plugge,TE,SR,0,6-5,230,62,Bakersfield,California
+14,Reid,Nicholson,TE,SO,0,6-5,190,60,Allen,Texas
+47,Nolan,Keeping,TE,SO,0,6-2,225,60,Carlsbad,California
+77,Mansfield,Owsley,LT,SR,0,6-8,315,68,Houston,Texas
+57,Rowan,McCain,LT,SO,0,6-8,310,63,Los Osos,California
+65,Taki,Dadiotis,LG,SR,0,6-2,280,67,Denver,Colorado
+59,Evan,Gaea,LG,SO,0,6-4,320,63,Stockton,California
+55,Maicah,Talavou,C,SR,0,6-2,290,67,Long Beach,California
+56,Falesalafai,Gatoloai,C,SO,0,6-2,320,63,Riverside,California
+66,Zane,Feltz,RG,SR,0,6-4,300,68,Fort Collins,Colorado
+62,Chase,Tepper,RG,JR,0,6-3,278,63,Houston,Texas
+78,Terry,Hou,RT,JR,0,6-4,285,65,Shanghai,-
+69,Niu,Lago'o,RT,JR,0,6-5,270,63,Lemoore,California
+88,Mason,Charles,LE,SO,0,6-4,240,64,Fillmore,California
+72,Jordan,Butcher,LE,FR,0,6-4,265,59,Ventura,California
+93,Shaun,Aletor,RE,JR,0,6-2,235,65,Goodyear,Arizona
+94,Jack,Hinchey,RE,JR,0,6-3,240,60,Modesto,California
+92,John,Ching,RE,FR,0,6-5,230,59,Portland,Oregon
+76,Sean,Scheck,DT,SR,0,6-3,260,70,Batavia,Illinois
+96,River,Abenroth,DT,JR,0,6-2,270,69,San Diego,California
+95,Jae'Von,Reels,DT,SR,0,6-1,280,65,San Jose,California
+97,Diezel,Hernandez,DT,SO,0,6-4,250,60,Murrieta,California
+90,Connor,Johnston,DT,SO,0,6-3,245,60,Grants Pass,Oregon
+7,Jack,Munro,LOLB,JR,0,6-0,200,65,Mission Viejo,California
+49,Cayden,Gibson,LOLB,JR,0,6-2,220,63,Chandler,Arizona
+42,Tim,Hays,MLB,SR,0,6-1,227,71,Concord,Massachusetts
+33,Nick,Felago,MLB,SR,0,6-2,235,63,Encinitas,California
+53,Jaden,Williams,MLB,JR,0,6-3,225,63,Mission Viejo,California
+28,Thomas,Bailey,MLB,FR,0,6-2,200,62,Rochester,New York
+12,Sadiq,Henry,MLB,JR,0,6-3,218,62,Los Angeles,California
+5,Nolan,Story,MLB,SO,0,6-0,210,61,Thousand Oaks,California
+58,Glenn,Baranoski,MLB,FR,0,6-2,218,60,Costa Mesa,California
+50,Joe,Bolder,ROLB,FR,0,6-0,200,65,Gardena,California
+44,David,Loch,ROLB,SR,0,6-2,220,63,Chicago,Illinois
+27,Ezekiel,Swayne,CB,SR,0,6-0,175,69,Fresno,California
+1,Josiah,Estes,CB,JR,0,5-10,170,66,Austin,Texas
+20,CJ,Castille,CB,SO,0,5-11,180,62,Eastvale,California
+24,Khalil,Cueva,CB,JR,0,6-0,180,61,Inglewood,California
+2,Doug,Williams,CB,JR,0,5-9,180,61,Hollywood Hills,California
+29,Johnathan,Guerrero,CB,JR,0,5-10,165,60,Concord,California
+25,Guse,Shelp,CB,JR,0,5-10,170,60,Littleton,Colorado
+6,Ruben,Lopez,FS,SR,0,6-0,180,76,Mission Viejo,California
+23,Dillon,Kellner,FS,JR,0,5-11,170,69,Honolulu,Hawaii
+16,Thomas,Nunes,FS,JR,0,6-2,200,62,Salinas,California
+8,Aydan,Corrales,FS,SR,0,6-1,180,61,Fullerton,California
+0,Ian,Harrison,SS,JR,0,6-1,185,71,Bakersfield,California
+21,Dylan,Eads,SS,SO,0,6-1,185,63,X,-
+37,Michael,Roni,SS,SO,0,6-1,205,61,Sammamish,Washington
+43,Mateo,De La Torre,K,FR,0,5-8,185,64,Hailey,Idaho
+41,Emiliano,Salazar,P,JR,0,6-1,170,62,Orange,California

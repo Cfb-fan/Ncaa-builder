@@ -1,0 +1,70 @@
+# Miss. Valley State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Josh,Brown,QB,JR,0,6-3,205,59,Bainbridge,Georgia
+2,Jordon,Davis,QB,JR,0,5-7,198,54,Missouri City,Texas
+15,Clayton,Carimbocas,QB,FR,0,6-4,205,53,Toronto,Canada
+4,Dezmond,Ray,HB,JR,0,5-9,197,59,Itta Bena,Mississippi
+5,Norman,Taylor,HB,SO,0,5-11,197,57,New Orleans,Louisiana
+9,Carter,James,HB,SR,0,6-0,215,57,Columbus,Ohio
+36,JaKobe,McKinnie,HB,FR,0,5-10,215,53,Campbellton,Florida
+34,Leland,Valentine,HB,FR,0,6-2,197,52,Clearwater,Florida
+3,Caleb,Brownlow,WR,SO,0,5-9,185,60,Greenwood,Mississippi
+13,Mekhi,Penix,WR,JR,0,6-4,200,58,Tampa,Florida
+14,Christian,Bond,WR,SR,0,6-0,185,57,Harlem,New York
+80,Nicholas,Buggs,WR,FR,0,5-9,185,56,Smyrna,Georgia
+83,Javon,Buckley,WR,SR,0,5-10,160,55,Deridder,Louisiana
+19,Dewayne,Mosley Jr.,WR,JR,0,6-1,185,54,Memphis,Tennessee
+6,Kobe,Pierce,WR,JR,0,6-0,185,54,Laurel,Mississippi
+84,Jackson,Hampton,WR,FR,0,6-4,185,54,Maumelle,Arkansas
+81,Montrell,Conner,WR,FR,0,5-9,185,54,Monroe,Louisiana
+82,Jaylen,King,TE,FR,0,6-2,235,63,Milledgeville,Georgia
+0,Martez,Williams,TE,SR,0,6-5,235,57,Clarksdale,Mississippi
+77,Chris,Laney,LT,JR,0,6-8,300,61,Cleveland,Mississippi
+64,CJ,Francis,LT,FR,0,6-5,300,56,Winchester,Tennessee
+72,Jermarie,Dumas,LG,SR,0,6-2,340,64,San Jose,California
+73,Joshua,Vaughan,LG,FR,0,6-2,300,56,Atlanta,Georgia
+74,Kristen,Miller,C,SR,0,5-11,300,63,Memphis,Tennessee
+65,Dat,Nguyen,C,JR,0,6-0,295,60,Deerfield Beach,Florida
+55,Landon,Brown,RG,SR,0,6-2,300,65,Indianola,Mississippi
+54,Walker,Thompson,RG,JR,0,6-0,300,60,Amory,Mississippi
+52,Marcus,McDaniel,RT,JR,0,6-3,300,63,Belzoni,Mississippi
+75,Dondiago,Collins,RT,JR,0,6-2,300,60,Laurel,Mississippi
+58,Hollis,Sams,LE,JR,0,6-3,265,64,Tallahassee,Florida
+98,Derrick,Taylor,LE,SR,0,6-4,240,57,Philadelphia,Pennsylvania
+91,PJ,McDonald,LE,SR,0,6-5,240,56,Metairie,Louisiana
+92,Deondri,Clark,RE,SR,0,6-2,230,65,Lakeland,Florida
+38,Phillip,Jackson,RE,SO,0,6-2,265,59,Macclenny,Florida
+45,Ellis,Mckneely,RE,SR,0,6-2,240,56,Zachary,Louisiana
+96,Owen,Summers,RE,FR,0,6-2,240,55,Atlanta,Georgia
+48,Christ,Kore,DT,JR,0,6-0,265,62,Grayson,Georgia
+94,Vashun,Turner,DT,JR,0,6-2,265,61,Indianola,Mississippi
+99,David,Jones,DT,SR,0,6-1,425,57,Augusta,Georgia
+19,Kamsi,Arinze,LOLB,SR,0,6-3,204,68,Dallas,Texas
+30,Joel,Queisser,LOLB,FR,0,6-2,220,60,Hilden,-
+4,Javieane,Stevens,MLB,JR,0,5-11,220,73,Fort Myers,Florida
+8,Douglas,Franklin,MLB,SR,0,6-1,220,60,Cleveland,Mississippi
+44,Byron,Keys,MLB,SR,0,6-3,220,58,Sardis,Mississippi
+51,Jaquez,Estera,MLB,FR,0,5-10,220,57,Brandon,Florida
+32,Amar'e,Pam,MLB,SR,0,6-1,220,56,Hollandale,Mississippi
+6,Chauncey,Warren,MLB,SO,0,6-0,220,56,Tallahassee,Florida
+15,Seth,Scott,MLB,SR,0,5-10,220,56,Dallas,Texas
+5,Derrick,Sinegal Jr.,MLB,SR,0,6-0,230,56,Lafayette,Louisiana
+59,Ahmud,Moses,MLB,SO,0,5-11,220,55,Columbia,Mississippi
+11,Jusden,Culpepper,ROLB,SO,0,6-1,215,62,Sandersville,Georgia
+28,Anthony,Brown,ROLB,SR,0,6-0,220,59,Yazoo City,Mississippi
+2,Jamari,Stokes,CB,SO,0,6-0,185,69,Quincy,Florida
+7,Malek,Jackson,CB,SR,0,6-1,185,67,Tallahassee,Florida
+1,Joey,Davis,CB,JR,0,6-1,180,66,New Orleans,Louisiana
+0,Will,Hawkins,CB,JR,0,5-10,160,64,Lithonia,Georgia
+22,Tyrell,Johnson,CB,FR,0,6-0,180,62,New Orleans,Louisiana
+3,Cole,McKinney,CB,SR,0,6-1,180,59,Lithonia,Georgia
+16,Donavin,Green,CB,SR,0,6-0,180,58,Yazoo City,Mississippi
+33,Nicholas,DiGerolamo,CB,SO,0,5-9,185,56,New Orleans,Louisiana
+24,Sian,John,CB,FR,0,6-1,185,56,Bethlehem,Georgia
+21,Kavion,Yancey,CB,SO,0,6-3,185,55,Memphis,Tennessee
+20,Jonathan,Nicholson,FS,SR,0,5-10,185,62,Straight Bayou,Mississippi
+17,Jonathon,Brown,FS,SO,0,6-1,192,57,Bainbridge,Georgia
+29,Amir,Williams,SS,SR,0,5-8,185,59,Greenwood,Mississippi
+26,Mahkeil,Shuler,SS,SO,0,6-2,185,57,Atlanta,Georgia
+85,Luka,Sari,K,SR,0,6-3,185,63,Zrenjanin,-
+46,Nick,Stephens,P,SR,0,6-1,195,66,Atlanta,Georgia

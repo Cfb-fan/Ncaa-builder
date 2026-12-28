@@ -1,0 +1,75 @@
+# UAB 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Bam McReynolds, KJ Daniels, EJ Reid, Ja'Vin Simpkins, Kaleb Brown
+# PR: Ty Mims, CD Gill, EJ Reid, Kaleb Brown, KJ Daniels
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Ryder,Burton,QB,JR,2,6-2,200,69,Springville,Utah
+16,Nate,Rogers,QB,SO,2,5-10,190,68,Wetumpka,Alabama
+11,Adrian,Posse,QB,SO,2,6-4,215,67,Miami,Florida
+2,Rod,Robinson II,HB,JR,2,6-1,235,82,San Diego,California
+3,Bam,McReynolds,HB,SR,2,5-7,190,73,Mobile,Alabama
+7,Ja'Vin,Simpkins,HB,JR,2,5-9,185,68,Miami,Florida
+28,JR,Mosley,HB,FR,0,5-10,210,66,Hoover,Alabama
+30,Amari,Brundidge,HB,SO,2,6-0,225,66,Birmingham,Alabama
+10,Marquise,Collins,HB,JR,2,5-9,210,66,Bryan,Texas
+1,CJ,Smith,WR,SR,2,6-3,205,72,Apopka,Florida
+0,Ty,Mims,WR,SR,2,5-9,185,71,Bay Minette,Alabama
+4,EJ,Reid,WR,SO,2,5-10,180,70,Woodbridge,Virginia
+8,Kaleb,Brown,WR,SR,2,5-10,200,66,Chicago,Illinois
+6,KJ,Daniels,WR,SO,2,5-10,170,66,Franklinton,Louisiana
+9,AJ,Johnson,WR,SR,2,6-3,205,66,New Orleans,Louisiana
+13,CD,Gill,WR,FR,2,5-7,160,66,Saraland,Alabama
+17,Brogan,McNab,WR,FR,0,5-11,190,66,Melbourne,Florida
+80,Malik,Muhammad,WR,SO,2,6-1,205,66,Birmingham,Alabama
+44,Scott,Isacks,TE,SR,2,6-4,250,71,Metairie,Louisiana
+85,Antonio,Ferguson,TE,JR,2,6-3,235,67,Apopka,Florida
+87,Sean,Persson,TE,SO,2,6-5,245,66,Spanish Fork,Utah
+40,Brayden,Johnson,TE,SO,2,6-2,265,66,Elba,Alabama
+77,Keyon,Cox,LT,JR,2,6-5,305,75,Phenix City,Alabama
+71,Kyrik,Mason,LT,SR,2,6-4,305,70,Columbia,Maryland
+70,Amos,Talalele,LT,JR,2,6-4,380,66,Santa Clara,California
+66,Donovan,Lawrence,LG,FR,2,6-5,350,74,Dacula,Georgia
+59,Jaden,Ligon,LG,SO,2,6-5,340,69,LaGrange,Georgia
+68,Adam,Lepkowski,C,SR,2,6-3,300,76,Hoover,Alabama
+64,Cooper,Young,C,JR,2,6-4,310,70,Downingtown,Pennsylvania
+69,Kade,Martin,C,SO,2,6-4,310,68,Turssville,Alabama
+75,Calib,Perez,RG,SR,2,6-5,315,76,Pearland,Texas
+74,Barry,Walker,RG,SO,2,6-6,325,69,Cordele,Georgia
+57,Aidan,Platt,RG,FR,2,6-3,305,67,Auburn,Alabama
+51,Payton,Kirkland,RT,JR,2,6-6,315,75,Orlando,Florida
+55,Barrett,Maddox,RT,JR,2,6-6,325,70,Clinton,Tennessee
+79,Samuel,Riddy,RT,SO,2,6-5,330,68,North Charleston,South Carolina
+17,Tylin,Jackson,LE,JR,2,6-4,255,82,Federal Way,Washington
+7,Blanche,Gold,LE,SR,2,6-2,240,69,Springdale,Maryland
+15,Elijah,Hall,LE,SR,2,6-3,255,66,Shelby,North Carolina
+4,Marlin,Dean,RE,SR,2,6-5,240,88,Elberton,Georgia
+59,Chris,Burge,RE,SO,2,6-3,250,68,Leeds,Alabama
+58,J'Quan,Mason,RE,SO,2,6-4,240,65,McCalla,Alabama
+29,Cam,Cunningham,DT,SR,2,6-1,325,75,Portage,Michigan
+90,Chris,Spencer,DT,SR,2,6-5,290,75,Burgaw,North Carolina
+52,Sterling,Sanders,DT,FR,2,6-5,305,69,Blythewood,South Carolina
+99,Raymond,Macias,DT,SO,2,6-1,310,68,Le Puente,California
+56,Myles,Cook,DT,SO,2,6-2,285,67,Madison,Alabama
+9,Noah,Nelson,DT,SR,2,6-5,295,66,Atlanta,Georgia
+3,Ike,Esonwune,LOLB,JR,2,6-1,225,80,Manor,Texas
+35,Muaaz,Byard,MLB,SR,2,6-2,230,82,Hyattsville,Maryland
+14,Mantrez,Walker,MLB,FR,2,6-1,230,67,Buford,Georgia
+43,Braxtyn,Davies,MLB,FR,2,6-0,210,66,Newman,Georgia
+33,Braden,Sullivan,ROLB,SR,0,6-2,245,70,New Smyrna Beach,Florida
+5,Delvon,Gulley,CB,JR,0,6-1,190,86,Saraland,Alabama
+11,Anta'Veon,McKenzie,CB,JR,2,6-1,195,74,Stockton,California
+1,Darrell,Sweeting,CB,JR,2,6-0,185,74,North Palm Beach,Florida
+21,Draden,Fullbright,CB,FR,2,5-11,175,72,Fort Worth,Texas
+6,Que,Billingsley,CB,JR,2,6-0,190,69,Phenix City,Alabama
+2,Guylijah,Theodule,CB,JR,0,6-2,175,68,Miami,Florida
+36,Chimenum,Ajinwo,CB,FR,0,5-11,185,66,Pelham,Alabama
+13,Jeremiah,Jordan,FS,SR,2,6-2,205,80,Cordova,Tennessee
+10,Kris,Wokomah,FS,SO,2,6-0,190,68,Arlington,Texas
+28,Daimir,Hicks,FS,FR,0,5-11,180,66,Springfield,Georgia
+0,Jo'Tavion,Pierce,SS,FR,2,6-2,210,86,Montgomery,Alabama
+24,Diezel,Wilkinson,SS,JR,0,6-0,200,68,Spokane,Washington
+37,Love,Kirby,SS,SO,2,5-11,195,66,Anniston,Alabama
+39,Jonah,Delange,K,SR,0,6-0,170,80,Mobile,Alabama
+35,Owen,Simpson,K,SO,0,6-1,190,68,Birmingham,Alabama
+46,Oliver,Straw,P,SR,2,6-2,210,78,Melbourne Victoria,Australia

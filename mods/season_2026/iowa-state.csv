@@ -1,0 +1,75 @@
+# Iowa State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Cameron Pettaway, Carson Robbins, Omari Hayes, Cody Jackson, Dominic Overby
+# PR: Aiden Flora, Omari Hayes, Cody Jackson, Dominic Overby, Seth Johnson
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Jaylen,Raynor,QB,SR,0,6-1,208,83,Winston-Salem,North Carolina
+6,Zane,Flores,QB,SO,2,6-3,215,73,Gretna,Nebraska
+16,Wyatt,Bohm,QB,JR,2,6-4,220,67,Mahomet,Illinois
+21,Aiden,Flora,HB,SO,2,6-0,195,93,Adel,Iowa
+39,AJ,Petersen,HB,JR,2,6-1,225,79,Long Grove,Iowa
+41,Rylan,Barnes,HB,JR,2,6-3,230,74,Britt,Iowa
+0,Cameron,Pettaway,HB,SO,2,5-10,190,73,Farmington Hills,Michigan
+3,Arnold,Barnes III,HB,SR,0,5-10,220,71,New Orleans,Louisiana
+13,Jamal,Polite Jr.,WR,FR,0,5-11,185,76,Beaufort,Texas
+89,Ty,Claiborne,WR,SR,2,6-2,215,75,Lenexa,Kansas
+9,Omari,Hayes,WR,SR,2,5-9,175,75,Sarasota,Florida
+2,Cody,Jackson,WR,SR,2,6-0,190,73,Richmond,Texas
+11,Dominic,Overby,WR,SO,2,6-5,200,72,West Jordan,Utah
+12,Braden,Goellner,WR,SR,2,6-5,200,71,St. Charles,Missouri
+23,Carson,Robbins,WR,SO,2,6-0,187,71,Altoona,Iowa
+83,Sam,Zelenovich,WR,FR,2,6-1,197,71,Altoona,Iowa
+4,Carter,Pabst,WR,SO,0,6-1,200,69,Wichita,Kansas
+37,Vince,Benetti,TE,JR,2,6-4,245,76,Adel,Iowa
+19,Tyler,Fortenberry,TE,SR,2,6-5,245,72,Brookhaven,Mississippi
+88,Christian,Greenlaw,TE,JR,2,6-5,245,69,Newport News,Virginia
+45,Gavin,Proudfoot,TE,SR,2,6-7,305,69,Dresbach,Minnesota
+79,Jake,Taylor,LT,SR,2,6-6,310,80,Las Vegas,Nevada
+71,Gabriel,Greenlee,LT,SR,2,6-7,300,75,Ames,Iowa
+62,Braden,Simonsen,LT,SR,2,6-3,290,69,Ankeny,Iowa
+68,Makai,Sat,LG,JR,2,6-2,335,80,Santa Maria,California
+78,DeAndre,Carter,LG,SO,2,6-5,345,73,Temecula,California
+63,Braden,Smith,C,SO,2,6-4,310,79,Franklin,Texas
+54,Cade,Myer,C,SR,2,6-2,295,72,Frisco,Texas
+72,Austin,Barrett,RG,JR,2,6-6,315,80,St. Charles,Illinois
+55,Trevor,Bindel,RG,FR,2,6-4,310,72,Liberty,Missouri
+51,Maasai,King,RT,JR,2,6-4,310,80,Camden,New Jersey
+65,Garret,Rutledge,RT,SO,2,6-7,310,73,Council Bluffs,Iowa
+56,Colin,Amick,RT,SO,2,6-6,305,70,Sammamish,Washington
+88,Isaac,Terrell,LE,SR,0,6-2,255,79,Lehi,Utah
+93,Jack,Janikowski,LE,JR,2,6-2,255,74,Fallbrook,California
+92,Caden,Crawford,LE,SR,2,6-4,251,71,Lansing,Kansas
+98,Malaki,Ta'ase,RE,JR,0,6-2,265,79,Mesa,Arizona
+91,Blake,Hawkins,RE,SO,2,6-4,235,73,Gretna,Nebraska
+44,Trey,Verdon,RE,FR,2,6-1,245,70,Hamilton,Ohio
+0,Zaimir,Hawk,DT,JR,2,6-4,303,79,Hillside,New Jersey
+99,Bryson,Lamb,DT,SR,2,6-2,295,79,Bellingham,Washington
+55,Jace,Gilbert,DT,SO,2,6-5,270,79,Waukesha,Wisconsin
+97,Max,Baloun,DT,SR,2,6-6,293,74,Redfield,South Dakota
+89,Donovan,Fitzmaurice,DT,SO,0,6-3,284,71,St. Louis,Missouri
+34,Beau,Goodwin,LOLB,JR,0,6-3,221,79,Kingsley,Iowa
+36,Bradley,Esser,LOLB,FR,0,6-2,205,69,Sioux Falls,South Dakota
+7,Sullivan,Schlimgen,MLB,SO,0,6-1,220,90,Sioux Falls,South Dakota
+10,Carson,Willich,MLB,SR,2,6-1,220,79,Blue Springs,Missouri
+40,Landon,Kalsbeck,MLB,FR,0,6-2,217,70,Littleton,Colorado
+31,Montreze,Smith Jr.,MLB,SO,2,5-11,214,70,Carrollton,Georgia
+16,Malcolm,Jones,MLB,SR,2,6-1,219,69,Camilla,Georgia
+11,Willie,Breland III,ROLB,JR,0,6-2,218,75,Wiggins,Mississippi
+8,Tristan,Exline,ROLB,SR,0,6-1,220,69,China Springs,Texas
+1,Keyon,Washington,CB,JR,2,6-1,190,79,Waldorf,Maryland
+18,David,Coffey,CB,SO,2,6-1,190,78,Chicago,Illinois
+3,Seth,Johnson,CB,SO,2,5-10,180,78,Frisco,Texas
+9,Jaheim,Singletary,CB,SR,2,6-2,201,74,Jacksonville,Florida
+5,Beni,Ngoyi,CB,JR,2,6-4,193,73,Lincoln,Nebraska
+26,Tyrone,Cotton III,CB,FR,2,6-1,178,72,Chicago,Illinois
+29,Toe,Sanders,CB,FR,0,6-2,185,68,New Orleans,Louisiana
+21,Duhron,Goodman,FS,SR,2,6-0,193,79,Pacoima,California
+4,Micah,Harper,FS,SR,2,5-10,189,71,Chandler,Arizona
+33,Brady,Hummel,FS,FR,0,6-0,185,70,Jamestown,North Dakota
+6,Drew,Surges,SS,JR,2,6-1,203,79,Chicago,Illinois
+24,Brody,Miller,SS,FR,2,6-1,186,73,Shakopee,Minnesota
+19,Eddie,Lemos,SS,SR,2,5-10,187,71,Loveland,Colorado
+97,Kyle,Konrardy,K,JR,2,6-1,204,78,Dubuque,Iowa
+98,Adlai,Lounsbury,K,FR,2,6-4,200,71,Van Meter,Iowa
+99,Jonah,DuPont,P,SO,2,5-11,200,78,Cedar Rapids,Iowa

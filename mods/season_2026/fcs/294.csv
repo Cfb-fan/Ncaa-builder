@@ -1,0 +1,70 @@
+# South Carolina State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Ronnie,Robinson,QB,JR,0,6-1,200,68,Charlotte,North Carolina
+18,Javion,Martin,QB,SO,0,6-2,190,60,Sumter,South Carolina
+17,Simon,Lopez,QB,SO,0,6-2,180,60,Mesa,Arizona
+1,Mason,Pickett-Hicks,HB,SO,0,5-8,162,73,Rock Hill,South Carolina
+30,Ricorian,Brown,HB,FR,0,5-11,190,67,Lancaster,South Carolina
+0,Josh,Shaw,HB,SR,0,5-11,220,66,Hannah,South Carolina
+10,Tyler,Smith,HB,SR,0,5-10,190,64,Gaffney,South Carolina
+21,Julian,Milligan,HB,JR,0,6-1,220,62,Columbia,South Carolina
+80,DJ,Maultsby,WR,SO,0,6-1,185,74,Melbourne,Florida
+11,Malaqhi,Jones,WR,JR,0,6-1,190,72,Tampa,Florida
+2,Troy,Hillman,WR,JR,0,5-11,185,69,Miami,Florida
+4,Shamontae,Burgess,WR,SR,0,5-10,175,64,Lake City,South Carolina
+5,Darius,Thompson,WR,SR,0,6-2,190,64,Plainfield,New Jersey
+84,Jahzae,Kimbrough,WR,JR,0,5-10,190,64,Roanoke,Virginia
+9,Malik,Brightwell,WR,SO,0,5-8,161,62,Covington,Georgia
+82,Elijah,Baesa,WR,JR,0,6-1,175,61,Dallas,Texas
+6,Zaivan,Offord,WR,JR,0,5-11,170,61,Forest Acres,South Carolina
+44,Martavious,Collins,TE,JR,0,6-4,258,67,Rome,Georgia
+8,Nicolas,Brown,TE,JR,0,6-2,218,65,Kingstree,South Carolina
+43,John,Grant,TE,SR,0,6-4,210,63,Charleston,South Carolina
+45,Jabari,Rone,TE,JR,0,6-3,250,63,Fayetteville,North Carolina
+81,Evan,Phillips,TE,SO,0,6-4,235,62,Graniteville,South Carolina
+51,Moses,Umoren,LT,SR,0,6-5,285,69,Columbus,Georgia
+54,Woody,Celucien,LT,SO,0,6-5,315,65,Miami,Florida
+71,Tyrone,Julot,LG,JR,0,6-3,290,69,Brooklyn,New York
+65,Kanaan,Ligons,LG,JR,0,6-4,310,67,Batesburg,South Carolina
+50,James,Reddick II,C,SR,0,6-2,307,72,Fort Valley,Georgia
+55,Kiande,Marsh,C,SO,0,6-1,320,65,Charlotte,North Carolina
+60,Mykel,Reed,RG,JR,0,6-2,315,68,Baxley,Georgia
+77,Isaac,Filsaime,RG,JR,0,6-3,270,65,West Palm Beach,Florida
+73,Roger,Smith,RT,SR,0,6-4,330,70,Maple Heights,Ohio
+72,Jayvier,Frazier,RT,JR,0,6-5,310,67,Richmond,Virginia
+15,Jayden,Fuller,LE,JR,0,6-0,252,74,Aiken,South Carolina
+14,Marion,Smokes,LE,JR,0,6-1,265,62,DeLand,Florida
+41,Omari,Davis,LE,JR,0,6-2,200,62,Clover,South Carolina
+9,Jordan,Dollard,RE,JR,0,6-5,235,75,Greensboro,North Carolina
+0,Joshua,Barker,RE,SR,0,5-9,225,71,Kennesaw,Georgia
+16,Javon,Beckford,RE,SO,0,6-2,228,62,Atlanta,Georgia
+7,Ka Von,Chisolm,DT,JR,0,6-5,290,80,Estill,South Carolina
+11,Myles,Dixon,DT,SO,0,6-3,290,70,Holly Hill,South Carolina
+99,KB,Bonds,DT,JR,0,6-3,285,66,Lexington,Georgia
+95,Miles,Wilson,DT,FR,0,6-1,300,62,Rock Hill,South Carolina
+98,Elijah,Williams,DT,JR,0,6-2,275,62,Tallahassee,Florida
+12,Marquis,Lane-Owens,LOLB,JR,0,6-1,220,71,Keller,Texas
+17,Zanjerry,Dunham,LOLB,SR,0,6-2,225,66,Chester,South Carolina
+6,Jadin,Jones,MLB,SR,0,6-3,200,72,Kingsland,Georgia
+10,Jordan,Franklin,MLB,JR,0,6-2,205,68,Waynesboro,Georgia
+40,Jaheim,Rose,MLB,JR,0,6-0,215,63,Sumter,South Carolina
+56,David,Wilson,MLB,JR,0,6-1,205,63,Columbia,South Carolina
+2,Torrance,Wilson,MLB,SO,0,5-11,210,61,Lake City,South Carolina
+34,Roderick,Kelly Jr.,ROLB,JR,0,6-2,225,69,Lakeland,Florida
+4,Jaiden,Kimble,ROLB,JR,0,6-0,185,64,Columbia,South Carolina
+24,Kwantre',Harry,CB,SR,0,5-9,177,74,Bishopville,South Carolina
+3,Jabin,Ford,CB,SR,0,6-0,175,72,Butler,Georgia
+26,Kenneth,Brown Jr.,CB,FR,0,5-11,175,69,Fort Lauderdale,Florida
+21,Marcus,Samuels,CB,JR,0,6-1,180,69,Jacksonville,Florida
+25,Charron,Dorsey,CB,JR,0,5-10,175,65,Jacksonville,Florida
+20,Xavier,Tates,CB,SO,0,5-10,160,64,Loganville,Georgia
+23,Dominic,Reaves,CB,JR,0,5-10,180,64,Tampa,Florida
+19,Zayveon,Wells,FS,JR,0,5-9,190,71,Sumter,South Carolina
+8,Caleb,Williams,FS,SR,0,5-11,185,69,Tampa,Florida
+29,Hunter,Puckett,FS,JR,0,6-3,245,64,Anderson,South Carolina
+27,Matthew,Joines,FS,JR,0,6-1,200,63,Winston-Salem,North Carolina
+1,Sharmari,Reed,SS,SR,0,6-1,200,70,Atlanta,Georgia
+5,Tyler,Jones,SS,JR,0,6-3,200,67,Chapin,South Carolina
+13,Marquis,Bradley,SS,SR,0,6-2,190,64,Gaffney,South Carolina
+46,Jett,Jackson,K,SO,0,6-0,185,81,Palm Harbor,Florida
+36,Max'Ceon,Cobb,P,JR,0,5-10,185,72,Orlando,Florida

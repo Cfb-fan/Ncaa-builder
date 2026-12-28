@@ -1,0 +1,75 @@
+# Maryland 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Ricardo Cooper Jr., Iverson Howard, Ejani Shakir, Kaleb Webb, Jayden Kitchens
+# PR: Na'eem Gladding, Chris Durr Jr., Ejani Shakir, Zymear Smith, Kaleb Webb
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Malik,Washington,QB,SO,0,6-5,227,76,Glen Burnie,Maryland
+6,Cardell,Williams,QB,SR,2,6-2,185,71,Houston,Texas
+22,Jack,Capaldi,QB,SR,2,6-3,215,68,Malvern,Pennsylvania
+0,DeJuan,Williams,HB,SO,2,5-11,211,78,Baltimore,Maryland
+24,Iverson,Howard,HB,SO,0,5-11,197,72,Gaithersburg,Maryland
+25,Harry,Dalton III,HB,FR,2,5-10,204,69,Dinwiddie,Virginia
+29,Liam,Willson,HB,JR,0,6-1,203,68,Reston,Virginia
+34,Jianni,Davis,HB,FR,0,6-1,236,68,Bowie,Maryland
+13,Chris,Durr Jr.,WR,JR,0,5-11,173,85,Chicago,Illinois
+1,Na'eem,Gladding,WR,JR,0,6-0,193,76,Brooklyn,New York
+2,Kaleb,Webb,WR,SR,2,6-5,203,75,Powder Springs,Georgia
+17,Jayden,Kitchens,WR,FR,0,6-3,198,70,Forestville,Maryland
+11,Ryan,Manning,WR,JR,2,5-11,200,69,Glenn Dale,Maryland
+14,Jordan,Scott,WR,SR,0,6-7,225,69,Lynchburg,Virginia
+80,Ejani,Shakir,WR,JR,0,6-0,188,68,Pennsauken,New Jersey
+83,Emerson,Smith,WR,SO,2,6-1,185,67,Stowe,Vermont
+10,Zymear,Smith,WR,FR,2,6-0,180,67,Ridgely,Maryland
+9,Dorian,Fleming,TE,JR,2,6-3,245,76,Henrico,Virginia
+8,Preston,Howard,TE,SR,2,6-5,239,75,Arbutus,Maryland
+89,AJ,Szymanski,TE,SR,0,6-6,253,68,Timonium,Maryland
+16,Damon,Hall Jr.,TE,FR,0,6-5,208,68,Baltimore,Maryland
+76,Rahtrel,Perry,LT,SR,2,6-5,324,79,New London,Connecticut
+73,Davon,Watkins,LT,SO,2,6-4,315,72,Baltimore,Maryland
+72,Ben,Beymer,LT,FR,2,6-8,325,68,Auburndale,Florida
+77,Amory,Hills,LG,SO,0,6-5,344,78,Baltimore,Maryland
+55,Tellek,Lockette,LG,SR,2,6-3,316,73,Miami,Florida
+61,Michael,Hershey,C,JR,0,6-5,303,78,Spring Grove,Pennsylvania
+50,Trevor,Szymanski,C,SO,2,6-6,302,72,Towson,Maryland
+71,Ryan,Howerton,RG,SO,2,6-6,334,78,Laurel,Maryland
+78,Anthony,Robsock,RG,SO,2,6-7,300,72,Harrisburg,Pennsylvania
+74,Isaiah,Wright,RT,SR,2,6-5,314,79,North Plainfield,New Jersey
+70,Jaylen,Gilchrist,RT,FR,2,6-5,290,71,Virginia Beach,Virginia
+57,Jesse,Moody,RT,FR,0,6-6,337,67,Philadelphia,Pennsylvania
+97,Jayvon,Parker,LE,SR,2,6-3,320,78,Detroit,Michigan
+88,Derrick,LeBlanc,LE,JR,2,6-5,318,73,Opa-locka,Florida
+50,EJ,Moore Jr.,LE,JR,0,6-2,294,68,Decatur,Georgia
+99,Lavon,Johnson,RE,SR,0,6-2,320,78,Allentown,Pennsylvania
+95,Armon,Parker,RE,SR,2,6-3,332,72,Detroit,Michigan
+44,Joel,Starlings,RE,JR,2,6-4,307,70,Richmond,Virginia
+98,Eyan,Thomas,DT,JR,2,6-3,337,78,Chichester,Pennsylvania
+54,JaMarcus,Whyce,DT,FR,0,6-2,307,69,Dayton,Ohio
+57,Bryce,Jenkins,DT,SO,0,6-6,332,69,Hyattsville,Maryland
+10,Cam,Brickle II,DT,FR,0,6-2,307,67,Philadelphia,Pennsylvania
+58,Joshua,Simmons,DT,SO,2,6-6,304,67,Fort Washington,Maryland
+32,Carlton,Smith,LOLB,SO,0,6-1,222,80,Norfolk,Virginia
+3,Trey,Reddick,LOLB,JR,0,6-4,216,78,Hampton,Virginia
+1,Daniel,Wingate,MLB,SR,0,6-5,238,82,Bowie,Maryland
+27,Kaden,Carter,MLB,FR,0,6-2,205,69,Barnesville,Georgia
+19,Stephen,Dean III,MLB,SR,2,6-2,230,69,Mineral,Virginia
+35,Keyari,James,MLB,SO,2,6-3,242,68,Calgary Alberta,Canada
+53,Kellen,McConnell,MLB,SO,2,6-2,246,67,Kensington,Maryland
+11,Sidney,Stewart,ROLB,SO,0,6-2,247,79,Joppa,Maryland
+40,Nahsir,Taylor,ROLB,SO,0,6-3,262,77,Suitland,Maryland
+4,Jamare,Glasker,CB,SR,2,6-1,183,82,Temple Hills,Maryland
+24,Amari,Jackson,CB,SR,2,5-11,193,78,McDonough,Georgia
+29,Dontay,Joyner,CB,SR,0,6-0,180,77,Lakeland,Florida
+25,Ricardo,Cooper Jr.,CB,JR,2,5-9,181,72,Baltimore,Maryland
+6,Jordan,Scruggs,CB,SR,2,5-11,176,72,Kansas City,Missouri
+5,Darrell,Carey,CB,FR,0,6-2,187,70,Washington,District of Columbia
+21,Judah,Jenkins,CB,SO,2,5-11,189,70,Olney,Maryland
+33,Messiah,Delhomme,FS,SO,0,6-2,202,80,Newport News,Virginia
+14,Sean,Johnson,FS,FR,0,6-1,206,69,Severna Park,Maryland
+18,Alex,Moore,FS,JR,2,6-1,186,69,Beltsville,Maryland
+2,Lavain,Scruggs,SS,SR,2,6-3,206,81,Baltimore,Maryland
+12,Jayden,Shipps,SS,SO,0,6-1,193,75,Severn,Maryland
+7,Gavin,Edwards,SS,JR,2,6-1,202,69,Alvin,South Carolina
+36,Sean,O'Haire,K,SO,2,6-2,196,79,Kildare,Ireland
+98,Daniel,Leahy,K,FR,0,6-6,225,70,Dublin,Ireland
+34,Bryce,McFerson,P,SR,2,6-2,194,76,Indian Trail,North Carolina

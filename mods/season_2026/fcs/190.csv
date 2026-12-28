@@ -1,0 +1,70 @@
+# Chattanooga 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+16,Battle,Alberson,QB,JR,0,6-2,210,68,Gulf Breeze,Florida
+15,Parker,Awad,QB,SR,0,5-11,191,62,Huntington Beach,California
+12,Matthew,Clemmer,QB,SR,0,6-4,222,62,Maryville,Tennessee
+9,Kevin,Lalin,HB,SR,0,5-9,197,77,Spring Lake,North Carolina
+0,Journey,Wyche,HB,JR,0,5-10,206,71,Louisville,Kentucky
+32,Harrison,Bey-Buie,HB,SR,0,5-10,218,63,Philadelphia,Pennsylvania
+24,TJ,Worthy,HB,SO,0,5-10,196,62,Gadsden,Alabama
+25,Malachi,Jeffries,HB,SR,0,5-11,209,61,Cartersville,Georgia
+14,Ashton,Schumann,WR,SR,0,6-2,187,70,League City,Texas
+3,Taylor,Crumedy,WR,JR,0,5-10,167,67,Cortelyou,Alabama
+28,Erik,Bussmann,WR,JR,0,5-10,185,64,Southlake,Texas
+19,Davon,Kiser,WR,SR,0,5-6,171,63,Lauderdale Lakes,Florida
+81,Brohns,Donaldson,WR,SR,0,5-9,189,62,Chattanooga,Tennessee
+5,Josh,Williams,WR,JR,0,6-0,185,62,Anderson,South Carolina
+13,Hudson,Gray,WR,JR,0,5-11,180,62,Dalton,Georgia
+82,KaJuan,Harris,WR,SO,0,6-2,190,62,Goodlettsville,Tennessee
+80,Jaden,George,WR,SO,0,6-0,180,62,Marietta,Georgia
+87,Landon,Strickland,TE,SO,0,6-3,232,68,Union Grove,Alabama
+7,John,McIntyre,TE,JR,0,6-3,243,65,Athens,Alabama
+6,Will,Linkhart,TE,SR,0,6-5,237,64,Dayton,Ohio
+22,Tate,O'Bryan,TE,SR,0,6-3,225,64,Cleveland,Tennessee
+89,Hunter,Teal,TE,JR,0,6-0,241,64,Marietta,Georgia
+88,TJ,Briggs,TE,SO,0,6-6,247,64,Franklin,Kentucky
+62,Jacob,Ziegler,LT,JR,0,6-4,302,69,Sandusky,Ohio
+66,Watts,Alexander,LT,JR,0,6-4,294,68,Mountain Brook,Alabama
+56,Nick,Paul,LG,JR,0,6-2,296,70,Decatur,Georgia
+50,Devin,Lively,LG,JR,0,6-2,289,67,Lebanon,Tennessee
+75,Will,Brown,C,SR,0,6-0,281,70,Memphis,Tennessee
+74,Lawson,Wade,C,JR,0,6-1,284,67,Cincinnati,Ohio
+67,Jaden,Taylor,RG,SR,0,6-2,292,71,Tullahoma,Tennessee
+64,Tracy,Jackson,RG,JR,0,6-1,301,68,Chicago,Illinois
+69,Aidan,Donald,RT,SR,0,6-3,275,70,Lebanon,Tennessee
+77,Jules,Ney,RT,JR,0,6-2,295,68,Wiesbaden,-
+95,Ryan,Bell,LE,JR,0,6-3,258,72,Atlanta,Georgia
+57,Jermaine,Stinson,LE,SO,0,6-0,214,64,Chattanooga,Tennessee
+96,Andrew,Wynn,LE,SO,0,6-4,239,63,Savannah,Georgia
+10,Orlando,Daniels,RE,SR,0,6-5,242,79,Canton,Michigan
+11,Jestin,Gilmore,RE,SR,0,6-2,229,71,Tuscaloosa,Alabama
+31,Anton,Ricumstrict,RE,SR,0,6-5,244,63,Mount Pleasant,Michigan
+91,Montrell,Henderson,DT,SR,0,6-2,298,74,Riverdale,Georgia
+55,Ky,Tayo,DT,SR,0,6-0,284,73,Columbia,South Carolina
+90,Isaiah,Harvey,DT,JR,0,6-0,261,71,Warner Robins,Georgia
+94,Myles,Mays,DT,SO,0,6-2,282,70,Calhoun,Georgia
+44,C.J.,Smith,DT,JR,0,6-1,243,70,Knoxville,Tennessee
+2,Kristian,Ozane,LOLB,SR,0,5-11,218,80,Westlake,Louisiana
+41,Landon,Feggins,LOLB,JR,0,6-0,226,65,Athens,Tennessee
+42,Zion,Rutledge,MLB,SR,0,5-11,225,81,Powder Springs,Georgia
+33,Bryce,Washington,MLB,JR,0,6-1,225,66,Springfield,Ohio
+59,Christian,Wood,MLB,JR,0,5-8,215,63,Lawrenceville,Georgia
+49,Gunnar,Clary,MLB,SO,0,6-1,218,63,Eaton,Colorado
+17,LaRawn,Robinson,ROLB,JR,0,6-1,220,69,Centereach,New York
+47,Gavin,Helton,ROLB,JR,0,5-11,218,64,Memphis,Tennessee
+7,Keyshawn,Jackson,CB,JR,0,6-3,186,77,Charlotte,North Carolina
+27,D.J.,Adams,CB,SR,0,6-0,176,77,Cleveland,Tennessee
+3,Martez,Cooksey Jr.,CB,SR,0,5-9,187,74,Antioch,Tennessee
+13,Nick,Coates,CB,SR,0,5-9,185,68,Louisville,Kentucky
+20,Mason,Bryant,CB,SO,0,5-8,184,67,Nashville,Tennessee
+30,Kaden,Edwards,CB,FR,0,5-10,165,64,Pinson,Alabama
+6,TJ,Fields,CB,JR,0,5-8,163,64,Chattanooga,Tennessee
+39,Rahmaan,Rinkin,CB,SR,0,5-11,177,64,Bartlett,Tennessee
+23,Kam,Baah-Slay,FS,SR,0,6-3,198,78,Nashville,Tennessee
+40,Jarian,Dunlap Jr.,FS,SR,0,6-3,194,64,La Vergne,Tennessee
+36,Travarius,Flood,FS,JR,0,6-0,199,63,Greenbrier,Tennessee
+29,Jaden,Nelson,SS,SO,0,5-11,197,74,Tifton,Georgia
+4,AJ,Wallace,SS,JR,0,6-2,190,64,South Pittsburg,Tennessee
+15,Jordan,Davis,SS,JR,0,6-2,197,63,Columbia,Tennessee
+92,Jude,Kelley,K,SR,0,6-1,184,83,Acworth,Georgia
+61,Peter,Sesterhenn,P,SR,0,5-11,186,73,Signal Mountain,Tennessee

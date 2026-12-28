@@ -1,0 +1,75 @@
+# Missouri State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Conference USA teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jmariyae Robinson, Ramone Green Jr., Isaiah McMorris, Mekhi Miller, Makai Cope
+# PR: Jmariyae Robinson, Mekhi Miller, Makai Cope, Isaiah McMorris, Anthony Mattison
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Henry,Belin IV,QB,SR,2,6-3,225,72,New York,New York
+9,Skyler,Locklear,QB,SR,2,5-11,195,70,Clayton,North Carolina
+12,Brett,Ottensmeyer,QB,FR,0,6-4,195,65,Ballwin,Missouri
+1,Breezy,Dubar,HB,JR,2,6-0,205,71,Anna,Texas
+40,Connor,Lair,HB,SR,2,6-1,225,69,West Plains,Missouri
+22,Ramone,Green Jr.,HB,JR,2,5-9,190,66,Nixa,Missouri
+10,King,Davis,HB,FR,2,5-8,185,65,Miami,Florida
+43,Amar'e,Johnson,HB,FR,0,5-10,195,65,Orlando,Florida
+3,Isaiah,Myers,WR,SR,2,6-4,173,86,Cincinnati,Ohio
+0,Jmariyae,Robinson,WR,SR,2,6-1,165,71,Cocoa,Florida
+6,Mekhi,Miller,WR,SR,2,6-1,194,67,Overland Park,Kansas
+11,Makai,Cope,WR,SR,2,6-3,210,65,Los Angeles,California
+8,Isaiah,McMorris,WR,SO,2,5-11,175,65,Omaha,Nebraska
+17,Brendon,McQueen,WR,SO,2,6-3,190,65,Tulsa,Oklahoma
+81,AJ,Bell Jr.,WR,FR,2,5-11,160,65,Boynton Beach,Florida
+82,Brycen,Dorsey,WR,FR,2,6-0,182,65,St. Louis,Missouri
+18,Sean,Reese,WR,SR,2,6-0,190,65,Atlanta,Georgia
+88,Jeron,Askren,TE,SO,2,6-3,230,68,Wichita,Kansas
+85,Dillon,Hipp,TE,SO,2,6-6,255,65,Scottsdale,Arizona
+87,Witt,Edwards,TE,SO,2,6-5,225,65,Fairfax,Oklahoma
+86,James,Rexroat,TE,SO,2,6-4,235,65,Republic,Missouri
+71,King,Large,LT,SO,2,6-4,316,80,Bellflower,California
+78,Brayden,Thompson,LT,FR,2,6-8,320,65,Eagle,Wisconsin
+76,Santiago,Castillo,LT,FR,0,6-7,340,65,St. Louis,Missouri
+54,Matthew,Greene,LG,JR,2,6-5,285,72,Centennial,Colorado
+70,William,Dixon III,LG,SR,2,6-3,280,67,North Chesterfield,Virginia
+51,Chase,Mideau,LG,FR,0,6-3,305,65,Douglasville,Georgia
+72,Isaiah,Villanueva,C,SR,2,6-3,302,73,Katy,Texas
+73,Myles,Ewell,C,SO,2,6-6,315,65,Overland Park,Kansas
+55,Ryan,Mitchell,RG,SO,2,6-3,285,71,St. Louis,Missouri
+79,Stephen,Meitz,RG,FR,2,6-6,305,65,Eureka,Missouri
+66,Makhete,Gueye,RT,SR,2,6-6,310,73,Bradenton,Florida
+77,Sebastian,Espinoza,RT,JR,2,6-6,300,66,Mount Washington,Kentucky
+67,Ben,Liedtke,RT,SO,2,6-5,320,66,Norwalk,Iowa
+92,Josh,Lukusa,LE,SR,2,6-5,260,80,Cincinnati,Ohio
+30,Caden,Wiest,LE,JR,2,6-4,265,65,Reeds Spring,Missouri
+94,Breylon,McCuller,LE,FR,2,6-5,235,65,Raleigh,North Carolina
+49,Dylan,Brooks,RE,SR,2,6-4,245,72,Roanoke,Alabama
+10,Jalile,Elliott,RE,SO,0,6-3,230,65,Greensboro,North Carolina
+5,Kellen,Lindstrom,RE,SO,2,6-5,240,65,Springfield,Missouri
+11,Tim,Brantley Jr.,DT,SR,0,6-1,275,86,Allen,Texas
+57,Gilles,Tchio,DT,SR,2,6-3,310,72,Milton,Georgia
+99,Markell,Chapman,DT,JR,2,6-1,303,65,Sumter,South Carolina
+52,Kaden,Jones,DT,JR,2,6-4,250,65,Yukon,Oklahoma
+97,Joshua,Davis,DT,JR,0,6-3,310,65,Natchez,Mississippi
+21,Jashawn,Cooper,LOLB,SO,2,6-0,215,73,Montgomery,Alabama
+24,Caleb,Olabode,LOLB,FR,2,6-2,205,65,Arlington,Texas
+0,Jared,Lloyd,MLB,SR,2,6-3,240,86,Daytona Beach,Florida
+38,Stratton,Shufelt,MLB,JR,0,6-2,230,65,Rio Rancho,New Mexico
+35,Austin,Yelder,MLB,JR,2,6-0,223,65,Montgomery,Alabama
+32,Hieko,Malone,MLB,SO,2,6-1,210,65,Newton,Texas
+48,Jedrick,Russell Jr.,MLB,FR,0,6-3,208,65,Grand Prairie,Texas
+15,Martavis,Blackmon,ROLB,JR,2,6-1,225,69,Oxford,Mississippi
+12,Joel,Boamah,CB,JR,2,5-11,180,86,Newark,New Jersey
+8,Joel,Kpassou,CB,SR,0,5-10,170,80,Cleveland,Ohio
+33,Anthony,Mattison,CB,JR,0,5-9,190,71,Miami Gardens,Florida
+3,Khalil,Anderson,CB,SR,2,5-11,200,66,Atlanta,Georgia
+7,Malik,Ganaway,CB,SR,2,6-1,190,66,Trenton,Tennessee
+25,Camron,Williams,CB,SO,2,6-0,175,65,Blytheville,Arkansas
+27,Devin,Rutherford,CB,SO,2,5-11,180,65,Bartlett,Tennessee
+29,Christian,Ford,FS,JR,2,6-0,180,73,McKinney,Texas
+14,Jerrick,Martin,FS,FR,0,6-4,195,65,Glasgow,Kentucky
+19,Xavian,Michel,FS,SO,0,6-0,180,65,Naples,Florida
+16,J.J.,O'Neal,SS,SR,2,6-2,180,77,Rogersville,Missouri
+2,Antonio,Smith,SS,JR,2,6-3,197,65,Miami,Florida
+28,Joseph,Arnold,SS,FR,2,6-1,170,65,Overland Park,Kansas
+36,Yousef,Obeid,K,JR,2,6-0,180,75,Dearborn,Michigan
+37,Josh,Deal,K,JR,2,6-0,200,68,O'Fallon,Missouri
+25,Stewart,McDonald,P,SO,2,6-1,195,70,Rogersville,Missouri

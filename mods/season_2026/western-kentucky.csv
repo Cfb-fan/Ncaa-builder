@@ -1,0 +1,75 @@
+# Western Kentucky 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Conference USA teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Cameron Flowers, Le'Kamren Meadows, Qua'Vez Humphreys, Moussa Barry, Zion Taylor
+# PR: Jonathan Stafford Jr., Cameron Flowers, Qua'Vez Humphreys, Moussa Barry, Zion Taylor
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,Brock,Glenn,QB,JR,2,6-2,225,72,Covington,Tennessee
+5,Rodney,Tisdale Jr.,QB,SO,2,6-2,195,72,Jacksonville,Florida
+10,Caleb,McMickle,QB,JR,2,6-2,194,65,Roswell,Georgia
+3,Ajay,Allen,HB,SR,2,5-11,200,75,Monroe,Louisiana
+22,Le'Kamren,Meadows,HB,FR,0,6-0,215,66,Moody,Alabama
+25,Jaden,McGill,HB,SR,2,6-0,210,66,Chicago,Illinois
+9,Kalib,Hicks,HB,JR,2,5-11,220,65,Denton,Texas
+23,Sincere,Baines,HB,SR,0,5-9,195,65,Fayetteville,North Carolina
+80,Jonathan,Stafford Jr.,WR,FR,0,5-9,185,80,Auburn,Georgia
+12,Quincy,Burroughs,WR,SR,2,6-1,210,69,Jacksonville,Florida
+7,Qua'Vez,Humphreys,WR,SR,2,6-3,225,69,Junction City,Kansas
+8,Moussa,Barry,WR,SR,2,6-2,195,68,Dacula,Georgia
+17,Zion,Taylor,WR,JR,2,6-0,210,67,Norcross,Georgia
+4,Cameron,Flowers,WR,SO,2,5-11,190,66,Warner Robins,Georgia
+13,Jyziah,Rockwell,WR,SR,2,6-2,200,66,Gilmer,Texas
+84,Jeremiah,Carroll,WR,SR,0,6-0,180,65,Atlanta,Georgia
+18,Devin,Hamilton,WR,FR,0,6-4,210,65,Dacula,Georgia
+87,Coleson,Arends,TE,JR,2,6-4,245,70,Phoenix,Arizona
+14,CC,Ezirim,TE,SR,0,6-7,250,70,Dublin,Ohio
+19,Lofton,Howard,TE,JR,2,6-4,235,68,Bowling Green,Kentucky
+44,Griffin,Reimer,TE,SO,2,6-3,245,65,Matthews,North Carolina
+59,Alex,Lopez,LT,SO,2,6-7,310,73,Cleveland,Mississippi
+75,Brody,Riffe,LT,JR,2,6-8,315,68,Ocoee,Florida
+69,Jordan,Curll,LT,FR,0,6-4,280,65,Franklin,Tennessee
+73,Nonso,Omezi,LG,SR,2,6-5,340,75,Houston,Texas
+55,Roq,Montgomery,LG,JR,2,6-3,365,68,Anniston,Alabama
+52,Isiah,Stoudemire,LG,FR,2,6-3,312,66,Dayton,Ohio
+50,Alec,Johnson,C,SR,2,6-1,295,75,Columbia,South Carolina
+78,Tyreek,Major,C,SO,2,6-5,325,67,Tampa,Florida
+70,Rhett,Larson,RG,SR,2,6-4,315,75,College Station,Texas
+76,Max,Thurston,RG,SO,2,6-5,300,67,Monroe,Georgia
+67,Tai,Ray,RT,JR,2,6-7,330,74,Apopka,Florida
+74,Karsten,Upchurch,RT,SR,2,6-5,295,69,Starkville,Mississippi
+72,Zach,Clayton,RT,JR,0,6-5,320,67,Senoia,Georgia
+17,Zsacari,Minnis,LE,SO,2,6-3,238,72,Eustis,Florida
+13,LaTrevion,Thompson,LE,SR,2,6-3,248,72,Kennett,Missouri
+45,Josaiah,Knight,LE,SO,2,6-3,238,65,Tallahassee,Florida
+50,Elin,Jones,RE,SR,2,6-4,248,74,Dacula,Georgia
+55,Venson,Sneed,RE,SR,2,6-4,268,68,Wabasso,Florida
+90,Bryce,Fulda,RE,FR,0,6-4,244,65,Bradenton,Florida
+0,Mackavelli,Malotumau,DT,SR,2,6-1,295,80,Oceanside,California
+92,Javin,Griffin,DT,SR,2,6-2,320,73,St. Martinville,Louisiana
+33,Zeiqui,Lawton,DT,SR,2,6-2,290,69,Charleston,West Virginia
+93,Rylen,Su'a-Filo,DT,SR,2,6-1,320,68,Orem,Utah
+52,Jakeem,Fletcher,DT,SR,2,6-2,315,67,Tanner,Alabama
+56,Kiawan,Murphy,DT,SR,2,6-2,320,65,East Hartford,Connecticut
+32,Westen,Ard,LOLB,FR,0,6-1,235,79,Warner Robins,Georgia
+21,Jaylen,Wester,MLB,SR,2,6-0,228,82,Palmetto,Florida
+22,Jordan,Donald,MLB,SO,0,6-2,224,66,Perry,Georgia
+18,Geajorm,Akpaloo,MLB,JR,0,6-1,230,65,Warrenton,Virginia
+34,Makhi,Brazier,MLB,FR,0,6-1,225,65,Loganville,Georgia
+15,Garrison,Madden,MLB,SR,2,6-3,235,65,Hampton,Georgia
+20,Zach,Smith,ROLB,SO,2,6-0,224,66,Red Oak,Texas
+6,Justin,Brown,CB,JR,2,6-0,195,77,Murfreesboro,Tennessee
+2,Tony,Newsome Jr.,CB,SR,2,5-11,185,74,Apopka,Florida
+14,Braxton,Myers,CB,JR,2,6-1,203,73,Coppell,Texas
+3,Christian,White,CB,SR,2,5-11,185,68,Ellenwood,Georgia
+38,Alan,Gbee,CB,JR,2,6-0,195,67,Leesburg,Virginia
+10,Xavion,Griffin,CB,SO,2,6-0,190,66,Vero Beach,Florida
+24,Lataj,Wright,CB,SR,2,5-10,185,65,West Palm Beach,Florida
+5,Dave,Herard,FS,SR,2,6-0,204,74,Fort Lauderdale,Florida
+39,Jaylen,Pollard,FS,FR,0,5-11,208,68,Brentwood,Tennessee
+12,BJ,Carey,FS,SR,0,6-0,200,65,Downey,California
+7,Jaylen,Lewis,SS,SR,2,5-11,187,80,Brownsville,Tennessee
+19,Jacob,Cosby-Mosley,SS,SO,2,5-11,200,66,West Palm Beach,Florida
+11,Canyon,Moses,SS,JR,2,5-10,198,65,Midland,Texas
+99,Karl,Campbell,K,FR,0,6-5,225,75,Magherafelt,Ireland
+33,Michael,Smith,K,JR,2,5-8,172,68,Tallahassee,Florida
+43,Jackson,Smith,P,SR,2,5-10,215,72,Danville,Kentucky

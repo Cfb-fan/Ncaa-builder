@@ -1,0 +1,70 @@
+# Lafayette 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Daniel,Lipovski,QB,SR,0,6-0,188,64,Burke,Virginia
+11,Eddie,Jordan,QB,FR,0,6-0,195,68,Waldorf,Maryland
+15,Jason,Penza,QB,JR,0,6-2,195,58,Crystal Lake,Illinois
+5,Jakyre,Henley,HB,JR,0,5-9,185,70,King William,Virginia
+34,Malachi,Gamble,HB,FR,0,5-9,180,61,Dickinson,Texas
+32,Ethan,Weber,HB,SR,0,5-11,182,58,Bedford,Pennsylvania
+20,Koven,Smith,HB,SO,0,5-9,190,58,Gainesville,Virginia
+29,Payton,Greer,HB,SO,0,5-10,190,57,League City,Texas
+8,Mason,Kuehner,WR,JR,0,5-11,186,72,Nazareth,Pennsylvania
+7,Carson,Persing,WR,SR,0,5-7,173,66,Danville,Pennsylvania
+13,Kameron,Vance,WR,FR,0,5-8,165,62,Charlotte,North Carolina
+87,Nick,Bierman,WR,SO,0,5-9,174,61,Marvin,North Carolina
+4,Zane,Wooldridge,WR,SO,0,5-9,171,60,Austin,Texas
+10,Matthew,Scerbo,WR,SO,0,6-2,191,59,Phillipsburg,New Jersey
+6,Benjamin,Bussiere,WR,SR,0,6-0,181,59,Manalapan,New Jersey
+3,Shaun,Purvy,WR,SR,0,6-0,178,59,Souderton,Pennsylvania
+80,Drew,Watson,WR,FR,0,5-10,170,58,Saint Augustine,Florida
+85,Ethan,Hosak,TE,SR,0,6-2,237,65,Macungie,Pennsylvania
+89,Hunter,Ditrano,TE,SO,0,6-1,228,61,New City,New York
+81,Carson,Jacoby,TE,JR,0,6-4,249,61,Shorewood,Illinois
+83,Kendrick,McWilliams,TE,JR,0,6-3,218,60,Johns Creek,Georgia
+42,Will,Renda,TE,SO,0,6-4,231,60,Princeton,New Jersey
+84,Peter,Noonan,TE,FR,0,6-3,235,60,Katy,Texas
+62,Marc,Tomljanovic,LT,SR,0,6-5,316,68,Charlotte,North Carolina
+63,Addison,Hoffman,LT,SR,0,6-7,285,66,Boca Raton,Florida
+74,Spencer,Adams,LG,SR,0,6-4,321,68,Darnestown,Maryland
+76,Connor,Gaines,LG,JR,0,6-4,294,64,Baltimore,Maryland
+64,Sean,Wilson,C,SR,0,6-3,298,67,Easton,Pennsylvania
+61,Parker,Moss,C,SO,0,6-2,292,63,Windermere,Florida
+75,Michael,Dincher,RG,SR,0,6-3,301,67,State College,Pennsylvania
+77,Jake,Hohenshelt,RG,SO,0,6-3,299,62,State College,Pennsylvania
+72,Nick,Strelczyk,RT,SR,0,6-4,323,68,Midlothian,Illinois
+66,Olivier,Camerlain,RT,JR,0,6-6,278,65,St. Lambert,Canada
+95,Michael,Vaughn,LE,SR,0,6-4,259,66,Clinton,Maryland
+94,Alie,Kamara,LE,SR,0,6-2,256,60,Middletown,Delaware
+92,Will,Barber,LE,SO,0,6-4,259,59,Darien,Connecticut
+52,Joey,Shimko,RE,SO,0,6-4,255,67,Stuart,Florida
+8,Daniel,Adefolarin,RE,SO,0,6-3,251,65,Glenolden,Pennsylvania
+98,Dominic,Selvitelli,RE,JR,0,6-1,264,59,Worcester,Massachusetts
+90,Sean,Curtis,DT,SO,0,6-1,278,66,Baltimore,Maryland
+55,Ahmir,Crawley,DT,SR,0,5-11,311,65,Windsor Mill,Maryland
+91,Sean,Kabengele,DT,SO,0,6-1,299,63,Naples,Florida
+6,Callahan,Blair,LOLB,JR,0,6-5,242,75,Palm Harbor,Florida
+14,Brandon,Albert,LOLB,SO,0,6-0,207,63,Huntersville,North Carolina
+11,Beckham,Dee,MLB,SO,0,6-1,224,72,Pittsburgh,Pennsylvania
+99,Darien,Riley,MLB,SR,0,6-4,272,66,Humble,Texas
+4,Drew,Wilson,MLB,JR,0,6-0,219,62,Milwaukee,Wisconsin
+20,Luke,Dale,MLB,JR,0,6-1,212,61,Durham,North Carolina
+19,Will,Handley,MLB,SO,0,6-3,214,60,Williston Park,New York
+45,Declan,McCauley,MLB,JR,0,6-1,204,60,Larchmont,New York
+56,Micah,Smith,MLB,JR,0,6-4,236,59,Ashburn,Virginia
+23,Cole,Walsh,MLB,JR,0,6-1,221,59,West Grove,Pennsylvania
+9,Paul,Widerman,ROLB,JR,0,6-1,227,68,Eden,North Carolina
+15,Ian,Langan,ROLB,SR,0,6-3,231,62,Upper Saddle River,New Jersey
+1,Dhonte,Jackson,CB,JR,0,5-11,180,75,Washington,District of Columbia
+5,Christian,Watson,CB,SO,0,5-11,178,69,Cibolo,Texas
+0,Xavier,Johnson,CB,JR,0,5-10,175,67,Muscle Shoals,Alabama
+21,Jeremiah,Polk,CB,SO,0,5-11,185,63,Yuma,Arizona
+12,Cairo,Moore,CB,JR,0,6-1,183,62,New Orleans,Louisiana
+17,Kingston,Evans,CB,SO,0,5-11,182,60,Union,New Jersey
+22,George,Mancini,CB,FR,0,6-1,185,59,Knoxville,Tennessee
+7,Darrick,LeBeouf,FS,SO,0,6-1,197,75,New Orleans,Louisiana
+10,Donnie,Williams,FS,JR,0,6-1,205,60,Holly Springs,North Carolina
+13,Omaurie,Phillips,FS,SO,0,6-3,201,59,Winterville,North Carolina
+2,Jalen,Edwards,SS,SR,0,5-11,190,71,North Wales,Pennsylvania
+25,Jay,Burrell,SS,FR,0,5-10,191,60,Dover,Delaware
+17,Jack,Simonetta,K,SR,0,5-8,169,75,Gotha,Florida
+48,James,Spiegel,P,JR,0,6-2,191,69,New York,New York

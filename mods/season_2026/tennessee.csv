@@ -1,0 +1,75 @@
+# Tennessee 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Qua Moss, Ian Duarte, Radarious Jackson, TK Keys, Tevis Metcalf
+# PR: Qua Moss, Ian Duarte, Radarious Jackson, TK Keys, Tevis Metcalf
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,Faizon,Brandon,QB,FR,0,6-4,225,82,Greensboro,North Carolina
+12,George,MacIntyre,QB,FR,2,6-6,208,78,Franklin,Tennessee
+8,Ryan,Staub,QB,JR,2,6-1,205,75,Stevenson Ranch,California
+18,DeSean,Bishop,HB,JR,2,5-10,215,93,Knoxville,Tennessee
+6,Javin,Gordon,HB,SO,0,5-10,212,79,Toccoa,Georgia
+17,Daune,Morris,HB,SO,0,5-10,200,78,Murfreesboro,Tennessee
+2,Justin,Baker,HB,SO,0,5-10,212,74,Stone Mountain,Georgia
+24,Hunter,Barnes,HB,SR,2,6-0,200,73,Memphis,Tennessee
+4,Mike,Matthews,WR,JR,0,6-1,200,81,Lilburn,Georgia
+14,Braylon,Staley,WR,SO,2,6-0,192,80,Aiken,South Carolina
+3,Radarious,Jackson,WR,SO,0,6-2,208,77,Cordova,Tennessee
+5,TK,Keys,WR,FR,0,6-2,200,77,Hattiesburg,Mississippi
+81,Ian,Duarte,WR,JR,2,5-10,181,73,Santa Clarita,California
+19,Tyreek,King,WR,FR,0,5-11,178,73,Knoxville,Tennessee
+1,Travis,Smith Jr.,WR,SO,0,6-3,215,73,Atlanta,Georgia
+88,Deon,Hardin,WR,JR,2,6-0,190,71,Biloxi,Mississippi
+36,Nathan,Roberts,WR,JR,2,6-4,210,71,Morristown,Tennessee
+7,DaSaahn,Brame,TE,SO,0,6-5,240,79,Derby,Kansas
+82,Trent,Thomas,TE,JR,2,6-5,254,74,Mobile,Alabama
+87,Luca,Wolf,TE,FR,0,6-5,256,72,Vienna,Austria
+0,Ethan,Davis,TE,JR,2,6-5,247,72,Atlanta,Georgia
+70,David,Sanders Jr.,LT,SO,0,6-6,310,90,Concord,North Carolina
+51,Jeremias,Heard,LT,SO,2,6-8,335,76,Rome,Georgia
+66,Kamari,Blair,LT,FR,0,6-6,293,70,Clarksville,Tennessee
+74,Shamurad,Umarov,LG,JR,2,6-7,321,82,Alpharetta,Georgia
+63,Jeremy,George-El,LG,FR,0,6-4,310,74,Knoxville,Tennessee
+56,Sam,Pendleton,C,JR,2,6-4,315,82,Lawsonville,North Carolina
+55,Antoni,Ogumoro,C,SO,0,6-4,320,75,Lawton,Oklahoma
+69,Donovan,Haslam,RG,SR,2,6-3,350,83,Perry,Georgia
+71,Ed,Baker,RG,FR,0,6-4,322,74,Baltimore,Maryland
+72,Jesse,Perry,RT,SO,2,6-6,320,85,Lebanon,Tennessee
+77,Ory,Williams,RT,SO,2,6-8,330,76,San Marcos,Texas
+79,Gabriel,Osenda,RT,FR,0,6-8,332,70,Airdrie Alberta,Canada
+33,Jordan,Norman,LE,JR,2,6-4,265,81,Hoover,Alabama
+35,Carson,Gentle,LE,SO,2,6-3,267,75,Chattanooga,Tennessee
+97,Hezekiah,Harris,LE,FR,0,6-6,250,72,Huntsville,Alabama
+18,Tyree,Weathersby,RE,JR,2,6-5,268,85,Douglasville,Georgia
+9,Mariyon,Dye,RE,SO,0,6-5,270,83,Elkhart,Indiana
+37,Kedric,Golston II,RE,FR,0,6-3,243,71,Leesburg,Virginia
+2,Xavier,Gilliam,DT,SO,2,6-2,305,93,Montgomery Village,Maryland
+5,Daevin,Hobbs,DT,SR,0,6-4,290,82,Concord,North Carolina
+19,Nathan,Robinson,DT,JR,2,6-7,295,76,Greenbrier,Tennessee
+17,Ethan,Utley,DT,SO,0,6-4,288,74,Nashville,Tennessee
+26,JJ,Finch,DT,FR,0,6-3,297,74,Indianapolis,Indiana
+7,Arion,Carter,LOLB,SR,0,6-1,238,90,Smyrna,Tennessee
+28,Brayden,Rouse,LOLB,FR,0,6-3,225,71,Woodstock,Georgia
+0,Amare,Campbell,MLB,SR,0,6-0,230,90,Manassas,Virginia
+22,Jeremiah,Telander,MLB,SR,0,6-2,235,85,Gainesville,Georgia
+27,Jadon,Perlotte,MLB,SO,0,6-3,215,74,Buford,Georgia
+51,TJ,White,MLB,FR,0,6-2,235,72,Jackson,Mississippi
+11,Jordan,Burns,MLB,SO,2,6-1,227,71,Conyers,Georgia
+13,Edwin,Spillman,ROLB,SO,2,6-1,226,83,Franklin,Tennessee
+50,Ryan,Scott,ROLB,SO,2,6-1,220,71,Knoxville,Tennessee
+4,Ty,Redmond,CB,SO,0,6-3,200,90,Alpharetta,Georgia
+14,Kayin,Lee,CB,SR,0,5-11,191,82,Ellenwood,Georgia
+6,Qua,Moss,CB,SR,0,5-10,190,82,West Point,Georgia
+20,Tevis,Metcalf,CB,SO,2,5-10,202,75,Clay,Alabama
+25,Tim,Merritt,CB,SO,0,6-1,194,74,Birmingham,Alabama
+3,Tre,Poteat III,CB,SO,0,6-0,192,74,Fitchburg,Wisconsin
+29,Isaiah,Hardge,CB,JR,2,5-10,182,73,Fort Lauderdale,Florida
+1,TJ,Metcalf,FS,SR,0,6-1,205,86,Birmingham,Alabama
+42,DJ,Burks,FS,SR,2,6-0,196,76,Maryville,Tennessee
+23,Sidney,Walton,FS,SO,0,6-1,197,71,Moody,Alabama
+10,Dejuan,Lane,SS,JR,0,6-2,215,90,Jessup,Maryland
+24,Dylan,Lewis,SS,SO,0,6-0,198,74,Alpharetta,Georgia
+40,KJ,McClain,SS,FR,0,6-0,188,70,Rahway,New Jersey
+28,Cooper,Ranvier,K,SO,2,6-2,199,89,Lexington,Kentucky
+93,Grady,Dangerfield,K,FR,2,6-0,215,72,Charleston,South Carolina
+98,Jackson,Ross,P,SR,2,6-4,204,81,Melbourne Victoria,Australia

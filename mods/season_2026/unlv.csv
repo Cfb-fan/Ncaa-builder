@@ -1,0 +1,75 @@
+# UNLV 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Mountain West teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Peyton Zachary, Kayden McGee, Jai'Den Thomas, Troy Stellato, Taz Reddicks
+# PR: Peyton Zachary, Taz Reddicks, Troy Stellato, Vincent Carner, Quandarius Keyes
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,Jackson,Arnold,QB,SR,0,6-1,220,88,Denton,Texas
+1,Alex,Orji,QB,SR,2,6-3,240,69,Sachse,Texas
+13,Sebastian,Circo,QB,FR,2,6-2,195,65,Fort Lauderdale,Florida
+9,Jai'Den,Thomas,HB,SR,0,5-9,195,86,Atlanta,Georgia
+24,DJ,Jones,HB,JR,2,6-0,215,71,Kansas City,Missouri
+0,Jaylon,Glover,HB,SR,2,5-9,210,69,Lakeland,Florida
+29,Mohammad,Maali,HB,JR,2,5-11,210,65,Las Vegas,Nevada
+22,Skylar,Vann,HB,FR,0,5-11,190,65,Los Angeles,California
+6,Kayden,McGee,WR,SO,2,6-0,170,83,Muskogee,Oklahoma
+8,Taeshaun,Lyons,WR,JR,2,6-1,190,72,Hayward,California
+10,Troy,Stellato,WR,SR,2,6-1,195,71,Fort Lauderdale,Florida
+2,Taz,Reddicks,WR,JR,2,5-11,195,71,Fort Lauderdale,Florida
+81,Vincent,Carner,WR,FR,0,6-4,205,67,Newbury Park,California
+5,Tavian,McNair,WR,FR,2,6-2,185,67,North Las Vegas,Nevada
+17,Amorion,Walker,WR,SR,2,6-4,190,66,Ponchatoula,Louisiana
+82,Peyton,Zachary,WR,FR,0,5-8,170,66,Atlanta,Georgia
+15,Tatum,Bell Jr.,WR,FR,0,6-0,205,66,Frisco,Texas
+84,Keyan,Burnett,TE,SR,2,6-6,250,73,Ladera Ranch,California
+85,Matt,Byrnes,TE,SR,2,6-6,250,68,Chicago,Illinois
+89,Andreas,Nicolaidis,TE,FR,0,6-3,250,67,Portland,Oregon
+41,Aveon,Williams,TE,FR,0,6-5,265,67,Casa Grande,Arizona
+72,Will,Thomas,LT,SR,2,6-7,305,77,Tulsa,Oklahoma
+70,Alekai,Afoa,LT,JR,2,6-4,295,71,San Ramon,California
+76,Chrysanthos,Fetokakis,LT,FR,2,6-5,335,65,Houston,Texas
+77,Colton,Thomasson,LG,JR,2,6-8,325,77,Spring Branch,Texas
+64,Joe,Metzger,LG,SR,2,6-5,310,71,Franklinville,New Jersey
+55,Griffin,Scroggs,C,SR,2,6-3,330,77,Grayson,Georgia
+66,BJ,Tolo,C,JR,2,6-1,320,71,Santa Ana,California
+74,Amare,Taase,RG,SO,2,6-4,330,76,Scottsdale,Arizona
+75,Mateo,Bilaver,RG,FR,0,6-6,315,65,North Hollywood,California
+78,Jackson,Brown,RT,SR,2,6-6,310,83,Danville,California
+71,Ed,Haynes,RT,JR,2,6-4,310,71,Henderson,Nevada
+73,Jesus,Garcia II,RT,FR,0,6-5,290,65,Southeast San Diego,California
+42,Andre,Porter,LE,SO,2,6-2,245,83,Las Vegas,Nevada
+91,Elias,Rudolph,LE,SO,2,6-5,205,75,Deerfield Beach,Florida
+45,Cole,Albrecht,LE,FR,0,6-4,245,66,Sandy,Utah
+44,Kal-El,Togafau,RE,FR,2,6-3,270,77,Rancho Cucamonga,California
+32,Kenji,Scanlan,RE,FR,2,6-2,245,68,Tacoma,Washington
+40,Armand,Ausbon,RE,SO,2,6-3,250,66,Houston,Texas
+16,Mohamed,Altayeb,DT,SR,2,6-4,290,76,Castle Rock,Colorado
+94,Lucas,Conti,DT,JR,2,6-5,295,76,Corona,California
+54,Poe,Purcell,DT,FR,0,6-3,320,71,Las Vegas,Nevada
+90,Eliah,Logo,DT,FR,2,6-2,310,68,Henderson,Nevada
+88,Mo,Abbasher,DT,SO,2,6-3,305,68,Coppell,Texas
+92,Herb,Gray,DT,SO,2,6-3,275,68,Upper Marlboro,Maryland
+3,Dee,Crayton,LOLB,JR,2,6-2,230,76,Alpharetta,Georgia
+15,Blesyng,Tuiolemotu,LOLB,JR,2,6-1,220,70,Kalihi,Hawaii
+23,Cam,Santee,MLB,SR,0,6-3,235,84,Avon,Ohio
+36,Justin,Flowe,MLB,SR,2,6-2,230,70,Chino,California
+52,Jacob,Beza,MLB,SO,2,6-0,235,66,Henderson,Nevada
+51,Alexander,Green,MLB,FR,2,6-2,235,66,Las Vegas,Nevada
+31,Ronnell,Hewitt Jr.,MLB,FR,0,6-1,225,66,Los Angeles,California
+8,Kamuela,Ka'aihue,ROLB,SR,0,6-2,240,76,Honolulu,Hawaii
+11,Mark,Iheanachor,ROLB,FR,2,6-2,220,68,Los Angeles,California
+1,Mumu,Bin-Wahad,CB,SR,2,5-11,190,86,Grayson,Georgia
+2,Denver,Harris,CB,SR,2,6-0,190,77,Houston,Texas
+5,Quandarius,Keyes,CB,SR,0,6-1,185,76,Laurel,Mississippi
+4,Tony-Louis,Nkuba,CB,SO,2,6-1,195,76,Lewisville,Texas
+24,Avery,Helm,CB,SR,2,6-1,185,70,Missouri City,Texas
+13,Jaylen,Allen,CB,SO,2,6-0,185,69,Las Vegas,Nevada
+38,Kyron,Chambers,CB,SR,2,6-0,200,68,Dallas,Texas
+7,Jake,Pope,FS,SR,2,6-1,200,83,Buford,Georgia
+20,Landyn,Cleveland,FS,JR,0,6-0,190,69,Dallas,Texas
+25,Brock,DeFries,FS,FR,2,5-10,190,66,Mission Viejo,California
+10,Tre,Fulton,SS,SO,2,6-3,190,79,Bakersfield,California
+14,Logan,Christensen,SS,SO,0,6-0,200,68,Rancho Santa Margarita,California
+32,Ramon,Villela,K,JR,2,6-2,210,79,Upland,California
+49,Noah,Randazzo,K,FR,0,5-11,185,69,Las Vegas,Nevada
+26,Matt,Choules,P,FR,2,6-3,225,74,Canberra,Australia

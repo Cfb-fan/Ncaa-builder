@@ -1,0 +1,75 @@
+# Air Force 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Mountain West teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Rocco Conti, Matt Long, Mason Hayes, Grant Wayne, Jonah Dawson
+# PR: Matt Long, Adam Hrynciw, Jonah Dawson, Mason Hayes, Grant Wayne
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Evan,Medders,QB,SO,0,5-11,200,75,Waxhaw,North Carolina
+6,Howard,Fisher IV,QB,FR,0,5-10,185,70,Dallas,Texas
+11,Josh,Johnson,QB,SR,0,6-2,190,67,New Orleans,Louisiana
+2,Owen,Allen,HB,SR,0,5-11,215,77,Southlake,Texas
+44,Rocco,Conti,HB,SR,0,5-8,190,76,Olmsted Falls,Ohio
+28,Gage,LaDue,HB,JR,0,5-10,215,72,Maryville,Tennessee
+20,Keegan,Sack,HB,SO,0,5-10,210,70,Hurricane,West Virginia
+45,Omari,Elias,HB,JR,0,5-9,205,68,Wichita,Kansas
+33,Mason,Lowe,HB,JR,0,5-10,185,68,Littleton,Colorado
+10,Adam,Hrynciw,WR,SR,0,6-3,180,72,Gilroy,California
+3,Matt,Long,WR,JR,0,5-10,205,72,Folsom,California
+18,Mason,Hayes,WR,JR,0,5-11,210,68,Normandy Park,Washington
+19,Grant,Wayne,WR,SR,0,6-1,185,68,Murrieta,California
+8,Jonah,Dawson,WR,JR,0,5-9,170,68,Rancho Cucamonga,California
+36,Astin,Hange,WR,JR,0,5-10,175,66,Kapolei,Hawaii
+29,Sylas,Alaimalo,WR,SO,0,5-9,195,66,Waikele,Hawaii
+89,Noah,McNair,WR,SO,0,6-0,205,66,Sunnyside,Washington
+30,Major,Quin,WR,SO,0,5-10,185,66,Jackson,Mississippi
+80,Simon,Kibbee,TE,SR,0,6-6,250,73,Aurora,Colorado
+86,Griffin,Stalfort,TE,SR,0,6-2,290,68,Chandler,Arizona
+85,Mitchell,Blakeslee,TE,SR,0,6-4,260,67,The Woodlands,Texas
+84,Samuel,Rhoades V,TE,JR,0,6-3,240,67,Tulsa,Oklahoma
+52,Nathan,Elwood,LT,SR,0,6-3,290,77,Marysville,Washington
+73,Brandon,Nazworth,LT,JR,0,6-3,290,71,Folsom,California
+76,Alex,Boyd,LT,SO,0,6-4,280,68,Maryville,Tennessee
+75,Alec,Falk,LG,SR,0,6-5,315,77,Monument,Colorado
+56,Ian,Fisher,LG,SR,0,6-3,285,71,Peachtree City,Georgia
+51,Rudy,Varela,C,SR,0,6-3,295,83,Gilbert,Arizona
+59,Johnique,Thomas,C,JR,0,6-0,295,71,Littig,Texas
+58,TJ,Tarascio,RG,SR,0,6-3,310,83,Riverside,California
+67,Cole,Anderson,RG,SO,0,6-3,315,70,Jacksonville,Florida
+55,Luke,Vonderhaar,RT,SR,0,6-4,285,86,Bettendorf,Iowa
+64,Caden,Romo,RT,JR,0,6-3,265,71,Wimberley,Texas
+71,Marcus,Roser,RT,JR,0,6-2,280,69,Ashburn,Virginia
+45,Jaylin,Reese,LE,JR,0,5-11,235,76,Woodbury,Minnesota
+48,Antonio,Menard,LE,JR,0,6-1,230,70,Lakeville,Minnesota
+50,Grady,Forsythe,LE,JR,0,6-4,235,67,Conifer,Colorado
+30,Isaac,Hubert,RE,SR,0,6-1,225,76,Canton,Georgia
+92,Connor,Vasek,RE,SO,0,6-1,240,70,Austin,Texas
+47,Jake,Kepler,RE,JR,0,6-2,230,67,Springfield,Illinois
+99,Jayden,Oquendo,DT,SR,0,6-2,285,76,Olathe,Kansas
+93,Andrew,Tillett,DT,SR,0,6-3,290,76,Sumner,Washington
+59,Chaz,Barnett,DT,JR,0,6-5,260,70,Highlands Ranch,Colorado
+97,Bennett,Williams,DT,JR,0,6-2,285,70,Princeton,Illinois
+90,Muhammad,Alcine,DT,SO,0,6-2,255,68,Lawrencville,Georgia
+33,Brody,Bujnoch,LOLB,SR,0,6-1,235,76,Hutto,Texas
+43,Seth,McFarland,LOLB,SO,0,6-0,235,67,Longview,Texas
+6,Blake,Fletcher,MLB,SR,0,6-1,230,86,Racine,Wisconsin
+8,Dallas,Daley,MLB,SR,0,6-1,215,77,Renton,Washington
+51,Vinnie,Canosa,MLB,JR,0,6-1,230,70,Acworth,Georgia
+32,Andrew,Jurasek,MLB,SO,0,5-11,235,66,Westlake,Texas
+35,Bryce,Braden,MLB,SO,0,6-2,225,66,Stratford,Texas
+0,Luke,Fisher,ROLB,SR,0,6-0,225,70,Columbus,Mississippi
+2,Korey,Johnson,CB,JR,0,6-0,195,83,Glendale,Arizona
+26,Alexander,Perez,CB,SO,0,5-10,200,75,Henderson,Nevada
+4,Mikhail,Seiken,CB,JR,0,5-11,190,75,Takoma Park,Maryland
+10,Jerome,Drain,CB,SO,0,6-0,190,69,Fulshear,Texas
+27,Ethan,Stannard,CB,SO,0,5-11,195,69,Atlanta,Georgia
+17,Thomas,Young,CB,FR,0,5-10,180,69,Orlando,Florida
+15,Mikey,Inweh,CB,FR,0,6-2,185,67,San Antonio,Texas
+9,Max,Mustell,FS,SO,0,5-10,175,81,Miami,Florida
+3,Kyle,Chen,FS,JR,0,6-0,200,70,Vancouver,Washington
+20,JT,Tomescko,FS,JR,0,6-1,190,68,Bentonville,Arkansas
+5,Roger,Jones Jr.,SS,JR,0,5-10,184,76,Huntington,Maryland
+23,Cade,Paterson,SS,SO,0,5-10,180,69,Eastvale,California
+12,Jax,Gates,SS,SO,0,5-11,190,67,Lincoln,Nebraska
+90,Carter,Cremascoli,K,SO,0,5-10,190,83,Mount Prospect,Illinois
+39,Jacob,Medina,K,JR,0,5-10,170,68,Chandler,Arizona
+94,Will,Duncan,P,JR,0,6-0,220,75,Katy,Texas

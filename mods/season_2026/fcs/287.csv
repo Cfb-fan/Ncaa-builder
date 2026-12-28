@@ -1,0 +1,70 @@
+# Northwestern State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Zach,Wilcke,QB,SR,0,6-3,200,60,Hernando,Mississippi
+10,Abram,Johnston,QB,JR,0,6-1,200,60,Baton Rouge,Louisiana
+14,Luke,Delafield,QB,FR,0,6-2,200,54,Stonewall,Louisiana
+7,Zay,Davis,HB,SR,0,5-11,200,65,Jackson,Mississippi
+27,Sage,Ingram,HB,FR,0,5-11,210,55,Baton Rouge,Louisiana
+0,Myion,Hicks,HB,SR,0,5-11,205,54,Desoto,Texas
+18,Kameron,Thomas,HB,JR,0,5-10,190,54,Zachary,Louisiana
+29,Liam,Cohen,HB,SR,0,6-0,205,54,New Orleans,Louisiana
+5,Amaaz,Eugene,WR,SR,0,5-8,175,62,New Iberia,Louisiana
+3,Brendan,Webb,WR,SO,0,6-0,185,61,Gilmer,Texas
+9,Camryn,Davis,WR,JR,0,5-10,180,59,Clarence,Louisiana
+19,Jimmie,Duncan,WR,SO,0,5-11,180,58,Alexandria,Louisiana
+11,Dane,Wallace,WR,SR,0,5-8,180,56,Broussard,Louisiana
+1,Dylan,Rhodes,WR,JR,0,6-2,200,56,McKinney,Texas
+6,Jake,Peveto,WR,JR,0,6-0,185,55,Baton Rouge,Louisiana
+32,Ben,Buisson,WR,JR,0,5-10,195,55,Mandeville,Louisiana
+85,Byron,Stewart,WR,SO,0,6-2,220,54,Dutchtown,Louisiana
+13,Joseph,Moreland,TE,SR,0,6-4,235,67,Austin,Texas
+88,Matt,Gower,TE,JR,0,6-4,240,59,Covington,Louisiana
+4,Blaine,Duncan,TE,SR,0,6-5,260,57,Hickory,North Carolina
+8,Luke,Carter,TE,JR,0,6-4,240,57,Katy,Texas
+81,Vincent,Canzano,TE,FR,0,6-5,235,56,The Colony,Texas
+42,Jojo,Fagin,TE,SO,0,6-2,245,56,River Ridge,Louisiana
+69,Nicholas,Soileau,LT,SR,0,6-5,330,64,Hot Springs Village,Arkansas
+58,Rory,Lambert,LT,SO,0,6-5,300,58,New Roads,Louisiana
+77,Joseph,Cryer,LG,JR,0,6-3,315,62,Leesville,Louisiana
+66,Christian,Menard,LG,SO,0,6-4,285,59,Breaux Bridge,Louisiana
+63,Landon,Vallee,C,JR,0,6-0,300,63,Pineville,Louisiana
+75,Ralee,Jackson,C,JR,0,6-3,275,59,Dallas,Texas
+50,Caleb,Billiot,RG,SR,0,6-2,285,63,Houma,Louisiana
+62,Eli,Little,RG,JR,0,6-4,280,59,Winnfield,Louisiana
+72,Tyrone,McDuffie III,RT,SR,0,6-4,315,64,El Paso,Texas
+71,Logan,Brady,RT,JR,0,6-4,300,60,Houston,Texas
+94,Geoffrey,Ojeh,LE,JR,0,6-7,280,64,Mesquite,Texas
+0,Donovan,Dozier,LE,SR,0,6-3,245,59,Raleigh,North Carolina
+60,Payton,Bell,LE,SO,0,5-10,260,55,Ruston,Louisiana
+42,Braden,Woods,RE,JR,0,6-3,235,65,Natchitoches,Louisiana
+54,Kemarion,Ivory,RE,SR,0,5-11,280,62,Homer,Louisiana
+93,Jason,Otah,RE,SR,0,6-5,265,58,Sugar Land,Texas
+95,Mikel,Hines,DT,SR,0,6-3,275,68,Hueytown,Alabama
+99,Ke'shawn,Reed,DT,SR,0,6-3,305,64,Monroe,Louisiana
+61,Alex,Larry,DT,SR,0,6-0,280,59,Greenwood,Mississippi
+90,Tyler,Lewis,DT,SR,0,6-1,305,59,West Palm Beach,Florida
+65,Chris,Allen,DT,SR,0,6-3,285,56,Shreveport,Louisiana
+25,KB,Anderson-Dale,LOLB,JR,0,6-0,220,70,Harker Heights,Texas
+23,Jackson,King,LOLB,JR,0,6-0,220,60,Monroe,Louisiana
+9,Danny,Sears,MLB,SR,0,6-0,210,69,Covington,Louisiana
+35,Harold,Lawson,MLB,SR,0,6-0,220,61,Baton Rouge,Louisiana
+52,Andre,Williams,MLB,JR,0,6-0,235,56,New Iberia,Louisiana
+49,Jadon,Weber,MLB,SO,0,6-0,225,56,New Orleans,Louisiana
+22,Damarion,Cooper,MLB,FR,0,6-1,190,55,Waxahachie,Texas
+13,Blake,Fann,ROLB,SR,0,6-2,235,64,Frisco,Texas
+45,Ben,Bienvenu,ROLB,JR,0,6-2,220,57,Natchitoches,Louisiana
+24,Brandon,Ross,CB,SO,0,6-1,195,63,Augusta,Georgia
+2,Antonio,Hall,CB,SR,0,6-1,170,59,Fort Worth,Texas
+26,Reggie,Roberson Jr.,CB,FR,0,5-10,160,58,Mangham,Louisiana
+19,Brennon,Thompson,CB,JR,0,6-0,180,58,Bertrandville,Louisiana
+30,Troy,Santa Marina,CB,SR,0,5-11,180,58,Slidell,Louisiana
+3,Jace,Williams,CB,SO,0,6-1,185,57,Mesquite,Texas
+18,Tyler,Welch,CB,SO,0,6-1,180,55,Shreveport,Louisiana
+14,Joe,Natali,FS,JR,0,6-1,180,72,Lake Charles,Louisiana
+15,Diego,Sanchez,FS,JR,0,6-3,195,65,Dickinson,Texas
+21,Ja'Marion,Bonner,FS,SR,0,6-1,185,62,Bastrop,Louisiana
+1,Christian,Williams,SS,SR,0,5-10,180,72,Baton Rouge,Louisiana
+5,Tywon,Wray Jr.,SS,SR,0,6-2,190,63,Atlanta,Georgia
+6,Jamal,Cooper Jr.,SS,SR,0,5-11,190,59,Montgomery,Alabama
+89,Payne,Williams III,K,JR,0,5-10,185,67,Natchitoches,Louisiana
+20,Jack,Hurley,P,FR,0,6-2,200,65,Melbourne,-

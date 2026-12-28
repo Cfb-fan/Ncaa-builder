@@ -1,0 +1,75 @@
+# Vanderbilt 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Junior Sherrill, Martel Hight, Ja'Cory Thomas, Cole Adams, Brycen Coleman
+# PR: Martel Hight, Cole Adams, Ja'Cory Thomas, Brycen Coleman, Davin Chandler
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Jared,Curtis,QB,FR,0,6-3,230,77,Nashville,Tennessee
+10,Whit,Muschamp,QB,SO,2,6-1,196,72,Columbia,South Carolina
+11,Jack,Elliott,QB,FR,2,6-0,210,69,Orland Park,Illinois
+28,Sedrick,Alexander,HB,SR,0,5-9,207,80,Austin,Texas
+22,Makhilyn,Young,HB,JR,2,5-10,210,74,Midland,Texas
+3,Jamezell,Lassiter,HB,SO,2,5-7,188,70,Providence,Rhode Island
+20,Izayah,Lee,HB,FR,0,5-11,215,69,Lancaster,Texas
+42,Jake,Balis,HB,SO,2,5-9,200,69,Granger,Indiana
+0,Junior,Sherrill,WR,SR,0,5-11,200,93,Nashville,Tennessee
+5,Tristen,Brown,WR,JR,0,5-10,185,74,Houston,Texas
+6,Ja'Cory,Thomas,WR,SR,0,6-3,215,74,Denham Springs,Louisiana
+7,Cole,Adams,WR,SR,2,5-10,160,70,Owasso,Oklahoma
+9,Brycen,Coleman,WR,SO,2,6-5,215,70,Ocean City,Maryland
+4,Martel,Hight,WR,SR,0,6-0,188,70,Rome,Georgia
+15,Joseph,McVay,WR,SO,2,6-1,200,68,Earle,Arkansas
+80,Claiborne,Richards,WR,JR,2,5-11,186,68,Nashville,Tennessee
+87,Ty,Burd,WR,JR,2,6-1,165,68,Nashville,Tennessee
+16,Cole,Spence,TE,SR,2,6-7,255,75,Roswell,Georgia
+8,Jayvontay,Conner,TE,JR,2,6-4,240,75,Winston-Salem,North Carolina
+12,Walter,Taylor,TE,SR,2,6-6,252,71,Jackson,Alabama
+19,Maurice,Veney,TE,JR,2,6-4,270,70,Philadelphia,Pennsylvania
+51,Clinton,Azubuike,LT,SO,2,6-8,310,79,Lagos,Nigeria
+58,Orion,Irving,LT,SR,2,6-6,310,74,Houston,Texas
+57,Max,Fisher,LT,SR,2,6-2,270,68,Nashville,Tennessee
+70,Cade,McConnell,LG,SR,2,6-5,323,80,Choctaw,Oklahoma
+52,Kevo,Wesley,LG,SR,2,6-4,317,74,Chicago,Illinois
+56,Lyndon,Cooper,C,SR,2,6-2,310,80,Atlanta,Georgia
+78,Keegan,Wechsler,C,JR,2,6-2,295,74,Frisco,Texas
+72,Mitchell,Smith,RG,FR,0,6-6,320,77,Picayune,Mississippi
+65,Micah,DeBose,RG,FR,2,6-5,335,69,Theodore,Alabama
+62,CJ,Williams,RT,SO,2,6-6,331,79,Amityville,New York
+75,Beau,Johnson,RT,JR,2,6-6,305,74,Spring Lake Park,Minnesota
+77,Michael,Smith,RT,JR,0,6-6,330,68,Picayune,Mississippi
+10,Brian,Allen Jr.,LE,SR,2,6-3,270,79,Lake in the Hills,Illinois
+96,Khalil,Poteat,LE,SR,2,6-5,275,73,Bronx,New York
+97,Hayden,Bray,LE,SR,2,6-4,277,70,Austin,Texas
+29,Miles,Capers,RE,SR,2,6-4,249,80,Sumter,South Carolina
+17,Edwin,Kolenge,RE,SR,2,6-3,260,75,Montreal Quebec,Canada
+32,Mason,Carter,RE,SO,2,6-5,251,72,Jacksonville,Florida
+5,Issa,Ouattara,DT,SR,2,6-7,305,79,Cologne,Germany
+99,Talan,Carter,DT,JR,0,6-1,280,78,Ocean Springs,Mississippi
+53,Glenn,Seabrooks III,DT,JR,0,6-3,340,77,Madison,Tennessee
+94,Bradley,Mann,DT,SR,2,6-6,308,74,Jacksonville,Florida
+92,Jaylon,Stone,DT,JR,2,6-2,306,73,Athens,Georgia
+15,Mike,Diatta,DT,SR,2,6-5,295,70,Antioch,Tennessee
+24,Nick,Rinaldi,LOLB,SR,2,6-3,240,87,Dover,Massachusetts
+20,Jamison,Curtis,LOLB,SO,2,6-1,238,69,Saraland,Alabama
+11,Bryan,Longwell,MLB,SR,0,6-1,240,87,Nashville,Tennessee
+30,Austin,Howard,MLB,SO,0,6-2,245,71,Bartlett,Tennessee
+45,Ty,Bartholomew,MLB,JR,2,6-1,235,68,Nashville,Tennessee
+18,Josiah,Broxton,MLB,FR,2,5-10,220,68,Tallahassee,Florida
+43,Luke,D'Alise,MLB,SO,2,6-0,204,68,Oak Park,Illinois
+22,Bryce,Cowan,ROLB,SR,2,6-4,235,78,Tallahassee,Florida
+25,Mason,Lewis,CB,FR,0,6-0,195,83,Queen Creek,Arizona
+6,Jordan,Matthews,CB,JR,2,6-1,192,79,Baton Rouge,Louisiana
+21,Davin,Chandler,CB,FR,2,6-0,190,77,Berlin,Maryland
+26,Cayden,Daniels,CB,FR,2,6-1,189,76,Cordele,Georgia
+1,Dontae,Carter,CB,JR,0,6-1,192,72,Cibolo,Texas
+3,Carson,Lawrence,CB,SO,0,6-2,212,71,Chattanooga,Tennessee
+2,Jaylin,Lackey,CB,JR,0,6-0,195,70,Atlanta,Georgia
+7,Ricardo,Jones,FS,JR,0,6-2,200,80,Warner Robins,Georgia
+9,Jalen,Gilbert,FS,JR,2,6-0,208,73,Round Rock,Texas
+35,Payne,Daniel,FS,JR,2,5-11,185,70,Nashville,Tennessee
+8,CJ,Heard,SS,JR,0,5-10,210,88,Atlanta,Georgia
+12,Vanzale,Hinton,SS,FR,2,6-0,196,71,Chattanooga,Tennessee
+27,Bradley,Brown,SS,FR,0,6-0,185,68,Plano,Texas
+88,Brock,Taylor,K,JR,2,6-1,165,84,Knoxville,Tennessee
+39,Joe,Daniel,K,FR,0,6-4,225,71,Auburn,Alabama
+37,Tyler,Ebel,P,SR,2,6-4,252,84,DeForest,Wisconsin

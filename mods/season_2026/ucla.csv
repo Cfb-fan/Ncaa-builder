@@ -1,0 +1,75 @@
+# UCLA 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Cole Martin, Wayne Knight, Troy Leigber, Brian Rowe Jr., Landon Ellis
+# PR: Semaj Morgan, Brian Rowe Jr., Landon Ellis, Kenneth Moore III, Rodrick Pleasant
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Nico,Iamaleava,QB,JR,2,6-5,215,81,Long Beach,California
+14,Ty,Dieffenbach,QB,JR,2,6-6,227,79,Calabasas,California
+10,Madden,Iamaleava,QB,FR,2,6-2,197,74,Long Beach,California
+3,Wayne,Knight,HB,SR,2,5-7,193,93,Smyrna,Delaware
+6,Anthony,Woods,HB,SR,2,5-11,192,79,Palmdale,California
+21,Jaivian,Thomas,HB,SR,0,5-10,198,75,Oakland,California
+32,Troy,Leigber,HB,JR,2,6-0,211,71,Laguna Hills,California
+22,Dylan,Lee,HB,SO,2,6-0,216,70,Gilbert,Arizona
+4,Semaj,Morgan,WR,SR,0,5-9,174,83,West Bloomfield,Michigan
+1,Aidan,Mizell,WR,JR,2,6-1,177,80,Orlando,Florida
+2,Brian,Rowe Jr.,WR,SO,0,5-11,168,76,Concord,North Carolina
+11,Landon,Ellis,WR,SR,0,6-2,217,73,Orange,Virginia
+81,Kenneth,Moore III,WR,FR,0,5-10,172,72,Stockton,California
+0,Leland,Smith,WR,SR,0,6-4,218,72,Houston,Texas
+7,Mikey,Matthews,WR,SR,0,5-8,182,71,Irvine,California
+86,Jalen,Saint Paul,WR,SO,2,5-11,185,71,Carlsbad,California
+12,Jace,Brown,WR,FR,2,6-2,203,69,Long Beach,California
+89,Josh,Phifer,TE,JR,2,6-5,258,77,Peachtree City,Georgia
+85,Brayden,Loftin,TE,SR,2,6-4,231,74,Omaha,Nebraska
+82,Noah,Fox-Flores,TE,SO,0,6-3,244,71,Tacoma,Washington
+19,Harry,Lodge,TE,SR,2,6-7,247,70,Cambridge,Massachusetts
+68,Jordan,Davis,LT,SR,2,6-4,328,81,Fairburn,Georgia
+76,Mack,Indestad,LT,SR,2,6-8,311,76,Lemont,Illinois
+72,K.D.,Arnold,LT,JR,2,6-6,304,72,Atmore,Alabama
+55,Eugene,Brooks,LG,SO,2,6-3,348,85,Las Vegas,Nevada
+71,Sean,Na'a,LG,JR,2,6-3,308,75,Inglewood,California
+51,Riley,Robell,C,JR,2,6-2,284,81,Harrisburg,Pennsylvania
+54,Derek,Osman,C,SR,2,6-3,315,76,Mercer Island,Washington
+52,Carter,Sweazie,RG,SR,2,6-1,342,81,Ashburn,Virginia
+74,Julian,Armella,RG,SR,2,6-6,333,76,Miami,Florida
+77,JD,Dean,RG,SO,0,6-4,289,71,Canton,Massachusetts
+66,Jensen,Somerville,RT,SO,2,6-8,321,80,Lehi,Utah
+58,Jaylan,Jeffers,RT,SR,2,6-5,313,76,Phoenix,Arizona
+65,Hall,Schmidt,RT,SR,2,6-6,317,69,Gig Harbor,Washington
+15,Sahir,West,LE,SO,2,6-3,279,87,Baltimore,Maryland
+97,Aiden,Gobaira,LE,SR,2,6-4,261,84,Fairfax,Virginia
+24,Cole,Cogshell,LE,SO,0,6-3,249,70,Pasadena,California
+20,Scott,Taylor,RE,SO,0,6-4,241,84,Los Angeles,California
+39,Anthony,Sacca,RE,FR,2,6-3,242,75,Delran,New Jersey
+33,Dallin,Havea,RE,SO,2,6-1,247,70,Orem,Utah
+95,Tyson,Ford,DT,JR,2,6-4,321,80,St. Louis,Missouri
+90,Amier,Washington,DT,JR,2,6-2,286,80,Orange,Texas
+92,Darold,DeNgohe,DT,JR,2,6-2,312,76,Philadelphia,Pennsylvania
+55,A.J.,Fuimaono,DT,JR,2,6-3,315,74,Las Vegas,Nevada
+44,Ashton,Sanders,DT,JR,2,6-1,296,71,Pasadena,California
+0,Donavyn,Pellot,LOLB,JR,2,6-1,226,80,Las Vegas,Nevada
+57,Matt,Muasau,LOLB,FR,0,6-0,240,69,Bellflower,California
+10,Sammy,Omosigho,MLB,SR,0,6-2,239,90,Heartland,Texas
+9,Jalen,Woods,MLB,SR,2,6-1,224,86,Compton,California
+56,Drew,Spinogatti,MLB,SR,0,6-0,229,75,Winter Garden,Florida
+40,Mone,Malafu,MLB,JR,2,6-1,252,69,Kapa'a,Hawaii
+36,Wyatt,Mosier,MLB,JR,2,6-1,226,69,Yorba Linda,California
+25,Trent,Hendrick,ROLB,SR,0,6-0,234,78,Richmond,Virginia
+1,Scooter,Jackson,CB,SR,0,5-11,191,93,Compton,California
+32,Derrick,Barksdale,CB,SR,0,5-8,181,85,Rock Hill,South Carolina
+2,Rodrick,Pleasant,CB,JR,2,5-10,175,80,Gardena,California
+21,Dante,Lovett,CB,JR,2,6-0,198,76,Landover,Maryland
+4,Cole,Martin,CB,JR,2,5-8,185,74,Pasadena,California
+18,Osiris,Gilbert,CB,SO,0,5-9,179,73,Duluth,Georgia
+3,Robert,Stafford III,CB,JR,2,5-11,189,71,Melbourne,Florida
+27,Ta'Shawn,James,FS,JR,2,6-0,211,88,Oklahoma City,Oklahoma
+28,Mason,Rivera,FS,SR,2,6-0,190,75,Tracy,California
+22,Ty,Lee,FS,JR,2,6-2,204,71,Garden Grove,California
+12,Malik,Hartford,SS,JR,2,6-2,193,81,West Chester,Ohio
+6,Tao,Johnson,SS,SR,2,6-0,194,75,Idaho Falls,Idaho
+35,Logan,Hirou,SS,FR,0,6-0,193,69,Rancho Santa Margarita,California
+15,Mateen,Bhaghani,K,SR,0,6-0,178,83,San Diego,California
+31,Mateo,Orosco,K,FR,0,6-0,173,72,San Diego,California
+35,Curtis,Gerrand,P,SO,0,6-0,186,79,Melbourne Victoria,Australia

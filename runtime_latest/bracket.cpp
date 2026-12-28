@@ -20,6 +20,7 @@ constexpr float SCALE = 1.2f, TOP = 44;                 // the tool's page start
 struct Picture { int w = 0, h = 0; std::vector<uint32_t> px; };     // BGRA, colours multiplied by alpha
 std::map<std::string, Picture> g_pictures;
 std::vector<uint8_t> g_font;
+const char* g_face = "Bahnschrift SemiBold Condensed";   // one of Windows', if bracket.bin has no font
 std::vector<uint32_t> g_page;
 std::atomic<bool> g_visible{ false }, g_label{ false };
 
@@ -76,7 +77,7 @@ void Text(const std::string& s, float x, float y, float size, Align align = Cent
     static std::map<int, HFONT> fonts;
     const int px = At(size);
     HFONT& font = fonts[px];
-    if (!font) font = CreateFontA(-px, 0, 0, 0, FW_MEDIUM, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, "Endzone Sans Cond Medium");
+    if (!font) font = CreateFontA(-px, 0, 0, 0, FW_MEDIUM, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, g_face);
     SelectObject(dc, font);
     SetTextCharacterExtra(dc, 1);
     SIZE z{};
@@ -113,7 +114,7 @@ void TextIn(const std::string& s, float x, float y, float size, float room, uint
     static HDC dc = CreateCompatibleDC(nullptr);
     for (; size > 9; size -= 1)
     {
-        HFONT font = CreateFontA(-At(size), 0, 0, 0, FW_MEDIUM, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, "Endzone Sans Cond Medium");
+        HFONT font = CreateFontA(-At(size), 0, 0, 0, FW_MEDIUM, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, g_face);
         HGDIOBJ old = SelectObject(dc, font);
         SetTextCharacterExtra(dc, 1);
         SIZE z{};
@@ -176,7 +177,7 @@ void bracket::Load(const char* path)
     if (!ok) { g_pictures.clear(); fprintf(stderr, "[mods] %s is damaged: no bracket\n", path); return; }
 #ifdef _WIN32
     DWORD count = 0;
-    if (!g_font.empty()) AddFontMemResourceEx(g_font.data(), DWORD(g_font.size()), nullptr, &count);
+    if (!g_font.empty() && AddFontMemResourceEx(g_font.data(), DWORD(g_font.size()), nullptr, &count)) g_face = "Endzone Sans Cond Medium";
 #endif
     fprintf(stderr, "[mods] playoff bracket: %zu pictures\n", g_pictures.size());
 }

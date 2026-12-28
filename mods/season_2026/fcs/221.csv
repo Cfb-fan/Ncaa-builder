@@ -1,0 +1,70 @@
+# Tennessee Tech 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Jax,Leatherwood,QB,SR,0,6-8,253,79,San Diego,California
+5,Zolten,Osborne,QB,JR,0,6-2,204,62,North Charleston,South Carolina
+10,Richie,Munoz,QB,SR,0,5-11,215,62,West Covina,California
+11,Qua,Ashley,HB,SR,0,5-10,191,79,Dublin,Georgia
+9,M.J.,Flowers,HB,SR,0,6-1,220,73,Cincinnati,Ohio
+13,Ahmad,Haston,HB,SR,0,6-0,200,63,Royal Palm Beach,Florida
+0,Aidan,Littles,HB,JR,0,5-10,205,63,Sevierville,Tennessee
+26,Marcus,Harris II,HB,SR,0,5-9,239,62,Jackson,Mississippi
+1,Tre',Holloway,WR,SR,0,5-10,202,83,Washington,District of Columbia
+19,Gabe,Nunez,WR,SR,0,6-0,198,78,Beaumont,California
+7,Eric,Weatherly,WR,SR,0,5-8,173,74,Jacksonville,Florida
+2,Maury,Sullivan,WR,SR,0,6-1,211,71,St. Louis,Missouri
+8,Amari,Mcarthur,WR,JR,0,6-2,195,63,Spencer,North Carolina
+20,Ivan,Hoyt,WR,SR,0,6-1,190,63,Boerne,Texas
+14,Emmerson,Menjivar,WR,JR,0,6-1,192,62,Salinas,California
+15,Steve,Brown,WR,JR,0,6-2,205,62,Birmingham,Alabama
+17,Tayton,Swift,WR,JR,0,5-9,165,62,Chapel Hill,Tennessee
+85,Lazaro,Rodriguez,TE,JR,0,6-4,235,66,South River,New Jersey
+80,Caysen,Lanza,TE,SR,0,6-5,235,64,Charles Town,West Virginia
+87,Gerard,Grewe,TE,JR,0,6-4,225,64,St. Louis,Missouri
+83,Hyatt,Timosciek,TE,JR,0,6-6,246,64,Lockport,Illinois
+73,Eric,Nunez,LT,SR,0,6-7,336,73,Wappingers Falls,New York
+76,Garrett,Masterson,LT,SR,0,6-6,316,70,Metamora,Michigan
+71,Mateo,Lucero,LG,SR,0,6-4,345,71,Brampton,Canada
+68,Abdoualye,Diallo,LG,SR,0,6-6,310,70,Sandy Springs,Georgia
+70,Jesse,Igwe,C,SR,0,6-2,320,73,Greer,South Carolina
+69,Joshua,Brooks,C,SR,0,6-3,300,70,Baltimore,Maryland
+54,Mich'le,Joseph,RG,SR,0,6-3,311,73,Galveston,Texas
+78,Alex,Delk,RG,SR,0,6-3,312,70,Cookeville,Tennessee
+65,Nason,Simmons,RT,SR,0,6-5,324,71,Canton,Georgia
+75,Dylan,Lindsey,RT,SR,0,6-6,313,70,Asheville,North Carolina
+19,Tyrese,Whitaker,LE,JR,0,6-2,230,73,Philadelphia,Pennsylvania
+65,Jamarr,Jones,LE,SR,0,6-0,241,69,Chattanooga,Tennessee
+35,Xavier,Randolph,LE,JR,0,6-4,230,66,Manchester,Tennessee
+94,Ethan,McLaurin,LE,SR,0,6-1,243,66,Murfreesboro,Tennessee
+8,Hudson,Tucker,RE,SR,0,6-2,260,74,Kingsland,Georgia
+30,Ameer,Johnson,RE,SR,0,6-2,249,71,Tyler,Texas
+11,A.J.,Crawford,RE,SR,0,6-0,236,67,Atlanta,Georgia
+13,Idris,King,RE,JR,0,6-1,235,66,Lakeland,Florida
+15,McKenzie,Hazzard,DT,SR,0,6-3,285,72,Baltimore,Maryland
+0,Kanstin,Brooks,DT,SR,0,5-11,282,68,Greenville,Georgia
+91,Joshua,Jones,DT,SO,0,6-0,284,66,Hamilton,Georgia
+52,Seth,Vaughn,DT,SR,0,5-11,302,66,Knoxville,Tennessee
+95,Ezekiel,Brinson,DT,JR,0,6-2,275,63,Ocoee,Florida
+3,Kaleb,Brown,LOLB,SR,0,6-1,231,74,Austin,Texas
+10,Drew,Scott,LOLB,JR,0,6-3,233,64,Memphis,Tennessee
+40,Greg,Turner III,MLB,JR,0,6-3,221,77,Ellenwood,Georgia
+45,Dom,Reed,MLB,SO,0,6-1,200,63,Franklin,Tennessee
+41,D.J.,Curll,MLB,SO,0,6-3,205,62,Franklin,Tennessee
+55,Keilan,Harris,MLB,SO,0,6-0,200,62,La Vergne,Tennessee
+1,Ayden,Emmons,MLB,FR,0,6-1,225,62,X,-
+5,Josh,Hand,ROLB,SR,0,6-1,230,72,Ashburn,Virginia
+9,Ralph,Ortiz,ROLB,SR,0,6-1,230,63,Jacksonville,Florida
+4,Omari,Philyaw,CB,SR,0,5-9,168,80,Charlotte,North Carolina
+12,Eric,Taylor,CB,JR,0,5-8,185,75,Murfreesboro,Tennessee
+2,Jameson,Wharton,CB,SR,0,6-1,170,73,Hendersonville,Tennessee
+24,Robert,Dickerson,CB,SR,0,6-0,190,72,Pittsburgh,Pennsylvania
+29,Alex,Edwards,CB,SR,0,6-1,175,68,Charlotte,North Carolina
+6,Cee,Rhodes,CB,SR,0,6-0,178,66,Kansas City,Missouri
+20,Koronnis,Davis,CB,JR,0,6-1,180,64,Jackson,Michigan
+7,Leon,Thomas,FS,SR,0,5-10,195,73,Stockbridge,Georgia
+25,Alex,Dawkins,FS,SR,0,5-11,171,71,Columbus,Mississippi
+18,Lenny,Sherrod III,FS,SR,0,6-3,201,65,Pittsburgh,Pennsylvania
+22,Anthony,Busa,SS,JR,0,6-3,200,72,Newton,Massachusetts
+33,Joe,Hall III,SS,SR,0,6-0,208,67,Manhattan,Kansas
+17,Mason,Taylor,SS,JR,0,6-0,190,63,Cookeville,Tennessee
+27,Carter,Brown,K,SR,0,6-0,197,78,Pearland,Texas
+39,Gavin,Wilson,P,SR,0,6-2,193,73,Harrodsburg,Kentucky

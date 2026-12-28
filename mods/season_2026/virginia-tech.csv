@@ -1,0 +1,75 @@
+# Virginia Tech 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jeffrey Overton Jr., Messiah Mickens, Davion Brown, Marlion Jackson, Keylen Adams
+# PR: Que'Sean Brown, Tyseer Denmark, Davion Brown, Marlion Jackson, Keylen Adams
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+17,Ethan,Grunkemeyer,QB,SO,2,6-2,213,81,Lewis Center,Ohio
+22,Bryce,Baker,QB,FR,2,6-2,211,72,Kernersville,North Carolina
+12,Kelden,Ryan,QB,FR,2,6-1,197,69,Fort Worth,Texas
+16,Jeffrey,Overton Jr.,HB,FR,2,5-9,206,85,Woodbridge,Virginia
+27,Marcellous,Hawkins Jr.,HB,SR,2,5-10,221,74,Oklahoma City,Oklahoma
+26,Messiah,Mickens,HB,FR,0,5-10,205,70,Harrisburg,Pennsylvania
+23,Tyler,Mason,HB,SO,2,5-10,212,69,Mount Airy,North Carolina
+46,Darius,Taylor,HB,JR,2,5-11,231,69,Richmond,Virginia
+3,Que'Sean,Brown,WR,JR,2,5-8,175,88,Winston-Salem,North Carolina
+0,Ayden,Greene,WR,SR,0,6-1,193,75,Knoxville,Tennessee
+11,Davion,Brown,WR,FR,0,6-1,204,74,Richmond,Virginia
+5,Marlion,Jackson,WR,SR,2,6-2,210,71,Flowery Branch,Georgia
+6,Keylen,Adams,WR,SO,2,6-0,180,70,Virginia Beach,Virginia
+4,Tyseer,Denmark,WR,SO,2,5-10,183,70,Philadelphia,Pennsylvania
+18,A.J.,Brand,WR,FR,2,6-1,214,68,Charlotte,North Carolina
+2,Takye,Heath,WR,JR,2,5-9,171,68,Richmond,Virginia
+7,Chanz,Wiggins,WR,SO,2,6-3,196,68,King George,Virginia
+85,Luke,Reynolds,TE,JR,0,6-4,250,90,Westford,Massachusetts
+13,Ja'Ricous,Hairston,TE,JR,2,6-2,256,71,Bassett,Virginia
+82,Benji,Gosnell,TE,SR,2,6-4,252,70,Meadows of Dan,Virginia
+87,Harrison,Saint Germain,TE,SR,2,6-4,251,68,Centreville,Virginia
+72,Justin,Terry,LT,SO,2,6-5,331,78,Pickerington,Ohio
+52,Buddy,Wegdam,LT,FR,0,6-5,302,70,Marshall,Virginia
+79,Johnny,Garrett,LT,SR,2,6-5,323,68,Scituate,Massachusetts
+56,Layth,Ghannam,LG,JR,2,6-4,315,79,Charleston,West Virginia
+77,Brody,Meadows,LG,SR,2,6-7,335,74,Bluefield,Virginia
+62,Kyle,Altuner,C,SO,2,6-3,302,78,Olney,Maryland
+53,Tommy,Ricard,C,SO,2,6-3,307,72,Hudson,Ohio
+54,Michael,Troutman III,RG,FR,2,6-2,312,78,Trenton,New Jersey
+75,Benjamin,Eziuka,RG,FR,0,6-2,317,70,Canton,Michigan
+76,Aidan,Lynch,RT,SO,2,6-6,320,78,Flanders,New Jersey
+70,Logan,Howland,RT,JR,2,6-6,325,73,Westfield,New Jersey
+61,Justin,Bell,RT,FR,2,6-6,322,69,Macomb Township,Michigan
+42,Aycen,Stevens,LE,JR,2,6-5,264,86,Indianapolis,Indiana
+37,Mylachi,Williams,LE,SO,2,6-3,253,78,Philadelphia,Pennsylvania
+40,Javion,Hilson,LE,FR,2,6-3,250,69,Cocoa,Florida
+34,Cortez,Harris,RE,FR,2,6-2,253,81,Largo,Maryland
+51,Samuel,Okunlola,RE,SR,2,6-3,252,73,Brockton,Massachusetts
+31,Jason,Abbey,RE,JR,2,6-3,256,72,Richmond,Virginia
+13,Kemari,Copeland,DT,SR,2,6-2,305,85,Virginia Beach,Virginia
+94,Elhadj,Fall,DT,SR,2,6-3,308,79,Marietta,Georgia
+36,Randy,Adirika,DT,FR,2,6-2,311,73,Miami,Florida
+55,Gerard,Johnson III,DT,SO,2,6-4,306,71,Virginia Beach,Virginia
+45,Eric,Mensah,DT,SO,2,6-2,311,71,Stafford,Virginia
+3,Kaleb,Spencer,LOLB,SR,0,6-1,230,83,Gloucester,Virginia
+7,Sherrod,Covil,LOLB,SR,2,5-10,196,73,Chesapeake,Virginia
+16,Noah,Chambers,MLB,SO,0,6-1,232,80,Prince George's County,Maryland
+39,Terry,Wiggins,MLB,FR,0,6-3,226,69,Coatesville,Pennsylvania
+25,George,Ballance,MLB,JR,2,5-11,230,69,Virginia Beach,Virginia
+19,Mathieu,Lamah,MLB,FR,0,6-3,230,68,Bristow,Virginia
+38,John,Oates,MLB,FR,0,6-1,225,68,Philadelphia,Pennsylvania
+33,Keon,Wylie,ROLB,SR,2,6-2,228,82,Philadelphia,Pennsylvania
+30,Curtis,Jones Jr.,ROLB,JR,0,6-1,231,72,Huntington,West Virginia
+9,Isaiah,Brown-Murray,CB,SR,2,5-9,197,79,Huntersville,North Carolina
+2,Jaquez,White,CB,SR,0,5-11,192,78,Blackshear,Georgia
+5,Joshua,Clarke,CB,SO,2,6-1,189,77,Alexandria,Virginia
+20,Cam,Chadwick Jr.,CB,JR,2,5-11,193,72,Plainfield,New Jersey
+22,Kenny,Woseley Jr.,CB,SO,2,5-11,185,72,Philadelphia,Pennsylvania
+23,Thomas,Williams,CB,JR,2,5-11,193,72,Greenville,South Carolina
+21,Zaevion,Cleveland,CB,FR,0,6-2,195,70,Virginia Beach,Virginia
+0,Quentin,Reddish,FS,SO,2,6-2,196,77,Charlotte,North Carolina
+11,DQ,Smith,FS,SR,0,6-0,208,73,Columbia,South Carolina
+15,Brennan,Johnson,FS,SO,0,5-11,199,69,Richmond,Virginia
+1,Tyson,Flowers,SS,SR,2,5-11,204,79,Fort Worth,Texas
+14,Sheldon,Robinson,SS,SO,0,6-2,208,71,Orange County,Virginia
+28,Knahlij,Harrell,SS,SO,0,5-11,195,68,Virginia Beach,Virginia
+17,John,Love,K,SR,2,5-11,181,81,Spartanburg,South Carolina
+93,Cole,Byrd,K,FR,2,6-1,201,70,Bassett,Virginia
+95,Nathan,Totten,P,JR,2,6-1,230,77,Ashland,Kentucky

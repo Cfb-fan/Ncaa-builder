@@ -1,0 +1,70 @@
+# Gardner-Webb 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Cole,Pennington,QB,SR,0,6-4,220,67,Versailles,Kentucky
+18,Lan,Farmer,QB,FR,0,6-4,230,62,Shelby,North Carolina
+3,Jared,Doolittle,QB,SO,0,6-3,200,58,Upland,California
+34,Christian,Vann,HB,JR,0,6-1,210,66,Charlotte,North Carolina
+10,Randy,Young,HB,SR,0,5-10,200,64,Chicago,Illinois
+5,Adrian,Cormier,HB,SR,0,5-9,200,61,Houston,Texas
+33,Carson,Gresock,HB,SR,0,5-11,215,58,Columbus,Ohio
+20,Noah,Terry,HB,FR,0,5-9,210,57,Raleigh,North Carolina
+2,Kory,Jones,WR,SO,0,6-3,215,76,Pendleton,South Carolina
+0,Giovanni,Adopte,WR,JR,0,6-1,180,67,Miami,Florida
+81,Sean,Brady,WR,SO,0,5-9,172,65,Charlotte,North Carolina
+6,Jalile,Bost,WR,JR,0,5-11,180,62,El Paso,Texas
+84,Brian,Green Jr.,WR,JR,0,6-1,190,62,Jacksonville,Florida
+13,Montez,Green,WR,SR,0,6-1,185,61,Greenville,North Carolina
+7,Tae'Shaun,Johnson,WR,SR,0,5-11,205,60,Toledo,Ohio
+82,Dominic,Haney,WR,SO,0,6-4,205,59,Raleigh,North Carolina
+80,Joshua,George,WR,JR,0,5-8,170,59,Farmingdale,New York
+85,Beau,Blankenship,TE,SR,0,6-4,245,63,Hillsboro,Ohio
+83,Larry,White,TE,SR,0,6-3,245,61,Charleston,South Carolina
+87,Collin,Carroll,TE,JR,0,6-4,235,61,Stafford,Virginia
+89,Ryan,Demonbreun,TE,SO,0,6-4,235,60,Nashville,Tennessee
+46,Evan,Kuehnel,TE,SO,0,6-7,245,60,Elon,North Carolina
+48,Alex,Furr,TE,SO,0,6-6,235,60,Kannapolis,North Carolina
+77,Will,Fitzpatrick,LT,JR,0,6-6,300,67,Marietta,Georgia
+57,Graysen,Riffe,LT,JR,0,6-7,310,65,Ocoee,Florida
+58,Jose,Gonzalez,LG,SR,0,6-4,315,70,Warner Robins,Georgia
+74,Liam,Lyck,LG,JR,0,6-5,300,65,Munich,-
+69,Jabari,Edwards,C,SR,0,6-2,300,69,Atlanta,Georgia
+52,Joseph,Lentine,C,JR,0,6-3,305,65,Fort Myers,Florida
+63,Marselle,Felton,RG,SR,0,6-4,300,68,Douglasville,Georgia
+65,Kyle,Lofye,RG,JR,0,6-3,305,65,Frisco,Texas
+79,Micah,Walters,RT,SR,0,6-5,320,68,Justin,Texas
+59,Blake,Bradford,RT,JR,0,6-6,285,65,Lincolnton,North Carolina
+6,AJ,Mebane,LE,JR,0,6-3,240,70,Durham,North Carolina
+18,Ruben,Tshilombo,LE,JR,0,6-4,245,62,Fort Worth,Texas
+94,Noah,Gartner,LE,FR,0,6-3,210,60,Shelby,North Carolina
+0,Trey,Weems,RE,SR,0,6-2,245,77,Griffin,Georgia
+15,Terrill,Hopkins,RE,JR,0,6-3,235,67,Columbia,South Carolina
+35,Antonio,Chambers,RE,SR,0,6-2,245,60,Collierville,Tennessee
+93,Preston,Hamilton,DT,SR,0,6-0,300,74,Ridgeland,South Carolina
+8,Zalen,Watkins,DT,FR,0,6-3,290,71,Forest City,North Carolina
+99,Renardo,Lewis,DT,SR,0,5-11,300,66,Marietta,Georgia
+97,Caden,Ross,DT,SR,0,6-1,280,62,Wichita,Kansas
+53,Maika,Finau,DT,SR,0,6-2,275,61,Makawao,Hawaii
+24,Cahari,Haynes,LOLB,JR,0,6-2,225,74,Shelby,North Carolina
+32,Daejuan,Thompson,LOLB,SR,0,6-3,205,61,Whiteville,North Carolina
+1,Tre,Yanez,MLB,JR,0,6-1,215,80,Frisco,Texas
+11,Luke,Gilbertson,MLB,JR,0,6-0,220,61,Charlotte,North Carolina
+41,Dylan,Manders,MLB,JR,0,6-2,230,60,Watkinsville,Georgia
+47,Michael,Luisa Jr.,MLB,SO,0,5-11,210,59,Matthews,North Carolina
+51,Jaxon,Alongi,MLB,FR,0,6-3,210,59,Holly Springs,North Carolina
+14,Talon,Fisher,ROLB,SO,0,6-2,225,64,Fairfield,Ohio
+38,Will,Mattison,ROLB,SR,0,6-4,225,60,Rock Hill,South Carolina
+3,Jamarion,Ravenell,CB,JR,0,5-10,175,70,De Soto,Texas
+28,Trenton,Bell,CB,SO,0,5-11,180,67,Blue Springs,Missouri
+26,Hunter,West,CB,FR,0,6-2,185,64,Roebuck,South Carolina
+20,David,Williams,CB,SR,0,5-8,170,64,Fort Lauderdale,Florida
+9,Jordan,Jackson,CB,JR,0,6-0,185,63,Cincinnati,Ohio
+2,Shawn,Battle,CB,SO,0,5-11,180,63,Tulsa,Oklahoma
+7,Tyshawn,Sanders,CB,SO,0,6-0,180,61,Marion,South Carolina
+30,Ethan,Chandler,CB,SO,0,5-9,185,60,Pelzer,South Carolina
+10,Sabin,McLaughlin,FS,SR,0,5-11,195,73,Charlotte,North Carolina
+16,Taylor,Smallwood,FS,SR,0,6-2,207,67,Lawrenceville,Georgia
+5,Josiah,Harris,FS,SR,0,6-2,194,62,Villa Rica,Georgia
+21,Nigel,Lucas,SS,JR,0,6-1,195,71,Wake Forest,North Carolina
+23,Tye,Holsey,SS,SR,0,6-2,205,63,Atlanta,Georgia
+91,Tyler,Simpson,K,JR,0,6-1,210,72,Cumming,Georgia
+42,Aidan,Bonde,P,JR,0,5-9,175,70,Greensboro,North Carolina

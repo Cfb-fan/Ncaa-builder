@@ -1,0 +1,70 @@
+# Rhode Island 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Alex,McClelland,QB,JR,0,6-2,215,68,Barrington,Rhode Island
+10,Tyler,Budge,QB,JR,0,6-3,210,63,Matthews,North Carolina
+17,Ben,Roden,QB,SO,0,6-3,200,58,Woodbury,Connecticut
+2,Brendon,Barrow,HB,SR,0,5-8,190,63,Etobicoke,Canada
+27,Terrence,Campbell,HB,SO,0,6-1,220,61,Providence,Rhode Island
+20,Brayden,Richardson,HB,FR,0,6-0,210,61,Sleepy Hollow,New York
+22,Gabe,Winowich,HB,JR,0,6-1,217,61,Bloomfield Hills,Michigan
+25,Carson,Harwood,HB,SR,0,6-0,220,58,West Roxbury,Massachusetts
+1,Marquis,Buchanan,WR,SR,0,6-4,190,74,Providence,Rhode Island
+8,Sean,Byrd,WR,SR,0,6-4,210,66,Flint,Michigan
+9,Jamall,Mensah,WR,SR,0,5-11,180,64,Coquitlam,Canada
+6,Kevin,Green Jr.,WR,SR,0,5-11,165,62,Mission Hills,California
+5,Aboraa,Kwarteng,WR,SR,0,6-2,190,62,Alexandria,Virginia
+80,Eddie,Combs III,WR,SR,0,5-11,170,60,Orlando,Florida
+18,Rian,Black,WR,SR,0,6-0,210,59,Rockledge,Florida
+85,Alvarez,Baker,WR,SR,0,5-9,180,59,Melbourne,Florida
+14,C.J.,Hawkins,WR,SR,0,6-7,230,59,Tampa,Florida
+87,Will,Dixon,TE,SR,0,6-5,231,64,Hillsborough,New Jersey
+88,Marvin,Landy,TE,SR,0,6-2,235,62,Lakeland,Florida
+44,Dominic,Deluca,TE,JR,0,6-6,240,61,Greenwich,Connecticut
+89,Liam,Hubacz,TE,SO,0,6-5,230,60,Brookfield,Massachusetts
+37,Evan,Spencer,TE,SO,0,6-0,205,60,Cumberland,Rhode Island
+91,Ben,McClelland,TE,FR,0,6-0,225,60,Barrington,Rhode Island
+79,Jayden,Bass,LT,SR,0,6-6,320,68,Springfield,Massachusetts
+71,Josh,Schuetzmann,LT,JR,0,6-7,310,65,Montreal,Canada
+70,Kevin,Loughlin,LG,SR,0,6-4,315,68,Rutherford,New Jersey
+66,Jadon,Lafontant,LG,JR,0,6-4,318,65,Stratford,Connecticut
+64,Robby,Chetirkin,C,SR,0,6-1,300,69,Wayne,New Jersey
+75,Damon,McMillian Jr.,C,JR,0,6-3,335,65,Tampa,Florida
+74,Tre,Alexander,RG,SR,0,6-2,321,68,Tampa,Florida
+65,Felix,Doege,RG,JR,0,6-4,300,65,Augsburg,-
+56,Dontay,Bishop,RT,SR,0,6-6,315,70,New Britain,Connecticut
+54,Jeremy,Redd,RT,SO,0,6-5,280,63,Providence,Rhode Island
+51,Patrick,Conserve,LE,SR,0,6-3,255,65,Cumberland,Rhode Island
+96,Kareem,Wilson Jr.,LE,SR,0,6-4,255,61,Miami,Florida
+90,Oumar,Conde,LE,SR,0,6-3,265,60,Bronx,New York
+97,Case,Mankins,RE,SR,0,6-3,245,78,North Attleboro,Massachusetts
+98,Dylan,Yang,RE,SR,0,6-3,255,62,Suffern,New York
+94,Artin,Balidemaj,RE,SO,0,6-2,250,61,West Harrison,New York
+92,Tosin,Akinsulire,DT,SR,0,6-4,277,69,Providence,Rhode Island
+99,Sahnai,Swain-Price,DT,SR,0,6-1,290,62,Boston,Massachusetts
+93,Elias,Murray,DT,FR,0,6-1,280,59,Bronx,New York
+7,Moses,Meus,LOLB,SR,0,6-3,230,72,Pawtucket,Rhode Island
+55,Gage,Hinkley,LOLB,JR,0,6-1,230,66,Colchester,Connecticut
+0,Rohan,Davy,MLB,JR,0,5-10,205,75,Briggs Chaney,Maryland
+11,Mitchell,Garner,MLB,SR,0,6-3,220,67,Glen Burnie,Maryland
+50,Marquese,Avery,MLB,JR,0,6-1,210,65,Lynn,Massachusetts
+33,Sam,Ofurie,MLB,SR,0,6-2,230,64,Salem,Massachusetts
+58,Thomas,Kubera,MLB,JR,0,6-3,220,60,Milton,Massachusetts
+16,Dane,Picariello,ROLB,SR,0,6-3,245,71,Bristol,Pennsylvania
+15,Toddrick,Brewton,ROLB,SR,0,6-5,250,65,Miami Gardens,Florida
+21,Chaas,McCoy,CB,JR,0,5-11,180,69,Jersey City,New Jersey
+19,Jermel,Bynum,CB,SO,0,6-0,175,69,Norwalk,Connecticut
+31,Antonio,Morgan,CB,JR,0,6-0,165,64,St. Petersburg,Florida
+24,Josh,Philostin,CB,JR,0,5-11,180,60,Palm Beach,Florida
+67,Sayyidi,Abdul-Kareem,CB,SO,0,5-10,180,59,San Ramon,California
+36,P.J.,Coffey,CB,SO,0,5-11,175,59,Butler,New Jersey
+38,Timoy,Stitchell Jr.,CB,SO,0,6-1,165,59,Providence,Rhode Island
+3,Trey,Lubin,FS,SR,0,6-0,188,77,Orlando,Florida
+13,Tyson,Grimm,FS,SR,0,6-1,215,72,Akron,Ohio
+35,Ethan,McCann-Carter,FS,SR,0,6-0,200,69,Pawtucket,Rhode Island
+26,Joseph,Obeto,FS,SR,0,5-11,190,60,Los Angeles,California
+8,Andre,DePina-Gray,SS,SR,0,6-1,216,76,Pawtucket,Rhode Island
+4,D.J.,Cureton,SS,SR,0,6-2,205,71,Wake Forest,North Carolina
+23,Tremel,States-Jones,SS,SR,0,6-0,200,63,Surrey,Canada
+28,Shaun,Ukeje,SS,SO,0,6-0,191,60,Mansfield,Texas
+45,Ty,Groff,K,SR,0,5-10,180,69,New Canaan,Connecticut
+32,Randy,Leavitt,P,SR,0,6-0,205,70,Woburn,Massachusetts

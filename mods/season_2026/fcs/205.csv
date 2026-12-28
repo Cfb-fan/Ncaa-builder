@@ -1,0 +1,70 @@
+# Mercer 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+19,JP,Pickles,QB,JR,0,6-1,215,77,Tallahassee,Florida
+2,Jaylen,King,QB,SR,0,6-4,210,69,Folkston,Georgia
+6,Adrian,Parker,QB,SR,0,6-2,225,61,Manchester,Connecticut
+7,Zahmari,Palode-Gary,HB,SR,0,5-8,190,76,Kansas City,Missouri
+21,Devon,Caldwell,HB,FR,0,5-9,190,69,Dacula,Georgia
+27,Micah,Bell,HB,SR,0,5-10,210,62,Mcdonough,Georgia
+15,Karlise,Price,HB,FR,0,5-10,180,60,Tallahassee,Florida
+39,Billy,Martin,HB,JR,0,5-8,190,60,Kite,Georgia
+9,Brayden,Smith,WR,SR,0,5-10,185,80,Macon,Georgia
+1,Travion,Solomon,WR,SR,0,6-1,190,69,Macon,Georgia
+0,Eric,Rasheed,WR,SR,0,5-9,185,69,Fletcher,North Carolina
+84,Zachary,Lowe,WR,JR,0,5-8,175,62,Apex,North Carolina
+17,Asa,Gregg,WR,SR,0,6-1,190,62,Waldorf,Maryland
+4,Kel,Calixte,WR,SO,0,6-4,210,61,Orlando,Florida
+3,Apollos,Cook,WR,SR,0,6-3,210,61,Lexington,South Carolina
+23,McCord,Purdy,WR,FR,0,6-1,195,61,Jasper,Georgia
+5,Javarius,George,WR,JR,0,5-10,185,61,Dallas,Georgia
+14,Jackson,Kostmayer,TE,SR,0,6-6,255,66,Biloxi,Mississippi
+18,Samuel,Albee,TE,SR,0,6-5,245,64,Dunwoody,Georgia
+88,Kaden,Hanson,TE,SO,0,6-2,250,64,Senoia,Georgia
+87,Cooper,Berry,TE,SO,0,6-2,235,62,Buford,Georgia
+79,Bryson,Wilson,LT,SR,0,6-7,350,70,Adel,Georgia
+71,Luke,Schultz,LT,JR,0,6-7,295,66,Birmingham,Alabama
+58,Jacorey,Wright,LG,JR,0,6-5,305,68,Americus,Georgia
+63,Kelan,Washington,LG,SO,0,6-3,295,64,Defuniak Springs,Florida
+55,Abiathar,Curry,C,SR,0,6-3,305,70,Janesville,Wisconsin
+67,Pierson,Sears,C,JR,0,6-1,280,66,Canton,Georgia
+74,Jamarcus,Hill,RG,SR,0,6-5,295,69,Jefferson,Georgia
+57,Tyler,Murray,RG,JR,0,6-2,295,66,Altavista,Virginia
+77,Brody,Balliew,RT,SR,0,6-5,305,70,Calhoun,Georgia
+72,Michael,Horton,RT,JR,0,6-4,295,66,Macon,Georgia
+15,Kobe,McInnis,LE,SO,0,6-2,255,72,Marietta,Georgia
+98,Louis,Wilkenson Iii,LE,SR,0,6-3,250,62,Lawrenceville,Georgia
+69,Patrick,Reddick,LE,FR,0,6-2,250,61,Powder Springs,Georgia
+16,Marquis,Williams,RE,SO,0,6-2,255,72,Quitman,Georgia
+90,Aiden,Holewski,RE,SO,0,6-3,250,65,New Port Richey,Florida
+94,Patrell,Reddick,RE,FR,0,6-0,250,61,Powder Springs,Georgia
+99,Kehinde,Akintunde,DT,SR,0,6-5,285,72,Lagos,-
+55,Ean,Kelley,DT,SO,0,6-1,290,72,Bradenton,Florida
+54,Ke'Vion,Wellington,DT,SR,0,6-3,275,71,Indianapolis,Indiana
+4,Cam,Moore,DT,JR,0,6-2,290,67,Atlanta,Georgia
+11,Delano,Marcelus,DT,SR,0,6-2,275,66,Columbus,Georgia
+48,Ronin,Dangler,LOLB,FR,0,6-0,220,76,Bradenton,Florida
+14,Ethan,McDowell,LOLB,SR,0,6-2,245,65,Newnan,Georgia
+0,Jyarius,Carter,MLB,SO,0,6-1,240,82,Douglas,Georgia
+10,Eric,Brantley Jr.,MLB,SR,0,6-0,240,67,Valdosta,Georgia
+34,Mac,Bradley,MLB,SO,0,6-2,235,63,Bogart,Georgia
+19,Aaryn,Askew,MLB,FR,0,6-3,230,62,Moore Haven,Florida
+7,Brayden,Dudley,MLB,SR,0,6-2,255,62,Buford,Georgia
+3,CJ,Favors,ROLB,SO,0,6-0,225,72,Manchester,Georgia
+33,Antonio,Butts Jr.,ROLB,JR,0,6-1,230,64,Savannah,Georgia
+8,Cameron,Goggins,CB,SR,0,6-2,195,82,Hampton,Georgia
+25,Evin,McDowell,CB,FR,0,6-2,185,74,Snellville,Georgia
+18,Justin,Ferguson,CB,SO,0,6-0,185,69,Winston-Salem,North Carolina
+30,Javious,Bond,CB,SR,0,5-10,185,66,Macon,Georgia
+2,Emmanuel,Lane,CB,SR,0,6-2,185,63,Willingboro,New Jersey
+29,Evan,Taylor,CB,JR,0,6-2,195,62,Charlotte,North Carolina
+23,Roman,Douthit,CB,JR,0,5-10,170,62,Atlanta,Georgia
+24,Nigel,Gay,FS,JR,0,5-10,190,79,Kernersville,North Carolina
+13,Mike,Polke,FS,SO,0,6-0,200,76,Toomsboro,Georgia
+21,Shareef,Jackson,FS,FR,0,5-10,180,66,Jacksonville,Florida
+28,Amari,Brown,FS,SR,0,5-9,195,62,Lovejoy,Georgia
+5,Jeremy,Richardson,SS,JR,0,5-11,200,78,Waynesboro,Georgia
+6,Sam,Martin Jr.,SS,SR,0,5-10,190,70,Staten Island,New York
+1,Brandon,Gunn,SS,SO,0,5-11,190,66,Decatur,Georgia
+9,Javonte,Walker,SS,SR,0,6-2,190,62,Lacey,Washington
+37,Simon,Zeidan,K,SO,0,6-2,200,73,Kennesaw,Georgia
+97,Kody,Arnold,P,SR,0,5-10,175,72,Brunswick,Georgia

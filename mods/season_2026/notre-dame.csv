@@ -1,0 +1,75 @@
+# Notre Dame 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-America teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Aneyas Williams, Nolan James Jr., Jonaz Walton, Kedren Young, Jaden Greathouse
+# PR: Jordan Faison, Dallas Golden, Jaden Greathouse, Jerome Bettis Jr., Mylan Graham
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+13,CJ,Carr,QB,SO,2,6-2,215,90,Saline,Michigan
+10,Noah,Grubbs,QB,FR,0,6-4,210,76,Lake Mary,Florida
+9,Teddy,Jarrard,QB,FR,0,6-4,210,72,Kennesaw,Georgia
+2,Nolan,James Jr.,HB,FR,2,5-10,215,85,Westwood,New Jersey
+20,Jonaz,Walton,HB,FR,0,5-10,214,83,Carrollton,Georgia
+22,Aneyas,Williams,HB,JR,0,5-10,210,78,Hannibal,Missouri
+21,Kedren,Young,HB,SO,2,5-11,234,73,Lufkin,Texas
+26,Javian,Osborne,HB,FR,0,5-9,200,72,Forney,Texas
+6,Jordan,Faison,WR,SR,0,5-11,185,86,Fort Lauderdale,Florida
+14,Micah,Gilbert,WR,SO,2,6-2,205,83,Charlotte,North Carolina
+1,Jaden,Greathouse,WR,JR,2,6-1,212,78,Austin,Texas
+8,Jerome,Bettis Jr.,WR,FR,2,6-2,207,75,Atlanta,Georgia
+3,Mylan,Graham,WR,SO,2,6-1,195,74,Fort Wayne,Indiana
+33,Matt,Jeffery,WR,SO,2,5-11,195,74,Cheshire,Connecticut
+17,Elijah,Burress,WR,FR,2,6-1,190,73,Totowa,New Jersey
+19,Logan,Saldate,WR,SO,2,5-11,185,72,Gilroy,California
+11,Devin,Fitzgerald,WR,FR,0,6-2,208,72,Paradise Valley,Arizona
+87,Cooper,Flanagan,TE,SR,0,6-6,255,78,Pleasant Hill,California
+85,Jack,Larsen,TE,SO,2,6-3,250,75,Charlotte,North Carolina
+88,James,Flanigan,TE,FR,2,6-6,253,74,Green Bay,Wisconsin
+24,Ian,Premer,TE,FR,0,6-6,245,72,Great Bend,Kansas
+71,Styles,Prescod,LT,SO,2,6-6,304,82,Fishers,Indiana
+58,Matty,Augustine,LT,FR,2,6-7,315,75,Greenwich,Connecticut
+65,Grayson,McKeogh,LT,FR,0,6-7,303,70,Perkasie,Pennsylvania
+54,Anthonie,Knapp,LG,JR,0,6-5,305,90,Roswell,Georgia
+52,Devan,Houstan,LG,JR,2,6-4,310,70,Mississauga Ontario,Canada
+70,Ashton,Craig,C,SR,2,6-5,315,83,Lawrenceburg,Indiana
+64,Joe,Otting,C,JR,2,6-4,309,77,Topeka,Kansas
+75,Sullivan,Absher,RG,JR,2,6-7,320,83,Belmont,North Carolina
+56,Charles,Jagusah,RG,JR,2,6-5,330,77,Rock Island,Illinois
+76,Guerby,Lambert,RT,SO,2,6-7,325,88,West Roxbury,Massachusetts
+60,Max,Anderson,RT,SO,2,6-3,303,69,Saint Paul,Minnesota
+61,Robbie,Wollan,RT,SO,2,6-4,300,69,St. Paul,Minnesota
+95,Bryce,Young,LE,JR,0,6-6,260,83,Charlotte,North Carolina
+11,Keon,Keeley,LE,JR,2,6-5,275,76,Tampa,Florida
+14,Ebenezer,Ewetade,LE,FR,0,6-4,245,71,Raleigh,North Carolina
+5,Boubacar,Traore,RE,JR,2,6-5,253,90,Boston,Massachusetts
+44,Rodney,Dunham,RE,FR,0,6-4,242,78,Charlotte,North Carolina
+10,Loghan,Thomas,RE,SO,2,6-3,221,76,Katy,Texas
+7,Francis,Brewu,DT,JR,0,6-1,285,81,Westerville,Ohio
+0,Tionne,Gray,DT,SO,2,6-5,320,81,St. Louis,Missouri
+88,Armel,Mukam,DT,JR,2,6-3,300,77,La Prairie Quebec,Canada
+56,Elijah,Hughes,DT,SR,0,6-3,295,76,Arlington,Virginia
+59,Sean,Sevillano Jr.,DT,SO,2,6-2,313,73,Clearwater,Florida
+47,Jason,Onye,DT,SR,2,6-5,295,73,North Providence,Rhode Island
+42,Cole,Mullins,DT,SO,2,6-4,280,72,Hoschton,Georgia
+4,Jaiden,Ausberry,LOLB,JR,2,6-1,226,82,Baton Rouge,Louisiana
+27,Kyngstonn,Viliamu-Asa,MLB,JR,0,6-3,234,81,Inland Empire,California
+34,Drayk,Bowen,MLB,SR,0,6-2,234,79,St. John,Indiana
+16,Ko'o,Kia,MLB,FR,2,6-2,225,74,Kahalu'u,Hawaii
+19,Madden,Faraimo,MLB,SO,0,6-2,235,74,Oceanside,California
+23,Ja'Kobe,Clapper,MLB,FR,0,6-1,230,72,Cincinnati,Ohio
+3,Jaylen,Sneed,ROLB,SR,2,6-1,227,80,Hilton Head Island,South Carolina
+15,Leonard,Moore,CB,JR,0,6-2,197,93,Round Rock,Texas
+12,Jayden,Sanders,CB,SO,0,6-0,195,85,Kilgore,Texas
+29,Christian,Gray,CB,SR,0,6-0,196,82,St. Louis,Missouri
+1,Dallas,Golden,CB,SO,0,6-0,195,75,Tampa,Florida
+24,Mark,Zackery IV,CB,SO,0,5-10,190,75,Indianapolis,Indiana
+2,DJ,McKinney,CB,SR,2,6-1,190,75,Colleyville,Texas
+13,Ayden,Pouncey,CB,FR,0,6-3,189,73,Orlando,Florida
+28,Luke,Talich,FS,SR,0,6-4,222,88,Cody WY,-
+9,Brauntae,Johnson,FS,SO,2,6-2,200,80,Fort Wayne,Indiana
+20,Joey,O'Brien,FS,FR,0,6-5,200,77,Philadelphia,Pennsylvania
+8,Adon,Shuler,SS,JR,2,6-0,205,83,Irvington,New Jersey
+22,Ethan,Long,SS,FR,2,6-2,205,75,Milford,Connecticut
+25,Brandon,Logan,SS,FR,2,5-11,202,71,Fort Wayne,Indiana
+35,Spencer,Porath,K,JR,0,6-0,200,87,Brownsburg,Indiana
+36,Micah,Drescher,K,FR,0,6-5,196,74,Hinsdale,Illinois
+39,Jasper,Scaife,P,FR,0,6-6,222,80,West Perth West Australia,Australia

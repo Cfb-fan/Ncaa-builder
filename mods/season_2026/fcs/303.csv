@@ -1,0 +1,70 @@
+# Utah Tech 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+13,Bronson,Barben,QB,JR,0,6-5,220,66,St. George,Utah
+10,Deacon,Hill,QB,SR,0,6-4,245,67,Santa Barbara,California
+2,CJ,Tiller,QB,JR,0,6-2,210,67,Gilbert,Arizona
+0,Ace,Chatman,HB,JR,0,5-11,195,69,Lake Elsinore,California
+5,Junior,Curtis,HB,FR,0,5-11,185,61,San Diego,California
+22,Kona,Crowell,HB,SR,0,6-0,210,60,Papakolea,Hawaii
+12,Cavalli,Nealy,HB,FR,0,6-0,200,58,Temple,Texas
+20,Daron,Tyson,HB,SO,0,6-0,180,58,San Bernardino,California
+4,Mike,Williams,WR,SR,0,5-11,190,71,Marrero,Louisiana
+18,Darnell,O'Quinn,WR,JR,0,5-11,150,68,New Orleans,Louisiana
+14,Will,Greene,WR,SO,0,6-2,195,66,Folsom,California
+89,Zay,Morris,WR,FR,0,5-10,170,63,Roy,Utah
+8,Prince,Zombo Jr.,WR,JR,0,6-0,190,63,Philadelphia,Pennsylvania
+84,Elijah,Davis,WR,JR,0,6-1,180,61,Oxnard,California
+7,Ja'Kheo,Mitchell,WR,SR,0,6-1,185,61,Del City,Oklahoma
+21,Isaac,McMullin,WR,SO,0,5-8,160,61,Darien,Connecticut
+1,DaJon,Harrison,WR,SR,0,6-0,183,60,Pflugerville,Texas
+6,Zay,Akinsanya,TE,SO,0,6-3,225,64,Las Vegas,Nevada
+24,Justin,Buhler,TE,SR,0,6-0,235,63,Frisco,Texas
+11,Brayden,Hampsten,TE,SO,0,6-6,245,61,Santa Clarita,California
+48,Kalvin,Voyles,TE,JR,0,6-3,240,61,Kingsburg,California
+86,Kaden,Eggett,TE,JR,0,6-3,230,61,Kaysville,Utah
+49,Micah,Madry,TE,JR,0,6-5,225,61,Salt Lake City,Utah
+85,Scott,Noel,TE,FR,0,6-5,245,61,Bountiful,Utah
+54,Jacob,Zarate,LT,JR,0,6-6,305,66,St. George,Utah
+79,Reggie,Terry Jr.,LT,SO,0,6-5,320,63,Carson,California
+78,Rambo,Mageo,LG,SR,0,6-5,290,68,Laie,Hawaii
+50,Cade,Draper,LG,SO,0,6-2,290,64,Roy,Utah
+55,Adrian,Lopez,C,SR,0,6-2,290,68,Stockton,California
+67,Bryce,Carroll,C,JR,0,5-11,270,64,Appleton,Wisconsin
+64,Zach,Brown,RG,SR,0,6-3,290,68,Lithia,Florida
+58,Nico,Rivera,RG,JR,0,6-2,285,64,Long Beach,California
+75,Greg,Fotinopoulos,RT,SR,0,6-5,290,68,Wheaton,Illinois
+76,Trey,Price,RT,JR,0,6-4,300,65,Tooele,Utah
+5,Uilisoni,Angilau,LE,SR,0,6-3,250,63,South Jordan,Utah
+96,Mubarak,Odubiyi,LE,SR,0,6-1,245,61,Covina,California
+29,Blake,Jensen,RE,FR,0,6-4,250,64,American Fork,Utah
+98,Coleton,Pouquette,RE,FR,0,6-3,255,61,Yuma,Arizona
+94,Tyson,Simmons,RE,JR,0,6-3,265,60,Chandler,Arizona
+3,Fasitootai,Sagapolu,DT,SR,0,6-2,305,71,St. George,Utah
+90,Brandon,Jackson,DT,JR,0,6-2,290,70,Dallas,Texas
+95,Zayden,Cook,DT,JR,0,6-3,290,68,Goshen,Utah
+56,Jaggar,Tavai,DT,JR,0,6-0,300,63,Gardena,California
+93,Spencer,Parham,DT,FR,0,6-2,330,61,Los Angeles,California
+99,Isai,Perez Jr.,DT,SR,0,6-3,285,61,Pacoima,California
+11,Will,Alovao,LOLB,SR,0,6-3,230,77,Kapolei,Hawaii
+7,Helaman,Ofahengaue,LOLB,SR,0,6-3,225,66,Lehi,Utah
+18,Luke,Hansen,MLB,FR,0,6-3,215,70,Farmington,Utah
+28,Moe,Passi,MLB,JR,0,6-2,230,67,Honolulu,Hawaii
+44,Aiden,McComber,MLB,JR,0,6-0,250,63,Las Vegas,Nevada
+43,Fagali'i,Leatutufu,MLB,SR,0,6-2,230,61,Wahiawa,Hawaii
+16,Leka,Tu'akoi,MLB,JR,0,6-3,218,61,Sandy,Utah
+1,Daylen,Love,ROLB,SO,0,6-3,220,69,San Jacinto,California
+8,RJ,Jones II,ROLB,SR,0,6-0,210,63,Pasadena,California
+20,Ryan,Tillman,CB,FR,0,5-11,185,73,Baltimore,Maryland
+4,Shaun,Niu Jr.,CB,FR,0,6-1,185,70,Laie,Hawaii
+12,Devin,Costello,CB,JR,0,5-10,180,67,Kingston,New York
+24,Braden,Cervello,CB,JR,0,5-10,170,62,Palm Desert,California
+13,River,Moore,CB,JR,0,5-11,185,61,Saratoga Springs,Utah
+38,Isaiah,Brown,CB,JR,0,5-9,174,60,Houston,Texas
+21,Amari,Sanders,CB,SO,0,6-0,160,60,San Diego,California
+2,Brevin,Czosnyka,FS,SR,0,6-3,195,78,Glendale,Arizona
+0,Jeremiah,Jimoh,FS,JR,0,6-2,190,69,Salt Lake City,Utah
+25,Archie,Threlfall,FS,FR,0,6-1,198,59,St. George,Utah
+17,Quincy,Lejay,SS,SR,0,6-0,195,71,Eastvale,California
+22,Brady,Sorenson,SS,JR,0,6-2,190,63,Boulder City,Nevada
+26,Max,Shepherd,K,FR,0,6-0,185,70,Bend,Oregon
+15,Ryan,Marks,P,SR,0,6-0,235,71,Farmington,Utah

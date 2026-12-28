@@ -1,0 +1,70 @@
+# Stony Brook 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Quinn,Boyd,QB,SO,0,6-3,200,71,Livermore,California
+7,Aidan,Leffler,QB,SR,0,6-1,215,58,Indianapolis,Indiana
+12,Brittin,Poffenbarger,QB,FR,0,6-4,210,56,Middletown,Maryland
+33,CJ,Hester,HB,JR,0,5-11,195,69,Cincinnati,Ohio
+4,Jeremiah,Coney,HB,SR,0,6-0,200,60,Richmond,Virginia
+27,Jameer,Reeder,HB,SO,0,5-10,180,59,Freeport,New York
+26,Dylan,Harris,HB,JR,0,5-11,205,57,Mastic,New York
+0,Ikaika,Ragsdale,HB,SR,0,5-11,220,57,Las Vegas,Nevada
+3,Seth,Sweitzer,WR,SR,0,5-11,185,80,Madison,Connecticut
+1,D.J.,Linkins,WR,SR,0,6-5,205,68,District Heights,Maryland
+8,James,Dely,WR,FR,0,5-9,165,66,Spring Valley,New York
+5,Max,Ware,WR,SR,0,6-3,200,59,Phoenix,Arizona
+13,Justin,Reshard,WR,SR,0,5-7,160,59,Hempstead,New York
+85,Lucas,Martin,WR,FR,0,5-11,185,58,Dix Hills,New York
+2,Jack,Melore,WR,JR,0,6-2,190,57,Smithtown,New York
+81,Frenchmon,Bethea,WR,FR,0,6-0,175,57,Mays Landing,New Jersey
+19,Mateo,Licon,WR,SO,0,5-11,180,57,Wildomar,California
+47,Rayden,Aphayvong,TE,SR,0,6-2,215,64,St. Thomas,Canada
+46,Andrew,Riggs,TE,SO,0,6-0,215,63,Commack,New York
+18,Keiden,Gutierrez,TE,FR,0,6-4,230,61,Lusby,Maryland
+82,Jacob,Amburn,TE,JR,0,6-5,245,59,Suffield,Connecticut
+84,Dylan,Iorgoveanu,TE,SO,0,6-1,200,59,New Rochelle,New York
+86,Lance,Mahon,TE,FR,0,6-5,235,58,Orange,Connecticut
+41,Nick,Mussolini Jr,TE,FR,0,6-0,215,58,Greenwich,Connecticut
+71,James,Glamos,LT,SR,0,6-7,305,66,Baldwinsville,New York
+78,Justin,Kaye,LT,SO,0,6-8,315,61,Toms River,New Jersey
+67,Connor,Van Tassell,LG,SR,0,6-4,285,65,Purcellville,Virginia
+76,Ian,Rose,LG,JR,0,6-6,305,63,Guilford,Connecticut
+54,John,Golden,C,SR,0,6-3,275,65,Glen Ellyn,Illinois
+52,Chase,Anjos,C,JR,0,6-4,300,63,Hopewell Junction,New York
+65,Kevin,Garcia,RG,JR,0,6-3,350,65,Paterson,New Jersey
+68,Charles,Allen III,RG,JR,0,6-5,310,64,Vauxhall,New Jersey
+57,Juan Carlos,Campos,RT,SR,0,6-4,325,67,San Francisco,California
+74,Tyler,Burbatsky,RT,FR,0,6-6,340,59,Commack,New York
+8,Sebastian,Regis,LE,JR,0,6-1,260,73,East Islip,New York
+51,Josh,Leath,LE,SO,0,6-3,245,60,Moorestown,New Jersey
+11,Khalid,Bueno,RE,FR,0,6-3,215,78,Philadelphia,Pennsylvania
+14,Reggie,Darkah,RE,SR,0,6-2,250,64,Meriden,Connecticut
+91,Mark,Beasley,RE,SO,0,6-4,240,58,Severn,Maryland
+95,Maurice,Seals,DT,SO,0,6-0,317,66,Atlanta,Georgia
+55,Abraham,Clinkscales,DT,SR,0,6-0,285,61,Atlanta,Georgia
+75,Lucas,Love,DT,FR,0,6-4,285,60,Frederick,Maryland
+99,Michael,Odell,DT,JR,0,6-3,280,59,New Paltz,New York
+93,Anthony,Borawski,DT,SO,0,6-3,285,58,West Babylon,New York
+20,Geno,Calgaro,LOLB,JR,0,5-10,215,75,Canonsburg,Pennsylvania
+59,Josh,Kaye,LOLB,SR,0,6-1,230,59,Toms River,New Jersey
+42,Anthony,Ferrelli,MLB,SR,0,6-0,225,74,Carlsbad,California
+2,AJ,Roberts,MLB,SR,0,6-0,235,65,Staten Island,New York
+30,Parker,Bolesta,MLB,JR,0,6-0,225,58,Dallas,Pennsylvania
+58,Kenneth,Yeboah,MLB,JR,0,6-2,220,58,Bronx,New York
+43,Nick,Serrano,MLB,SO,0,6-1,220,58,West Babylon,New York
+0,Lance,Byndon,ROLB,SR,0,6-3,235,75,Cincinnati,Ohio
+31,Luca,Gemma,ROLB,SO,0,6-2,225,59,Ramsey,New Jersey
+4,Miles,McGoy,CB,JR,0,6-4,175,74,Staten Island,New York
+21,Kareem,Hector,CB,SO,0,5-10,165,63,Jersey City,New Jersey
+7,Shamar,Askin,CB,SR,0,6-1,195,61,Saint Clair Shores,Michigan
+29,Justus,Gaskin,CB,FR,0,5-10,175,61,Elkins Park,Pennsylvania
+16,Cam,Johnson,CB,SR,0,6-0,160,60,Washington,District of Columbia
+41,Declan,McNamara,CB,SR,0,6-4,215,59,Ridgefield,Connecticut
+1,Willensky,Nicolas,CB,SR,0,6-0,195,59,Brooklyn,New York
+6,Joseph,Garcia,FS,SR,0,6-1,195,76,Jersey City,New Jersey
+9,DaMario,Crawford,FS,JR,0,5-10,185,67,Erie,Pennsylvania
+28,Brandon,Boria,FS,SR,0,5-8,200,59,Marlton,New Jersey
+3,Ryan,Barrett,SS,JR,0,6-2,200,75,Marietta,Georgia
+25,Takai,Takahashi,SS,SO,0,5-10,180,60,Rocklin,California
+10,Jayden,Cook-Morgan,SS,JR,0,6-0,190,59,Frankfort,Illinois
+17,Michael,Mannino,K,SO,0,6-2,175,73,Huntington Station,New York
+34,Patrick,Cleary,P,SO,0,6-0,200,68,Melbourne,-

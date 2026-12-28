@@ -1,0 +1,70 @@
+# Charleston Southern 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Jared,Echols,QB,SO,0,6-2,195,67,Ellenwood,Georgia
+6,Lek,Powell,QB,SR,0,6-0,190,66,Carlisle,Pennsylvania
+11,Caden,Clay,QB,FR,0,6-3,215,63,Valley,Alabama
+0,Hakeem,Watters,HB,SO,0,5-7,175,71,Hartsville,South Carolina
+17,Dwayne,Wright,HB,SR,0,6-0,225,63,Charleston,South Carolina
+26,Harry,Smalls,HB,FR,0,5-10,205,60,Savannah,Georgia
+20,Sharode,Richardson,HB,SO,0,5-10,190,59,Anderson,South Carolina
+22,Brandon,Musch,HB,SO,0,5-10,205,59,Huntsville,Alabama
+8,Quay,Kindell,WR,JR,0,5-9,185,66,Tampa,Florida
+3,Mekhi,Campfield,WR,SR,0,6-3,210,65,Columbia,South Carolina
+10,TJ,Smith,WR,JR,0,6-0,180,65,Acworth,Georgia
+14,KD,Dorsey,WR,JR,0,6-1,200,63,Hephzibah,Georgia
+83,Maxwell,Warren,WR,JR,0,6-1,185,63,West Haven,Connecticut
+15,Kordell,Lewis,WR,JR,0,6-3,180,61,Lakeland,Florida
+89,Ryan,Lawson,WR,JR,0,6-0,175,59,Melfa,Virginia
+88,Kyle,Patterson,WR,FR,0,6-2,195,59,Spartanburg,South Carolina
+81,Aiden,Berrios,WR,FR,0,5-10,185,59,Saint Stephen,South Carolina
+86,Jack,Moseley,TE,JR,0,6-3,235,63,Columbia,South Carolina
+35,Hunter,Green,TE,FR,0,6-2,250,62,Cumming,Georgia
+87,Kaden,Strickland,TE,SR,0,6-5,260,62,St. Matthews,South Carolina
+85,Hasan,Lee Jr.,TE,SO,0,6-3,235,62,Lexington,South Carolina
+71,Josiah,Lancaster,LT,SR,0,6-6,335,69,Plant City,Florida
+77,Brendan,Rolle,LT,SO,0,6-7,295,63,Powder Springs,Georgia
+79,Aaron,Watkins,LG,JR,0,6-3,280,65,Reseda,California
+76,Bryson,Moore,LG,FR,0,6-3,315,62,Columbia,South Carolina
+68,Robert,Clark,C,SR,0,6-1,285,68,Gluckstadt,Mississippi
+64,Dylan,Richardson,C,SO,0,6-0,280,62,Albany,Georgia
+78,Parker,McClendon,RG,SO,0,6-2,315,65,Powder Springs,Georgia
+75,Justin,Joe,RG,SO,0,6-1,310,64,Florence,South Carolina
+62,Ethan,Hunt,RT,SR,0,6-4,300,68,Lamar,South Carolina
+50,Christian,Echols,RT,SO,0,6-5,290,63,Aiken,South Carolina
+10,Mylan,Bowen,LE,JR,0,6-1,225,73,Orlando,Florida
+40,Collin,Bray,LE,JR,0,6-4,245,63,Auburn,Georgia
+95,Charles,Atkins,LE,SR,0,6-3,245,61,Metairie,Louisiana
+0,Josiah,Wyatt,RE,SR,0,6-4,265,73,Buford,Georgia
+8,CJ,Landrum,RE,JR,0,6-2,265,70,Hendersonville,North Carolina
+52,Josias,Addison,RE,SR,0,6-1,245,62,Columbia,South Carolina
+57,Jamie,Williamson,DT,FR,0,6-3,300,67,Florence,South Carolina
+56,Jason,Hertz,DT,JR,0,6-4,295,67,Indian Trail,North Carolina
+94,Shaun,Hamilton,DT,FR,0,6-2,270,62,Savannah,Georgia
+96,Alvoid,Kennon,DT,SO,0,6-0,275,61,Bradenton,Florida
+99,GeTerius,Brown,DT,FR,0,6-1,300,60,Jacksonville,Florida
+25,Tristan,Lennon,LOLB,SO,0,6-2,200,75,Zephyrhills,Florida
+7,Taivon,Snipe,LOLB,JR,0,6-1,230,64,Charleston,South Carolina
+5,Steve,Zayachkowsky,MLB,SR,0,5-10,215,78,Indian Trail,North Carolina
+24,Angel,Miles,MLB,SO,0,6-0,220,65,Dade City,Florida
+51,Shannon,Adkins,MLB,FR,0,6-2,240,61,Dublin,Georgia
+29,Braylon,Phillips,MLB,SO,0,6-2,215,60,Bainbridge,Georgia
+59,Elijah,Gillespie,MLB,SO,0,6-0,215,60,Galax,Virginia
+18,Joshua,Modupe,ROLB,JR,0,6-2,230,66,Fernandina Beach,Florida
+30,Jaiden,Coleman,ROLB,FR,0,6-0,210,61,Perry,Georgia
+4,Jayden,Hancock,CB,SO,0,6-0,175,72,Douglas,Georgia
+36,Austin,Brown,CB,SO,0,6-0,165,67,Powder Springs,Georgia
+19,Anthony,Paulk,CB,SO,0,5-11,185,66,Douglas,Georgia
+9,Anthony,Carter,CB,JR,0,6-1,185,66,Valdosta,Georgia
+31,Devontae,Roberts,CB,SO,0,5-11,170,64,Crawfordville,Florida
+2,Kendrick,Clark,CB,SR,0,5-10,175,62,Reevesville,South Carolina
+38,Jamarian,Pullum,CB,FR,0,6-2,200,60,Adairsville,Georgia
+6,Avery,Dixon,FS,SR,0,6-2,195,73,Concord,Virginia
+1,Champ,Brantley,FS,SR,0,6-0,205,69,Forsyth,Georgia
+11,Kiemond,Emilien,FS,SR,0,5-11,195,65,Spring,Texas
+32,Damarcus,O'Neal,FS,FR,0,6-0,185,62,Columbus,Georgia
+33,Brandon,McDonald,SS,SO,0,6-0,185,71,Richmond Hill,Georgia
+12,Kason,Hooks,SS,JR,0,6-0,180,68,Leesburg,Georgia
+13,Chandler,Perry,SS,JR,0,5-10,190,64,Irmo,South Carolina
+39,Jalen,Brassell,SS,FR,0,6-0,185,62,Atlanta,Georgia
+47,Matt,Rolader,K,SO,0,5-10,185,69,Auburn,Alabama
+37,Baxter,Pearce,P,FR,0,6-2,195,70,Sale,-

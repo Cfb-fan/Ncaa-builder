@@ -1,0 +1,75 @@
+# BYU 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Cannon DeVries, Legend Glasker, Tiger Bachmeier, Jojo Phillips, Reggie Frischknecht
+# PR: Cannon DeVries, Tiger Bachmeier, Jojo Phillips, Reggie Frischknecht, Evan Johnson
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+47,Bear,Bachmeier,QB,SO,0,6-2,230,87,Murrieta,California
+10,Treyson,Bourguet,QB,SR,2,6-2,210,75,Tuscon,Arizona
+17,Enoch,Watson,QB,FR,0,6-3,215,71,Queen Creek,Arizona
+4,LJ,Martin,HB,SR,0,6-2,225,82,El Paso,Texas
+12,Preston,Rex,HB,SR,2,6-0,200,77,San Clemente,California
+20,Journee,Tonga,HB,FR,0,5-8,198,74,Lawndale,California
+25,Devaughn,Eka,HB,FR,0,5-11,195,73,Lehi,Utah
+30,Sione,Moa,HB,SO,2,5-10,220,73,Provo,Utah
+1,Legend,Glasker,WR,FR,0,6-1,175,88,Lehi,Utah
+3,Kyler,Kasper,WR,JR,2,6-6,212,83,Chandler,Arizona
+13,Jojo,Phillips,WR,JR,2,6-5,205,77,Lancaster,California
+19,Tiger,Bachmeier,WR,SR,0,6-1,190,73,Lake Elsinore,California
+18,Reggie,Frischknecht,WR,JR,0,6-4,207,73,Ephraim,Utah
+5,Jaron,Pula,WR,FR,0,6-3,200,73,Highland,Utah
+29,Jared,Esplin,WR,FR,2,6-1,195,71,Provo,Utah
+23,Terrance,Saryon,WR,FR,0,5-11,170,70,Portland,Oregon
+26,Fisher,Ingersoll,WR,SR,0,6-2,195,70,American Fork,Utah
+7,Walker,Lyons,TE,JR,0,6-4,245,88,Folsom,California
+2,Roger,Saleapaga II,TE,JR,0,6-4,235,75,Orem,Utah
+82,Noah,Moeaki,TE,SO,2,6-3,245,71,American Fork,Utah
+44,Josh,Davis,TE,FR,0,6-4,240,70,Highland,Utah
+58,Paki,Finau,LT,SO,2,6-5,310,88,Hesperia,California
+59,Siosiua,Latu-Finau,LT,FR,2,6-5,310,74,Oakland,California
+62,Jr,Sia,LT,JR,2,6-5,330,70,Herriman,Utah
+51,Sonny,Makasini,LG,SR,2,6-4,315,88,Provo,Utah
+72,Joe,Brown,LG,SO,2,6-4,310,75,Cedar Hills,Utah
+63,Bruce,Mitchell,C,SR,2,6-4,305,88,Kamas,Utah
+67,Trevor,Pay,C,SO,2,6-3,295,75,Highland,Utah
+64,Kyle,Sfarcioc,RG,SR,2,6-4,305,82,Peoria,Arizona
+56,Zak,Yamauchi,RG,SO,0,6-4,315,75,Las Vegas,Nevada
+52,Bott,Mulitalo,RT,FR,0,6-5,310,80,Lehi,Utah
+75,Andrew,Gentry,RT,SR,2,6-8,310,77,Littleton,Colorado
+53,Strantz,Mangisi,RT,SO,2,6-4,300,69,Provo,Utah
+45,Viliami,Po'uha,LE,JR,0,6-3,278,81,South Jordan,Utah
+97,Kinilau,Fonohema,LE,SO,2,6-5,250,74,Springville,Utah
+52,Vincent,Tautua,LE,FR,2,6-3,250,71,'Ewa Beach,Hawaii
+48,Bodie,Schoonover,RE,SR,2,6-3,275,88,American Fork,Utah
+10,Orion,Maile-Kaufusi,RE,SO,2,6-3,242,71,Salt Lake City,Utah
+59,Siosefa,Brown,RE,FR,2,6-4,240,70,Salt Lake City,Utah
+57,Keanu,Tanuvasa,DT,SR,2,6-4,300,85,Mission Viejo,California
+96,Justin,Kirkland,DT,SR,2,6-3,310,81,West Haven,Utah
+94,Anisi,Purcell,DT,SR,2,6-3,305,76,West Bountiful,Utah
+99,Ulavai,Fetuli,DT,FR,2,6-4,285,73,Laie,Hawaii
+93,Kelepi,Latu-Finau,DT,FR,2,6-5,290,70,Oakland,California
+13,Tausili,Akana,LOLB,JR,2,6-3,235,81,Laie,Hawaii
+90,Hunter,Clegg,LOLB,SO,0,6-4,250,77,American Fork,Utah
+4,Cade,Uluave,MLB,SR,0,6-1,230,88,South Jordan,Utah
+16,Isaiah,Glasker,MLB,SR,2,6-5,240,81,South Jordan,Utah
+31,Jake,Clifton,MLB,JR,0,6-2,230,78,Owasso,Oklahoma
+21,Miles,Hall,MLB,JR,2,6-1,230,77,St. George,Utah
+18,Ace,Kaufusi,MLB,JR,2,6-4,235,75,Kahuku,Hawaii
+5,Nusi,Taumoepeau,ROLB,SO,0,6-3,242,80,Saratoga Springs,Utah
+30,Braxton,Lindsey,ROLB,FR,0,6-3,240,74,Rogers,Arkansas
+15,Jayven,Williams,CB,SR,2,6-2,175,83,Mobile,Alabama
+1,Therrian,Alexander III,CB,JR,0,6-2,175,81,Ellenwood,Georgia
+0,Evan,Johnson,CB,SR,2,6-0,185,81,Monterey,California
+32,Cannon,DeVries,CB,SO,0,6-0,184,75,North Ogden,Utah
+27,Matthias,Leach,CB,SO,2,6-3,184,74,Fort Worth,Texas
+26,Jordyn,Criss,CB,FR,2,6-2,175,73,Arlington,Texas
+20,Kevin,Doe,CB,JR,2,6-3,206,72,Salt Lake City,Utah
+22,Tommy,Prassas,FS,JR,0,6-2,200,84,Chandler,Arizona
+3,Raider,Damuni,FS,SR,0,6-1,210,81,Provo,Utah
+24,Payton,VanSteenkiste,FS,SO,2,6-0,195,71,Rigby,Idaho
+11,Faletau,Satuala,SS,SO,2,6-4,215,87,Bountiful,Utah
+7,Kennan,Pula,SS,FR,0,6-3,200,73,Highland,Utah
+17,Jarinn,Kalama,SS,SO,2,6-3,210,71,Honolulu,Hawaii
+97,Matthias,Dunn,K,JR,2,6-0,205,84,Heber City,Utah
+99,Brody,Laga,K,FR,0,5-11,170,73,Herriman,Utah
+19,Fuller,Shurtz,P,FR,2,5-11,185,80,Katy,Texas

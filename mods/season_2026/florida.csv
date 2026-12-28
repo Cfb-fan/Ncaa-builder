@@ -1,0 +1,75 @@
+# Florida 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: London Montgomery, J'Vari Flowers, Eric Singleton Jr., Vernell Brown III, TJ Abrams
+# PR: Bailey Stockton, Eric Singleton Jr., Vernell Brown III, TJ Abrams, Cormani McClain
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Aaron,Philo,QB,SO,2,6-1,207,86,Bogart,Georgia
+9,Tramell,Jones Jr.,QB,FR,2,6-0,196,75,Jacksonville,Florida
+11,Will,Griffin,QB,FR,0,6-3,219,68,Tampa,Florida
+13,Jadan,Baugh,HB,JR,0,6-1,225,93,Atlanta,Georgia
+20,Duke,Clark,HB,FR,2,6-2,208,77,Tampa,Florida
+21,Evan,Pryor,HB,SR,2,5-10,189,73,Cornelius,North Carolina
+24,London,Montgomery,HB,JR,2,5-10,192,71,Scranton,Pennsylvania
+27,Byron,Louis,HB,FR,2,6-0,195,71,Miramar,Florida
+6,Dallas,Wilson,WR,FR,2,6-3,212,79,Tampa,Florida
+3,Bailey,Stockton,WR,JR,2,5-10,183,78,Bogart,Georgia
+2,Eric,Singleton Jr.,WR,SR,0,5-10,184,76,Atlanta,Georgia
+1,Vernell,Brown III,WR,SO,0,5-11,178,75,Orlando,Florida
+4,TJ,Abrams,WR,SO,2,5-10,198,73,Fort Myers,Florida
+22,Kahleil,Jackson,WR,SR,2,6-3,214,72,Hawthorne,Florida
+5,Micah,Mays Jr.,WR,JR,2,6-1,197,72,Palm Beach Gardens,Florida
+83,Justin,Williams,WR,FR,0,5-11,199,71,Gainesville,Florida
+82,Ace,Ciongoli,WR,SO,2,5-10,181,69,Needham,Massachusetts
+15,Luke,Harpring,TE,SO,2,6-3,237,77,Atlanta,Georgia
+7,Amir,Jackson,TE,SO,2,6-5,232,76,Statesboro,Georgia
+17,Lacota,Dippre,TE,JR,2,6-3,248,72,Scott Township,Pennsylvania
+85,Evan,Chieca,TE,JR,2,6-4,253,71,Lindenhurst,New York
+84,Micah,Jones,TE,FR,2,6-4,254,71,Madison,Mississippi
+53,Bryce,Lovett,LT,JR,2,6-5,305,82,Rockledge,Florida
+55,TJ,Dice Jr.,LT,FR,2,6-3,298,74,College Park,Georgia
+66,Emeka,Ugorji,LT,SO,0,6-4,308,68,Oak Cliff,Texas
+77,Knijeah,Harris,LG,SR,0,6-3,308,82,Port St. Lucie,Florida
+71,Roderick,Kearney,LG,JR,2,6-4,303,76,Orange Park,-
+52,Harrison,Moore,C,JR,0,6-4,293,81,Southlake,Texas
+50,Jason,Zandamela,C,SO,2,6-3,286,75,Clearwater,Florida
+67,TJ,Shanahan Jr.,RG,JR,2,6-4,309,82,Austin,Texas
+73,Daniel,Pierre Louis,RG,FR,2,6-4,327,74,Loxahatchee,Florida
+63,Caden,Jones,RT,JR,2,6-8,319,82,New Orleans,Louisiana
+64,Eagan,Boyer,RT,SO,2,6-8,306,75,Cornelius,North Carolina
+68,Fletcher,Westphal,RT,SO,2,6-8,309,68,Leesburg,Virginia
+99,Emmanuel,Oyebadejo,LE,SO,2,6-6,299,85,Exeter,England
+24,Kamran,James,LE,SR,0,6-6,278,79,Orlando,Florida
+11,LJ,McCray,LE,SO,2,6-6,277,77,Daytona,Florida
+0,Jayden,Woods,RE,SO,0,6-3,245,93,Shawnee,Kansas
+22,Kofi,Asare,RE,SR,2,6-5,247,75,Worcester,Massachusetts
+14,KJ,Ford,RE,FR,0,6-4,250,71,Duncanville,Texas
+90,Brendan,Bett,DT,JR,2,6-4,319,82,Killeen,Texas
+91,Jeramiah,McCloud,DT,SO,0,6-3,294,80,Sylvester,Georgia
+93,DK,Kalu,DT,JR,2,6-3,309,75,Missouri City,Texas
+97,Joseph,Mbatchou,DT,SO,0,6-5,321,74,Loganville,Georgia
+95,Jamari,Lyons,DT,SR,2,6-4,312,72,Viera,Florida
+56,Stive,Yondui,DT,FR,0,6-3,295,72,Hackney,England
+5,Myles,Graham,LOLB,JR,0,6-1,228,90,Gainesville,Florida
+8,Aaron,Chiles,MLB,JR,0,6-3,238,84,Largo,Maryland
+7,Ty,Jackson,MLB,SO,0,6-2,228,76,Fort Lauderdale,Florida
+29,Jaden,Robinson,MLB,SR,0,6-0,227,76,Lake City,Florida
+16,TJ,Bullard,MLB,SR,2,6-1,213,72,Tampa,Florida
+42,Matthew,Kade,MLB,SO,2,6-0,223,69,Gainesville,Florida
+44,Myles,Johnson,ROLB,SO,0,6-1,232,74,Brewton,Alabama
+12,Ben,Hanks III,CB,FR,2,6-1,186,82,Overtown,Florida
+20,Kanye,Clark,CB,JR,2,5-10,184,81,Sacramento,California
+25,Cormani,McClain,CB,JR,2,6-2,181,81,Lakeland,Florida
+6,J'Vari,Flowers,CB,SO,0,5-10,189,77,Miami,Florida
+2,Lagonza,Hayward,CB,SO,0,6-1,207,75,Lyons,Georgia
+26,Jordy,Lowery,CB,SR,2,5-10,183,75,Bartow,Florida
+27,Dijon,Johnson,CB,JR,2,6-1,202,75,Tampa,Florida
+1,Bryce,Thornton,FS,SR,0,5-10,211,81,Alpharetta,Georgia
+33,DJ,Coleman,FS,SR,0,6-0,206,81,Mesquite,Texas
+10,Cam,Dooley,FS,JR,0,6-2,207,75,Valley,Alabama
+43,Alfonzo,Allen Jr.,SS,SR,2,5-11,196,81,Miami,Florida
+9,Drake,Stubbs,SS,SO,0,6-1,203,74,Jacksonville,Florida
+34,Kaiden,Hall,SS,FR,0,6-2,210,69,Milton,Florida
+91,Patrick,Durkin,K,SO,2,5-11,189,84,Plainfield,Illinois
+41,Liam,Padron,K,SO,2,5-9,191,72,St. Augustine,Florida
+38,Alec,Clark,P,JR,2,6-0,186,79,Swan View Western Australia,Australia

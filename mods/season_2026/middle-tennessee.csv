@@ -1,0 +1,75 @@
+# Middle Tennessee 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Conference USA teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Santana Fleming, Ashton Jones, Neo Clifton, AJ Jones, Markus Allen
+# PR: Cam'ron Lacy, Hogan Wasson, Neo Clifton, AJ Jones, Markus Allen
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+16,Roman,Gagliano,QB,SO,2,6-3,235,80,Opelika,Alabama
+11,Peter,Costelli,QB,SR,2,6-3,234,67,San Pedro,California
+15,Rocco,Williams,QB,FR,0,6-1,209,65,Pickerington,Ohio
+8,Antonio,Martin Jr.,HB,SR,2,5-10,232,80,Atlanta,Georgia
+9,Terrence,Brown Jr.,HB,SR,2,5-9,212,74,Detroit,Michigan
+33,Brooklen,Davis,HB,FR,2,5-10,195,65,Nashville,Tennessee
+21,Ashton,Jones,HB,SO,2,5-8,208,65,Nashville,Tennessee
+30,Robert,Lathon Jr.,HB,FR,0,5-10,198,65,Columbus,Ohio
+35,Duece,Lawrence,HB,FR,0,5-9,197,65,Jackson,Tennessee
+29,DJ,Taylor,HB,SO,0,6-1,213,65,Murfreesboro,Tennessee
+3,Cam'ron,Lacy,WR,JR,2,5-8,158,82,Toccoa,Georgia
+13,Ziyon,Butler,WR,FR,0,5-11,156,70,Jacksonville,Florida
+85,Neo,Clifton,WR,FR,2,6-2,209,69,Nashville,Tennessee
+6,AJ,Jones,WR,SR,2,6-4,211,68,Ontario,California
+1,Markus,Allen,WR,SR,2,6-2,211,66,Dayton,Ohio
+7,Hogan,Wasson,WR,SR,2,5-10,181,65,Colleyville,Texas
+89,Landon,Collins,WR,SO,0,6-2,183,65,Knoxville,Tennessee
+0,Santana,Fleming,WR,JR,2,5-9,166,65,Miami Gardens,Florida
+43,Christopher,Kaup,WR,SO,2,6-2,205,65,Chicago,Illinois
+83,Koraun,Perdue,TE,SR,2,6-6,237,70,Cincinnati,Ohio
+39,Evan,Poticher,TE,JR,0,6-2,255,65,Kodak,Tennessee
+88,Tayvion,Galloway,TE,SO,2,6-4,232,65,Chillicothe,Ohio
+86,Brody,Benke,TE,SO,2,6-3,247,65,Fort Thomas,Kentucky
+75,Reese,Tripp,LT,JR,2,6-7,353,82,Mantorville,Minnesota
+76,Garrett,Austin,LT,FR,2,6-6,309,65,Hampstead,North Carolina
+77,Diego,Blattler,LT,SR,2,6-6,283,65,San Diego,California
+58,Trevaris,Edwards,LG,JR,0,6-2,300,74,Pensacola,Florida
+55,Adrian,Crespin,LG,JR,2,6-2,295,68,Woodbridge,Virginia
+50,Chris,Moreno,C,JR,2,6-1,322,74,Newark,New Jersey
+65,Brennan,Smith,C,SR,2,6-3,313,69,Pensacola,Florida
+63,Alex,Gale,RG,SO,2,6-3,308,73,Tallahassee,Florida
+61,Otto,Rensburg,RG,SO,0,6-4,295,65,Sevierville,Tennessee
+71,Quentin,Butler,RT,JR,2,6-3,300,82,Culpeper,Virginia
+74,Ashley,Walker,RT,FR,0,6-8,292,65,Delray Beach,Florida
+72,Wilson,Hodges,RT,FR,2,6-4,252,65,Montgomery,Alabama
+93,Aidan,Butts,LE,JR,0,6-3,256,73,Toccoa,Georgia
+94,Jayden,Williams,LE,JR,2,6-6,257,67,Smyrna,Tennessee
+49,Tiyyan,Robinson,LE,SO,2,6-3,262,66,Durham,North Carolina
+44,Kaven,Call,RE,JR,2,6-2,242,73,Apopka,Florida
+46,Reggie,Johnson,RE,SR,2,6-3,263,72,Carson,California
+31,Mathias,Donaldson,RE,SR,2,6-5,235,65,Baldwin Village,California
+95,Zeion,Simpson-Smith,DT,SO,2,6-2,264,76,Nashville,Tennessee
+91,Felix,Hixon,DT,SR,2,6-1,308,73,Jackson,Georgia
+90,Justin,Bodford,DT,SO,2,6-0,292,66,Plantation,Florida
+99,Archie,Roseman V,DT,FR,2,6-3,320,66,Murfreesboro,Tennessee
+98,Emmanuel,Gyamfi,DT,JR,0,6-0,295,65,Buford,Georgia
+13,Ashton,Taylor,LOLB,SR,2,6-0,215,72,Hoover,Alabama
+26,Korey,Smith,MLB,JR,0,5-11,219,86,Murfreesboro,Tennessee
+17,Jayson,Lowe,MLB,JR,2,6-1,208,72,Brentwood,Tennessee
+34,Austin,Clemons,MLB,SO,2,6-0,213,65,Pembroke,Georgia
+53,Braxton,Lillis,MLB,FR,0,6-1,210,65,Murfreesboro,Tennessee
+51,Shane,Rochelle,MLB,FR,0,6-0,210,65,Miami Gardens,Florida
+16,Jaiyden,Thompson,ROLB,SR,0,6-3,241,68,Okolona,Mississippi
+21,Jason,Hardy,CB,SR,2,6-1,177,73,Detroit,Michigan
+11,James,Johnson,CB,SO,0,5-10,195,73,Douglasville,Georgia
+2,Jackson,Lowe,CB,SO,2,6-1,200,73,Brentwood,Tennessee
+5,Dyson,McCutcheon,CB,SR,2,5-9,180,68,Claremont,California
+19,Aidan,Singleton,CB,SR,0,5-10,191,68,Port St. Lucie,Florida
+12,Ricky,Lee,CB,JR,2,5-10,170,67,Atlanta,Georgia
+18,Troy,Booker Jr.,CB,SO,2,6-0,207,65,Evans,Georgia
+30,Bryce,Williams,FS,FR,0,5-11,189,74,St. Cloud,Florida
+7,Christofer,Noble,FS,SO,0,6-2,207,71,Kankakee,Illinois
+10,Jordan,Chestnut,FS,SR,2,6-4,205,65,Myrtle Beach,South Carolina
+0,Kalen,Woods,SS,SR,2,6-2,190,73,Oakland,California
+22,Gumbo,Gaskins,SS,SR,2,6-1,187,68,Jonesboro,Georgia
+29,Andrew,Cross-Adams,SS,FR,2,6-1,186,65,Nashville,Tennessee
+91,Dominic,Bourgeois,K,SR,0,5-8,216,76,Baltimore,Maryland
+96,Wyatt,Joyce,K,JR,2,5-10,175,68,Lewisburg,Tennessee
+92,Ashton,Logan,P,SR,2,6-2,215,82,Anaheim Hills,California

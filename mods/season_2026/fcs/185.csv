@@ -1,0 +1,70 @@
+# Abilene Christian 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Tucker,Parks,QB,SO,0,6-2,205,75,Spring,Texas
+9,John David,Black,QB,SO,0,6-2,190,66,Flower Mound,Texas
+5,Marcos,Davila,QB,SO,0,6-3,225,61,Midland,Texas
+2,Rovaughn,Banks Jr.,HB,SR,0,5-9,200,71,Tulsa,Oklahoma
+20,Alex,Broome,HB,SR,0,5-8,195,65,Nashville,Tennessee
+3,Deonte,Dean,HB,SO,0,5-11,195,64,Dallas,Texas
+1,Makenzie,McGill,HB,JR,0,5-9,190,62,Mount Vernon,Texas
+15,Brandon,Johnson,HB,JR,0,5-9,200,61,Palmdale,California
+4,Cristian,Driver,WR,SR,0,6-0,190,71,Flower Mound,Texas
+13,Dallas,Dudley,WR,SR,0,6-2,200,68,Lewisville,Texas
+18,Seth,Weller,WR,SR,0,6-4,200,66,Olympia,Washington
+7,Raydrian,Baltrip,WR,SO,0,5-8,160,64,Silsbee,Texas
+19,Romelo,Boykin,WR,FR,0,6-3,190,63,Pflugerville,Texas
+16,Luke,Moffitt,WR,JR,0,6-0,185,63,Crandall,Texas
+8,Jimmy,Valsin III,WR,SR,0,6-0,200,62,Arlington,Texas
+17,JC,French-Love,WR,FR,0,5-10,160,62,Garland,Texas
+84,Blake,Pruitt,WR,JR,0,6-0,190,61,Midland,Texas
+0,Jayden,York,TE,SR,0,6-5,240,80,Austin,Texas
+88,Larry,Benton III,TE,SO,0,6-4,235,70,Cypress,Texas
+87,Itty,Henry,TE,JR,0,6-2,250,66,Belton,Texas
+80,Carson,May,TE,SR,0,6-4,240,64,Jones,Oklahoma
+86,Kyle,Brown,TE,JR,0,6-3,235,63,Torrance,California
+62,Luke,Roaten,LT,SR,0,6-6,300,72,Tomball,Texas
+54,Kaden,Carr,LT,JR,0,6-6,285,67,Canadian,Texas
+60,Liam,Coppinger,LG,SR,0,6-3,300,70,Everson,Washington
+57,Wes,Tucker,LG,JR,0,6-5,295,67,Argyle,Texas
+78,Austin,Lopez,C,SR,0,6-3,300,70,Allen,Texas
+73,Davion,Martinez,C,JR,0,6-5,290,67,Vallejo,California
+68,Colter,Lynch,RG,JR,0,6-3,300,68,Lubbock,Texas
+69,Brady,Stephenson,RG,SO,0,6-5,295,65,Lockhart,Texas
+59,Landon,Roaten,RT,SR,0,6-5,300,70,Tomball,Texas
+75,Cameron,Vann,RT,SO,0,6-5,305,66,Abilene,Texas
+8,Alex,Bowman Jr.,LE,SR,0,6-1,260,66,Dallas,Texas
+25,Julius,Laine,LE,FR,0,6-1,235,63,Abilene,Texas
+46,Isaiah,Crawford,LE,JR,0,6-4,225,62,Post,Texas
+42,Hudson,Page,RE,FR,0,6-5,255,75,Wolfforth,Texas
+90,Tanner,Allen,RE,SR,0,6-3,265,64,Bryan,Texas
+95,Ethan,Martel,RE,JR,0,6-3,240,62,Firminy,-
+47,Neville,Mbah,RE,JR,0,6-1,225,62,Rockwall,Texas
+9,Kortlin,Rausaw,DT,SR,0,6-3,305,75,Wylie,Texas
+92,Obi,Udom,DT,SO,0,6-2,285,71,Frisco,Texas
+93,Chris,Herpin,DT,SR,0,6-1,290,66,Pearland,Texas
+99,Cayven,Hull,DT,FR,0,6-1,315,62,Wichita Falls,Texas
+97,Daniel,Oparah,DT,FR,0,6-2,305,62,Wylie,Texas
+23,Boone,Morris,LOLB,SO,0,6-2,235,73,Talco,Texas
+18,Jailyn,Gibbs,LOLB,SO,0,6-0,225,63,Wichita Falls,Texas
+0,Darius,Moore,MLB,SR,0,6-0,235,75,El Reno,Oklahoma
+13,Gabe,Brown,MLB,SR,0,6-2,240,67,Stillwater,Oklahoma
+40,West,Wilson,MLB,JR,0,6-2,235,62,Allen,Texas
+17,Micho,Lavine,MLB,SO,0,6-1,220,62,Oklahoma City,Oklahoma
+34,Ritson,Meyer,MLB,FR,0,6-0,225,62,Elgin,Oklahoma
+32,Santana,Miller,ROLB,JR,0,5-11,225,72,Iowa City,Iowa
+24,Bryce,Morton,ROLB,JR,0,5-11,220,63,Spring,Texas
+16,Jacoby,Davis,CB,JR,0,5-9,170,73,Houston,Texas
+7,Christian,Oku,CB,SO,0,6-0,175,73,Midwest City,Oklahoma
+19,MJ,Harrell,CB,JR,0,6-0,175,71,Conyers,Georgia
+5,Jocelyn,Malaska,CB,SR,0,6-1,180,67,Bethany,Oklahoma
+26,Evenson,Malaska,CB,FR,0,5-10,170,64,Bethany,Oklahoma
+6,Deante,Lindsay,CB,FR,0,6-2,180,63,Ada,Oklahoma
+15,Austin,King,CB,JR,0,5-9,185,63,Long Beach,California
+3,Dillon,Williams,FS,SR,0,6-0,215,80,Southaven,Mississippi
+12,Deangelo,Ponder,FS,JR,0,6-1,190,67,Arlington,Texas
+41,Plae,Wyatt,FS,SR,0,5-11,205,64,McKinney,Texas
+22,Javeon,Wilcox,SS,JR,0,6-1,200,79,Cameron,Texas
+21,Carson,Finney,SS,JR,0,6-0,190,64,Brock,Texas
+31,Trace,Low,SS,JR,0,5-11,195,63,Midland,Texas
+23,Brandon,Perez,K,SR,0,6-0,215,76,Crandall,Texas
+20,Jace,Gilbert,P,SR,0,5-11,200,73,Marlow,Oklahoma

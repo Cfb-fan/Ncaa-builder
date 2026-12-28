@@ -64,4 +64,5 @@ calculations in `runtime_latest/xenos.cpp` and `render.cpp` follow it.
 ## Downloaded while building
 
 fmt (MIT), libmspack (LGPL 2.1), SIMDe (MIT), tiny-AES-c (public domain), toml++ (MIT), xxHash (BSD 2-Clause), Python (PSF License),
-llvm-mingw (Apache 2.0 with LLVM exceptions, and others), CMake (BSD 3-Clause), Ninja (Apache 2.0).
+llvm-mingw (Apache 2.0 with LLVM exceptions, and others), CMake (BSD 3-Clause), Ninja (Apache 2.0),
+ffmpeg (GPL 3) in imageio-ffmpeg (BSD 2-Clause).

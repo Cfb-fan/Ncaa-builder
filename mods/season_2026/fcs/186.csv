@@ -1,0 +1,70 @@
+# UAlbany 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Kai,Colon,QB,SR,0,6-3,225,73,Middletown,New York
+9,Aidan,Semo,QB,SR,0,6-4,215,61,Cornwall,New York
+3,Van,Weber,QB,SO,0,6-5,190,61,Rutherford,New Jersey
+2,Rahshan,La Mons,HB,JR,0,5-7,186,73,Smyrna,Delaware
+22,Joey,Koch,HB,JR,0,6-0,215,71,Mahopac,New York
+26,Bryce,Davis,HB,SO,0,5-11,189,60,White Plains,New York
+4,Keon,Kenner,HB,FR,0,5-11,210,60,Philadelphia,Pennsylvania
+23,Syeer,Coleman,HB,FR,0,6-0,211,59,Philadelphia,Pennsylvania
+7,Tavahri,Groves,WR,SO,0,5-11,175,70,Montgomery Village,Maryland
+5,BJ,Norman,WR,SO,0,5-10,180,70,Roosevelt,New York
+1,Jordan,Rae,WR,JR,0,6-1,200,67,Syracuse,New York
+16,Luke,McAuliffe,WR,SO,0,6-3,207,64,Clifton Park,New York
+6,Matthew,Iuvara,WR,JR,0,6-4,210,63,Haddon Heights,New Jersey
+11,Daniel,Growney,WR,SO,0,6-0,185,61,Silver Spring,Maryland
+82,Aaron,Angelo,WR,SO,0,5-11,180,61,East Pennsboro,Pennsylvania
+88,Tommy,Miller,WR,SO,0,5-9,164,61,Latham,New York
+15,Justus,Murray Jr.,WR,FR,0,5-11,165,60,Staten Island,New York
+18,Nick,Petrillo,TE,SR,0,6-3,230,69,Morristown,New Jersey
+87,Mitchell,Viviano,TE,SR,0,6-6,250,64,Oxford,Michigan
+45,Tyler,Wilms,TE,SR,0,6-1,244,64,Lemont,Illinois
+86,Ashanti,Caviness,TE,SR,0,6-6,230,63,Bogota,New Jersey
+76,Joe,McMahon,LT,JR,0,6-8,300,68,Wallingford,Pennsylvania
+62,Sam,Fallon,LT,SO,0,6-6,320,65,Denville,New Jersey
+67,Emmitt,Harris,LG,SR,0,6-5,306,70,Albany,New York
+66,Tyler,Klambara,LG,SO,0,6-4,319,65,Springfield,Pennsylvania
+74,Devan,Taylor,C,JR,0,6-1,327,68,Deerfield Beach,Florida
+72,Will,Van Neil,C,SO,0,6-3,286,64,East Granby,Connecticut
+64,Jackson,Nixon,RG,SR,0,6-4,300,70,Pittsford,New York
+61,Stephano,Geronimo,RG,SO,0,6-3,324,65,Wynantskill,New York
+78,Noah,Andrewson,RT,SO,0,6-5,330,66,Havertown,Pennsylvania
+60,Jacob,Cheek,RT,SO,0,6-5,303,65,Chittenango,New York
+5,Kion,Wright,LE,JR,0,6-2,248,65,Philadelphia,Pennsylvania
+93,Diego,Rodriguez,LE,FR,0,6-2,239,62,Germantown,Maryland
+98,Marques,Garrett,LE,FR,0,6-3,262,61,Fairport,New York
+11,Shawan,Lewis,RE,SR,0,6-1,251,83,Baltimore,Maryland
+56,Neco,Eberhardt,RE,SR,0,6-2,257,63,Pittsburgh,Pennsylvania
+91,Garrett,Gillooley,RE,FR,0,6-3,235,61,Niskayuna,New York
+55,Isaiah,Boyd,DT,SR,0,6-3,278,80,Philadelphia,Pennsylvania
+96,Cole,Sisson,DT,FR,0,6-3,283,72,Burnt Hills,New York
+97,Christian,Santiago,DT,JR,0,6-1,292,66,Erie,Pennsylvania
+95,Dorian,Royal,DT,SR,0,6-4,296,64,Quebec City,Canada
+99,RJ,McCollough,DT,JR,0,6-1,303,63,Tampa,Florida
+0,Jamari,Young,LOLB,SR,0,6-2,232,75,Temple Hills,Maryland
+49,Dominic,Jones,LOLB,JR,0,6-0,227,66,Cassville,New York
+41,Dillon,Dunathan,MLB,JR,0,6-2,240,79,Damascus,Maryland
+17,Sam,Boyer,MLB,SR,0,6-2,225,68,Williamsburg,Virginia
+57,Troy,Berschwinger,MLB,SR,0,6-3,235,63,Guilderland,New York
+54,Joey,Scheffers,MLB,FR,0,6-3,231,62,Glen Burnie,Maryland
+34,Nate,Romano,MLB,FR,0,6-2,226,62,Springfield,Pennsylvania
+1,Jeremiah,Pruitt,ROLB,SO,0,6-0,210,74,Toms River,New Jersey
+10,Rich,Benenge,ROLB,JR,0,6-0,215,64,Sioux Falls,South Dakota
+4,Donny,Jones,CB,JR,0,5-10,171,76,Delmar,New York
+29,Romero,Lavalais Jr.,CB,JR,0,5-11,186,71,Accokeek,Maryland
+32,Quincy,Brannon,CB,FR,0,6-0,171,65,Harrisburg,Pennsylvania
+48,Max,Gardner,CB,JR,0,5-11,155,63,Woodbridge,Virginia
+25,Zade,Smith-Johnson,CB,FR,0,5-11,185,63,Philadelphia,Pennsylvania
+42,Jamier,Handford,CB,SO,0,5-11,174,62,Syracuse,New York
+21,Jordan,Ford,CB,FR,0,5-10,162,61,Baltimore,Maryland
+12,Victor,Holt,FS,JR,0,6-3,202,79,Olyphant,Pennsylvania
+9,Drew,Buckley,FS,SR,0,5-10,190,71,Fairfield,Connecticut
+20,Keon,Powell,FS,SO,0,6-1,195,67,Chester,Pennsylvania
+6,Sidoine,Djimbou,FS,JR,0,6-5,210,66,Montgomery Village,Maryland
+7,Dana,Johnson Jr.,SS,JR,0,6-3,200,77,Mansfield,Massachusetts
+13,Sekou,Roland,SS,SR,0,6-2,222,69,Philadelphia,Pennsylvania
+2,Steven,Rose Jr,SS,SR,0,5-11,200,66,Reading,Pennsylvania
+14,Jaydon,Williams,SS,SO,0,5-11,193,65,Bartow,Florida
+79,RJ,Kocan,K,SR,0,6-0,238,67,West Islip,New York
+47,Brayden,Heitmeyer,P,FR,0,5-9,162,64,Perrysburg,Ohio

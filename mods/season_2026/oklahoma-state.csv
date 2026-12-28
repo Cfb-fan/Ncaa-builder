@@ -1,0 +1,75 @@
+# Oklahoma State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Miles Coleman, Chris Barnes, Terrence Lewis, Christian Bodnar, Trudell Berry
+# PR: Miles Coleman, Bobby Deal Jr., Evan Jackson, Terrence Lewis, Chris Barnes
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+17,Drew,Mestemaker,QB,SO,2,6-3,215,90,Austin,Texas
+8,Broderick,Vehrs,QB,FR,0,5-11,205,74,Gilbert,Arizona
+9,Grant,Jordan,QB,SR,2,6-2,217,71,New Orleans,Louisiana
+24,Caleb,Hawkins,HB,SO,0,6-0,219,93,Shawnee,Oklahoma
+6,Tre,Page III,HB,SO,2,5-8,184,75,Atlanta,Georgia
+25,Ayo,Adeyi,HB,SR,2,5-7,194,74,Mansfield,Texas
+22,William,Mason,HB,SR,0,5-11,226,74,Haskell,Oklahoma
+20,KD,Jones,HB,FR,0,5-11,186,71,Jenks,Oklahoma
+0,Justin,Bowick,WR,SR,2,6-5,209,90,Atlanta,Georgia
+10,Wyatt,Young,WR,JR,0,6-0,199,88,Katy,Texas
+1,Miles,Coleman,WR,JR,0,5-6,158,79,Austin,Texas
+3,Terrence,Lewis,WR,SO,0,5-11,170,76,Brenham,Texas
+2,Chris,Barnes,WR,SO,2,5-7,169,75,Houston,Texas
+15,Kam,Powell,WR,FR,2,6-2,202,72,McKinney,Texas
+5,Israel,Polk,WR,JR,2,6-2,177,70,Richmond,California
+14,Jabarie,Thornton,WR,FR,0,5-11,185,70,Waco,Texas
+11,Rodney,Harris II,WR,SR,2,6-1,207,69,Cincinnati,Ohio
+23,Oscar,Hammond,TE,SR,2,6-3,243,77,Collinsville,Oklahoma
+45,Morgan,McPhaul,TE,SR,2,6-2,265,73,Kinston,North Carolina
+44,Carson,Kolb,TE,SO,2,6-4,235,72,Scottsdale,Arizona
+81,Donovan,Green,TE,SR,2,6-3,238,71,Houston,Texas
+70,Shaun,Torgeson,LT,SO,2,6-4,302,81,Ventura,California
+67,Braydon,Nelson,LT,JR,0,6-4,327,75,Kilgore,Texas
+78,Kai,Holec,LT,SO,2,6-8,327,71,Seattle,Washington
+54,Johnny,Dickson III,LG,SR,2,6-2,317,82,Corpus Christi,Texas
+76,Desmond,Magiya,LG,JR,2,6-4,333,76,McKinney,Texas
+56,Tyler,Mercer,C,SO,2,6-4,300,81,Prosper,Texas
+66,Louie,Canepa,C,SR,2,6-3,299,76,Napa,California
+68,Joseph,Hanson,RG,SR,0,6-4,302,85,Niceville,Florida
+71,Miguel,Chavez,RG,FR,2,6-3,314,74,Muskogee,Oklahoma
+77,Ashton,Lepo,RT,SR,2,6-7,320,82,Grand Haven,Michigan
+73,Ja'Qwon,Evans,RT,FR,0,6-5,295,73,Shawnee,Oklahoma
+79,Jacob,Sexton,RT,SR,2,6-6,328,70,Edmond,Oklahoma
+95,Jaleel,Johnson,LE,SR,2,6-4,270,81,Oklahoma City,Oklahoma
+0,Malik,Charles,LE,SR,2,6-3,284,79,Tempe,Arizona
+11,Keviyan,Huddleston,LE,JR,2,6-4,269,76,Tyler,Texas
+10,James,Williams,RE,SR,2,6-5,256,81,Kansas City,Missouri
+87,DeSean,Brown,RE,SR,2,6-2,266,75,Choctaw,Oklahoma
+19,DJ,Jackson Jr.,RE,SR,0,6-4,243,74,Atlanta,Georgia
+5,Saadiq,Clements,DT,JR,2,6-4,310,80,Henderson,Kentucky
+99,Iman,Oates,DT,SR,2,6-3,317,80,Tulsa,Oklahoma
+92,Jerry,Lawson,DT,SR,0,6-1,312,79,Breckenridge,Texas
+94,Braylon,Rigsby,DT,JR,2,6-3,283,75,Woodville,Texas
+88,Landon,Dean,DT,SR,2,6-5,290,72,Frontenac,Kansas
+32,Ethan,Wesloski,LOLB,SR,2,6-1,234,90,McKinney,Texas
+30,Trip,White,LOLB,SR,2,6-3,234,75,Little Rock,Arkansas
+3,Tate,Romney,MLB,SR,2,6-1,223,82,Chandler,Arizona
+20,Taurean,Davis,MLB,JR,0,6-1,231,74,Quitman County,Mississippi
+33,Jack,Puckett,MLB,SR,2,6-0,234,70,Bixby,Oklahoma
+53,Christian,Jones,MLB,SR,2,6-2,240,69,Inola,Oklahoma
+40,Cooper,Mailand,MLB,JR,2,6-0,232,69,Dallas,Texas
+2,Isaiah,Chisom,ROLB,JR,2,6-0,234,85,Palmdale,California
+50,Gunnar,Wilson,ROLB,SO,2,6-2,217,74,Melissa,Texas
+9,LaDainian,Fields,CB,SO,2,6-1,176,93,Oklahoma City,Oklahoma
+4,Mo,Horn,CB,SR,2,5-11,183,81,Tulsa,Oklahoma
+6,Christian,Bodnar,CB,JR,2,6-0,188,80,Tampa,Florida
+13,Trudell,Berry,CB,SR,2,6-1,196,75,Baytown,Texas
+12,Cameron,Epps,CB,SR,2,6-2,207,75,St. Louis,Missouri
+14,Kobi,Foreman,CB,SO,0,5-10,175,73,Dallas,Texas
+8,Kollin,Lewis,CB,JR,2,5-10,188,73,Gladewater,Texas
+7,Quinton,Hammonds,FS,JR,0,6-1,206,86,Allen,Texas
+18,Mose,Phillips III,FS,SR,0,6-2,196,77,Nashville,Tennessee
+36,Bobby,Deal Jr.,FS,JR,2,6-1,190,70,El Paso,Texas
+1,Evan,Jackson,SS,SR,0,5-11,188,81,Houston,Texas
+25,Markeith,Williams,SS,SR,2,6-2,175,75,Orlando,Florida
+29,Cooper,Lai,SS,JR,2,6-0,199,70,Tulsa,Oklahoma
+16,Sam,Keltner,K,SO,2,5-10,185,89,Keller,Texas
+49,Joseph,Kim,K,JR,2,5-9,196,72,Lawton,Oklahoma
+37,Lachie,Pozzobon,P,SO,0,6-4,182,79,Melbourne Victoria,Australia

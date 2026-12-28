@@ -1,0 +1,75 @@
+# Minnesota 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Quayd Hendryx, Jalen Smith, Bradley Martino, Aidan Gousby, Naiim Parrish
+# PR: Javon Tracy, Jalen Smith, Quayd Hendryx, Bradley Martino, Aidan Gousby
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Drake,Lindsey,QB,SO,2,6-5,230,74,Fayetteville,Arkansas
+6,Max,Shikenjanski,QB,JR,2,6-2,185,72,Stillwater,Minnesota
+16,Brady,Palmer,QB,FR,0,6-2,210,69,San Diego,California
+1,Darius,Taylor,HB,SR,0,6-0,215,79,Detroit,Michigan
+23,TJ,Thomas,HB,JR,0,5-8,190,76,Thomasville,Georgia
+9,Xavier,Ford,HB,FR,2,5-10,210,70,Leesville,Louisiana
+2,A.J.,Turner,HB,SR,2,6-0,200,69,Richmond,Virginia
+26,Zeke,Bates,HB,FR,0,6-0,220,68,Haverford,Pennsylvania
+11,Javon,Tracy,WR,SR,2,6-0,205,78,Indianapolis,Indiana
+13,Noah,Jennings,WR,SR,0,6-0,190,77,Columbia,South Carolina
+8,Jalen,Smith,WR,SO,2,6-1,210,75,Mankato,Minnesota
+89,Quayd,Hendryx,WR,FR,0,5-11,180,70,Burlington Township,New Jersey
+7,Bradley,Martino,WR,FR,2,6-3,190,70,Naples,Florida
+25,Zion,Steptoe,WR,SR,2,5-11,190,70,Little Elm,Texas
+81,Josiah,Dozier,WR,FR,0,6-1,190,68,Moody,Alabama
+85,Rico,Blassingame,WR,FR,0,6-1,185,68,Auburn,Washington
+84,Hayden,Moore,WR,FR,0,6-1,205,68,Gainesville,Florida
+19,Pierce,Walsh,TE,JR,2,6-4,250,75,Downers Grove,Illinois
+4,Roman,Voss,TE,FR,0,6-4,235,72,Lakefield,Minnesota
+87,Kaden,Helms,TE,SR,2,6-4,240,70,Bellevue,Nebraska
+44,George,Rohl,TE,FR,0,6-6,245,68,Ellsworth,Wisconsin
+50,Nathan,Roy,LT,SO,2,6-5,305,78,Mukwonago,Wisconsin
+60,Kaveon,Lee,LT,FR,2,6-5,320,71,Chicago,Illinois
+66,Beckett,Schreiber,LT,FR,0,6-5,295,65,Madison,Wisconsin
+68,Bennett,Warren,LG,SO,2,6-7,300,78,Houston,Texas
+55,Jerome,Williams,LG,JR,2,6-4,325,73,Osseo,Minnesota
+65,Greg,Johnson,C,SR,0,6-6,325,93,Prior Lake,Minnesota
+75,Mark,Handy,C,FR,2,6-7,320,71,Albuquerque,New Mexico
+59,Tony,Nelson,RG,SR,2,6-6,325,85,Tracy,Minnesota
+58,Jaden,Ball,RG,SO,2,6-5,310,72,Carroll,Ohio
+51,Daniel,Shipp,RT,FR,2,6-5,295,77,Eastvale,California
+69,Gavin,Meier,RT,FR,0,6-5,305,70,Janesville,Wisconsin
+57,Aaron,Thomas,RT,FR,0,6-6,300,65,Phoenix,Arizona
+1,Jaxon,Howard,LE,JR,2,6-4,260,78,Crystal,Minnesota
+98,Adam,Kissayi,LE,SO,2,6-8,255,71,Palm Bay,Florida
+88,Josiah,Anyansi,LE,FR,0,6-3,260,68,Atlanta,Georgia
+3,TJ,Bush Jr.,RE,SR,0,6-3,265,85,Woodbridge,Virginia
+11,Karter,Menz,RE,JR,2,6-5,240,76,Horace,North Dakota
+47,Enoch,Atewogbola,RE,FR,2,6-4,255,68,Avon,Indiana
+70,Naquan,Crowder,DT,JR,2,6-2,330,78,Aliquippa,Pennsylvania
+0,Anthony,Smith,DT,SR,2,6-6,280,78,Shippensburg,Pennsylvania
+99,Theorin,Randle,DT,JR,2,6-2,300,74,Houston,Texas
+90,Xion,Chapman,DT,JR,2,6-3,305,72,Allentown,Pennsylvania
+93,Riley,Sunram,DT,SO,2,6-5,305,72,Kindred,North Dakota
+19,Joey,Gerlach,LOLB,SR,2,6-3,225,85,Woodbury,Minnesota
+46,Mason,Carrier,LOLB,SO,2,6-3,235,70,Detroit Lakes,Minnesota
+6,Maverick,Baranowski,MLB,SR,2,6-2,230,89,Ponce Inlet,Florida
+2,Emmanuel,Karmo,MLB,SO,0,6-2,235,71,Minneapolis,Minnesota
+35,Nate,Cleveland,MLB,SO,0,6-2,225,68,Hoffman Estates,Illinois
+16,Hudson,Dunn,MLB,FR,0,6-0,220,68,Peoria,Arizona
+32,Angel,Luciano,MLB,FR,0,6-1,210,68,Steelton,Pennsylvania
+49,Matt,Kingsbury,ROLB,JR,2,6-3,235,74,Chicago,Illinois
+44,Ethan,Stendel,ROLB,SO,0,6-3,240,68,Caledonia,Minnesota
+17,John,Nestor,CB,SR,0,6-1,210,88,Chicago,Illinois
+5,Aydan,West,CB,SO,0,6-0,195,84,Gaithersburg,Maryland
+7,Aidan,Gousby,CB,SR,2,6-0,190,78,Lehigh Acres,Florida
+21,Naiim,Parrish,CB,SO,0,5-11,180,73,Freehold,New Jersey
+20,Parker,Knutson,CB,JR,2,6-0,190,72,Sartell,Minnesota
+8,Mike,Gerald,CB,SO,2,6-0,190,71,Houston,Texas
+25,Justin,Hopkins,CB,FR,0,5-11,190,68,Nashville,Tennessee
+14,Kerry,Brown,FS,JR,2,5-10,190,82,Naples,Florida
+28,Trason,Richardson,FS,FR,0,6-0,190,69,Houston,Texas
+13,Zahir,Rainer,FS,SO,2,5-9,190,68,Richmond,Virginia
+4,Zack,Harden,SS,SO,0,6-1,210,83,Covington,Georgia
+22,Mekhai,Smith,SS,JR,0,6-2,215,71,Lower Merion,Pennsylvania
+31,Jordan,Lampkins,SS,FR,0,6-0,190,69,Germantown,Maryland
+12,Luke,Drzewiecki,K,SR,2,6-0,185,89,Shelby Townsend,Michigan
+36,Daniel,Jackson,K,FR,2,5-10,175,70,Alexandria,Minnesota
+42,Tom,Weston,P,JR,2,6-3,220,77,Perth,Australia

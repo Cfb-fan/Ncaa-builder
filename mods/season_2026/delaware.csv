@@ -1,0 +1,75 @@
+# Delaware 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-24). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Conference USA teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Bryson Graves, Donovan Lewis, Da'Wain Lofton, Tae'Sean Robinson, Jaquise Alexander
+# PR: Bryson Graves, Tae'Sean Robinson, Donovan Lewis, Da'Wain Lofton, Jaquise Alexander
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,Nick,Minicucci,QB,SR,0,6-2,215,86,Midland Park,New Jersey
+7,Tyler,Bell,QB,FR,0,6-1,190,67,East Rutherford,New Jersey
+11,EJ,Archield Jr.,QB,FR,2,6-3,215,65,Tampa,Florida
+27,Jo,Silver,HB,SR,2,5-10,200,75,Washington Township,New Jersey
+3,Kaderris,Roberts,HB,SR,2,5-8,170,70,Zellwood,Florida
+21,Viron,Ellison Jr.,HB,JR,0,6-0,195,68,Dallas,Texas
+30,Reginald,Lea II,HB,SO,0,5-10,200,66,Newark,Delaware
+34,Naseem,Tention,HB,FR,0,5-11,185,66,Baltimore,Maryland
+18,Sean,Wilson,WR,SO,2,5-11,183,86,Alpharetta,Georgia
+0,Bryson,Graves,WR,SR,0,5-11,177,76,Florence,South Carolina
+14,Donovan,Lewis,WR,JR,2,5-9,185,73,Westminster,Maryland
+5,Da'Wain,Lofton,WR,SR,2,5-11,190,73,Fort Worth,Texas
+10,Tae'Sean,Robinson,WR,FR,0,6-0,185,65,Tampa,Florida
+6,Nick,Tyree,WR,SO,2,5-8,175,65,Chester,Virginia
+80,Matthew,Daniels,WR,SO,2,6-0,193,65,Gainesville,Florida
+1,Brandon,Rehmann,WR,SO,2,6-0,190,65,Blackwood,New Jersey
+83,Calvin,Thomas,WR,FR,2,6-2,185,65,Gainesville,Florida
+88,Elijah,Sessoms,TE,SR,2,6-3,255,70,Dover,Delaware
+40,Scott,Moore,TE,SO,0,6-5,235,68,Girard,Kansas
+12,Josh,Humes,TE,SR,0,6-2,225,66,Hernando,Mississippi
+86,Jaxson,Bowman,TE,FR,2,6-5,235,66,Cherry Hill,New Jersey
+41,David,Oravetz,TE,FR,0,6-2,205,66,East Greenwich,New Jersey
+62,Anthony,Caccese,LT,JR,2,6-6,300,75,Reading,Pennsylvania
+65,Wahkeem,Roman,LT,SR,2,6-7,318,69,Elizabeth,New Jersey
+55,Dylan,Stewart,LT,FR,2,6-4,280,66,Burlington,Kentucky
+67,Mustafa,Kanneh,LG,SR,2,6-4,318,75,Columbus,Ohio
+74,Tyler,Burnham,LG,SO,2,6-6,350,68,Long Branch,New Jersey
+61,Steven,Demboski,C,SR,2,6-3,300,86,Hillsdale,New Jersey
+59,Patrick,Methlie,C,SR,2,6-3,290,69,Avondale,Pennsylvania
+51,Chandler,Telfaire,RG,FR,2,6-4,255,73,Garner,North Carolina
+60,Carter,Sareyka,RG,SO,2,6-5,320,68,Newark,Delaware
+75,Noah,Rosahac,RT,SO,2,6-6,301,74,Jim Thorpe,Pennsylvania
+77,Jack,Small,RT,SO,2,6-6,305,68,Northvale,New Jersey
+78,Bentley,Allen II,RT,FR,2,6-5,310,65,Bowie,Maryland
+13,Noah,Matthews,LE,SR,2,6-5,254,74,Bridgeville,Delaware
+44,Kaeden,Singleton,LE,SO,2,6-2,238,67,Lawrence,Pennsylvania
+89,Nate,Ray,LE,JR,2,6-3,245,65,Wilmington,Delaware
+33,Trace,Scott III,RE,SO,2,6-4,250,76,Orlando,Florida
+3,Brandon,Gorham,RE,SO,0,6-3,230,74,Odenton,Maryland
+14,James,Steel,RE,FR,2,6-4,275,65,Swedesboro,New Jersey
+52,Dominick,Brogna,DT,SR,2,6-2,290,76,Bayville,New Jersey
+91,Christian,Corbin,DT,FR,0,6-2,290,66,Newport News,Virginia
+96,Dylan,Mann,DT,JR,2,6-1,300,66,Atlanta,Georgia
+88,Sam,Siafa,DT,SR,2,6-4,297,65,Downingtown,Pennsylvania
+90,Noah,Frazier,DT,FR,0,6-2,250,65,Spring Hill,Florida
+11,Jawarren,Corbin,LOLB,JR,2,6-1,235,74,Wildwood,Florida
+42,Wayne,Cunningham,LOLB,FR,0,6-2,220,65,Clearwater,Florida
+35,Gavin,Moul,MLB,SR,0,6-0,226,82,Bethel Park,Pennsylvania
+10,Blake,Matthews,MLB,SR,2,6-2,215,80,Bremen,Georgia
+9,Colin,Gallagher,MLB,SO,2,6-1,222,74,Middletown,New Jersey
+20,Jalen,Bell,MLB,JR,0,6-1,193,68,Kissimmee,Florida
+4,Demarco,Daniels,MLB,FR,0,6-0,205,66,Hawthorne,Florida
+46,Julius,Puryear,ROLB,FR,2,6-2,220,66,Stuart,Florida
+18,Jamarion,Kolagbodi,CB,SO,0,6-0,165,77,Fort Wayne,Indiana
+6,Kshawn,Cox Jr.,CB,JR,2,5-10,175,75,Bridgeville,Delaware
+8,Jaquise,Alexander,CB,SR,2,5-10,178,74,Tampa,Florida
+36,Nasir,Eatmon,CB,SO,0,6-0,180,73,Waldorf,Maryland
+19,Kevin,Moore,CB,FR,0,6-1,190,72,Coram,New York
+21,Trent,Gummer,CB,FR,0,5-10,171,65,Orlando,Florida
+25,Azir,Lee,CB,FR,2,6-0,165,65,Camden,New Jersey
+29,George,Mullins,FS,FR,2,6-2,191,86,Webster,Florida
+27,AJ,Graham,FS,FR,2,6-1,180,70,Mooresville,North Carolina
+5,Dannell,Jester Jr.,FS,FR,0,6-0,175,65,Meigs,Georgia
+2,Kahlil,Ali,SS,JR,2,6-1,193,74,Pennsauken,New Jersey
+16,Noah,Jefferson,SS,SO,0,6-1,187,71,Hampton,Virginia
+7,KT,Seay,SS,SR,0,6-2,189,66,Norfolk,Virginia
+31,Tucker,Smack,K,SR,0,5-10,163,72,Severna Park,Maryland
+92,Kason,Mullis,K,FR,0,6-4,185,68,Bartow,Florida
+39,Josh,Cupitt,P,SR,2,5-11,182,72,Reading,Pennsylvania

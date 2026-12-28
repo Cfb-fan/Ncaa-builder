@@ -1,0 +1,75 @@
+# Washington State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Pac-12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jalil Tucker, Tank Hawkins Jr., Darrius Clemons, Jordan Dees, Kai Rapolla
+# PR: Jaylen Thomas, Tank Hawkins Jr., Darrius Clemons, Jordan Dees, Jalil Tucker
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+17,Owen,Eshelman,QB,FR,2,6-3,204,71,Norman,Oklahoma
+12,Caden,Pinnick,QB,SO,2,6-0,192,70,Loomis,California
+2,Julian,Dugger,QB,SO,2,6-3,207,66,Pittsburgh,Pennsylvania
+9,Kirby,Vorhees,HB,JR,2,5-11,215,76,Lutz,Florida
+3,Maxwell,Woods,HB,SO,2,5-10,201,71,Carver,Minnesota
+20,Leo,Pulalasi,HB,JR,2,6-1,208,68,Tacoma,Washington
+24,Ryan,Salcedo,HB,FR,0,5-9,193,67,Los Angeles,California
+21,CJ,Toney,HB,FR,0,5-8,200,67,Humble,Texas
+8,Branden,Ganashamoorth,WR,JR,2,6-3,199,75,Monroe,Washington
+1,Daniel,Blood,WR,SR,0,5-11,190,73,Destrehan,Louisiana
+4,Darrius,Clemons,WR,SR,2,6-3,217,71,Portland,Oregon
+10,Tank,Hawkins Jr.,WR,SO,2,5-10,180,68,Fredericksburg,Virginia
+88,Jordan,Dees,WR,SO,2,6-4,196,67,Mobile,Alabama
+84,Caleb,Northcroft,WR,JR,0,6-2,199,67,Pullman,Washington
+82,Oliver,Bender,WR,FR,0,6-3,203,66,Nolensville,Tennessee
+89,Isaiah,Docken,WR,FR,0,6-5,219,66,Spokane,Washington
+0,Tony,Freeman,WR,SR,0,5-8,174,66,Richmond,California
+28,Jack,Pedersen,TE,SR,2,6-5,248,72,Murrieta,California
+23,Trey,Leckner,TE,JR,2,6-3,243,70,Snohomish,Washington
+27,Hudson,Cedarland,TE,SR,2,6-4,239,67,Gig Harbor,Washington
+87,Cash,Landau,TE,FR,2,6-4,236,67,Portland,Oregon
+71,Ashton,Tripp,LT,JR,2,6-7,307,76,Kennewick,Washington
+74,Maximus,McCree,LT,SR,2,6-6,291,71,Kansas City,Missouri
+78,Jorden,Cunningham,LT,FR,2,6-5,298,65,Phoenix,Arizona
+67,Jonny,Lester,LG,SR,2,6-5,318,77,Spokane,Washington
+69,Kyle,Martin,LG,JR,2,6-3,310,70,Sumner,Washington
+68,Chris,Lino,LG,SO,2,6-8,316,68,Seattle,Washington
+75,Noah,Dunham,C,JR,2,6-5,292,76,Yuba City,California
+55,Arion,Williams,C,FR,2,6-2,287,68,Fontana,California
+77,Nick,Bakken,RG,SO,2,6-5,305,76,Whitefish Bay,Wisconsin
+50,Sone,Falealo,RG,SO,2,6-6,290,70,Anchorage,Alaska
+79,Turner,Bertrand,RG,FR,2,6-7,308,67,Kearney,Nebraska
+64,Jaylin,Caldwell,RT,SR,2,6-7,332,77,Chicago,Illinois
+76,Grayson,Campbell,RT,FR,2,6-5,291,65,Lynnwood,Washington
+70,Dylan,Hildebrand,RT,FR,2,6-4,301,65,Verona,Wisconsin
+6,Linus,Zunk,LE,SR,2,6-6,264,76,Berlin,Germany
+56,Fernando,Lecuona,LE,SO,2,6-2,252,68,Omaha,Nebraska
+5,Michael,Hughes,LE,JR,2,6-4,241,68,Santa Ana,California
+9,Matyus,McLain,RE,JR,2,6-4,263,75,Priest River,Idaho
+51,Ben,Beatty,RE,SO,2,6-2,265,68,Park City,Utah
+94,Eduwa,Okundaye,RE,SO,2,6-2,234,66,Katy,Texas
+98,Jirah,Leaupepetele,DT,JR,2,6-3,349,76,Apple Valley,California
+52,Kaden,Beatty,DT,JR,2,6-0,287,75,Chesapeake,Virginia
+99,Paul,Hutson III,DT,SR,2,6-1,270,70,Norfolk,Virginia
+34,Damarjhe,Lewis,DT,SR,2,6-3,332,70,Griffin,Georgia
+97,Josh,Wedel,DT,FR,2,6-5,272,68,Chaska,Minnesota
+15,DJ,Warner,LOLB,JR,0,6-4,233,75,Phoenix,Arizona
+21,Keith,Brown,MLB,SR,2,6-1,244,84,Lebanon,Oregon
+42,Jack,Ellison,MLB,SO,2,6-3,230,68,Olympia,Washington
+8,Nylan,Brown,MLB,JR,0,6-0,246,66,Indianapolis,Indiana
+33,Gage,Jones,MLB,SO,2,6-1,227,66,Eagle,Idaho
+12,Carsten,Reynolds,MLB,SO,2,6-3,228,66,Sedro-Woolley,Washington
+16,Isaiah,Hung,ROLB,FR,2,6-2,229,74,Liberty,Missouri
+2,Jamarey,Smith,CB,FR,2,6-1,190,79,Santa Clarita,California
+13,Khamari,Terrell,CB,SR,2,6-1,187,77,Killeen,Texas
+22,Jalil,Tucker,CB,SR,2,6-0,173,76,San Diego,California
+4,Kai,Rapolla,CB,SR,2,6-0,185,70,Winchester,California
+0,CJ,Solis-Lumar,CB,SO,0,6-1,197,69,Los Angeles,California
+23,Ishmael,Gibbs,CB,FR,2,5-11,165,68,Los Angeles,California
+35,Nick,Norrah,CB,FR,0,6-2,199,66,Bellevue,Washington
+1,Jeremiah,Bernard,FS,JR,0,6-0,196,75,Modesto,California
+28,Kyle,Peterson,FS,SO,0,6-0,198,68,Pearland,Texas
+17,Jshawn,Frausto-Ramos,FS,JR,2,6-0,183,68,East Los Angeles,California
+3,Jaylen,Thomas,SS,SO,2,6-0,190,87,Los Gatos,California
+25,Jackquintin,Bal,SS,JR,2,6-2,191,74,Peoria,Arizona
+31,Trey,Ridley,SS,SO,2,6-1,194,66,Overland Park,Kansas
+38,Jack,Stevens,K,SO,2,6-0,164,70,North Augusta,South Carolina
+46,Miguel,Arenas,K,SO,2,6-2,206,67,Flower Mound,Texas
+32,Max,Dean,P,SO,2,6-3,205,74,Gisborne Victoria,Australia

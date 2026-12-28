@@ -1,0 +1,70 @@
+# Idaho State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Jordan,Cooke,QB,SR,0,6-4,228,74,Santa Rosa,California
+16,Davis,Harsin,QB,SO,0,6-1,194,69,Eagle,Idaho
+15,Wyatt,Horton,QB,SO,0,5-11,187,62,Scottsdale,Arizona
+20,Tytan,Mason,HB,SO,0,5-9,215,68,St. George,Utah
+6,Carson,Sudbury,HB,SO,0,5-11,201,66,South Jordan,Utah
+0,Robert,Freeman IV,HB,SR,0,5-7,169,63,Richmond,California
+28,Dason,Brooks,HB,SR,0,5-11,237,62,Chandler,Arizona
+2,Brett,Spencer,HB,SO,0,6-0,212,61,Weiser,Idaho
+8,Chedon,James,WR,SR,0,5-9,177,78,Carson,California
+80,Julian,Mason,WR,SR,0,5-10,185,76,Tacoma,Washington
+13,Tommy,Poe,WR,SO,0,6-4,203,75,Penryn,California
+7,Zedekiah,Ambrosio,WR,SO,0,5-9,168,73,Provo,Utah
+82,Owen,Tomich,WR,SO,0,6-1,179,65,Long Beach,California
+4,Eli,Aragon-Cruz,WR,SR,0,6-0,186,65,Oxnard,California
+10,Jimmy,Trilla,WR,SO,0,5-11,156,64,Chicago,Illinois
+89,Adam,Watts,WR,SR,0,5-9,182,63,Vancouver,Washington
+83,Mikey,Welsh,WR,SR,0,5-9,165,62,Anaheim,California
+9,Simeon,Brown,TE,SO,0,6-3,204,65,Carmel,California
+81,Braden,Albrecht,TE,JR,0,6-1,200,62,Kahului,Hawaii
+51,Stryker,Rashid,LT,SR,0,6-5,299,71,Weber,Utah
+76,Zoom,Esplin,LT,JR,0,6-10,305,68,Encinitas,California
+62,Will,Davis,LG,SR,0,6-3,318,72,Portland,Oregon
+70,Cade,Alisa,LG,JR,0,6-5,300,68,San Tan Valley,Arizona
+55,Gunnar,Clark,C,SR,0,6-2,298,71,Mountain Home,Idaho
+65,Misiolo,Maluia,C,SR,0,6-1,278,69,Las Vegas,Nevada
+77,Osiel,Moreno,RG,SR,0,6-3,300,71,Cathedral City,California
+60,Charlie,Kruger,RG,JR,0,6-2,300,69,Walnut Creek,California
+58,Jaedon,Garcia,RT,SR,0,6-3,324,72,Waianae,Hawaii
+67,Broox,McGiven,RT,JR,0,6-5,333,68,Morgan,Utah
+12,Nate,Abbott,LE,SO,0,6-1,214,70,Bakersfield,California
+17,Luke,Berry,LE,SR,0,6-2,240,64,San Juan Capistrano,California
+57,Frank,Kissick,LE,SO,0,6-2,252,64,Fall City,Washington
+14,Trehsyn,Fesili,RE,FR,0,6-2,217,80,Honolulu,Hawaii
+0,Sani,Tuala,RE,JR,0,6-4,266,66,Sydney,-
+42,Easton,Cook,RE,SR,0,6-2,245,64,Salem,Utah
+96,Bronson,Childs,DT,SR,0,6-4,274,79,Kennewick,Washington
+97,Collin,Lewis,DT,SR,0,6-1,319,75,Price,Utah
+98,Jake,East,DT,JR,0,6-4,288,72,Ogden,Utah
+92,Zion,To'oto'o,DT,SR,0,6-2,274,71,Kapolei,Hawaii
+99,Grant,Hessler,DT,SR,0,6-2,291,70,Temecula,California
+38,Junior,Kaufusi,DT,JR,0,6-3,273,69,Glendale,Utah
+90,Beau,Jaques,DT,SR,0,6-2,269,66,Meridian,Idaho
+93,Jagger,Childs,DT,SR,0,6-4,290,63,Kennewick,Washington
+8,Malik,Richardson,DT,SR,0,6-2,280,63,Oakland,California
+44,Jacob,Perez,LOLB,JR,0,6-3,231,81,Idaho Falls,Idaho
+11,Junior,Damuni,LOLB,SR,0,6-0,231,67,Providence,Utah
+7,Nathan,Reynolds,MLB,SR,0,6-3,242,80,Meridian,Idaho
+46,Ryder,Holt,MLB,SO,0,6-3,221,69,Lehi,Utah
+34,Porter,Lee,MLB,SO,0,6-5,226,64,Basalt,Colorado
+40,Kai,Wheeler,MLB,SO,0,6-2,231,63,Coeur d'Alene,Idaho
+32,Ty,Beadle,MLB,SO,0,6-2,232,63,Eastvale,California
+18,Jackson,Irwin,ROLB,SR,0,6-3,241,75,Huntington Beach,California
+9,Devin,Rodriguez,ROLB,SO,0,6-1,227,64,Pocatello,Idaho
+4,Jackson,Daniels,CB,JR,0,6-1,162,78,San Diego,California
+2,TreShawn,Shorty,CB,SO,0,5-10,180,76,Gilbert,Arizona
+23,Tiwan,Jones,CB,FR,0,5-9,169,67,Paramount,California
+1,Gabe,Tahir,CB,JR,0,6-1,190,66,Kennewick,Washington
+26,Kai,Callen,CB,SO,0,5-9,170,66,Pocatello,Idaho
+31,Bryce,McCray,CB,SO,0,6-3,190,64,Lakewood,Washington
+15,Noa,Calaycay,CB,SR,0,6-1,176,63,Vienna,-
+5,Titan,Saxton,FS,JR,0,6-0,197,74,Logan,Utah
+3,Dekker,Hagler,FS,JR,0,6-0,202,69,Middleton,Idaho
+24,Isaiah,Cook,FS,SO,0,5-10,186,69,Chula Vista,California
+6,Troy,Wilkey,SS,SR,0,5-9,171,73,Meridian,Idaho
+13,Parker,Graham,SS,SO,0,5-10,196,69,Rigby,Idaho
+22,Jaxin,Patterson,SS,JR,0,5-10,201,65,St. Louis,Missouri
+26,Mason,Lindberg,K,SO,0,6-1,181,73,Mesa,Arizona
+24,Jeffrey,Kavanagh,P,SO,0,6-1,184,73,Palmdale,California

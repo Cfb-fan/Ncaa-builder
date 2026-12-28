@@ -1,0 +1,70 @@
+# Butler 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Gabe,Passini,QB,JR,0,6-5,195,75,Middleton,Wisconsin
+12,Jarrin,Alley,QB,JR,0,6-2,210,62,Bloomington,Indiana
+4,Christian,Kramer,QB,FR,0,6-2,195,61,Coatesville,Indiana
+25,Desmin,Jackson,HB,SR,0,5-10,195,73,Menifee,California
+24,Michael,Dellumo,HB,SO,0,5-8,185,68,Park Ridge,Illinois
+34,Sam,Manna,HB,FR,0,5-9,205,64,Zionsville,Indiana
+26,Albert,Kunickis III,HB,SR,0,6-3,228,62,Lemont,Illinois
+0,Zac,Davis,HB,SR,0,6-1,225,62,Liberty,Missouri
+8,Nick,Munson,WR,SR,0,5-10,190,73,Avilla,Indiana
+11,Michael,Nix,WR,SR,0,6-0,170,68,Inverness,Illinois
+3,Blake,Matthews,WR,SR,0,5-11,180,65,Carmel,Indiana
+14,Chet,Yardley,WR,JR,0,6-2,205,64,Raleigh,North Carolina
+21,Jonny,Manor,WR,JR,0,5-10,170,63,Muncie,Indiana
+9,Andrew,Tabor,WR,SR,0,5-9,190,63,Jacksonville,Florida
+80,Austin,Stutz,WR,JR,0,5-9,180,62,Upper Arlington,Ohio
+17,Max,Supe,WR,SO,0,6-1,188,62,Cincinnati,Ohio
+86,Emmett,Romeus,WR,SO,0,6-0,185,62,Oak Park,Illinois
+88,Drew,Sullivan,TE,SO,0,6-3,215,70,Warsaw,Indiana
+85,Gage,Goralski,TE,JR,0,6-2,225,66,Granger,Indiana
+5,Landon,Hochstein,TE,SR,0,6-4,230,65,Norwalk,Iowa
+42,Luke,Snyder,TE,SR,0,6-0,240,65,Charlevoix,Michigan
+82,Keith,Long Jr.,TE,JR,0,6-2,225,65,Indianapolis,Indiana
+81,Christian,Abounayan,TE,JR,0,6-4,250,64,Calabasas,California
+84,Cole,Kreuzer,TE,SO,0,6-4,223,64,Saline,Michigan
+69,Eric,Bower,LT,SR,0,6-6,290,70,Lake In The H,Illinois
+73,Cameron,Beiswenger,LT,JR,0,6-5,275,67,Shaker Heights,Ohio
+70,Kirk,Doskocil,LG,SR,0,6-3,300,71,Brecksville,Ohio
+74,Michael,Wells,LG,JR,0,6-3,300,68,Rockwall,Texas
+63,Charles,Mackley,C,SR,0,6-3,280,71,Bloomfield Hills,Michigan
+50,Jack,Mitchell,C,SR,0,6-2,270,68,St. Louis,Missouri
+68,Nik,Belski,RG,SR,0,6-3,290,70,La Salle,Illinois
+65,Christopher,Quinonez,RG,JR,0,6-3,275,67,San Jose,California
+67,Charlie,Gardner,RT,SR,0,6-5,290,70,Greenwood,Indiana
+72,Michael,McLaughlin,RT,JR,0,6-3,305,68,Peoria,Illinois
+8,Jayden,Norris,LE,SR,0,6-2,250,73,Flower Mound,Texas
+15,Ashton,Nawrocki,LE,SR,0,6-3,245,71,Elmhurst,Illinois
+95,Michael,Pugh II,LE,FR,0,6-1,215,64,Indianapolis,Indiana
+11,Okemdi,Eze,RE,SO,0,6-1,217,81,Kettering,Ohio
+9,Dantu,Gardner Jr.,RE,JR,0,6-4,250,72,Indianapolis,Indiana
+51,Cooper,Paukstis,RE,FR,0,6-2,260,67,Naperville,Illinois
+97,Nathan,Ash,RE,SO,0,6-3,215,64,Fishers,Indiana
+44,Luke,Green,DT,SR,0,6-1,280,79,Pelham,New York
+90,Blake,Mazone,DT,JR,0,6-4,275,65,San Diego,California
+93,Matthew,Oudeman,DT,SR,0,6-0,285,63,Euclid,Ohio
+99,Colin,Murphy,DT,JR,0,6-2,290,63,Easton,Massachusetts
+98,Saladin,Hamilton,DT,SO,0,6-0,315,63,Sachse,Texas
+34,Will,Beesley,LOLB,SR,0,5-11,220,75,Rochester Hills,Michigan
+2,Mason,Armstrong,LOLB,SR,0,6-0,210,66,Madison,Wisconsin
+5,Jackson,Stratton,MLB,SR,0,6-1,220,79,Quincy,Illinois
+38,Payton,Foley,MLB,SO,0,6-2,240,67,Greenfield,Indiana
+35,Ben,Brandenburg,MLB,JR,0,6-1,190,65,Indianapolis,Indiana
+7,Jack,Davis,MLB,SR,0,6-1,205,63,Northville,Michigan
+32,Tommie,Aberle,MLB,JR,0,6-2,200,63,Lake Forest,Illinois
+41,Tommy,Diamond,ROLB,JR,0,6-2,235,72,Geneva,Illinois
+10,Oscar,Kirch,ROLB,JR,0,5-9,205,65,Indianapolis,Indiana
+12,Steven,Stephany,CB,SR,0,5-9,185,73,Lafayette,Indiana
+1,Kameron,Armstrong,CB,JR,0,5-10,180,73,Muskegon,Michigan
+6,Tristan,Johnson,CB,SO,0,6-1,190,71,Fishers,Indiana
+19,Kian,Kelly,CB,FR,0,6-0,170,70,Fishers,Indiana
+16,Blair,Schonhorst,CB,SR,0,6-0,180,66,St. Louis,Missouri
+0,Peyton,Daniels,CB,SR,0,5-10,185,64,Fishers,Indiana
+13,Nick,Cloyd,CB,SR,0,5-11,170,64,Brownsburg,Indiana
+4,Andrew,Lieske,FS,JR,0,6-0,200,76,Westfield,Indiana
+26,Mason,Strader,FS,SO,0,6-0,190,65,Libertyville,Illinois
+22,Madden,Beriault,SS,SO,0,6-1,195,74,Indianapolis,Indiana
+31,Connor,Lubbers,SS,FR,0,6-2,200,62,Hartland,Wisconsin
+25,Beck,Janki,K,JR,0,5-10,170,75,Atlanta,Georgia
+29,Henry,Lewis,P,FR,0,6-1,170,65,Indianapolis,Indiana

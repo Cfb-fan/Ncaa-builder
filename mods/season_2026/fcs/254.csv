@@ -1,0 +1,70 @@
+# Dayton 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Bryce,Schondelmyer,QB,SR,0,6-2,195,69,Brookville,Ohio
+10,Luke,Pennington,QB,SO,0,6-0,180,58,Lexington,Kentucky
+14,Liam,Poronsky,QB,SR,0,6-0,235,59,Tipp City,Ohio
+25,Luke,Hansen,HB,SR,0,5-11,222,71,Indianapolis,Indiana
+27,Mason,Hackett,HB,SR,0,5-8,211,66,Granville,Ohio
+35,Noah,Spencer,HB,SO,0,6-0,189,60,Jackson,Tennessee
+43,Tyler,Brown,HB,JR,0,5-11,189,58,Lothian,Maryland
+42,Dillon,Fitzpatrick,HB,JR,0,5-9,214,58,North Barrington,Illinois
+1,Michael,Mussari,WR,SR,0,6-1,196,73,Kings Mills,Ohio
+12,Gavin,Lochow,WR,SR,0,6-0,185,70,Proctorville,Ohio
+5,Ethan,Thulin,WR,SR,0,5-11,182,65,Downers Grove,Illinois
+3,LeRoy,Lewis IV,WR,JR,0,5-9,185,59,Indianapolis,Indiana
+88,Ryan,Martin,WR,SR,0,6-0,196,59,River Forest,Illinois
+19,Jack,Tess,WR,SR,0,6-0,194,59,Homer Glen,Illinois
+9,Paul,Kelly,WR,JR,0,5-10,186,59,Kings Mills,Ohio
+29,Jackson,Turner,WR,JR,0,5-10,175,58,Toledo,Ohio
+87,Brevin,Holubar,WR,SO,0,6-1,187,58,Greenwood,Indiana
+2,Donovan,Weatherly,TE,SR,0,6-1,219,71,Clinton Township,Michigan
+86,Bryce,Cowgill,TE,JR,0,6-4,236,63,Centerville,Ohio
+85,Carson,Labensky,TE,SR,0,6-4,255,62,Spring Valley,Ohio
+46,Aiden,Gillman,TE,SO,0,6-3,236,60,Miamisburg,Ohio
+81,Harrison,Forestal,TE,SO,0,6-3,232,60,Indianapolis,Indiana
+84,Andrew,Vrbancic,TE,SO,0,6-4,230,60,Louisville,Kentucky
+76,Drew,Flaherty,LT,JR,0,6-9,342,66,St. Louis,Missouri
+78,Brady,Courtney,LT,JR,0,6-4,309,65,Chicago,Illinois
+65,Matthew,Barnes,LG,SR,0,6-4,280,66,St. Louis,Missouri
+70,Matthew,Appel,LG,JR,0,6-4,271,63,Lebanon,Ohio
+59,Ben,Meehan,C,SR,0,6-2,274,66,Orland Park,Illinois
+52,Lucas,Shallal,C,SR,0,6-3,262,65,West Bloomfield,Michigan
+54,Ben,Huefner,RG,SR,0,6-3,277,66,Powell,Ohio
+77,Alex,Walton,RG,JR,0,6-3,311,65,West Bloomfield,Michigan
+58,Zachary,McDowell,RT,SR,0,6-4,307,68,Westerville,Ohio
+60,Charlie,Olds,RT,JR,0,6-4,281,63,Spring Valley,Ohio
+90,Collin,Ansel,LE,SR,0,6-1,246,72,Columbus,Ohio
+92,AJ,Schuller,LE,SR,0,6-1,247,60,Toledo,Ohio
+93,Josh,Grambo,LE,JR,0,6-2,250,60,Chardon,Ohio
+40,Jace,Schaefer,RE,JR,0,6-3,230,77,Saint Marys,Ohio
+94,Griffin,Suren,RE,SO,0,6-5,215,61,Lincolnshire,Illinois
+83,Andrew,Yanoshak,RE,SR,0,6-2,232,60,Bedford,Pennsylvania
+75,Mirko,Jaksic,DT,SR,0,6-2,284,71,Norridge,Illinois
+96,Zane,Plattner,DT,JR,0,6-5,277,70,Cincinnati,Ohio
+95,Vito,Paonessa,DT,JR,0,6-5,285,65,Kent,Ohio
+55,Gustav,Dammann,DT,JR,0,6-1,278,62,Arlington Heights,Illinois
+50,Owen,Trick,DT,SR,0,6-1,268,61,Clarksville,Ohio
+8,Sam,Schmiesing,LOLB,SR,0,6-1,222,71,Piqua,Ohio
+4,Sam,Mitchell,LOLB,JR,0,6-2,210,59,Dayton,Ohio
+6,Joe,Kingsbury,MLB,SR,0,6-0,226,77,Frankfort,Illinois
+44,Jack,Yenichek,MLB,JR,0,5-8,213,60,Huntersville,North Carolina
+51,Ryan,Schapker,MLB,SO,0,5-11,200,59,Columbus,Ohio
+9,Brayden,Homoki,MLB,FR,0,6-0,220,59,Grafton,Ohio
+56,Nick,Hachigian,MLB,FR,0,6-2,215,59,Park Ridge,Illinois
+17,David,Curl III,ROLB,SO,0,6-1,215,68,West Lafayette,Indiana
+15,Sawyer,Muchmore,ROLB,SO,0,6-2,210,59,Loveland,Ohio
+21,Emmanuel,Hardrick,CB,JR,0,6-0,188,75,Damascus,Maryland
+11,Steven,McCalmont,CB,JR,0,6-1,183,73,Mason,Ohio
+7,Jaz,Boykin,CB,SR,0,6-1,185,68,Fishers,Indiana
+13,Pat,McLaughlin,CB,SO,0,5-11,170,60,Liberty Township,Ohio
+24,Moe,Wynn,CB,SO,0,5-11,185,59,Cleveland,Ohio
+28,Elazar,Hood,CB,SO,0,5-11,165,59,Westerville,Ohio
+27,Trimonde,Henry,CB,SO,0,6-0,165,59,X,-
+18,Ross,Coppock,FS,JR,0,6-2,200,76,Centerville,Ohio
+26,Javawn,Brooks,FS,JR,0,6-1,190,74,Indianapolis,Indiana
+38,Tallen,Hulvey,FS,SO,0,5-11,180,62,Medina,Ohio
+20,Parker,Chaney,SS,JR,0,5-11,199,76,Lexington,Kentucky
+37,Paul,Knapke,SS,SO,0,6-3,176,62,Hilliard,Ohio
+23,Jordan,McKie,SS,SO,0,5-10,190,60,Gurnee,Illinois
+49,David,Maurer,K,SR,0,6-4,229,74,Cincinnati,Ohio
+87,Ben,Lavelle,P,SR,0,6-2,214,70,Westlake,Ohio

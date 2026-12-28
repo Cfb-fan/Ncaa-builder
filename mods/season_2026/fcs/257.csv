@@ -1,0 +1,70 @@
+# East Texas A&M 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Reese,Mooney,QB,JR,0,6-1,205,65,Denham Springs,Louisiana
+11,Eric,Rodriguez,QB,SR,0,5-10,199,64,Houston,Texas
+12,Jack,Jacobs,QB,SO,0,6-6,218,62,Santa Clarita,California
+6,EJ,Oakmon,HB,JR,0,5-8,202,66,Pflugerville,Texas
+3,Quay,Middlebrooks,HB,JR,0,5-9,165,64,Tupelo,Mississippi
+23,Major,McBride,HB,SO,0,6-2,220,61,Pottsboro,Texas
+21,Jordon,Hamilton,HB,JR,0,5-11,185,59,Frisco,Texas
+25,Allijah,Harrison,HB,SO,0,5-11,180,57,Carrollton,Texas
+4,Micah,Simpson,WR,SR,0,5-10,175,72,Greenville,Texas
+5,Tanner,Harrison,WR,JR,0,5-11,197,67,Saint Martinville,Louisiana
+8,Andrez,Lewis,WR,SR,0,6-0,198,66,Omaha,Nebraska
+84,Kaden,Taylor,WR,JR,0,5-10,175,62,Azle,Texas
+81,Rayshawn,Glover,WR,SR,0,5-8,175,61,Richmond,Texas
+19,Jake,Whitehead,WR,SR,0,6-3,200,59,Temecula,California
+7,Tyler,Stewart,WR,JR,0,6-0,188,59,Prince George County,Maryland
+18,Austin,Iglesias,WR,SO,0,6-0,198,59,Paradise,Texas
+15,Reggie,Hall,WR,JR,0,5-10,156,59,Oakland,California
+83,Sean,Sallis,TE,JR,0,6-4,240,67,Carrollton,Texas
+88,Joshua,Pikl,TE,SR,0,6-4,235,60,Salem,Oregon
+80,Dylan,Domel,TE,JR,0,6-3,235,60,San Antonio,Texas
+82,Reid,Thornberry,TE,SO,0,6-4,245,60,Prosper,Texas
+10,Kayson,Dahl,TE,SO,0,6-5,235,60,Fairfield,California
+75,Mateo,Revert,LT,SR,0,6-4,290,67,St. Catharines,Canada
+70,Branden,Hollis,LT,JR,0,6-8,355,64,Baltimore,Maryland
+72,Jaidyn,Jones,LG,SR,0,6-3,329,69,Glendora,California
+68,Rudy,Montalvan,LG,JR,0,6-4,320,64,Buena Park,California
+56,Korede,Folorunso,C,SR,0,6-1,325,69,Murphy,Texas
+74,Carl,Brenagh,C,JR,0,6-0,300,64,Riverside,California
+71,Trent,Savage,RG,JR,0,6-3,298,66,Kingwood,Texas
+52,George,Dragovich,RG,JR,0,6-4,315,64,Henderson,Nevada
+77,Kendal,Septs,RT,SR,0,6-3,349,68,Zachary,Louisiana
+58,Cameron,Ross,RT,SR,0,6-5,270,65,Rockwall,Texas
+44,Salehe,Williams,LE,JR,0,6-1,240,66,Buckeye,Arizona
+11,Erron,Brown,LE,SO,0,6-5,240,61,Pompano Beach,Florida
+98,Derek,Degrate,LE,SO,0,6-1,250,59,Bullard,Texas
+6,Duncan,Parham,RE,SR,0,6-3,240,69,Norman,Oklahoma
+94,Zachary,Weaver,RE,SR,0,6-3,235,64,Dinwiddie,Virginia
+57,Drewvon,Oxendine,RE,JR,0,6-3,245,60,New Bern,North Carolina
+42,Kai,Baugh,DT,JR,0,6-0,280,68,Oroville,California
+12,Anthony,Gray,DT,JR,0,6-2,275,68,Duncanville,Texas
+78,Dakari,Harris,DT,JR,0,6-1,290,63,Bellflower,California
+93,Isaiah,Hare,DT,SO,0,6-2,295,63,Mount Washington,Kentucky
+90,Samarion,George,DT,SO,0,6-3,277,61,Dallas,Texas
+32,Luke,Williams,LOLB,SR,0,5-9,205,67,Bullard,Texas
+36,Sonny,Vitale,LOLB,JR,0,5-11,225,63,Las Vegas,Nevada
+5,Roman,Kupu,MLB,JR,0,5-11,225,68,Chandler,Arizona
+13,Wesley,York Jr.,MLB,SO,0,6-0,216,65,Austin,Texas
+10,Jaheim,Lowe,MLB,SR,0,5-11,219,61,Cedar Hill,Texas
+38,Adam,Dweh,MLB,SO,0,6-0,193,59,Dallas,Texas
+20,Rohan,Clarkson,MLB,FR,0,6-0,210,59,Dallas,Texas
+17,Caleb,Nuhi-Yandall,ROLB,JR,0,6-1,220,67,West Carson,California
+33,Matthew,Goldman,ROLB,JR,0,6-3,230,62,Frisco,Texas
+1,Orion,Kupu,CB,SR,0,5-10,165,75,Gilbert,Arizona
+7,David,Spruiells,CB,JR,0,5-8,170,70,Oak Cliff,Texas
+8,Jamari,Mosley,CB,JR,0,5-10,165,66,Birmingham,Alabama
+19,Colin,Douglas,CB,JR,0,5-9,170,66,Brookeville,Maryland
+2,X'Avion,Brice,CB,SR,0,6-0,174,66,Arlington,Texas
+15,Kemani,Wilson,CB,SR,0,5-9,165,66,Jacksonville,Florida
+14,Elijah,Hughes,CB,JR,0,5-11,175,63,Union City,California
+16,Carmaro,Mayo,CB,SO,0,5-10,180,61,Los Angeles,California
+9,Jai,Trawick,CB,SO,0,5-11,173,61,Dallas,Texas
+22,Chibu,Ojirika,CB,SO,0,6-0,166,60,Mansfield,Texas
+0,Tramar,Gilbert,FS,JR,0,6-2,226,76,Peaster,Texas
+4,Darius,Owens,FS,JR,0,6-0,185,61,Miami,Florida
+3,Dylan,Scott,SS,SO,0,5-10,196,67,Aubrey,Texas
+45,Nicholas,Bright,SS,FR,0,5-11,195,58,Cypress,Texas
+49,Ozlo,Rigby,K,SR,0,6-0,190,75,Panama City,Florida
+39,Ben,Mehan,P,SO,0,6-0,196,69,Downingtown,Pennsylvania

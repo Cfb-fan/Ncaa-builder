@@ -1,0 +1,70 @@
+# Grambling 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Jacobe,Robinson,QB,JR,0,6-3,224,73,Denton,Texas
+15,Ashton,Frye,QB,SR,0,6-5,195,65,Birmingham,Alabama
+1,Reginald,Johnson,QB,JR,0,6-2,210,69,Atlanta,Georgia
+6,Tony,Phillips Jr.,HB,JR,0,5-7,150,75,Kankakee,Illinois
+23,D'Shuan,Ford,HB,SO,0,5-10,230,62,Opelousas,Louisiana
+10,Byron,Eaton Jr.,HB,SO,0,5-11,207,61,Dallas,Texas
+9,Jamarion,Parker,HB,FR,0,5-10,195,61,St. Louis,Missouri
+13,Andre,Crews,HB,SO,0,5-10,200,59,Chicago,Illinois
+8,Tyson,George,WR,SO,0,5-11,185,68,Zachary,Louisiana
+11,Nae'Saan,Dickerson,WR,SR,0,6-2,210,68,Atlanta,Georgia
+2,Jordan,Bride,WR,SO,0,5-10,172,66,Atlanta,Georgia
+0,Lantavious,Murphy,WR,FR,0,6-3,197,61,Rayville,Louisiana
+18,Kody,Finley,WR,SR,0,6-5,205,59,Ponchatoula,Louisiana
+16,Tyrone,Wilson,WR,SO,0,5-8,180,58,New Orleans,Louisiana
+5,Kingston,Jones,WR,FR,0,5-11,175,58,New Orleans,Louisiana
+80,Dylan,Wroblewski,WR,FR,0,6-1,200,58,Nashville,Tennessee
+83,Carleiyon,Joseph,WR,SO,0,6-1,189,58,Walker,Louisiana
+4,Patrick,Williams II,TE,SR,0,6-4,227,64,Monroe,Louisiana
+82,Davon,Mitchell,TE,FR,0,6-4,265,61,York,Alabama
+46,Bernard,Johnson,TE,SR,0,6-4,275,60,Ruston,Louisiana
+86,Charles,Bernard,TE,SO,0,6-1,203,60,Opelousas,Louisiana
+97,Denterial,Jordan,LT,SR,0,6-6,350,69,Shreveport,Louisiana
+51,Kenneth,Boston,LT,SO,0,6-9,375,62,Rayville,Louisiana
+54,Eddie,Bennett,LG,SR,0,6-5,325,67,Meridian,Mississippi
+76,Orion,Duplessis,LG,SO,0,6-4,380,62,New Orleans,Louisiana
+66,James,Eaglin,C,JR,0,6-4,295,65,Missouri City,Texas
+73,Frank,Moss,C,SO,0,6-0,320,62,Houston,Texas
+55,Alexander,Vigil,RG,SR,0,6-5,310,67,Houston,Texas
+58,TJ,Callier,RG,JR,0,6-1,285,63,New Orleans,Louisiana
+57,Armon,Bethea,RT,SR,0,6-6,300,67,Brooklyn,New York
+77,Jaylen,Ackerman,RT,SO,0,6-8,375,62,St. Louis,Missouri
+8,Demone,Green,LE,SR,0,6-1,248,71,Houston,Texas
+91,Jayden,Scott,LE,SO,0,6-4,265,63,New Orleans,Louisiana
+19,Corey,Amos,LE,FR,0,6-3,220,61,Opelousas,Louisiana
+45,Markeis,Sykes,LE,SR,0,6-3,205,60,Lancaster,Texas
+9,Jon,Horton,RE,SR,0,6-5,235,77,Baton Rouge,Louisiana
+48,Donte,Hookfin,RE,FR,0,6-2,265,66,North Las Vegas,Nevada
+11,Dinellson,Exume,RE,JR,0,6-4,245,61,Miami,Florida
+50,Markese,Jackson,RE,FR,0,6-3,260,60,St. Louis,Missouri
+99,Javorious,Sherrod,DT,SR,0,6-3,305,65,Itta Bena,Mississippi
+92,Kilas,Francis,DT,JR,0,6-2,330,65,Westwego,Louisiana
+95,Jason,Bush Jr.,DT,SR,0,6-3,315,62,New Orleans,Louisiana
+90,Isaiah,Mcfarland,DT,SO,0,5-10,305,59,Mangham,Louisiana
+59,Aaris,Bethea,DT,SO,0,6-4,275,59,Brooklyn,New York
+6,Jamal,Jordan,LOLB,JR,0,6-1,230,68,Shreveport,Louisiana
+16,Kendrick,Davis,LOLB,FR,0,5-11,224,60,Tuscaloosa,Alabama
+2,Marcellius,Johnson,MLB,SR,0,5-11,225,76,Atlanta,Georgia
+21,Kyran,McConnell,MLB,JR,0,6-1,220,62,Ruston,Louisiana
+10,Noah,Nelson,MLB,FR,0,5-11,230,58,Lake Charles,Louisiana
+7,Tory,Morgan,ROLB,SR,0,6-0,220,64,New Orleans,Louisiana
+31,Ayden,Smartt,ROLB,SO,0,6-0,210,59,Brooklyn,New York
+23,Jalen,Guillard,CB,JR,0,6-0,180,72,New Orleans,Louisiana
+0,Christen,Williams,CB,SR,0,5-10,185,70,Lithia Springs,Georgia
+1,Delano,Franklin,CB,SR,0,5-10,185,63,Bellflower,California
+15,Michael,Freeman,CB,FR,0,6-0,175,63,Arlington,Texas
+3,Jayshaun,Johnson,CB,SO,0,5-10,175,62,Franklin,Louisiana
+26,Jacorey,York,CB,FR,0,6-1,185,60,Dallas,Texas
+25,Jordan,McWain,CB,JR,0,5-10,175,60,Ruston,Louisiana
+38,Lindell,Walters,CB,SO,0,6-2,180,60,New Orleans,Louisiana
+17,Brayren,Briscoe,CB,FR,0,6-1,170,60,Beaumont,Texas
+32,Sammy,Draper,CB,SO,0,5-10,175,59,San Antonio,Texas
+20,Lonell,Cunningham,FS,FR,0,6-3,220,72,Arlington,Texas
+5,Katrevrick,Banks,FS,SO,0,6-2,190,63,Homer,Louisiana
+14,Franklin,Allen,FS,FR,0,6-4,205,59,Shelby,North Carolina
+4,Louis,Foster,SS,SO,0,5-11,180,69,New Orleans,Louisiana
+18,Adrian,Spencer,SS,SR,0,6-1,190,60,Leavenworth,Kansas
+49,Theodore,Caballero,K,SO,0,5-8,175,72,San Antonio,Texas
+47,Alexander,Davis,P,FR,0,6-1,207,68,Orlando,Florida

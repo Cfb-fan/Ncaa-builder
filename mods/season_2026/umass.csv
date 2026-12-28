@@ -1,0 +1,75 @@
+# UMass 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-24). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Kezion Dia-Johnson, Drew Alsup, Joseph Griffin Jr., Raheim Sexil, Chris Stanley
+# PR: T.Y. Harding, Drew Alsup, Joseph Griffin Jr., Kezion Dia-Johnson, Raheim Sexil
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,William,Watson III,QB,JR,2,6-0,210,78,Springfield,Massachusetts
+16,Logan,Inagawa,QB,SO,0,5-11,210,68,Atlanta,Georgia
+13,Aedan,McCarthy,QB,FR,0,6-5,230,65,Bluffton,South Carolina
+23,Elijah,Faulkner,HB,SO,0,5-9,195,74,Pittsburgh,Pennsylvania
+14,Curtis,Kimmons IV,HB,FR,0,5-11,230,71,Orlando,Florida
+6,Justin,Thomas,HB,SR,2,6-0,220,66,Dallas,Georgia
+4,Da'Marion,Alberic,HB,SO,2,5-10,190,66,West Palm Beach,Florida
+22,TK,Davis,HB,FR,0,5-10,190,65,Washington,District of Columbia
+19,Jabari,Lewis,WR,SO,0,5-11,190,71,Miami,Florida
+2,T.Y.,Harding,WR,SR,2,5-9,185,70,Cambridge,Massachusetts
+1,Joseph,Griffin Jr.,WR,SR,2,6-4,210,69,Springfield,Massachusetts
+8,Kezion,Dia-Johnson,WR,SO,2,6-0,185,68,Phoenix,Arizona
+85,Drew,Alsup,WR,FR,0,5-9,175,65,Groveland,Massachusetts
+15,Tavian,Dashiell,WR,FR,0,6-0,170,65,Salisbury,Maryland
+17,Dallas,Elliott,WR,SR,2,6-3,200,65,Leeds,Massachusetts
+9,Devin,Matthews,WR,JR,2,5-9,200,65,Seguin,Texas
+12,David,Moore Jr.,WR,FR,0,5-11,180,65,West Orange,New Jersey
+83,Reece,Adkins,TE,SR,2,6-6,260,70,Lake Mary,Florida
+11,Max,Dowling,TE,SR,2,6-6,260,69,Buffalo,New York
+87,Owen,Anderson,TE,SR,2,6-4,260,66,Skillman,New Jersey
+88,John,Condakes,TE,SO,2,6-3,250,66,Dedham,Massachusetts
+66,Greg,Knox III,LT,SR,2,6-6,315,75,Alexandria,Louisiana
+50,Gavin,Wilson,LT,FR,2,6-6,300,67,Greenville,South Carolina
+78,Greg,Klingensmith,LT,SR,2,6-5,325,66,Apollo,Pennsylvania
+79,Aitor,Urionabarrene,LG,JR,2,6-5,350,75,Lancaster,California
+65,Samu,Suominen,LG,SO,2,6-4,330,68,Vaasa,Finland
+64,Peyton,Miller,C,JR,2,6-3,330,75,Westernport,Maryland
+76,Riley,Bloch,C,SO,2,6-3,310,68,Needham,Massachusetts
+75,Tanner,Burlingame,C,SO,2,6-5,305,67,Endwell,New York
+69,Brock,Taylor,RG,SO,2,6-3,350,74,Hanover,Virginia
+59,Nick,Dalessandro,RG,SR,2,6-4,305,69,Chagrin Falls,Ohio
+77,Jaxon,King,RT,SR,2,6-7,315,75,Placerville,California
+73,Zachary,Franks,RT,SR,2,6-6,310,69,Baltimore,Maryland
+57,Garrett,Cooper,RT,FR,2,6-6,315,66,Delmar,Delaware
+42,Andrew,DePaepe,LE,JR,2,6-5,260,74,Bettendorf,Iowa
+9,Justin,Krueger,LE,SO,2,6-4,270,70,Marietta,Georgia
+94,Colin,Reynolds,LE,SR,2,6-3,260,65,Westford,Massachusetts
+98,William,DePaepe,RE,SO,2,6-6,260,73,Bettendorf,Iowa
+92,Romando,Johnson,RE,FR,2,6-3,250,69,Lauderhill,Florida
+26,CJ,Amobi,RE,FR,0,6-3,245,66,Upper Darby,Pennsylvania
+90,Tim,Passmore Jr.,DT,SR,2,6-2,340,74,Cocoa,Florida
+55,Zakar,Morris,DT,SO,2,6-2,300,73,Poughkeepsie,New York
+10,Aubrey,Melvin,DT,FR,2,6-3,325,72,Brandywine,Maryland
+2,Joshua,Nobles,DT,SR,2,6-4,270,71,Camden,New Jersey
+95,Hollis,Dirstine,DT,SR,2,6-2,290,68,Acton,Massachusetts
+44,Timmy,Hinspeter,LOLB,SR,2,6-1,235,86,Montgomery,New York
+18,Dinos,Drossos,LOLB,FR,2,6-2,215,65,Tucson,Arizona
+6,Joshua,Iseah,MLB,SR,0,6-2,240,77,Charlotte,North Carolina
+5,Tyler,Martin,MLB,SR,2,6-2,240,75,Acton,Massachusetts
+36,David,Timson,MLB,FR,2,5-10,225,65,Beverly,Massachusetts
+16,Kendric,Council,MLB,JR,0,6-2,230,65,Upper Marlboro,Maryland
+40,Moritz,Strempel,MLB,FR,0,6-3,230,65,Cologne,Germany
+15,Khari,Bendolph,ROLB,SO,0,6-1,220,69,Fort Lauderdale,Florida
+0,Isaiah,Reed,CB,SR,2,6-0,180,86,Tampa,Florida
+7,TJ,Magee,CB,SR,2,5-10,195,76,Denham Springs,Louisiana
+13,Raheim,Sexil,CB,SO,2,6-1,200,67,Bradenton,Florida
+4,Chris,Stanley,CB,JR,0,6-0,185,67,Akron,Ohio
+21,Terron,Johnson,CB,FR,0,5-11,180,65,Harlem,New York
+28,Ahkir,Morgan,CB,FR,0,5-10,185,65,West Orange,New Jersey
+12,Corey,Warner,CB,FR,0,5-11,195,65,Louisville,Kentucky
+3,Kendall,Bournes,FS,SR,0,6-0,205,75,Union,New Jersey
+1,DD,Snyder,FS,SR,2,6-0,200,73,Tampa,Florida
+19,David,Chiavegato,FS,FR,0,5-11,190,66,Walpole,Massachusetts
+38,Zeraun,Daniel,SS,SR,0,6-1,220,76,Brooklyn,New York
+22,Jahmad,Harmon,SS,SR,2,5-10,180,72,Indianapolis,Indiana
+8,Michael,Robinson,SS,SR,2,5-11,200,68,Montclair,New Jersey
+99,Derek,Morris,K,JR,0,6-2,205,73,Dayton,Ohio
+33,Seamus,McIntyre,K,FR,0,6-2,230,68,Concord,New Hampshire
+43,Edward,Phillipson,P,FR,2,6-4,220,72,Melbourne Victoria,Australia

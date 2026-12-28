@@ -1,0 +1,75 @@
+# Sacramento State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-24). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jamar Curtis, Isaiah Ene, Raiden Brown, Drey Garner, Kenyon Shabazz
+# PR: Matt Coleman, Raiden Brown, Drey Garner, Kenyon Shabazz, Amari Wallace
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Jackson,Sharman,QB,JR,2,6-1,195,65,Torrance,California
+6,Brian,Salazar Jr.,QB,SO,0,6-3,170,65,Monrovia,California
+11,Jaylen,Patterson,QB,FR,2,6-2,193,65,Los Angeles,California
+22,Isaiah,Ene,HB,FR,0,5-8,212,70,Roseville,California
+3,Cincere,Rhaney,HB,SO,2,5-10,210,65,Los Angeles,California
+1,Jamar,Curtis,HB,SR,2,5-8,175,65,Waldorf,Maryland
+0,Daniel,Swinney,HB,JR,0,5-10,225,65,Louisville,Kentucky
+25,Davion,Godley,HB,JR,0,5-8,213,65,Richmond,Texas
+2,Matt,Coleman,WR,SR,2,6-0,173,80,Carson,California
+12,Onterrio,Smith Jr.,WR,JR,2,6-2,189,69,Sacramento,California
+5,Raiden,Brown,WR,JR,2,5-11,175,67,Long Beach,California
+14,Drey,Garner,WR,FR,2,6-0,193,65,San Diego,California
+4,Kenyon,Shabazz,WR,JR,0,6-4,185,65,Sacramento,California
+7,Khai,Taylor,WR,JR,2,6-2,172,65,Pittsburg,California
+81,Matthew,Auau,WR,FR,0,6-3,185,65,Santa Maria,California
+9,Ajon,Bryant,WR,SO,2,5-6,162,65,Santa Ana,California
+19,Guy,Fernandez III,WR,FR,2,6-0,171,65,Sherman Oaks,California
+88,Cedric,Anton,TE,JR,2,6-2,248,68,Poppenhausen,Germany
+10,Jace,Wilson,TE,SR,2,6-4,212,66,Denton,Texas
+42,Luke,Slater,TE,SO,2,6-2,275,65,Bellevue,Washington
+86,Jack,Hodge,TE,FR,0,6-4,210,65,Thornton,Colorado
+54,Shontrail,Key,LT,SR,2,6-5,290,72,Chicago,Illinois
+65,Giovanni,Kovacs,LT,SO,2,6-4,309,65,Pleasanton,California
+58,Daniel,Mataele,LT,FR,0,6-6,360,65,Manteca,California
+70,Jaxon,Moore,LG,FR,2,6-6,312,70,Roseville,California
+64,Brandon,Sousa,LG,SR,2,6-4,313,67,Pleasanton,California
+63,Jamin,Guilbert,LG,JR,0,6-5,311,66,Eureka,California
+72,Shaan,Lathan,C,JR,0,6-4,350,71,San Jose,California
+66,Hayden,Frazier,C,JR,0,6-3,286,66,Cypress,California
+74,Vae,Soifua,RG,SR,2,6-4,308,72,Orem,Utah
+75,DeAnthony,Sheffield,RG,JR,2,6-3,329,66,Los Angeles,California
+77,Jeremiah,Stallworth,RT,SO,0,6-7,325,71,Palo Alto,California
+55,Garrison,Blank,RT,FR,2,6-7,328,65,Rocklin,California
+68,Davis,May,RT,JR,2,6-4,339,65,Bakersfield,California
+45,Xavier,Williams,LE,SR,2,6-2,251,71,Gustine,California
+11,Ivan,Moore Jr.,LE,SO,2,6-4,217,65,Chicago,Illinois
+32,Peyton,McCutcheon,LE,FR,0,6-3,225,65,Lakewood,California
+18,Fata,Puloka,RE,JR,2,6-3,224,74,Sacramento,California
+26,Tim,Thomas,RE,SR,2,6-1,236,71,Tracy,California
+94,Austin,Aten,RE,FR,2,6-4,240,65,Sacramento,California
+9,Malik,Tullis,DT,SR,0,6-0,283,71,Fairburn,Georgia
+93,Malachi,Kindle,DT,SO,0,6-0,308,70,Los Angeles,California
+55,Miles,Bailey,DT,SR,2,6-4,297,68,Vallejo,California
+58,Jamel,Howard Jr.,DT,JR,2,6-2,307,68,Chicago,Illinois
+99,Devyn,Blake,DT,FR,0,6-1,300,65,Huntington Beach,California
+5,Nick,Dimitris,DT,SR,2,6-4,305,65,Watts,California
+16,Leki,Holani,LOLB,FR,0,6-0,226,70,Rancho Cucamonga,California
+33,Alex,Rocha,MLB,SR,2,6-1,213,71,Bakersfield,California
+44,Diego,Davis,MLB,SR,2,6-0,235,65,Napa,California
+51,Marcus,Ball,MLB,FR,0,6-2,235,65,Bellflower,California
+31,Jackson,Cahoon,MLB,FR,2,6-0,219,65,Mountain View,California
+10,Derek,Houston,MLB,JR,2,6-1,223,65,Rocklin,California
+4,Dante,Antonini,ROLB,SR,0,6-1,226,65,Petaluma,California
+22,Elias,Mullican,CB,SR,2,6-1,180,71,Rocklin,California
+29,Caleb,Reese,CB,FR,2,5-11,187,69,Oceanside,California
+3,Amari,Wallace,CB,FR,2,5-10,185,69,Miami,Florida
+12,Malikai,Nichols,CB,SO,2,5-11,167,69,Baltimore,Maryland
+6,Warren,Smith Jr.,CB,JR,2,6-2,189,67,Richmond,California
+27,Noah,King,CB,FR,2,6-3,209,65,Hamilton,Ohio
+2,Dionte,Thornton,CB,SR,2,6-4,183,65,Carson,California
+1,Boogsie,Silvera,FS,SR,2,5-11,200,82,Pembroke Pines,Florida
+14,Joshua,Holani,FS,FR,0,5-10,180,65,Irvine,California
+13,Diesel,Gordon,FS,JR,2,6-0,168,65,Arlington,Texas
+0,Donovan,Turner,SS,SR,2,6-0,190,71,Long Beach,California
+19,Miles,Tucker,SS,JR,2,6-0,188,65,Pleasanton,California
+20,Qualyn,McQueen,SS,SR,2,5-9,182,65,Miami,Florida
+49,Grant,Meadors,K,JR,2,5-11,174,71,Bakersfield,California
+9,Saul,Marks,K,FR,0,6-0,160,68,San Francisco,California
+37,Hamish,Adams,P,FR,2,6-2,202,70,Melbourne Victoria,Australia

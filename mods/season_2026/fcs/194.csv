@@ -1,0 +1,70 @@
+# Eastern Washington 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Nate,Bell,QB,JR,0,5-10,194,70,Brentwood,California
+12,Jake,Schakel,QB,SO,0,6-2,207,59,Puyallup,Washington
+10,Kaden,Rolfsness,QB,SO,0,6-3,225,59,Puyallup,Washington
+3,Kevin,Allen III,HB,SO,0,5-11,196,64,San Diego,California
+29,Jaxon,Bell,HB,FR,0,5-9,173,62,Brentwood,California
+7,Malik,Dotson,HB,SR,0,6-0,212,61,Arlington,Washington
+24,CJ,Bozeman,HB,JR,0,5-11,203,58,X,-
+22,Wilson,Medina,HB,SO,0,6-0,209,58,Burnt Ranch,California
+13,Wesley,Garrett,WR,SR,0,5-11,189,71,Mukilteo,Washington
+6,Jaxon,Branch,WR,SO,0,6-3,199,69,Chandler,Arizona
+80,Drew,Carlson,WR,SO,0,6-1,192,68,Olympia,Washington
+83,Rylin,Lang,WR,SO,0,6-0,186,64,Anacortes,Washington
+17,Jamai,East,WR,SR,0,6-1,202,64,Fairfield,California
+14,David,Cabrera,WR,SO,0,5-9,171,62,Goodyear,Arizona
+89,Oliver,Luebkert,WR,FR,0,6-3,190,60,Portland,Oregon
+87,Joe,Gallagher,WR,SR,0,6-2,185,59,Seattle,Washington
+18,Cole,Pruett,WR,SR,0,5-7,178,59,Kaaawa,Hawaii
+44,Kayden,Stuit,TE,SO,0,6-4,253,67,Lynden,Washington
+86,Will,Hook,TE,SR,0,6-4,240,62,San Jose,California
+85,Will,McKissick,TE,FR,0,6-3,258,62,Westminster,California
+42,Ryan,Johnson,TE,SR,0,6-3,230,61,Camarillo,California
+82,Zander,Turner,TE,SO,0,6-4,250,61,Seattle,Washington
+97,Cody,Gasseling,TE,FR,0,6-2,245,60,Yakima,Washington
+77,Gabriel,Rzany,LT,JR,0,6-7,308,66,Graham,Washington
+72,Jackson,Ritchie,LT,SO,0,6-7,309,63,Billings,Montana
+66,Cole,McGovern,LG,JR,0,6-5,287,65,Moorpark,California
+67,Mark,Johnson,LG,SO,0,6-5,293,62,Vernon,Canada
+73,Dane,Gatterman,C,JR,0,6-2,308,66,Lynden,Washington
+61,Andrew,Langer,C,SO,0,6-3,285,62,Carlsbad,California
+58,Cole,Abarca,RG,SR,0,6-5,283,67,Chico,California
+64,Brady,Ackerman,RG,SO,0,6-4,292,62,Everson,Washington
+56,Kyle,Stahlecker,RT,JR,0,6-6,305,66,Citrus Heights,California
+57,Michael,Gradle,RT,SO,0,6-5,295,62,Moorpark,California
+12,Dishawn,Misa,LE,SR,0,6-2,245,68,Tacoma,Washington
+53,Carson,Moore,LE,FR,0,6-4,231,63,Rancho Palos Verdes,California
+88,Michael,Zapata,LE,JR,0,6-5,245,60,San Francisco,California
+11,Ben,Voigtlaender,RE,SR,0,6-3,247,71,Spokane,Washington
+94,Jaden,Radke,RE,SR,0,6-3,253,65,Okanogan,Washington
+99,Gauge,Larsen,RE,SO,0,6-3,209,63,Rigby,Idaho
+4,Isaiah,Perez,DT,SR,0,6-2,299,73,Othello,Washington
+90,Justis,La'ulu,DT,SR,0,6-2,333,68,Colorado Springs,Colorado
+59,Clayton,McCarrell,DT,SO,0,6-3,284,63,Las Vegas,Nevada
+98,Jaice,Tupea,DT,SO,0,6-2,279,61,South Jordan,Utah
+95,Waylon,Romero,DT,SO,0,6-3,297,60,Spokane Valley,Washington
+10,LJ,Roberts,LOLB,JR,0,5-10,212,68,San Diego,California
+5,Samarai,Anderson,LOLB,JR,0,6-1,225,61,Corona,California
+9,Myles,Mayovsky,MLB,SR,0,6-1,220,78,Kennewick,Washington
+37,Vincent,Macaluso,MLB,JR,0,6-2,223,62,Upland,California
+51,Gage,Brumfield,MLB,SO,0,6-2,227,60,Chehalis,Washington
+46,Jameson,Wade,MLB,FR,0,6-1,210,60,Mesa,Arizona
+40,Deville,Warner,MLB,FR,0,6-1,202,59,X,-
+33,Matt,Eskridge II,ROLB,JR,0,6-1,224,66,Las Vegas,Nevada
+45,Shea,Robertson,ROLB,SO,0,6-1,222,60,Coeur d'Alene,Idaho
+8,Ambrose,Marsh,CB,SO,0,6-1,176,73,Renton,Washington
+34,JoJo,Maxey-Johnson,CB,JR,0,6-2,196,72,Tacoma,Washington
+21,Messiah,Washington,CB,SO,0,6-0,188,63,Los Angeles,California
+20,Dre,Greeley,CB,SR,0,5-11,195,61,Monroe,Louisiana
+26,Deuce,Carr,CB,JR,0,5-10,180,61,X,-
+25,Landen,Kahai,CB,SO,0,6-0,184,60,Tacoma,Washington
+47,Zamarie,Tellez,CB,FR,0,5-9,175,60,Federal Way,Washington
+1,Bryce,Smith,FS,SO,0,6-1,194,77,Bellevue,Washington
+0,McKel,Broussard,FS,SR,0,6-0,209,71,Los Angeles,California
+38,Seanje,Finister,FS,SO,0,6-3,200,63,X,-
+31,Jaylon,Jenkins,SS,JR,0,6-1,196,76,Federal Way,Washington
+23,Marcus,Nixon,SS,SO,0,6-1,209,63,Bellingham,Washington
+13,Bjorn,Birmingham,SS,SO,0,6-2,193,60,San Bernardino,California
+16,Soren,McKee,K,SR,0,6-0,204,77,Bend,Oregon
+97,Luke,Faccone,P,SO,0,6-0,191,70,Puyallup,Washington

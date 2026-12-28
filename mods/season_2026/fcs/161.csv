@@ -1,0 +1,70 @@
+# South Dakota State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Chase,Mason,QB,SR,0,6-4,240,81,Hurley,South Dakota
+11,Josh,Holst,QB,JR,0,6-4,210,75,Marengo,Illinois
+16,Jack,Henry,QB,SO,0,6-2,215,63,Dell Rapids,South Dakota
+22,Josiah,Johnson,HB,SO,0,6-0,215,85,Milwaukee,Wisconsin
+23,James,Basinger,HB,SO,0,5-10,205,79,Littleton,Colorado
+4,Corey,Blair Jr.,HB,FR,0,6-3,210,67,Kernersville,North Carolina
+6,Ramon,McKinney Jr.,HB,JR,0,5-10,190,65,Waxahachie,Texas
+29,Dom,Rezac,HB,SR,0,6-1,195,63,Omaha,Nebraska
+12,Grahm,Goering,WR,SR,0,6-2,205,77,Iowa City,Iowa
+2,Jack,Smith,WR,SO,0,6-0,195,76,Sioux Falls,South Dakota
+1,Lofton,O'Groske,WR,JR,0,6-2,215,74,Coon Rapids,Minnesota
+0,Landon,Dulaney,WR,FR,0,6-2,210,66,Brandon,South Dakota
+8,Sammy,Dresie,WR,SO,0,6-2,205,65,Maize,Kansas
+14,Reese,Osgood,WR,SR,0,5-11,185,64,Franklin,Wisconsin
+3,Joe,Kolega,WR,FR,0,5-11,195,63,Omaha,Nebraska
+80,Zac,Van Meeteren,WR,FR,0,6-6,215,63,Hayti,South Dakota
+18,Jhace,Woods,WR,FR,0,6-2,200,63,Sioux Falls,South Dakota
+43,Andrew,Gustad,TE,SR,0,6-1,250,79,Volin,South Dakota
+82,Coleman,Kuntz,TE,SR,0,6-3,245,76,Beaumont,California
+10,Brayden,Delahoyde,TE,SO,0,6-5,245,73,Spearfish,South Dakota
+88,Greyton,Gannon,TE,SR,0,6-4,235,70,Eagle,Wisconsin
+87,Ben,Brooks,TE,FR,0,6-8,245,66,Madison,South Dakota
+68,Cooper,Starks,LT,JR,0,6-5,330,71,Girard,Illinois
+63,Kyan,Rauk,LT,SO,0,6-8,305,68,Northfield,Minnesota
+76,Kenyon,BigBow,LG,JR,0,6-5,300,71,Anadarko,Oklahoma
+67,Ian,Mutchler,LG,JR,0,6-4,295,69,Morton,Illinois
+54,Shane,Willenbring,C,SO,0,6-4,305,77,La Crosse,Wisconsin
+53,Caden,Hotz,C,SO,0,6-2,295,67,Waverly,Iowa
+56,John,Pica,RG,SR,0,6-4,310,81,Dell Rapids,South Dakota
+58,Jackson,Kerstin,RG,JR,0,6-4,295,69,Naperville,Illinois
+69,Quinten,Christensen,RT,SR,0,6-5,310,81,Wessington Springs,South Dakota
+77,William,Paepke,RT,JR,0,6-5,300,70,Rapid City,South Dakota
+99,Dawson,Ripperda,LE,SR,0,6-4,260,77,Larchwood,Iowa
+97,Blake,Leiferman,LE,SO,0,6-5,265,72,Kimball,South Dakota
+46,Maverick,LeBrun,LE,FR,0,6-5,255,67,Flandreau,South Dakota
+8,Reis,Kirschenman,RE,JR,0,6-4,255,79,Tea,South Dakota
+0,Carter,Sitzman,RE,SR,0,6-4,275,74,Lincoln,Nebraska
+40,Liam,Shaw,RE,FR,0,6-3,255,67,Muskego,Wisconsin
+49,Luke,Krempges,RE,FR,0,6-4,255,66,Sioux Falls,South Dakota
+51,Logan,Green,DT,SR,0,6-4,300,79,Northboro,Iowa
+91,Jace,Sifore,DT,SR,0,6-4,295,76,Howard,South Dakota
+36,Bergan,Tetzlaff,DT,FR,0,6-5,270,73,Brookings,South Dakota
+52,Brody,Targgart,DT,JR,0,6-2,275,72,Ankeny,Iowa
+94,Ashton,Sayre,DT,SR,0,6-4,285,68,Alexandria,Minnesota
+5,Cullen,McShane,LOLB,SR,0,6-2,225,82,Marquette,Iowa
+33,Bryce,Johnson,LOLB,SR,0,6-3,220,69,Parker,Colorado
+18,Jes,Krcil,MLB,JR,0,6-1,220,85,Carlisle,Iowa
+11,Joe,Ollman,MLB,SR,0,6-1,230,70,Mequon,Wisconsin
+9,Matt,Goehring,MLB,SR,0,6-1,225,66,Sioux Falls,South Dakota
+47,Kytan,Fyfe,MLB,SR,0,6-2,215,66,Grand Island,Nebraska
+48,Jack,Nash,MLB,SO,0,6-1,200,65,Palmer,Alaska
+28,Chase,Van Tol,ROLB,JR,0,6-1,210,79,Tea,South Dakota
+44,Casey,Larson,ROLB,SO,0,6-2,215,66,Woodinville,Washington
+7,Noah,St-Juste,CB,JR,0,5-10,180,79,Clearwater,Florida
+6,Paul,Kim,CB,JR,0,5-11,190,78,Janesville,Wisconsin
+1,Ife,Current,CB,SR,0,6-2,195,71,Kennedale,Texas
+21,Myles,Green,CB,SO,0,6-0,185,70,Homewood,Illinois
+15,Jamari,Holliman,CB,JR,0,6-0,195,67,Miami,Florida
+13,Emeir,White,CB,FR,0,5-11,185,65,Orland Park,Illinois
+14,Jayden,Noel,CB,FR,0,6-1,205,64,O' Fallon,Missouri
+3,Dontay,Johnson,FS,SR,0,6-2,190,81,Fort Collins,Colorado
+4,Michael,Farr III,FS,FR,0,5-11,200,74,Racine,Wisconsin
+24,Max,Stanard,FS,SO,0,5-11,205,69,Manhattan,Kansas
+2,Amaje,Parker,SS,JR,0,6-0,195,78,Charlottesville,Virginia
+27,Noah,Thompson,SS,SR,0,6-0,185,72,Brandon,South Dakota
+16,Noah,Luginbill,SS,JR,0,6-0,190,66,Clovis,California
+30,Tristan,Alvano,K,JR,0,6-1,205,78,Omaha,Nebraska
+41,Max,Pelham,P,SR,0,6-1,205,81,Ankeny,Iowa

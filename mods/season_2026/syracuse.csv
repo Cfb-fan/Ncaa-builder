@@ -1,0 +1,75 @@
+# Syracuse 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Davion Kerr, Darius Johnson, Justus Ross-Simmons, Tyshawn Russell, Nazir Ward
+# PR: Demetres Samuel Jr., Davien Kerr, Darius Johnson, Justus Ross-Simmons, Tyshawn Russell
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Steve,Angeli,QB,SR,2,6-3,205,77,Westfield,New Jersey
+16,Malachi,Nelson,QB,JR,2,6-3,193,76,Los Alamitos,California
+21,Danny,Lauter,QB,SR,2,6-3,220,69,Greenwich,Connecticut
+22,Ahmad,Miller,HB,JR,2,6-0,207,79,Memphis,Tennessee
+20,Tylik,Hill,HB,SO,0,5-9,185,77,Asbury Park,New Jersey
+4,Ju'Juan,Johnson,HB,JR,0,6-0,210,70,Lafayette,Louisiana
+23,Shavane,Anderson Jr.,HB,FR,0,6-1,200,70,York,Pennsylvania
+3,Davion,Kerr,HB,FR,2,6-1,180,69,Bloomfield,Connecticut
+28,Malachi,Coleman,HB,FR,2,5-10,180,68,Roanoke,Virginia
+2,Umari,Hatcher,WR,SR,2,6-3,186,90,Woodbridge,Virginia
+5,Calvin,Russell III,WR,FR,0,6-5,195,79,Opa-locka,Florida
+6,Darius,Johnson,WR,FR,2,5-10,160,74,Carol City,Florida
+86,Justus,Ross-Simmons,WR,SR,0,6-3,210,74,Rochester,New York
+8,Tyshawn,Russell,WR,JR,2,5-11,195,70,Harrisburg,Pennsylvania
+11,Cole,Weaver,WR,JR,2,6-4,220,70,Roswell,Georgia
+87,Nate,Edwards,WR,SO,2,6-4,195,68,Syosset,New York
+85,BJ,Garrett,WR,FR,0,6-3,200,68,Bear,Delaware
+15,Amare',Gough,WR,FR,0,6-1,185,68,Richmond,Virginia
+19,Daunte,Bacheyie,TE,SO,0,6-5,205,81,Sylvan Beach,New York
+0,David,Clement,TE,SR,0,6-6,256,75,Albany,New York
+81,Noah,Meyers,TE,JR,2,6-5,240,70,Louisville,Kentucky
+80,Carter,Bashir,TE,FR,0,6-5,260,68,Philadelphia,Pennsylvania
+75,Trevion,Mack,LT,JR,2,6-6,312,79,Mounds View,Minnesota
+60,Naquil,Betrand,LT,JR,2,6-6,320,73,Philadelphia,Pennsylvania
+58,David,Ndukwe,LT,SR,2,6-6,325,68,Atlanta,Georgia
+78,Joe,Cruz,LG,SR,2,6-5,308,79,Holbrook,New York
+69,Oluwafunto,Akinshilo,LG,SR,2,6-5,325,74,Lagos,Nigeria
+50,Kahlil,Stewart,C,FR,2,6-4,290,77,Norristown,Pennsylvania
+74,Matthew,Hawn,C,FR,2,6-6,295,71,Syracuse,New York
+71,Jayden,Mann,RG,FR,2,6-4,285,77,Brooklyn,New York
+76,Byron,Washington,RG,SO,0,6-7,380,72,DeSoto,Texas
+77,Kam,Pringle,RT,SO,2,6-8,336,78,Dorchester,South Carolina
+64,Skylar,Harvey,RT,FR,2,6-7,320,71,Baltimore,Maryland
+53,Ted,Olsen,RT,JR,2,6-2,271,68,Palos Verdes Estates,California
+30,Tunmise,Adeleye,LE,SR,2,6-4,275,89,Katy,Texas
+15,Nathan,Nyandoro,LE,FR,2,6-6,265,70,Montreal Quebec,Canada
+77,Jaylen,Pray,LE,FR,2,6-6,280,68,Bronx,New York
+14,Keyshawn,Johnson,RE,SR,0,6-3,230,88,Belle Glade,Florida
+18,David,Omopariola,RE,JR,2,6-3,244,74,Baltimore,Maryland
+45,Clark,Calloway,RE,SO,2,6-4,255,68,Johns Creek,Georgia
+92,Rashard,Perry,DT,SR,0,6-3,291,85,Buffalo,New York
+11,Nissi,Ogbebor,DT,SO,0,6-6,280,83,Ottawa Ontario,Canada
+98,Jartavius,Flounoy,DT,SO,0,6-1,325,72,Moultrie,Georgia
+95,Dillan,Fontus,DT,SR,0,6-6,292,72,Averne,New York
+88,Elijah,Crawford,DT,FR,2,6-4,290,68,Perry Hall,Maryland
+6,Chris,D'Appolonia,LOLB,JR,2,6-3,240,84,Cranberry Township,Pennsylvania
+33,Gemaus,Sackie,LOLB,FR,0,6-0,210,69,Burlington Township,New Jersey
+5,Antoine,Deslauriers,MLB,SO,0,6-1,235,77,Montreal Quebec,Canada
+10,Gary,Bryant III,MLB,SR,2,6-1,230,73,Baltimore,Maryland
+2,Zyian,Goddard,MLB,JR,2,6-0,234,72,Bronx,New York
+23,Trey,Dudley,MLB,FR,2,6-1,215,69,Ashburn,Virginia
+49,Josh,Kubala,MLB,SR,2,6-2,225,68,Syracuse,New York
+82,Jamie,Tremble,ROLB,JR,0,6-4,208,72,Johns Creek,Georgia
+3,Davien,Kerr,CB,JR,0,6-1,184,88,Bloomfield,Connecticut
+1,Demetres,Samuel Jr.,CB,SO,0,6-1,190,79,Palm Bay,Florida
+7,Nazir,Ward,CB,JR,2,6-0,185,78,Miami,Florida
+27,Javon,Lawrence,CB,FR,2,6-1,170,70,Spring Valley,New York
+4,Chase,Geter,CB,FR,0,6-1,190,69,Ashburn,Virginia
+25,Cam,Taylor,CB,FR,0,6-0,190,69,Roanoke,Virginia
+39,Bradley,Chandler,CB,FR,2,5-10,150,68,Plantation,Florida
+12,Chris,Peal,FS,JR,2,6-1,195,82,Charlotte,North Carolina
+13,Amare,Snowden,FS,JR,2,6-4,210,72,Roseville,Michigan
+9,Jai,Eugene Jr.,FS,JR,2,6-1,202,69,Destrehan,Louisiana
+0,Braheem,Long Jr.,SS,JR,0,6-0,176,79,Camden,New Jersey
+19,Cornell,Perry,SS,SR,2,6-1,187,73,Brownstown,Michigan
+22,Ziyyon,Bredell,SS,FR,2,6-0,175,70,Philadelphia,Pennsylvania
+47,Tripp,Woody,K,SO,2,5-9,197,78,Charlotte,North Carolina
+40,Shay,Barker,K,FR,0,6-2,190,74,Landenberg,Pennsylvania
+41,Jimmy,Gregg,P,FR,0,6-1,195,77,Morgantown,West Virginia

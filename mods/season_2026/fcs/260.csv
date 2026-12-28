@@ -1,0 +1,70 @@
+# Elon 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Brady,Stober,QB,SO,0,6-0,195,65,Hickory,North Carolina
+14,Elijah,Guttman,QB,FR,0,6-2,193,63,Cincinnati,Ohio
+12,TJ,Crews IV,QB,JR,0,6-2,205,67,Overland Park,Kansas
+22,Kamerin,Moore,HB,FR,0,6-0,183,77,Tarboro,North Carolina
+26,Jimmyll,Williams,HB,SR,0,5-9,204,62,Durham,North Carolina
+2,Dan,Frederick,HB,SR,0,6-2,218,61,Pikeville,North Carolina
+28,Xavier,Spadacini,HB,JR,0,5-9,190,58,Westland,Michigan
+33,Shepherd,Miller,HB,SO,0,5-11,216,58,Charlotte,North Carolina
+9,Kenaz,McMillian,WR,JR,0,6-0,161,66,Winston-Salem,North Carolina
+1,Jamarien,Dalton,WR,SR,0,6-2,187,65,Lexington,North Carolina
+17,Jaedon,Alford,WR,FR,0,5-11,190,64,Rolesville,North Carolina
+0,Zimere,Winston,WR,JR,0,5-11,175,63,Raleigh,North Carolina
+8,Alex,Voss,WR,FR,0,6-3,200,62,Waxhaw,North Carolina
+3,Landyn,Backey,WR,SR,0,5-10,184,62,Monroe,North Carolina
+11,Ben,Kirsch,WR,FR,0,6-3,190,60,Charlotte,North Carolina
+88,Owen,Kelley,WR,SR,0,6-3,220,60,Manchester,New Hampshire
+7,William,Lankford,WR,SR,0,6-3,203,60,Pelham,Alabama
+34,Dylan,Magazu,TE,JR,0,6-3,245,70,Newtown,Connecticut
+87,Brendan,Hester,TE,FR,0,6-4,225,61,Cumming,Georgia
+80,Jack,O'Connell,TE,SO,0,6-5,245,61,Wake Forest,North Carolina
+82,Max,Troiano,TE,FR,0,6-2,230,60,Arlington,Virginia
+65,Tim,Hogan,LT,SR,0,6-5,305,68,Raleigh,North Carolina
+68,Sean,Tanner,LT,SO,0,6-7,322,64,Red Lion,Pennsylvania
+79,Ethan,Bonilla,LG,JR,0,6-3,305,66,Stephens City,Virginia
+72,James,Shaffer,LG,SO,0,6-5,282,62,Naples,Florida
+55,Deshawn,Leonard,C,SR,0,6-1,315,69,Clinton,Mississippi
+71,Frank,Geosits,C,JR,0,6-3,300,65,Weddington,North Carolina
+59,Michael,Muldrow Jr,RG,JR,0,6-3,305,66,Tyrone,Georgia
+75,Evan,Safreed,RG,JR,0,6-4,290,65,Woodbridge,Virginia
+58,Gabe,Navarro,RT,JR,0,6-4,305,68,Virginia Beach,Virginia
+70,Andrew,Hancock,RT,SO,0,6-5,300,63,Youngsville,North Carolina
+40,Trey,Woods,LE,SR,0,6-0,258,68,Milledgeville,Georgia
+7,Doug,Quarles III,LE,FR,0,6-4,240,65,Charlotte,North Carolina
+43,Bristol,Biegenzahn,LE,FR,0,6-5,250,61,Charleston,South Carolina
+42,Dillon,Pardue,RE,SR,0,6-1,245,70,Clayton,North Carolina
+6,Rylan,Shibley,RE,SO,0,6-2,285,66,West Boylston,Massachusetts
+4,Nhycer,Kelly,RE,JR,0,6-3,260,64,Reidsville,North Carolina
+90,Malakahi,West,RE,SO,0,6-3,260,60,Wilmington,North Carolina
+95,Chaz,Knox,DT,SO,0,6-1,295,67,Concord,North Carolina
+98,Rashad,Reid,DT,SO,0,6-0,285,66,Martinsburg,West Virginia
+34,Nathan,Hayes,DT,FR,0,6-2,270,63,Roanoke,Virginia
+99,Geren,Williams,DT,FR,0,6-3,250,60,Hanover,Maryland
+54,Matteo,Cangialosi,DT,FR,0,6-1,240,59,Hummelstown,Pennsylvania
+21,Derek,Hite,LOLB,SO,0,6-0,220,71,Loretto,Pennsylvania
+9,Ryder,Duffy,LOLB,FR,0,6-0,210,60,Roswell,Georgia
+33,Brodie,Carroll,MLB,JR,0,6-1,240,78,Haymarket,Virginia
+35,Owen,Moreland,MLB,FR,0,6-0,220,61,Beverly,Massachusetts
+30,Cason,Jones,MLB,FR,0,6-3,215,60,Burnsville,North Carolina
+47,Cohen,Kilgannon,MLB,FR,0,6-2,225,59,Waxhaw,North Carolina
+52,Luke,Edmisten,MLB,FR,0,6-2,220,59,Boone,North Carolina
+56,Carter,Wyatt,ROLB,SR,0,6-1,228,65,Shallotte,North Carolina
+41,Gary,Jones Jr.,ROLB,SO,0,5-10,203,60,Washington,District of Columbia
+15,Xavier,Porter,CB,FR,0,6-4,185,67,Charlotte,North Carolina
+2,Senquavious,Alsobrooks,CB,SR,0,6-0,185,65,Griffin,Georgia
+31,Codey,Larkins,CB,FR,0,5-11,170,64,Knightdale,North Carolina
+13,Jordan,Glover,CB,SO,0,6-1,175,61,Durham,North Carolina
+23,Tyler,Owens,CB,FR,0,5-10,180,61,Bristow,Virginia
+18,Landon,Herzberg,CB,SO,0,6-1,185,61,Charlotte,North Carolina
+11,Cole,Clark,CB,SO,0,5-11,185,60,Washington,District of Columbia
+1,Jevean,Brown,FS,SR,0,6-1,200,78,Columbia,Missouri
+24,Remington,Moss,FS,FR,0,6-1,194,73,Dumfries,Virginia
+14,Ross,Smith,FS,SO,0,5-11,190,65,Marshville,North Carolina
+3,CJ,Hector,FS,FR,0,5-11,190,61,Lawrenceville,Georgia
+0,Tony,Hart III,SS,JR,0,6-2,206,77,Baltimore,Maryland
+12,Eric,Jones,SS,JR,0,6-1,190,70,Gwinnett,Georgia
+5,Tyler,Hart,SS,FR,0,6-1,195,62,Baltimore,Maryland
+91,Luke,Barnes,K,JR,0,6-6,220,68,Greensboro,North Carolina
+97,Carter,Stimson,P,FR,0,6-1,195,69,Alexandria,Virginia

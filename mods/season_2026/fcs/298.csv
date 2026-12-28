@@ -1,0 +1,70 @@
+# Stonehill 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Jack,O'Connell,QB,SR,0,6-2,190,67,North Andover,Massachusetts
+12,Drew,Eason,QB,JR,0,6-2,210,57,Methuen,Massachusetts
+1,Myles,Bastani,QB,SO,0,6-1,190,57,Orinda,California
+0,Aidan,Garrett,HB,SO,0,5-9,190,66,Largo,Maryland
+20,Shane,Eason,HB,SO,0,6-0,185,62,Methuen,Massachusetts
+5,Rayshaun,King,HB,JR,0,6-2,190,58,Evans,Georgia
+28,George,Vomvolakis,HB,JR,0,5-9,190,56,Greenwich,Connecticut
+21,Denzil,Pierre,HB,FR,0,5-9,200,56,Boston,Massachusetts
+4,Jaylin,Baker,WR,SO,0,6-1,190,63,San Antonio,Texas
+2,An'Tiyan,Neal,WR,JR,0,6-0,170,63,Harrisburg,Pennsylvania
+9,Alijah,Turner,WR,SO,0,5-10,180,62,Glenside,Pennsylvania
+81,Khalil,Wilson,WR,SO,0,6-0,170,60,Olney,Maryland
+3,Torance,Washington,WR,SR,0,6-0,185,60,Rochester,New York
+19,Shawn,Corchado,WR,SO,0,6-2,195,59,Manalapan,New Jersey
+82,Jaaden,Simpkins,WR,SR,0,6-2,190,58,Brockton,Massachusetts
+8,John,Flynn,WR,JR,0,6-2,195,57,Southington,Connecticut
+80,Chris,Hanewich,WR,SO,0,6-0,195,57,North Attleboro,Massachusetts
+17,Cole,Clarke,TE,SR,0,6-2,230,76,Lake George,New York
+85,Derek,Varley,TE,SR,0,6-4,225,60,Bayport,New York
+88,Kevin,Sheridan,TE,JR,0,6-3,245,60,Bedford,New Hampshire
+86,Luke,Krzyzkowski,TE,JR,0,6-3,225,59,Bayville,New Jersey
+83,Ashtin,Traver,TE,SO,0,6-5,250,59,Torrington,Connecticut
+74,Jelani,Lomotey,LT,JR,0,6-5,320,65,Meriden,Connecticut
+58,Aiden,Dubois,LT,SO,0,6-4,315,62,Millbury,Massachusetts
+66,Lotanna,Onyekaba,LG,SR,0,6-4,315,67,Crofton,Maryland
+64,Logan,Sheely,LG,SO,0,6-3,315,62,Danville,New Hampshire
+65,Joshua,Troiano,C,SR,0,6-3,300,66,Seekonk,Massachusetts
+75,Evan,Romano,C,JR,0,6-3,285,62,Shrewsbury,Massachusetts
+56,Tommy,Jeleniewski,RG,JR,0,6-3,300,64,Hazlet,New Jersey
+71,Peter,Fiumara,RG,JR,0,6-3,285,62,Foxborough,Massachusetts
+72,Jason,Trotta,RT,SR,0,6-5,295,66,Hazlet,New Jersey
+62,Chase,Grant,RT,SO,0,6-4,315,62,Vineyard Haven,Massachusetts
+91,Aaziah,Scott,LE,FR,0,6-2,265,66,Savannah,Georgia
+3,Tre,Rankin,LE,JR,0,6-4,245,61,Glen Burnie,Maryland
+53,Amir,Butler,LE,FR,0,6-3,225,58,Philadelphia,Pennsylvania
+94,Christopher,Gill,RE,SR,0,6-3,265,69,Boston,Massachusetts
+50,Julian,Rampino,RE,SO,0,6-3,255,63,Franklin,Massachusetts
+92,Presley,Titus,RE,JR,0,6-4,240,59,Salem,New Hampshire
+99,Marquan,Saddler Jr.,DT,SO,0,6-2,305,66,Syracuse,New York
+90,Josh,Osuagwu,DT,JR,0,6-1,285,66,Bel Air,Maryland
+8,Damola,Owode,DT,JR,0,6-2,285,63,North Providence,Rhode Island
+95,Brian,Benson,DT,SR,0,6-4,280,60,Shirley,New York
+79,Seedi,Sheriff,DT,FR,0,5-10,285,59,Southborough,Massachusetts
+98,Demi,Atere,DT,JR,0,6-2,335,59,Lagos,-
+15,Tyler,Bannon,LOLB,SR,0,6-3,200,71,North Attleboro,Massachusetts
+48,Dean,Schmitt,LOLB,SO,0,6-0,220,64,Bellmore,New York
+22,Ma'Hkai,Wilson,MLB,SR,0,6-0,225,71,Waterbury,Connecticut
+11,Caden,Henritzy,MLB,JR,0,6-1,245,65,Northampton,Pennsylvania
+10,Spencer,Davila,MLB,JR,0,6-1,195,61,Saddle Brook,New Jersey
+36,Vincent,Busa,MLB,FR,0,6-1,220,60,Newton,Massachusetts
+30,Amare,Smith,MLB,SR,0,6-2,210,59,Salem,New Jersey
+5,Adjatay,Abegesah,ROLB,JR,0,6-1,215,67,Gaithersburg,Maryland
+25,Julian,Amankwah,ROLB,JR,0,6-3,205,63,Fairfax,Virginia
+1,Mo,Seide,CB,SR,0,6-0,185,70,Malden,Massachusetts
+2,Mohamed,Toure,CB,JR,0,5-11,187,67,Tampa,Florida
+29,Trevon,Baxter,CB,SO,0,6-0,175,61,Silver Spring,Maryland
+37,Phoenix,Sward,CB,JR,0,5-11,185,59,Wakefield,Rhode Island
+33,Ja'Dyn,Williams,CB,JR,0,5-11,185,59,Paterson,New Jersey
+27,George,Nelson,CB,JR,0,5-11,180,59,Winchester,Massachusetts
+26,Adrian,Weather,CB,FR,0,6-0,170,58,Syracuse,New York
+4,Jordan,Irvine,FS,SR,0,6-0,190,76,Beverly,Massachusetts
+0,Deandre,Goodson,FS,JR,0,5-11,198,65,Middletown,Ohio
+14,Jahnez,Williams,FS,SR,0,6-1,200,60,Chicago,Illinois
+23,Eric,Miles,SS,SR,0,6-0,195,72,Bedford,Massachusetts
+21,Gene,Townsel,SS,SR,0,6-0,195,62,Virginia Beach,Virginia
+6,Na'Cire,Christmas,SS,JR,0,6-2,200,59,Kathleen,Georgia
+39,Domenic,Scalese,K,JR,0,6-0,185,68,Peabody,Massachusetts
+97,Logan,Chenette,P,SR,0,6-3,195,69,Hull,Massachusetts

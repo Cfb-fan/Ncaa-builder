@@ -1,0 +1,70 @@
+# Western Carolina 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Lex,Thomas,QB,JR,0,5-11,205,73,Raleigh,North Carolina
+11,Isaac,Lee,QB,JR,0,6-4,190,61,Concord,North Carolina
+17,Patrick,Harding,QB,FR,0,6-3,190,60,Zephyrhills,Florida
+3,Josh,Perry,HB,SO,0,6-0,205,71,Orlando,Florida
+8,Marlin,Cochran,HB,SR,0,6-0,200,63,Miami,Florida
+24,Anthony,Benjamin,HB,SR,0,5-10,170,62,Fort Myers,Florida
+21,Joshua,Balloon,HB,FR,0,5-9,170,61,Tampa,Florida
+22,Derrick,Davis Jr.,HB,SR,0,6-1,210,61,Pittsburgh,Pennsylvania
+0,AJ,Colombo,WR,SR,0,5-8,170,73,Waxhaw,North Carolina
+1,Jai,Boyd,WR,SR,0,6-2,180,71,Ridgeway,South Carolina
+5,Michael,Rossin,WR,SO,0,6-0,200,66,Live Oak,Florida
+10,Santana,Carlos,WR,FR,0,5-11,175,64,Hollywood,Florida
+6,Marcus,Striggles,WR,JR,0,5-9,180,63,North Lauderdale,Florida
+18,Matthew,Keener,WR,JR,0,6-2,200,62,Pilot Mountain,North Carolina
+13,Richard,Hollis,WR,SO,0,5-8,170,62,Pompano Beach,Florida
+4,Kha'leal,Sterling,WR,SO,0,5-9,170,62,Miami,Florida
+14,Kale,Woodburn,WR,JR,0,5-8,170,62,Warner Robins,Georgia
+87,Jake,Young,TE,SR,0,6-3,245,69,Waxhaw,North Carolina
+9,Bode,Burns,TE,JR,0,6-5,245,68,Dunnellon,Florida
+44,Isaac,McLellan,TE,SR,0,6-2,240,63,Rock Hill,South Carolina
+85,Paul,Hartman III,TE,JR,0,6-5,240,63,Springfield,Illinois
+67,Steven,Hamby,LT,SR,0,6-5,325,70,Statesville,North Carolina
+72,Andrew,Threatt,LT,SR,0,6-6,285,68,Charlotte,North Carolina
+75,Renard,Smith,LG,SR,0,6-4,325,70,Dallas,Georgia
+51,Aaron,Sanez,LG,SR,0,6-2,295,69,Clearwater,Florida
+56,Aaron,McIver,C,SR,0,6-2,305,70,Charlotte,North Carolina
+53,Zach,Watson,C,SR,0,6-1,295,69,Waycross,Georgia
+64,Konrad,Henderson,RG,SR,0,6-3,305,70,Alpharetta,Georgia
+58,Isaac,Boulger,RG,JR,0,6-2,295,66,Northport,Alabama
+79,Vito,Moriana-Sigel,RT,SR,0,6-5,315,70,Estepona,-
+55,Secrea,Algie,RT,JR,0,6-5,320,67,Snellville,Georgia
+13,Caleb,Turner-Allen,LE,JR,0,6-2,250,74,Miami,Florida
+33,Gavin,Rowell,LE,SR,0,6-3,255,66,Melbourne,Florida
+34,Jordan,Martin-Durham,LE,SO,0,6-3,260,63,Jacksonville,Florida
+18,Trystan,Anderson,RE,SR,0,6-4,255,75,Buffalo Grove,Illinois
+90,Da'Shawn,Davis,RE,SR,0,6-2,235,67,Charlotte,North Carolina
+30,Jaden,Meeks,RE,JR,0,6-2,225,63,Charlotte,North Carolina
+16,Chase,Kerns,DT,JR,0,6-1,280,73,Decatur,Georgia
+97,Fernando,Jeanty,DT,JR,0,6-3,270,70,North Miami Beach,Florida
+14,Vanier,Baptiste III,DT,JR,0,6-3,280,65,Lehigh Acres,Florida
+10,Jabari,McWilliams,DT,JR,0,6-0,270,65,Picayune,Mississippi
+91,Jakoby,Diamond,DT,SO,0,6-1,305,64,Cedartown,Georgia
+99,Adrian,Stone,DT,JR,0,6-3,290,64,Fort Myers,Florida
+96,Jeremy,Johnson II,DT,JR,0,5-10,300,63,Atlanta,Georgia
+0,Blue,Monroe,LOLB,SR,0,6-1,225,70,Concord,North Carolina
+15,Hank,Bodine,LOLB,SO,0,6-0,230,63,Velva,North Dakota
+3,Joshua,Collins,MLB,JR,0,6-1,225,77,Bryson City,North Carolina
+11,Marco,Patierno,MLB,SR,0,6-1,230,67,Wake Forest,North Carolina
+9,Eldrick,Robinson II,MLB,SR,0,6-0,230,62,Pensacola,Florida
+43,Braeden,Barger,MLB,SO,0,6-1,230,62,Weddington,North Carolina
+49,Bryce,Hart,MLB,SO,0,6-2,220,62,Ringgold,Georgia
+8,Ryan,McKinnis,ROLB,SR,0,6-2,220,69,Buford,Georgia
+41,Beady,Waddell V,ROLB,JR,0,6-0,220,62,Summerville,South Carolina
+6,Jayden,Cornelius,CB,SO,0,5-10,175,78,Fort Meade,Florida
+1,Ken,Moore Jr.,CB,SR,0,5-10,165,77,Miami,Florida
+4,Andre,Jackson Jr.,CB,SO,0,5-10,180,74,Charlotte,North Carolina
+21,Nassor,Ashenafi,CB,SO,0,5-9,170,72,Washington,District of Columbia
+27,Jermiyah,Douglas,CB,FR,0,5-10,175,68,Fort Lauderdale,Florida
+7,Marseille,Taylor,CB,SR,0,6-2,190,65,Sanford,Florida
+29,Christian,Robbins,CB,SO,0,6-1,190,64,Orlando,Florida
+5,Braylon,Jones,FS,SR,0,6-1,205,74,Rockmart,Georgia
+31,Alant'e,Reese,FS,FR,0,6-2,205,67,Fort Walton Beach,Florida
+17,Ja'Torian,Mack,FS,SO,0,5-11,185,65,Eatonville,Florida
+2,Na'koma,Simpson-Nealy,SS,JR,0,5-10,175,72,Altamonte Springs,Florida
+12,Julian,Quintero,SS,JR,0,6-0,200,66,Saint Augustine,Florida
+25,Caleb,Young Jr.,SS,FR,0,6-0,210,62,Gainesville,Florida
+60,Bryan,McCollum,K,SO,0,5-8,165,78,Sanford,North Carolina
+63,Thomas,Guerrero,P,SO,0,5-9,160,71,Greenville,South Carolina

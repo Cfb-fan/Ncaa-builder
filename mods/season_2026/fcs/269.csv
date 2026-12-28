@@ -1,0 +1,70 @@
+# Lehigh 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Derek,Morgan,QB,SO,0,6-1,205,71,Goddard,Kansas
+9,Patrick,Coan,QB,FR,0,6-4,190,73,Sayville,New York
+1,Hayden,Johnson,QB,JR,0,6-1,205,72,Lancaster,Pennsylvania
+6,Luke,Yoder,HB,SR,0,5-11,205,85,Palm Harbor,Florida
+5,Aaron,Crossley,HB,JR,0,5-10,205,65,Exeter,Pennsylvania
+22,Trey,Tremba,HB,SO,0,5-10,200,64,Slatington,Pennsylvania
+41,Aidan,Mayfield,HB,FR,0,6-0,205,64,Bensalem,Pennsylvania
+4,Connor,Hilling,HB,SR,0,5-8,190,62,Archbald,Pennsylvania
+14,Anthony,Feaster,WR,SO,0,5-11,205,70,Pine Brook,New Jersey
+0,Jamaire,Harden,WR,JR,0,5-10,170,69,Williamsport,Pennsylvania
+7,Nick,Palumbo,WR,JR,0,6-3,225,69,Lancaster,Pennsylvania
+18,Bryce,Werner,WR,FR,0,6-1,195,66,Philadelphia,Pennsylvania
+11,Matt,D'Avino,WR,JR,0,6-2,200,66,Montgomery,New Jersey
+2,Landon,Kennel,WR,SO,0,6-3,215,64,Lancaster,Pennsylvania
+88,Brady,Fisher,WR,JR,0,6-2,215,62,Barrington,Rhode Island
+13,Logan,Galletta,WR,JR,0,5-11,200,62,Greenwich,Connecticut
+84,Dakarai,Bryant,WR,JR,0,5-10,175,62,Raleigh,North Carolina
+86,Joseph,Marranca,TE,SR,0,6-1,245,68,Exeter,Pennsylvania
+87,Aiden,Schomp,TE,JR,0,6-6,240,66,Lebanon,Pennsylvania
+80,Garrett,Guess,TE,JR,0,6-5,245,64,Washington Court House,Ohio
+85,Ryan,Moses,TE,JR,0,6-4,245,64,Downingtown,Pennsylvania
+33,Cole,Turner,TE,SO,0,6-4,225,64,Dacula,Georgia
+77,Jacob,Albaugh,LT,JR,0,6-5,295,69,Milford,Pennsylvania
+76,Giacomo,Macce,LT,JR,0,6-5,280,67,Morristown,New Jersey
+50,Spencer,Dow,LG,JR,0,6-3,300,69,Park Ridge,Illinois
+71,Charles,Soska,LG,JR,0,6-4,280,67,Langhorne,Pennsylvania
+68,Colby,Reph,C,JR,0,6-1,315,70,Northampton,Pennsylvania
+75,Garrison,McKinney,C,JR,0,6-3,280,67,Nicholasville,Kentucky
+67,Austin,Huff,RG,SR,0,6-3,280,70,Palm Harbor,Florida
+69,Jacob,Messina,RG,JR,0,6-3,290,68,Pittsburgh,Pennsylvania
+79,Aidan,Palmer,RT,SR,0,6-4,300,80,Copley,Ohio
+64,Sammy,Ayache,RT,JR,0,6-4,295,68,Bethlehem,Pennsylvania
+40,Andrew,Sharga,LE,SR,0,6-5,255,68,Northampton,Pennsylvania
+90,Kingsley,Acho,LE,SR,0,6-3,235,67,North Richland Hills,Texas
+11,Silas,Day,LE,FR,0,6-3,215,64,Hellertown,Pennsylvania
+9,Lucas,Manderbach,RE,SO,0,6-3,240,76,Aurora,Ohio
+16,Dayyan,O'Neal,RE,SR,0,6-4,265,67,Savannah,Georgia
+39,Broc,Bender,RE,SR,0,6-3,225,66,Nazareth,Pennsylvania
+54,Jadin,Nelson,DT,SR,0,6-1,300,78,Rosenberg,Texas
+99,Preston,Davis,DT,JR,0,6-2,300,72,Seagoville,Texas
+97,Luke,Reilly,DT,JR,0,6-3,295,71,Pennington,New Jersey
+93,Lorenzo,Portella,DT,JR,0,6-1,295,70,Oceanport,New Jersey
+55,Daniel,Gredell,DT,SR,0,6-3,280,65,Fair Haven,New Jersey
+37,Jackson,Dowd,LOLB,SR,0,5-10,195,77,Glen Ridge,New Jersey
+7,Cole,Hughes,LOLB,JR,0,6-2,230,69,Park Ridge,New Jersey
+10,William,Parton,MLB,SR,0,6-0,215,77,Alpharetta,Georgia
+15,Aidan,Williams,MLB,SO,0,6-2,230,72,Needham,Massachusetts
+46,Devin,Andrews,MLB,SR,0,6-1,235,64,Tampa,Florida
+34,Benjamin,Manley,MLB,SR,0,6-1,225,64,Mahanoy City,Pennsylvania
+32,Harry,Miller,MLB,FR,0,6-1,220,64,Scituate,Massachusetts
+35,Josh,Lenart,ROLB,FR,0,6-2,210,73,Irwin,Pennsylvania
+44,Talan,Dudley,ROLB,JR,0,6-2,230,65,Tampa,Florida
+1,Mick,McKee,CB,FR,0,6-3,180,72,Ambler,Pennsylvania
+2,Joshua,Jones,CB,SR,0,5-10,180,68,Lithonia,Georgia
+31,Tre,Meadows,CB,SO,0,6-1,185,65,Cincinnati,Ohio
+12,Dylan,Rhone,CB,JR,0,5-11,180,64,Prosper,Texas
+21,Tristan,Yepdo,CB,FR,0,6-2,185,63,Dracut,Massachusetts
+4,Jarrod,Penright Jr.,CB,SO,0,6-0,185,63,Klein,Texas
+5,Luke,Denny,FS,JR,0,6-1,200,80,Irwin,Pennsylvania
+0,Ignatious,Williams,FS,JR,0,5-11,190,76,Laurel,Maryland
+27,Davis,Rice,FS,SR,0,6-3,205,69,Atlanta,Georgia
+24,Cayden,Vassa,FS,FR,0,6-0,195,67,Bethlehem,Pennsylvania
+20,DJ,Brown,SS,SR,0,6-0,205,79,Folsom,California
+8,TJ,Hill,SS,SO,0,6-2,205,73,Westhampton Beach,New York
+3,Nick,Peltekian,SS,SR,0,6-0,205,69,Mahwah,New Jersey
+42,Walker,Blair,SS,SR,0,6-2,200,66,New Canaan,Connecticut
+36,Connor,Poole,K,JR,0,6-3,205,77,Williamsport,Pennsylvania
+30,Maxwell,Dubin,P,FR,0,6-0,195,66,Highland Park,Illinois

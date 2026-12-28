@@ -1,0 +1,70 @@
+# Eastern Illinois 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Cole,LaCrue,QB,JR,0,6-1,210,71,Broomfield,Colorado
+15,Jeremiah,Salem,QB,SR,0,6-3,205,64,Germantown,Tennessee
+13,Jazel,Riley IV,QB,JR,0,6-1,205,59,Lakewood,Colorado
+4,Charles,Kellom,HB,SR,0,6-0,215,71,Cincinnati,Ohio
+1,Jacarre,Fleming-Page,HB,SO,0,5-9,195,64,Hahira,Georgia
+35,Zeke,Lewis,HB,SR,0,6-0,205,59,Decatur,Illinois
+22,Tyren,Buggs,HB,SO,0,6-2,215,59,LaGrange,Georgia
+20,Jeremiah,Cadet,HB,SR,0,5-9,205,59,Orlando,Florida
+84,Jeremy,Reeves,WR,SO,0,6-4,205,66,Chicago,Illinois
+3,Samuel,Gonzalez,WR,JR,0,6-1,185,65,Daytona Beach,Florida
+2,Devin,Whitlock,WR,JR,0,5-7,160,65,Monessen,Pennsylvania
+6,Eli,Evans,WR,JR,0,6-1,190,63,Lacey,Washington
+8,Landers,Green,WR,SR,0,6-4,195,62,Wharton,New Jersey
+0,Carlyun,Neal,WR,SO,0,5-11,190,60,Cincinnati,Ohio
+9,Ayden,Billups,WR,JR,0,6-1,185,60,San Diego,California
+11,Kenny,Ajose,WR,SO,0,6-6,225,60,Akron,Ohio
+12,Jadhari,Young,WR,JR,0,6-0,205,59,Stafford,Virginia
+87,Alex,Ginnever,TE,SR,0,6-5,230,65,Wentzville,Missouri
+82,Whitten,Weems,TE,JR,0,6-5,255,62,Crawford,Texas
+88,Abbas,Clark,TE,SO,0,6-3,240,61,Lake Elsinore,California
+81,Max,Loveall,TE,SO,0,6-3,220,61,Richmond,Illinois
+61,Antonie,De Lau,LT,SR,0,6-7,320,69,Willemstad,-
+77,Gianni,Pangallo,LT,JR,0,6-6,310,66,Farmingdale,New York
+65,Carson,Fichtel,LG,SR,0,6-3,310,69,Heath,Texas
+57,Panayiotis,Mihalopoulos,LG,JR,0,6-3,310,66,Chicago,Illinois
+75,David,Trujillo,C,JR,0,6-2,310,67,Ontario,California
+69,Tatum,Bentley,C,JR,0,6-3,290,65,Cedar Park,Texas
+70,Alejandro,Arellano,RG,SR,0,6-3,300,70,Sterling,Illinois
+62,Cole,Roberson,RG,JR,0,6-3,305,66,River Forest,Illinois
+79,Aidan,Hubble,RT,SR,0,6-7,305,69,Boulder,Colorado
+73,Jordan,Yandila,RT,JR,0,6-4,300,65,Snohomish,Washington
+42,Isaac,Engle,LE,JR,0,6-1,230,70,Highlands Ranch,Colorado
+96,Micah,Williams,LE,SO,0,6-2,250,61,Jacksonville,Florida
+44,Joel,Jameson,LE,SR,0,6-7,265,61,Walla Walla,Washington
+41,Aidan,Archibald,RE,SO,0,6-2,250,72,Charleston,Illinois
+45,Erik,Hehl,RE,SR,0,6-0,245,68,Newport Beach,California
+48,Maximo,Vaughn,RE,JR,0,6-5,245,61,San Diego,California
+55,James,Collins II,DT,SR,0,6-2,295,69,Mesquite,Texas
+13,Premiere,Whitley,DT,SR,0,6-2,285,69,San Diego,California
+9,Trevon,Piggee,DT,JR,0,6-1,305,66,St. Louis,Missouri
+99,Joey,Hiner,DT,JR,0,6-0,290,61,Chula Vista,California
+53,Daniel,Viramontes,DT,JR,0,6-1,275,61,Anaheim,California
+43,Lonnie,Burt,LOLB,JR,0,6-0,225,72,Portland,Oregon
+11,Noah,Williams,LOLB,SR,0,5-11,210,64,Dallas,Texas
+5,Ja'Wuan,Nickson,MLB,SR,0,6-0,240,78,Tuscaloosa,Alabama
+19,Mafileo,Tupou,MLB,SR,0,5-11,240,65,Riverside,California
+39,Davian,Humphrey,MLB,FR,0,6-2,230,61,Chicago,Illinois
+30,Dajon,Doss,MLB,SO,0,6-1,220,60,Lancaster,California
+32,Cale,Kimbro,MLB,FR,0,6-2,225,60,Mattoon,Illinois
+16,Micah,Valenzuela,ROLB,SO,0,6-0,225,67,Pacoima,California
+34,Jordyn,Stewart,ROLB,SO,0,6-1,230,63,Homewood,Illinois
+25,Christopher,Sharp,CB,JR,0,5-11,180,66,St. Louis,Missouri
+7,Collin,Henry,CB,SO,0,6-3,185,65,La Verne,California
+23,Kendall,Ayersman,CB,SR,0,6-1,175,61,Las Vegas,Nevada
+12,Salah,Hill,CB,SR,0,5-11,180,61,Norfolk,Virginia
+14,Le'Javier,Payne,CB,FR,0,5-8,180,60,Chicago,Illinois
+21,Kaleb,Lyons,FS,SR,0,6-0,195,72,Antioch,Tennessee
+8,Nick,Vecchiarelli,FS,SR,0,6-0,220,70,Howell,New Jersey
+1,Saipeti,Maiava Jr,FS,SR,0,5-11,200,68,Fontana,California
+24,Alex,Koulovatos,FS,SO,0,6-2,205,65,Charlotte,North Carolina
+4,Dillon,Conway,FS,SO,0,6-3,230,64,Chicago,Illinois
+15,Brandon,Worsley,SS,SR,0,6-0,200,72,San Marcos,California
+6,Jerry,Addo-Boateng,SS,SR,0,6-1,190,69,Sanford,Florida
+0,Nasir,Maryland,SS,SR,0,6-2,200,67,Ramsey,New Jersey
+27,Josh,Brown,SS,SO,0,6-1,205,64,Suwanee,Georgia
+26,Makhi,Wilson,SS,JR,0,6-0,185,61,Bettendorf,Iowa
+47,Drew,Schiller,K,SO,0,6-1,185,76,New Lenox,Illinois
+46,Cade,Cox,P,SR,0,6-0,175,71,Redding,California

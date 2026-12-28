@@ -1,0 +1,75 @@
+# UTSA 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Mekhi Anderson, Brandon High Jr., Jarvse Dickerson, AJ Wilson, Jamel Hardy Jr.
+# PR: Mekhi Anderson, AJ Wilson, Jamel Hardy Jr., TJ West, Zach Morris
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Owen,McCown,QB,SR,2,6-1,190,77,Rusk,Texas
+11,Brandon,Tennison,QB,JR,2,5-10,190,70,Gilmer,Texas
+18,Mark,Wiepert,QB,FR,2,6-1,210,67,Wilsonville,Oregon
+1,Will,Henderson III,HB,SO,2,5-10,185,84,Gilmer,Texas
+28,A'Marion,Peterson,HB,JR,2,6-0,215,84,Wichita Falls,Texas
+10,Brandon,High Jr.,HB,JR,2,5-11,215,72,Spring,Texas
+38,TJ,Andrews,HB,SO,2,6-2,210,67,San Antonio,Texas
+37,Londen,Bickham,HB,FR,0,6-0,200,67,Waco,Texas
+0,David,Amador II,WR,JR,2,6-0,195,82,Houston,Texas
+14,Mekhi,Anderson,WR,SO,2,5-10,170,75,Tampa,Florida
+84,AJ,Wilson,WR,SR,2,6-2,190,74,Huntsville,Texas
+13,Jamel,Hardy Jr.,WR,JR,2,6-3,190,72,Dallas,Texas
+19,TJ,West,WR,JR,2,6-2,200,72,Houston,Texas
+15,DJ,Allen Jr.,WR,SR,2,6-0,190,72,Gladewater,Texas
+82,Prince,Hall,WR,FR,0,6-2,195,68,Killeen,Texas
+17,James,Madison II,WR,SO,2,6-3,200,68,Kansas City,Missouri
+87,Chris,Dupree,WR,FR,0,6-4,180,67,San Antonio,Texas
+86,Isaiah,Butler-Tanner,TE,FR,2,6-6,265,73,Killeen,Texas
+89,Brandon,Young Jr.,TE,JR,0,6-7,240,73,Mansfield,Texas
+81,Miles,Campbell,TE,SR,2,6-4,250,70,Douglasville,Georgia
+85,Ty,Rupe,TE,FR,2,6-7,245,67,Spring,Texas
+75,Jonah,Miller,LT,SR,2,6-8,290,77,Tucson,Arizona
+53,Sekope,Wallace,LT,JR,0,6-5,325,71,Salt Lake City,Utah
+69,Eucebio,Ramos,LT,SR,2,6-4,315,67,San Antonio,Texas
+57,Ben,Rios,LG,SR,2,6-5,315,84,San Antonio,Texas
+55,MJ,Senegal,LG,JR,2,6-5,305,71,Fresno,California
+65,Jarrett,Henry,LG,SR,2,6-6,315,70,Palestine,Texas
+76,Luke,Lapeze,C,SR,2,6-5,320,77,Humble,Texas
+52,Preston,Huneycutt,C,SO,2,6-3,290,70,Hutto,Texas
+74,Darrell,Jones,RG,SR,2,6-4,340,84,Baltimore,Maryland
+77,Devron,Williams Jr.,RG,SO,2,6-4,310,70,Aledo,Texas
+70,Deandre,Marshall,RT,SR,2,6-7,325,77,San Antonio,Texas
+71,Jaylen,Garth,RT,SR,2,6-5,310,72,Port Neches,Texas
+59,Joseph,Ugwu Jr.,RT,SO,2,6-5,290,69,Katy,Texas
+99,Tai,Leonard,LE,SR,2,6-4,260,76,Houston,Texas
+95,Drenon,Fite III,LE,SR,2,6-5,260,71,Tatum,Texas
+96,Corey,Walls,LE,FR,2,6-2,250,67,Rowlett,Texas
+15,Darion,White,RE,SR,2,6-2,220,83,Waco,Texas
+0,Jeremiah,Bailey,RE,SR,2,6-3,285,82,Smyrna,Tennessee
+2,Owen,Pewee,RE,SR,2,6-3,220,82,Cypress,Texas
+1,Camron,Cooper,RE,SR,2,6-2,245,76,Dayton,Texas
+32,Elijah,Baldwin,RE,SO,2,6-7,250,74,San Antonio,Texas
+94,Eddy,Smith,RE,SO,2,6-7,270,70,Pearland,Texas
+98,Jameian,Buxton,DT,SR,0,6-2,325,76,New Orleans,Louisiana
+91,Jusiah,Sampleton,DT,SR,0,6-0,315,70,Giddings,Texas
+90,Donald,Quaite Jr.,DT,JR,2,6-6,340,67,Dallas,Texas
+92,Jaylan,Jones,DT,SO,2,6-0,300,67,Cibolo,Texas
+97,King,Justice,DT,FR,2,6-1,300,66,Port Charlotte,Florida
+26,Bryce,Grays,LOLB,SR,2,6-1,205,76,Richmond,Texas
+23,Brandon,Tucker,MLB,SR,2,5-11,225,79,DeSoto,Texas
+53,Eze,Osondu,MLB,SO,2,6-1,230,71,Trophy Club,Texas
+24,Willie,Nelson III,MLB,SO,2,5-10,175,70,Longview,Texas
+34,James,Walley Jr.,ROLB,JR,2,6-2,250,71,Missouri City,Texas
+17,Asaad,Chapman,CB,SO,2,6-3,200,84,San Bernardino,California
+13,RJ,Lester Jr.,CB,JR,2,6-3,190,76,Fort Smith,Arkansas
+20,Zach,Morris,CB,SR,2,6-0,185,73,Flower Mound,Texas
+18,Ahamad,Chapman,CB,SO,2,6-2,190,70,San Bernardino,California
+10,Lawrence,Brown Jr.,CB,JR,2,6-1,200,69,Madison Heights,Virginia
+27,Jakevian,Rodgers,CB,JR,2,6-1,165,67,Daingerfield,Texas
+40,Baylor,Smith,CB,FR,0,5-10,170,67,Richmond,Texas
+14,Joel,Rogers,FS,SO,2,6-0,205,77,St. Francisville,Louisiana
+11,Cameron,Upshaw Jr.,FS,JR,2,6-2,200,72,Perry,Florida
+29,Xavier,Walton,FS,SR,2,5-10,195,71,San Antonio,Texas
+22,Elijah,Newell,SS,SO,2,5-11,190,77,Maumelle,Arkansas
+25,Nate,Robinson Jr.,SS,JR,0,6-0,195,71,San Antonio,Texas
+21,Jarvse,Dickerson,SS,FR,0,6-1,190,67,Wallis,Texas
+92,Michael,Petro,K,JR,2,5-10,180,77,Flower Mound,Texas
+98,Jesse,Perez,K,FR,2,5-7,135,69,San Antonio,Texas
+30,Caile,Hogan,P,JR,2,6-1,210,75,Eltham North,Australia

@@ -1,0 +1,70 @@
+# Brown 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,James,Murphy,QB,SR,0,6-5,230,70,Reading,Massachusetts
+12,Brady,Dever,QB,SR,0,6-3,210,62,Houston,Texas
+9,Nolan,Lazor,QB,JR,0,6-5,225,61,Vernon Hills,Illinois
+2,Matt,Childs,HB,JR,0,6-0,200,73,Medway,Massachusetts
+1,Qwentin,Brown,HB,SR,0,6-0,215,64,Santa Cruz,California
+21,Eli,Jones,HB,SO,0,5-11,205,62,Grand Rapids,Michigan
+3,Jackson,Bennett,HB,SR,0,6-0,215,62,Orlando,Florida
+38,Colby,Isabelle,HB,SR,0,5-9,200,61,Rollinsford,New Hampshire
+84,Trevor,Foley,WR,JR,0,6-3,215,67,Mansfield,Massachusetts
+16,Pearson,Hill,WR,JR,0,5-8,185,67,West Haven,Connecticut
+80,Saphir,Miller,WR,FR,0,6-0,190,65,Orlando,Florida
+19,Carson,Hill,WR,SO,0,6-0,180,64,West Haven,Connecticut
+14,Michael,Nesbit,WR,SR,0,6-3,190,63,Charlotte,North Carolina
+4,Najih,Rahman,WR,SR,0,5-11,200,63,Old Bridge,New Jersey
+8,Kyai,Cook,WR,SR,0,6-0,210,62,Duncan,South Carolina
+89,Xavier,Hazard,WR,SO,0,6-2,195,61,East Providence,Rhode Island
+81,Tayden,Ferguson,WR,SO,0,6-3,200,61,Eau Claire,Wisconsin
+86,Levi,Linowes,TE,SR,0,6-3,240,72,Atlanta,Georgia
+88,Jadon,Garza-Pender,TE,JR,0,6-4,245,69,Houston,Texas
+82,Benjamin,Taylor,TE,SR,0,6-5,240,64,Lake Oswego,Oregon
+87,Pierce,Leverett,TE,SR,0,6-4,250,64,Houston,Texas
+85,Henry,Hurd,TE,SO,0,6-5,245,63,Aspen,Colorado
+79,Danny,Thompson,LT,SR,0,6-5,315,71,Scituate,Massachusetts
+73,Caleb,Yates,LT,JR,0,6-5,300,67,Moundsville,West Virginia
+52,Marcus,Sukkar,LG,JR,0,6-5,275,68,Warwick,Rhode Island
+77,Joey,Pietrosante,LG,JR,0,6-5,285,66,Bloomfield Hills,Michigan
+64,Charlie,Shropshire,C,SR,0,6-3,315,72,San Diego,California
+65,Mark,Banbury,C,JR,0,6-2,285,66,Pittsburgh,Pennsylvania
+71,Karl,Schmalz,RG,SR,0,6-4,295,70,Carol Stream,Illinois
+61,Billy,Wheless,RG,JR,0,6-4,290,67,Houston,Texas
+74,Charlie,Pietrosante,RT,SR,0,6-5,285,69,Bloomfield Hills,Michigan
+75,Beau,Smith,RT,JR,0,6-5,285,66,Brentwood,Tennessee
+40,Nathan,Marsh,LE,JR,0,6-0,260,74,Allen,Texas
+99,Michael,Reddick,LE,SR,0,6-2,240,64,Meriden,Connecticut
+97,Nate,Hohlfeld,LE,SO,0,6-3,240,63,Lithia,Florida
+0,Ike,Odimegwu,RE,SR,0,6-3,240,76,Coppell,Texas
+91,Jack,Middleton,RE,JR,0,6-3,245,70,Austin,Texas
+92,Mitch,Mooney,RE,SO,0,6-2,235,64,Pasadena,California
+53,Maximilian,Ciovacco,RE,SR,0,6-2,245,63,Boise,Idaho
+94,Liam,Fitzgerald,DT,JR,0,6-2,290,74,Kenilworth,Illinois
+96,Mason,Baldic,DT,JR,0,6-2,270,68,Milford,Massachusetts
+50,EJ,Perez,DT,SO,0,6-2,280,67,Greenwich,Connecticut
+90,Caden,Harman,DT,SR,0,6-3,275,63,Chatsworth,California
+95,Nick,Chao,DT,SO,0,6-2,290,62,Marietta,Georgia
+32,Stefano,Montella,LOLB,SR,0,6-0,225,80,Long Valley,New Jersey
+25,Chris,Rossetti,LOLB,JR,0,6-1,205,62,Westfield,New Jersey
+10,Max,Malo,MLB,SR,0,6-2,225,80,Bellingham,Washington
+55,Jack,Morse,MLB,SO,0,6-1,215,63,Dallas,Texas
+43,Carter,Vaughn,MLB,SO,0,6-0,215,62,Saratoga Springs,New York
+44,Hayes,Beaver,MLB,FR,0,6-2,215,62,Savannah,Georgia
+59,B. Hawk,Okpokwasili,MLB,SO,0,6-1,225,62,Jersey City,New Jersey
+11,Tommy,Dunn,ROLB,SR,0,6-3,240,69,Shaker Heights,Ohio
+45,Nathan,Kunickis,ROLB,JR,0,6-3,225,62,Lemont,Illinois
+5,Alejandro,Bello,CB,JR,0,5-11,180,74,Orlando,Florida
+27,Cap,Davis,CB,SR,0,5-10,180,71,Cincinnati,Ohio
+29,Airiz,Coleman Bey,CB,SO,0,5-10,165,65,Warren,Ohio
+26,Jeff,Bandy,CB,JR,0,5-10,170,63,Miami,Florida
+36,Luke,Weltens,CB,JR,0,6-0,185,62,Bryan,Texas
+13,Nas,McLean,CB,JR,0,5-11,175,62,Allentown,Pennsylvania
+34,Chase,Judge,CB,SO,0,6-1,185,62,Cambridge,Canada
+23,Camryn,Dalton,FS,SR,0,6-0,190,80,Angier,North Carolina
+7,Kalyl,Lindsey,FS,SR,0,5-11,205,71,Framingham,Massachusetts
+12,Garrett,Nichols,FS,SO,0,6-0,205,65,Naperville,Illinois
+21,Landon,Heard,SS,SR,0,6-0,205,76,Los Gatos,California
+6,Brock,Owen,SS,SR,0,6-1,210,69,Cookeville,Tennessee
+20,Miles,Brophy,SS,SR,0,6-1,205,63,Austin,Texas
+37,Drew,Crabtree,K,SO,0,6-0,190,79,Brentwood,Tennessee
+33,Malcolm,Flynn,P,JR,0,6-0,190,72,Tempe,Arizona

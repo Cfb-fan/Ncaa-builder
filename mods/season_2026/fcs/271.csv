@@ -1,0 +1,70 @@
+# Long Island 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,Luca,Stanzani,QB,SR,0,5-11,183,68,Clearwater,Florida
+1,Ethan,Greenwood,QB,SR,0,6-0,188,64,Baldwin,New York
+16,Mekhi,Moore,QB,FR,0,6-1,170,58,Snellville,Georgia
+21,Sam,Slade,HB,SR,0,5-10,195,66,North Bergen,New Jersey
+31,Nathan,Gray,HB,FR,0,6-2,192,60,East Stroudsburg,Pennsylvania
+37,Jesiah,Mcknight,HB,FR,0,5-10,192,59,Fort Myers,Florida
+3,Tyselle,Spencer,HB,SO,0,5-9,188,59,Elizabeth City,North Carolina
+25,Nasir,Hennigan,HB,JR,0,6-0,192,59,Williamsport,Pennsylvania
+5,Joseph,Young,WR,SR,0,6-2,195,66,Bryant,Arkansas
+8,Evan,Brooks,WR,JR,0,6-5,205,65,Harrington Park,New Jersey
+10,Jayden,Simpson,WR,SO,0,5-10,175,63,Brooklyn,New York
+7,Josiah,Brown,WR,SO,0,6-0,180,61,Malverne,New York
+9,Boakai,Veikei,WR,FR,0,6-3,185,61,Staten Island,New York
+81,Jack,Betten,WR,SR,0,6-2,185,59,Mamaroneck,New York
+84,Santana,Young,WR,SO,0,5-11,185,59,Harrisburg,Pennsylvania
+80,Damien,Santiago,WR,JR,0,6-4,185,59,Carmel,New York
+82,Ethan,Fingall,WR,JR,0,5-10,150,59,Hempstead,New York
+86,Gianni,Marino,TE,SO,0,6-4,248,65,Peckville,Pennsylvania
+83,Tristin,McFarland,TE,FR,0,6-3,208,63,Temple,Pennsylvania
+0,Keondre,Hodges,TE,SR,0,6-3,260,61,Portsmouth,Virginia
+89,James,Lilley,TE,SR,0,6-3,250,61,Chambersburg,Pennsylvania
+87,Nicholas,Colella,TE,FR,0,6-4,248,60,Allentown,New Jersey
+85,Niko,Mavromihalis,TE,FR,0,6-0,248,60,Little Neck,New York
+88,Ricky,Merino,TE,FR,0,6-4,248,60,Rochelle Park,New Jersey
+92,Bobby,Burke,TE,FR,0,6-3,193,60,Middletown,Delaware
+71,Daved,Richardson,LT,SO,0,6-5,306,66,Mastic,New York
+75,Joseph,Irvine,LT,FR,0,6-6,300,61,Swedesboro,New Jersey
+69,Damion,Clark,LG,SR,0,6-3,295,68,Snellville,Georgia
+60,Ali,Farhat,LG,FR,0,6-6,295,60,Staten Island,New York
+50,Wade,Victor,C,JR,0,6-2,291,65,Massapequa,New York
+77,Zach,Sheppard,C,SO,0,6-3,293,62,Larchmont,New York
+58,Anthony,Decristofaro,RG,SO,0,6-2,307,64,West Islip,New York
+68,Sean,Broderick,RG,SO,0,6-4,296,63,Philadelphia,Pennsylvania
+74,James,Delva,RT,JR,0,6-5,316,66,Piscataway,New Jersey
+76,Joshua,Leyba,RT,SO,0,6-5,300,63,Seminole,Florida
+0,Noah,Livingston,LE,SR,0,6-3,234,70,Columbia,South Carolina
+17,Phillip,Baynes Jr.,LE,SR,0,6-3,204,63,Social Circle,Georgia
+51,Naquan,Johnson,LE,SO,0,6-2,265,61,Wilkes-barre,Pennsylvania
+44,Marquacious,Wright,RE,SO,0,6-3,251,72,Atlanta,Georgia
+40,Rodney,Mills,RE,SO,0,6-1,230,68,Brookville,New York
+90,Amari,James,RE,SO,0,6-3,225,62,Oxon Hill,Maryland
+5,Kezni,Brown,DT,JR,0,6-2,284,65,Vero Beach,Florida
+64,Kareem,Vessup,DT,FR,0,5-10,312,64,Laurelton,New York
+63,Gabe,Hoffler,DT,JR,0,5-11,282,60,Brooklyn,New York
+55,Kevin,Bentin,DT,FR,0,6-4,274,60,Hamburg,-
+33,Jackson,Barry,LOLB,SR,0,6-2,227,70,Prosper,Texas
+42,Stephen,Ntambwe,LOLB,FR,0,6-0,209,61,Alexandria,Virginia
+20,Rafael,Fasolino,MLB,SR,0,6-1,195,78,Montrose,New York
+1,Jeremie,McGurn,MLB,SR,0,6-3,238,65,Long Beach,California
+28,Jaylin,Lewis,MLB,JR,0,6-4,194,60,Brooklyn,New York
+41,Jerome,Hayes Jr.,MLB,FR,0,6-2,209,60,Bayonne,New Jersey
+38,Jack,Person,MLB,SO,0,6-0,185,60,Greenvale,New York
+7,Martavius,Durden Jr.,ROLB,JR,0,6-3,209,67,Orlando,Florida
+57,Michael,Rowe,ROLB,SR,0,6-0,209,60,Monroe,New York
+32,Felix,Matos,CB,SO,0,5-11,176,77,Phillipsburg,New Jersey
+22,Ryan,Maxwell,CB,SR,0,5-10,180,76,Fayetteville,Arkansas
+3,Braylon,Vincent,CB,SO,0,5-11,183,75,West Palm Beach,Florida
+4,Xavier,Cannaday,CB,SR,0,6-1,180,69,Columbus,Ohio
+6,LJ,Hall,CB,SO,0,5-11,180,68,Waycross,Georgia
+2,Deuce,Cooper,CB,JR,0,5-10,167,61,Fayetteville,Arkansas
+39,Chiagozie,Oliver,CB,JR,0,5-11,179,60,Parker,Texas
+48,Christopher,Banks,CB,JR,0,6-1,180,60,Gloucester City,New Jersey
+30,Trey,Watkins,FS,SR,0,6-0,184,70,Rahway,New Jersey
+15,Shamir,Fredericks,FS,SO,0,6-4,192,61,Brooklyn,New York
+23,Khristian,Tyson,SS,SO,0,6-2,190,62,Greensboro,North Carolina
+36,Martin,Martini,SS,SO,0,6-2,207,60,Hopewell Junction,New York
+24,Will,Johnson,K,SR,0,6-3,200,73,Collingswood,New Jersey
+47,Callum,Brent,P,SO,0,6-3,220,70,Melbourne,-

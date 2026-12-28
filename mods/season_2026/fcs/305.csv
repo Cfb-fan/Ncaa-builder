@@ -1,0 +1,70 @@
+# Wagner 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Benjamin,Newman,QB,FR,0,6-2,210,64,East Rochester,New York
+2,Jason,Wiley,QB,FR,0,6-1,170,66,St. Louis,Missouri
+6,Trip,Maxwell,QB,JR,0,6-3,227,57,Oxford,Mississippi
+3,Matt,Morad,HB,SO,0,5-10,195,62,Washington Township,New Jersey
+33,Shawn,James,HB,FR,0,5-11,192,61,Miami,Florida
+0,Sekou,Kamau,HB,SR,0,6-0,200,59,Long Branch,New Jersey
+28,Uriah,Moats-Maynard,HB,SO,0,5-10,195,58,Clermont,Florida
+34,Andrew,Ransome,HB,JR,0,5-9,190,56,Smyrna,Delaware
+9,Teree,McDonald,WR,SR,0,5-11,185,65,Montreal,Canada
+1,Zion,Fowler-El,WR,JR,0,6-1,190,63,Jersey City,New Jersey
+19,Derek,Burrell,WR,SR,0,5-10,160,63,Islip,New York
+4,Jeremiah,Colclough,WR,SR,0,5-9,175,61,South Ozone Park,New York
+8,Richard,Perkins Jr.,WR,SO,0,6-0,160,60,Brooklyn,New York
+13,Karlos,Grier,WR,SR,0,6-0,190,59,Fresno,California
+5,Conor,Lawlor,WR,SR,0,6-1,180,58,San Diego,California
+81,Jesse,Brooks,WR,SO,0,6-2,170,57,Dix Hills,New York
+85,Nassir,Edwards,WR,SO,0,6-4,190,56,Elmont,New York
+88,Christopher,Harris,TE,SR,0,6-4,240,62,Vero Beach,Florida
+84,Johans,Bars,TE,JR,0,6-5,265,61,Sparta,New Jersey
+16,Vincent,Cajano III,TE,SR,0,6-4,245,61,Brooklyn,New York
+89,Dominick,Capuano,TE,JR,0,6-4,255,59,Staten Island,New York
+80,Michael,Frankie,TE,SO,0,6-4,225,58,Bellport,New York
+66,Chris,Puglielli,LT,JR,0,6-6,365,64,Bedford,Massachusetts
+79,Steve,Charles,LT,SO,0,6-7,325,61,Brooklyn,New York
+65,Chris,Rogers,LG,JR,0,6-5,350,64,Wall,New Jersey
+51,Ryan,Long,LG,SO,0,6-6,325,61,Broward County,Florida
+72,Malik,Wilson,C,SR,0,6-3,310,68,Piscataway,New Jersey
+78,Jake,Broussard,C,JR,0,6-2,270,61,Rochester,New York
+75,Maximilian,Dollhopf,RG,JR,0,6-5,310,64,Dettenhausen,-
+63,Tyler,James,RG,SO,0,6-3,310,61,Bloomfield,New Jersey
+77,Mike,Seeger,RT,JR,0,6-6,310,66,Lindenhurst,New York
+57,Caleb,Bryant,RT,JR,0,6-7,300,63,Philadelphia,Pennsylvania
+5,Ethan,Appolon,LE,SO,0,6-4,255,60,Greenlawn,New York
+58,Nick,Parisi,LE,JR,0,6-3,255,59,Glen Head,New York
+69,Shane,Gallagher,LE,SR,0,6-0,220,58,Staten Island,New York
+6,Olanrewaju,Adeyemi,RE,SR,0,6-4,245,70,Staten Island,New York
+42,Joey,Witcoski,RE,SR,0,5-11,200,59,Hillsborough,New Jersey
+97,Auston,Francis,RE,SO,0,6-2,230,58,Lauderhill,Florida
+0,Logan,Barnes,DT,SR,0,6-1,280,68,Staten Island,New York
+56,Kahmari,Valentine,DT,SO,0,6-0,300,68,Harlem,New York
+90,Nathan,Moorehead,DT,JR,0,6-0,290,63,Ashburn,Virginia
+44,Jordan,Gaston,DT,FR,0,6-3,320,63,Paramus,New Jersey
+94,Chris,Smith,DT,JR,0,6-4,273,58,Wyandanch,New York
+3,Acear,Cornish,LOLB,SO,0,6-2,225,65,Millville,New Jersey
+26,Cam,Haynes,LOLB,SO,0,6-0,225,61,Flowery Branch,Georgia
+4,Brendan,Leal,MLB,JR,0,6-0,214,66,Southwest Ranches,Florida
+9,Abdoul,Idriss,MLB,SR,0,6-3,240,61,Bronx,New York
+59,Landon,Martin,MLB,FR,0,6-0,220,60,Boca Raton,Florida
+23,Grant,Edmond,MLB,FR,0,6-1,205,60,Delray Beach,Florida
+36,Braylon,Hansbrough,MLB,JR,0,6-1,225,58,Powder Springs,Georgia
+12,Eli,Hiscock,ROLB,JR,0,6-2,230,64,Lithia,Florida
+7,Ryan,Sissel,ROLB,JR,0,6-2,225,61,Portsmouth,Ohio
+15,Freddie,Camp,CB,SR,0,6-2,185,68,New Hartford,Connecticut
+11,Evan,Dukes,CB,SO,0,5-11,175,64,Staten Island,New York
+31,Jaiden,Brooks,CB,FR,0,6-0,184,62,Brooklyn,New York
+18,Dashawn,Long,CB,SO,0,5-10,171,60,Sewell,New Jersey
+38,Joseph,Mahoney,CB,SO,0,5-10,185,59,Ponte Vedra Beach,Florida
+48,Mateo,Andrews,CB,SR,0,6-1,180,59,Neptune,New Jersey
+32,Jaylen,Latson,CB,SO,0,6-1,160,58,Melbourne,Florida
+1,Shamar,Williams,FS,SR,0,6-1,195,72,Long Branch,New Jersey
+40,Vincent,Bertone,FS,JR,0,6-2,215,64,Lodi,New Jersey
+25,Austin,Bailey,FS,SO,0,6-3,188,61,Sicklerville,New Jersey
+2,Wes,Johnston,FS,FR,0,6-3,196,59,Sparta,New Jersey
+24,Julio,Tatis,SS,JR,0,6-0,190,69,Morris Plains,New Jersey
+17,Ernest,Blackshire,SS,SR,0,6-2,205,62,Milwaukee,Wisconsin
+27,Kasiem,Cromwell,SS,FR,0,6-2,200,60,Staten Island,New York
+43,Johnny,DiSalvatore,K,FR,0,5-9,155,62,Fort Lauderdale,Florida
+98,Vincent,Muscillo,P,JR,0,5-8,185,68,Tinton Falls,New Jersey

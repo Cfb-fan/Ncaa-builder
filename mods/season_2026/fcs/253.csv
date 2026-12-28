@@ -1,0 +1,70 @@
+# Dartmouth 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+16,Grayson,Saunier,QB,SR,0,6-2,215,74,Lafayette,Louisiana
+18,Noah,Trigueros,QB,JR,0,6-2,201,62,Scottsdale,Arizona
+13,Woods,Ray,QB,SR,0,6-2,207,63,Homewood,Alabama
+8,Myles,Craddock,HB,SO,0,5-10,200,69,Cranston,Rhode Island
+6,Dylan,Elder,HB,JR,0,5-10,195,64,Loganville,Georgia
+28,Chris,Roper,HB,SR,0,5-9,198,63,Cartersville,Georgia
+32,Jacob,Henry,HB,FR,0,5-11,192,63,North Little Rock,Arkansas
+10,Colin,O'Garro,HB,SR,0,6-0,205,62,New Rochelle,New York
+7,Ky'Dric,Fisher,WR,JR,0,6-0,176,71,Jacksonville,Alabama
+2,Nick,Lemon,WR,SR,0,5-11,194,69,Raleigh,North Carolina
+83,James,Elliott,WR,JR,0,6-2,208,68,Leeds,Massachusetts
+4,Ian,Scott,WR,SR,0,5-11,176,65,Brentwood,Tennessee
+84,Cameron,Bates,WR,SO,0,6-2,194,63,Grayslake,Illinois
+25,William,Stahl,WR,SR,0,6-3,195,63,Newport Beach,California
+82,Jonathan,Nelson,WR,SR,0,5-9,174,63,Cypress,Texas
+23,Kareem,Fisher,WR,FR,0,6-2,185,63,Laurel,Maryland
+14,Luke,Rives,WR,JR,0,5-11,173,62,Houston,Texas
+88,Kristian,Strong,TE,JR,0,6-4,253,67,Wellington,Florida
+80,Jason,Bish,TE,SO,0,6-5,234,66,Seneca,South Carolina
+17,Kyle,Meier,TE,JR,0,6-3,259,66,Whitesboro,New York
+87,Taysire,Williams,TE,SR,0,6-5,242,65,Elkhart,Indiana
+43,Gergely,Hudak,TE,SO,0,6-6,232,64,Blackstone,Virginia
+19,Corban,Hall,TE,SO,0,6-3,231,64,Waxhaw,North Carolina
+89,John,Bancone,TE,SO,0,6-5,226,64,Summit,New Jersey
+78,Godson,Ajoku,LT,SR,0,6-5,317,72,Lagos,-
+71,Will,Prince,LT,SR,0,6-5,290,70,West Hartford,Connecticut
+73,Roland,Waguespack,LG,SR,0,6-4,297,71,New Orleans,Louisiana
+63,Anthony,Ndika,LG,JR,0,6-4,305,68,Lagos,-
+55,Max,Livingston,C,SR,0,6-3,290,71,Colleyville,Texas
+70,Ben,Reagan,C,JR,0,6-2,287,67,New Canaan,Connecticut
+68,Francisco,Caballero,RG,SR,0,6-3,300,71,Miami,Florida
+64,Ryan,Turk,RG,JR,0,6-4,297,68,Santa Monica,California
+77,Cam,Davenport,RT,SR,0,6-4,345,72,Indianapolis,Indiana
+72,Julian,Sutton,RT,JR,0,6-4,315,69,Hamden,Connecticut
+95,Bruce,Williams,LE,SR,0,6-2,259,72,Ann Arbor,Michigan
+97,Keoni,Perkins,LE,SR,0,6-3,261,68,Grand Prairie,Texas
+98,Jackson,Ashford,LE,JR,0,6-2,251,66,Potomac,Maryland
+44,Joshua,Johnson,RE,SR,0,6-2,281,73,Statesboro,Georgia
+96,Chris,Chol,RE,SO,0,6-5,254,68,Salem,Massachusetts
+94,Roman,Sosnovyy,RE,FR,0,6-3,250,67,La Grange,Illinois
+45,Matisse,Brosseau,RE,SO,0,6-3,247,64,Montreal,Canada
+90,Taylor,Faalele,DT,JR,0,6-2,334,68,Melbourne,-
+99,Peter,Owolabi,DT,SO,0,6-3,285,64,Ottawa,Canada
+69,Harlem,Taylor,DT,FR,0,6-1,281,62,Manchester,New Hampshire
+54,Matthew,Boydell,LOLB,SO,0,6-2,221,69,Allendale,New Jersey
+48,Gavin,King,LOLB,FR,0,6-3,236,64,Glenview,Illinois
+0,Steve,Simpkins Jr,MLB,SR,0,6-2,230,78,Summerville,South Carolina
+49,JJ,Bolz,MLB,FR,0,6-1,220,64,Fort Myers,Florida
+57,Cameron,Lee,MLB,SR,0,6-5,245,64,Alexandria,Virginia
+33,Johnny,Riley,MLB,JR,0,6-2,212,63,Morristown,New Jersey
+50,Ayo,Adeniyi,MLB,FR,0,6-3,227,63,Columbia,Maryland
+52,Sean,Chester,ROLB,JR,0,6-3,225,69,Frisco,Texas
+40,Uche,Odimegwu,ROLB,SO,0,6-2,220,64,Coppell,Texas
+9,Johnny,Stephens,CB,SO,0,6-0,182,77,Milton,Georgia
+21,Jorden,Barnes,CB,SR,0,6-0,207,72,Nashville,Tennessee
+5,Niquis,Ratcliff,CB,JR,0,6-2,197,66,Picayune,Mississippi
+12,Thai,Brown,CB,JR,0,5-11,182,64,New Orleans,Louisiana
+27,Jackson,Cheatham,CB,SO,0,5-11,174,64,Laurel,Maryland
+20,Colter,Vela,CB,SO,0,5-10,184,64,Cumming,Georgia
+30,K.J.,Edwards,CB,SR,0,6-0,181,64,Rochester,New York
+24,Harrison,Keith,FS,SR,0,6-0,205,81,Fairfield,Connecticut
+3,No'Koi,Maddox,FS,JR,0,6-1,203,74,San Diego,California
+25,Lou,Lamar,FS,JR,0,6-2,211,64,Magnolia,Texas
+1,Cameron,Best-Alston,SS,SR,0,6-3,220,79,Conway,South Carolina
+22,Samuel,Washington,SS,SR,0,6-3,212,66,Detroit,Michigan
+35,George,Duggins,SS,FR,0,6-3,205,62,Muskegon,Michigan
+35,Owen,Zalc,K,SR,0,5-10,160,70,Cary,North Carolina
+15,Luke,Armistead,P,JR,0,6-1,202,73,Brentwood,Tennessee

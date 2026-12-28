@@ -1,0 +1,75 @@
+# Mississippi State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Kolin Wilson, Marquis Johnson, Sanfrisco Magee, Zion Ragins, Camden Capehart
+# PR: Anthony Evans III, Kolin Wilson, Sanfrisco Magee, Zion Ragins, Camden Capehart
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Kamario,Taylor,QB,SO,0,6-4,230,88,Macon,Mississippi
+17,AJ,Swann,QB,SR,2,6-2,220,78,Canton,Georgia
+15,Parker,Puckett,QB,FR,2,6-0,180,74,Flowood,Mississippi
+24,Fluff,Bothwell,HB,JR,0,5-10,230,82,Oneonta,Alabama
+6,Kolin,Wilson,HB,FR,2,5-9,190,73,Gulf Shores,Alabama
+21,J.J.,Hill,HB,FR,0,6-0,220,73,Tupelo,Mississippi
+5,Xavier,Gayten,HB,JR,0,6-0,205,72,Brookhaven,Mississippi
+25,Cooper,Crosby,HB,FR,0,6-0,205,69,Gulfport,Mississippi
+3,Anthony,Evans III,WR,SR,0,5-11,190,88,Converse,Texas
+2,Marquis,Johnson,WR,SR,0,5-11,190,78,Dickinson,Texas
+13,Sanfrisco,Magee,WR,SO,2,6-2,200,77,McComb,Mississippi
+7,Zion,Ragins,WR,SO,2,5-8,170,73,Macon,Georgia
+9,Camden,Capehart,WR,FR,0,5-8,180,71,Winnsboro,Texas
+11,Ayden,Williams,WR,SR,0,6-3,205,71,Ridgeland,Mississippi
+81,Zion,Crumpton,WR,FR,0,6-1,180,69,Montgomery,Alabama
+16,Jayden,Cration,WR,FR,0,6-3,200,68,Canton,Mississippi
+19,Junior,Henderson,WR,FR,0,6-4,205,68,Carthage,Texas
+87,Sam,West,TE,JR,2,6-4,250,76,Greensburg,Indiana
+88,Joeseph,Skipworth,TE,FR,2,6-5,225,71,Pace,Florida
+18,Riley,Williams,TE,JR,2,6-5,270,70,Portland,Oregon
+84,Adam,Land,TE,FR,0,6-3,230,69,Panama City,Florida
+58,Miles,McVay,LT,JR,2,6-6,335,80,East St. Louis,Illinois
+75,Isaiah,Dent,LT,SO,2,6-6,330,73,Fulton,Mississippi
+60,Matthew,Lefeau,LT,JR,2,6-5,350,68,Tacoma,Washington
+78,DJ,Chester,LG,JR,2,6-6,315,80,Conyers,Georgia
+62,Jamari,Freeman,LG,SR,2,6-4,310,74,Fairburn,Georgia
+72,Canon,Boone,C,SR,2,6-4,325,80,Kemah,Texas
+56,Wesley,Davis,C,SR,2,6-4,300,72,Collierville,Tennessee
+79,Dalton,Toothman,C,FR,0,6-5,320,71,Vancleave,Mississippi
+50,LJ,Prudhomme,RG,FR,2,6-3,330,78,Shreveport,Louisiana
+77,TJ,Lockhart,RG,SO,2,6-5,350,73,Kilmichael,Mississippi
+51,Jakheem,Perkins,RT,JR,2,6-5,340,80,Plantersville,Mississippi
+73,Leon,Noil Jr.,RT,FR,0,6-5,290,71,New Orleans,Louisiana
+74,Kison,Shepard,RT,JR,0,6-7,350,68,Memphis,Tennessee
+43,Will,Whitson,LE,SR,2,6-5,295,85,Cincinnati,Ohio
+97,Jayson,Jenkins,LE,SR,2,6-6,280,73,Bordentown,New Jersey
+41,Tyshun,Willis,LE,FR,2,6-2,260,72,Camden,Mississippi
+4,Amaree,Williams,RE,JR,0,6-4,240,83,North Palm Beach,Florida
+40,Gus,Cordova,RE,FR,2,6-4,270,71,Austin,Texas
+48,Chris,Addison,RE,FR,0,6-3,250,68,Winnsboro,Louisiana
+9,Jaray,Bledsoe,DT,SR,2,6-4,315,86,Marlin,Texas
+42,DJ,Reed,DT,JR,2,6-4,295,79,Columbus,Georgia
+14,Dealyn,Evans,DT,SO,2,6-5,310,75,Longview,Texas
+35,Kalvin,Dinkins,DT,SR,2,6-2,320,74,Lake,Mississippi
+23,Trevion,Williams,DT,JR,2,6-4,295,71,Crystal Springs,Mississippi
+7,Zakari,Tillman,LOLB,SR,0,6-2,235,79,Florence,Mississippi
+16,Derion,Gullette,LOLB,JR,2,6-3,240,70,Marlin,Texas
+0,Fatt,Forrest,MLB,SO,2,6-2,235,81,Kilmichael,Mississippi
+10,Jalen,Smith,MLB,JR,2,6-2,230,79,Grayson,Georgia
+32,AJ,Rice,MLB,FR,2,6-1,240,72,Huntsville,Alabama
+45,James,Heard Jr.,MLB,JR,2,6-2,230,68,Camden,New Jersey
+44,Gav,Holman,MLB,SO,2,6-1,245,68,Uniondale,New York
+11,Tyler,Lockhart,ROLB,SO,0,6-2,230,79,Kilmichael,Mississippi
+1,Kelley,Jones,CB,JR,2,6-4,205,88,Clarksdale,Mississippi
+20,Jett,Jefferson,CB,JR,2,6-1,200,84,Tylertown,Mississippi
+15,Marcus,Williams,CB,SR,2,5-11,200,81,Helena,Alabama
+21,Dre,Riley,CB,JR,0,6-1,185,76,Charleston,Mississippi
+24,Quentin,Taylor,CB,SO,2,6-0,205,72,Apopka,Florida
+8,Kaylib,Singleton,CB,FR,2,6-1,190,71,Jacksonville,Florida
+17,Kyle,Johnson,CB,FR,2,5-11,185,68,Cotton Port,Louisiana
+3,Kendel,Dolby,FS,SR,2,5-11,195,79,Springfield,Ohio
+28,Tanner,Johnson,FS,SR,2,6-0,195,73,Kyle,Texas
+29,Boogie,Johnson,FS,SO,2,6-2,200,69,Hooks,Texas
+5,Jardin,Gilbert,SS,SR,2,6-1,195,85,White Castle,Louisiana
+6,Bralan,Womack,SS,FR,0,6-1,210,74,Brandon,Mississippi
+25,Kolby,Barrett,SS,FR,0,6-2,210,68,Chattanooga,Tennessee
+80,Kyle,Ferrie,K,SR,0,6-1,205,81,Searcy,Arkansas
+48,Hayden,Chambers,K,FR,0,6-1,205,71,Fort Payne,Alabama
+8,Ethan,Pulliam,P,JR,2,6-1,190,78,Starkville,Mississippi

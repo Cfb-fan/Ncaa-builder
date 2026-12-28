@@ -1,0 +1,70 @@
+# Alabama A&M 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Cornelious,Brown IV,QB,SR,0,6-5,220,77,Birmingham,Alabama
+4,Mac,Armstrong,QB,FR,0,6-0,185,60,Kansas City,Kansas
+8,Eric,Handley,QB,SO,0,6-2,200,61,Fultondale,Alabama
+7,Kolton,Nero,HB,SO,0,5-11,223,74,Foley,Alabama
+20,Byron,Perrilliat,HB,FR,0,5-11,182,68,Jefferson,Louisiana
+35,Troy,Bruce,HB,SR,0,5-8,185,66,Center Point,Alabama
+5,Maurice,Edwards IV,HB,JR,0,5-11,197,63,Gurnee,Illinois
+31,Antonio,Adams,HB,JR,0,5-9,187,60,Memphis,Tennessee
+16,Jaylan,Bean,WR,JR,0,6-4,200,76,Dallas,Texas
+3,Jarel,Williams,WR,JR,0,6-2,203,74,Saraland,Alabama
+1,Jordan,Smith,WR,SO,0,5-11,150,69,Tuscaloosa,Alabama
+17,Imari,Conley,WR,JR,0,5-9,185,67,Fresno,California
+14,Mekhi,Maddox,WR,SO,0,5-10,165,63,Tallahassee,Florida
+18,Devin,Herring,WR,FR,0,6-0,175,63,Jacksonville,Florida
+80,Jaden,Gresham,WR,SR,0,6-1,185,61,Pomona,California
+6,Julius,Robinson,WR,JR,0,6-2,185,61,Monterey,California
+15,Jarvis,Davis,WR,SO,0,5-9,171,61,Bossier City,Louisiana
+84,Aiden,Diaz,TE,JR,0,6-3,240,67,Shaker Heights,Ohio
+12,Donovan,Price,TE,SO,0,6-2,240,65,Trussville,Alabama
+81,Jaxson,Davis,TE,SO,0,6-5,210,64,Glenn Heights,Texas
+11,Ty'Jarian,Williams,TE,JR,0,6-2,248,63,Aliceville,Alabama
+88,Gavin,Jack,TE,JR,0,6-4,230,63,Mamou,Louisiana
+95,Shawn,Collins,TE,SO,0,6-0,283,63,New Orleans,Louisiana
+71,Jahkye,Irby,LT,JR,0,6-8,340,68,Knoxville,Tennessee
+73,Tyrell,Lawrence,LT,SO,0,6-7,355,65,Milton,Canada
+64,Clark,Pierson,LG,JR,0,6-4,370,68,Wylie,Texas
+62,Antonio,Powell,LG,SO,0,6-5,330,65,Pinson,Alabama
+79,Bruce,Crenshaw,C,SR,0,6-2,278,69,Mobile,Alabama
+69,Kavaughn,Evans,C,SO,0,6-2,334,65,Greensboro,Alabama
+75,Adrian,Griffin,RG,JR,0,6-4,290,67,Pleasant Grove,Alabama
+76,Kapone,Cooper,RG,SO,0,6-5,315,65,Boston,Massachusetts
+63,Elias,Cloy,RT,JR,0,6-5,280,67,Alpharetta,Georgia
+68,Joshua,Seudass,RT,SO,0,6-6,315,65,Blairmont,-
+42,Andre,Tibbs,LE,SR,0,6-1,230,71,Lima,Ohio
+0,Keith,Green,LE,SO,0,6-1,250,68,Hueytown,Alabama
+50,Julian,Thompson,LE,SO,0,6-2,201,65,Tallahassee,Florida
+10,Kylon,Roberts,RE,SR,0,6-2,250,75,Hanover,Maryland
+43,Arenza,Davis,RE,SO,0,5-10,229,68,Mobile,Alabama
+94,Jahleen,Huffman,RE,JR,0,6-4,235,66,Fort Myers,Florida
+98,Dorribion,Fleetwood,RE,SO,0,6-3,220,63,Powder Springs,Georgia
+57,Keenan,Pierce,DT,SR,0,6-4,275,72,Charlotte,North Carolina
+19,Ty'Quarius,Perry,DT,JR,0,6-2,275,71,Birmingham,Alabama
+99,Khamoni,Merrell,DT,SO,0,6-0,285,69,Madison,Alabama
+91,Nikolas,Barnes,DT,JR,0,6-0,303,66,Birmingham,Alabama
+96,Jorhdan,Brown,DT,JR,0,6-2,294,64,Harvest,Alabama
+53,John,Robinson,LOLB,JR,0,5-11,205,75,Semmes,Alabama
+9,Wyatt,Wright,LOLB,SR,0,6-1,202,65,Bridgeville,Delaware
+6,DJ,Barber,MLB,SO,0,6-1,220,79,Pinson,Alabama
+59,Kamarius,Bradshaw,MLB,JR,0,6-2,215,66,Thomasville,Georgia
+56,Brian,Ward Jr,MLB,SO,0,5-11,206,63,Theodore,Alabama
+58,Theodus,Sanders III,MLB,FR,0,6-0,200,62,Hoover,Alabama
+41,Marquel,Patterson,MLB,SO,0,5-10,205,62,Birmingham,Alabama
+54,Diwonne,Williams,ROLB,SO,0,6-0,210,71,Troy,Alabama
+34,Dajwon,DeLoach,ROLB,SO,0,6-2,220,65,Columbus,Georgia
+1,Jeremiah,Hudson-Davis,CB,SR,0,5-8,181,79,Fairfield,Alabama
+3,Keon,Handley Jr,CB,SR,0,5-9,181,76,Mccalla,Alabama
+21,Jayln,Chambers,CB,SO,0,6-0,180,70,Huntsville,Alabama
+13,Preston,Clendenin,CB,SR,0,5-11,180,68,Evergreen,Alabama
+27,Therman,Moore,CB,SO,0,5-11,180,67,Birmingham,Alabama
+29,Amier,Burdine,CB,JR,0,6-1,180,63,Reading,Pennsylvania
+26,Zaheed,Pierre,CB,FR,0,5-10,175,63,Pembroke Pines,Florida
+2,Kaleb,Brown,FS,JR,0,6-0,188,76,Hollywood,South Carolina
+5,Damon,Felder,FS,FR,0,6-1,190,66,Gulfport,Mississippi
+30,Daylen,Scott,FS,FR,0,6-1,190,62,Madison,Alabama
+28,Nacari,Johnson,SS,JR,0,6-3,190,75,South Fulton,Georgia
+14,Cedric,Moore,SS,JR,0,6-1,190,62,Greenville,Mississippi
+38,David,Faulk,K,SO,0,5-11,209,73,Madison,Alabama
+32,Joshua,Mandell,P,FR,0,6-0,183,71,Southern Pines,North Carolina

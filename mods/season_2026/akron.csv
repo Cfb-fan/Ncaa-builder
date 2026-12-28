@@ -1,0 +1,75 @@
+# Akron 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Brandon Hills, Terence Thomas, Miles Burris, Jean Louis III, Caiden Newsome
+# PR: Sean Patrick, Terence Thomas, Miles Burris, Brandon Hills, Jean Louis III
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,Cibastian,Broughton,QB,FR,2,5-11,175,73,Orange Park,Florida
+6,Brayden,Roggow,QB,SO,2,6-4,205,68,Tiffin,Ohio
+10,Semaj,Beals,QB,FR,0,6-1,190,65,Philadelphia,Pennsylvania
+1,Jordan,Gant,HB,SR,2,5-10,205,82,Lakeland,Florida
+13,Sean,Patrick,HB,SO,2,5-11,180,68,Chagrin Falls,Ohio
+24,Marquese,Williams,HB,JR,2,5-9,180,65,Harrisburg,Pennsylvania
+26,Taven,Curry,HB,SR,2,6-0,215,65,Loxley,Alabama
+25,Chris,Gee,HB,JR,2,5-10,210,65,Fort Worth,Texas
+28,Luke,Reed,HB,SO,2,5-10,190,65,Garfield Heights,Ohio
+2,Marcel,Williams,WR,SO,2,5-11,200,82,Hollywood,Florida
+3,Kyan,Mason,WR,SO,2,5-9,155,80,Cleveland,Ohio
+4,Miles,Burris,WR,JR,0,6-3,205,70,Jacksonville,Florida
+8,Brandon,Hills,WR,JR,2,5-10,180,65,Colorado Springs,Colorado
+9,Jean,Louis III,WR,JR,2,5-8,185,65,New York,New York
+5,Titus,Myers,WR,JR,0,6-2,180,65,Statesville,North Carolina
+87,Gentz,Hilburn,WR,SO,0,5-10,195,65,Jersey City,New Jersey
+16,Paul,Davis,WR,JR,2,6-0,200,65,Hartwell,Georgia
+82,Troy,Hazuda,WR,FR,2,6-0,200,65,Oregon,Ohio
+80,Jalen,Hightower,WR,SO,2,5-11,190,65,Copley,Ohio
+85,Conner,Cravaack,TE,JR,2,6-4,245,69,Cincinnati,Ohio
+83,Elijah,Alexander,TE,SO,0,6-4,235,67,Oakland,California
+84,Wyatt,Hook,TE,SO,2,6-6,265,65,Saratoga,California
+23,Yaseen,DeReese,TE,FR,0,6-3,225,65,Titusville,Florida
+71,Carlos,Slayden,LT,SR,2,6-4,300,74,Corpus Christi,Texas
+68,Jonathan,Gould,LT,FR,2,6-5,270,66,Maize,Kansas
+77,Lorvens,Barthelemy,LT,FR,0,6-4,325,65,Pompano Beach,Florida
+56,Brandon,Smith,LG,JR,2,6-2,310,74,Waldorf,Maryland
+70,Melvin,Puckett,LG,SO,2,6-3,300,67,Paducah,Kentucky
+72,Colin,Lyons,C,SR,2,6-3,295,80,McKeesport,Pennsylvania
+62,Max,Mobley,C,JR,2,6-2,290,68,Cincinnati,Ohio
+52,Nate,Hampton,RG,SO,0,6-3,300,73,Bowie,Maryland
+57,Ian,Falkner,RG,SR,2,6-3,300,68,Collierville,Tennessee
+50,Allen,Jones Jr.,RT,SR,2,6-4,290,74,Cottonwood,Alabama
+73,Jonas,Mann,RT,JR,2,6-7,310,68,Pickerington,Ohio
+78,Daxton,Gourley,RT,SO,0,6-6,275,65,Mission Viejo,California
+1,Cyrus,Durham,LE,SR,2,6-3,245,76,Atherton,California
+90,Kurtis,Waye,LE,SR,0,6-4,240,67,McDonough,Georgia
+51,Omari,Bivens,LE,FR,2,6-0,255,65,Lewis Center,Ohio
+16,Dahvon,Frazier,RE,SO,2,6-2,230,72,Lexington,Kentucky
+56,Omari,Abor,RE,SR,2,6-4,254,67,Duncanville,Texas
+92,Israel,Duncan,RE,SR,2,6-2,240,65,Vancouver,Washington
+8,Jon'Trell,Mixon,DT,JR,2,6-4,285,73,Youngstown,Ohio
+5,Ronald,Hull,DT,JR,0,6-2,300,72,Washington,District of Columbia
+97,Vann,Kavals,DT,FR,2,6-6,285,69,Coraopolis,Pennsylvania
+55,Jalen,Williams,DT,SR,2,6-6,340,69,Shreveport,Louisiana
+99,Jaiden,Brown-Demery,DT,FR,2,6-4,310,65,West Mifflin,Pennsylvania
+18,Dwight,Nunoo,LOLB,SR,2,6-1,230,76,Grand Prairie,Texas
+32,Donelius,Johnson,MLB,SR,2,6-0,225,82,Patterson,Georgia
+7,Jeremiah,Jones,MLB,JR,0,6-0,235,66,Kennesaw,Georgia
+42,Jude,Buchanan,MLB,SR,2,6-1,235,65,Vancouver B.C.,Canada
+25,Jason,Hocker,MLB,SO,2,6-0,230,65,Lexington,Kentucky
+31,Gavin,James,MLB,FR,2,6-0,220,65,Tallahassee,Florida
+23,Daunte,Curtis,ROLB,FR,0,6-1,205,68,Pickerington,Ohio
+9,Aamii,Branch,CB,JR,0,5-10,180,73,Forney,Texas
+4,Zach,Hobson,CB,SR,2,6-3,195,73,Dallas,Texas
+17,Caiden,Newsome,CB,JR,0,6-0,180,72,Baltimore,Maryland
+15,Terence,Thomas,CB,SR,2,5-9,190,67,Youngstown,Ohio
+21,Catrell,White,CB,JR,2,5-11,175,66,New York,New York
+11,Dawayne,Galloway Jr.,CB,FR,2,6-0,170,65,Columbus,Ohio
+27,Keyveon,Johnson,CB,SO,2,6-2,185,65,Fort Lauderdale,Florida
+20,Mehki,Flowers,FS,SR,2,6-0,200,73,Harrisburg,Pennsylvania
+13,Rodrick,Hunter,FS,SO,2,5-11,190,71,Atlanta,Georgia
+35,Rod,Smith Jr.,FS,FR,0,5-10,175,65,Tyrone,Georgia
+29,Tairan,Davis Jr.,SS,SO,0,5-11,185,76,Youngstown,Ohio
+14,Khory,Moss,SS,FR,2,5-11,190,65,Nassau,Bahamas
+3,Alex,Branch,SS,SR,2,6-0,190,65,Twinsburg,Ohio
+37,Aidan,Stire,K,FR,2,6-0,195,73,Morgantown,West Virginia
+47,Matthew,Schramm,K,SO,2,5-9,180,68,Dublin,Ohio
+95,Joseph,Castle,P,SR,0,6-2,205,71,North Huntingdon,Pennsylvania

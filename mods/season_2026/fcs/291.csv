@@ -1,0 +1,70 @@
+# Princeton 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+18,Ty,Ciongoli,QB,SO,0,6-0,185,69,Wellesley,Massachusetts
+17,Wyatt,Becker,QB,FR,0,6-2,200,70,La Canada,California
+6,West,Smith,QB,SR,0,6-6,225,62,Colleyville,Texas
+25,Kai,Honda,HB,JR,0,5-10,200,72,Manhattan Beach,California
+21,Ethan,Clark,HB,SR,0,6-1,210,64,Clarkston,Michigan
+35,Kaio,Oliveira,HB,FR,0,6-0,210,63,Winter Garden,Florida
+32,Kenny,Jordan,HB,JR,0,5-11,170,62,Smyrna,Tennessee
+34,Luke,Tucci,HB,SR,0,5-7,180,62,Nutley,New Jersey
+5,Josh,Robinson,WR,SO,0,5-7,165,72,Tampa,Florida
+80,Josh,Smith,WR,SO,0,5-11,180,69,Mechanicsburg,Pennsylvania
+4,Jackson,Green,WR,SR,0,6-2,195,69,Rochester,New York
+3,Aidan,Besselman,WR,SR,0,6-1,185,66,Pittsburgh,Pennsylvania
+9,Roman,Laurio,WR,SR,0,6-0,180,64,Ann Arbor,Michigan
+19,Paul,Kuhner,WR,JR,0,5-11,185,63,Lafayette,California
+23,Landon,DePrima,WR,JR,0,6-2,210,63,Oakland,New Jersey
+0,Rashad,Caldwell,WR,SR,0,5-10,175,62,Denver,Colorado
+13,Joe,Harris,WR,JR,0,5-10,165,62,Florissant,Missouri
+2,Joey,Wassler,TE,SR,0,6-5,240,67,Cincinnati,Ohio
+44,Jack,Comeau,TE,SR,0,6-2,250,65,Saddle River,New Jersey
+10,Asher,Weiner,TE,JR,0,6-4,215,64,Highlands Ranch,Colorado
+85,Charlie,Kaludis,TE,SO,0,6-3,240,64,San Francisco,California
+67,Oyintare,Porbeni,LT,SR,0,6-7,285,72,Woodbury,Minnesota
+68,Andrew,Pedersen,LT,JR,0,6-6,290,67,Nashville,Tennessee
+73,Connor,McAllen,LG,SR,0,6-4,300,71,Wayne,New Jersey
+59,Evan,Radosevich,LG,JR,0,6-4,250,66,Manalapan,New Jersey
+64,Barrett,Eddlemon,C,SR,0,6-3,290,71,La Vernia,Texas
+62,Will,Sather,C,JR,0,6-1,280,68,Eden Prairie,Minnesota
+70,Will,Beargie,RG,SR,0,6-4,295,72,Clarendon Hills,Illinois
+50,Phil,Eichelzer,RG,SR,0,6-3,285,69,Roswell,Georgia
+78,Justin,Selbert,RT,SR,0,6-4,315,72,Eureka,Missouri
+72,Barry,Richardson,RT,JR,0,6-5,280,67,Bethlehem,Georgia
+36,Caden,Wright,LE,SR,0,6-3,260,68,San Antonio,Texas
+95,Michael,Albert,LE,SO,0,6-2,250,64,Pittsburgh,Pennsylvania
+93,Will,Berry,LE,FR,0,6-3,260,62,River Ridge,Louisiana
+57,Nate,Stohl,RE,SO,0,6-2,265,73,Pittsburgh,Pennsylvania
+99,Konstantin,Paschos,RE,SO,0,6-5,235,65,Dusseldorf,-
+98,Dane,Borene,RE,JR,0,6-6,265,64,Edina,Minnesota
+92,Ethan,Brown,DT,SO,0,6-2,280,69,Leesburg,Virginia
+97,Rocco,Marcelino,DT,SR,0,6-5,270,69,Elkhorn,Nebraska
+91,London,Robinson,DT,SR,0,6-0,290,67,Jersey City,New Jersey
+96,Chris,Oliver,DT,JR,0,6-3,275,65,Basking Ridge,New Jersey
+58,Tommy,Borgia,DT,FR,0,6-2,270,62,Long Valley,New Jersey
+33,Jake,Moore,LOLB,JR,0,6-4,250,76,Nashville,Tennessee
+31,Dylan,Torrico,LOLB,SO,0,5-11,220,71,Woodstock,Georgia
+7,Chase,Christopher,MLB,SR,0,6-1,215,77,Holly Springs,North Carolina
+28,AJ,Pigford,MLB,JR,0,6-3,250,73,Snellville,Georgia
+17,Stephen,Ordille,MLB,JR,0,5-9,190,65,Linwood,New Jersey
+34,Mycah,Mitchell,MLB,FR,0,6-2,230,65,Snellville,Georgia
+9,Robert,Sanders,MLB,SR,0,6-2,245,65,Fort Worth,Texas
+30,Mavrick,Torrico,MLB,SR,0,6-0,220,64,Woodstock,Georgia
+22,Jay,Mentink,MLB,SR,0,5-11,195,64,Lake Tapps,Washington
+53,Jason,Lu,MLB,SR,0,5-10,205,64,Concord,Massachusetts
+10,Ryker,Jones,MLB,JR,0,6-0,205,64,Wyomissing,Pennsylvania
+2,Connor,Cronin,ROLB,JR,0,6-3,205,75,Marblehead,Massachusetts
+40,Sam,McCormick,ROLB,JR,0,6-3,210,67,Bixby,Oklahoma
+38,Kyler,Ronquillo,CB,SR,0,5-9,175,75,Roy,Washington
+0,Torian,Roberts,CB,SR,0,5-10,180,75,Orlando,Florida
+27,Evan,Haynie,CB,SR,0,5-11,180,73,Chattanooga,Tennessee
+12,Kavon,Miller,CB,SR,0,5-10,180,73,Fleming Island,Florida
+4,AJ,Schwartz,CB,JR,0,5-10,185,66,Morganville,New Jersey
+21,Clayton,Gary,CB,SO,0,5-9,180,63,Bowie,Maryland
+18,Josh,Dalgetty,CB,JR,0,6-0,170,63,Englewood,New Jersey
+1,Casey,Etienne Jr,FS,JR,0,6-1,185,74,Coconut Creek,Florida
+25,Kieran,Edwards,FS,FR,0,6-2,190,62,Danbury,Connecticut
+23,Glenie,Cross III,SS,SR,0,5-11,190,68,Detroit,Michigan
+39,Trajan,Frasier,SS,FR,0,6-0,190,62,Centennial,Colorado
+14,Esteban,Nunez Perez,K,SR,0,6-0,185,69,Fargo,North Dakota
+15,Brady,Clark,P,SR,0,6-2,195,73,West Deptford,New Jersey

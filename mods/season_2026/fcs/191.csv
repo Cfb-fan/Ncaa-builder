@@ -1,0 +1,70 @@
+# Colgate 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Jake,Stearney,QB,SR,0,6-3,210,70,Chicago,Illinois
+11,Joey,Tomasso,QB,SO,0,6-1,205,66,Waverly,New York
+17,Jackson,Kilburg,QB,SO,0,6-4,225,70,Nashville,Tennessee
+21,Danny,Shaban,HB,JR,0,6-0,221,70,Redding,Connecticut
+5,Cole,Fulton,HB,JR,0,6-1,220,65,Poland,Ohio
+28,Caleb,Naumann,HB,FR,0,5-11,214,64,Cincinnati,Ohio
+24,O'Shea,Faison,HB,FR,0,6-0,215,63,Sanford,Florida
+27,VJ,Bullard,HB,JR,0,5-9,200,61,Fishersville,Virginia
+14,Matt,Fogler,WR,SO,0,6-4,215,76,Cincinnati,Ohio
+8,Peyton,Way,WR,FR,0,6-0,195,69,New Hartford,New York
+2,Winston,Moore,WR,SR,0,5-11,190,68,St. Louis,Missouri
+83,P.J.,Holmes,WR,SO,0,6-2,210,64,Downingtown,Pennsylvania
+7,Kam,Phillips,WR,JR,0,6-2,197,63,North Chesterfield,Virginia
+1,Chief,Montalvo,WR,JR,0,5-11,190,63,Brooklyn,New York
+86,Nick,Modugno,WR,SR,0,6-4,180,62,Morristown,New Jersey
+19,Grant,Kinnee,WR,SO,0,6-3,185,61,Waterville,Ohio
+84,Michael,Casey,WR,SO,0,5-9,180,61,Shoreham,New York
+80,Michael,Stevenson,TE,SO,0,6-6,250,66,Carroll,Ohio
+12,Aleks,Sitkowski,TE,JR,0,6-4,260,64,Old Bridge,New Jersey
+85,Chuck,Volans,TE,SR,0,6-4,240,64,Schenectady,New York
+89,Bryce,Lubin,TE,JR,0,6-1,240,64,Summit,New Jersey
+81,Mike,Balogh,TE,JR,0,6-4,240,64,Elyria,Ohio
+47,Michael,Hill,TE,FR,0,6-4,235,63,Deerfield,New York
+88,Quinn,Connors,TE,FR,0,6-6,235,63,Fort Lauderdale,Florida
+90,Jack,Gyimesi,TE,FR,0,6-3,230,63,Fair Haven,New Jersey
+79,Ryan,Murphy,LT,JR,0,6-6,310,69,Copiague,New York
+68,Harrison,Brown,LT,JR,0,6-6,295,67,Katonah,New York
+76,Ryan,Steinbrink,LG,SR,0,6-4,295,70,Columbus,Ohio
+64,Andy,Voisinet,LG,JR,0,6-5,290,67,Olmsted Falls,Ohio
+60,Sean,Haney,C,SR,0,6-2,295,70,Torrance,California
+72,David,Sikpe,C,JR,0,6-4,295,67,Canal Winchester,Ohio
+70,Bobby,Galindo,RG,JR,0,6-3,290,69,Rockville Centre,New York
+71,Thomas,Gearity,RG,SO,0,6-4,305,66,Saint Cloud,Florida
+74,Will,Marshall,RT,SR,0,6-5,297,70,Flower Mound,Texas
+61,Dominic Moe,Werner,RT,JR,0,6-6,275,66,Kansas City,Kansas
+92,Brock,Winsett,LE,SR,0,6-4,245,67,Allen,Texas
+94,Gage,Lawrence,LE,FR,0,6-4,245,62,Alpharetta,Georgia
+44,Justin,Tedim,RE,SR,0,6-3,245,76,Davie,Florida
+96,Adam,DeSantis,RE,JR,0,6-3,265,65,Endwell,New York
+0,Joe,Kelly,DT,JR,0,6-2,290,77,Wilmette,Illinois
+65,Dawson,Rodd,DT,SO,0,6-2,310,69,Andover,Kansas
+91,Martin,Geary,DT,SO,0,6-3,290,65,Ponte Vedra,Florida
+69,Philip,Tabasso,DT,JR,0,6-2,295,64,Phoenixville,Pennsylvania
+57,Payton,Hawkins,DT,JR,0,6-3,275,64,Bixby,Oklahoma
+4,Christian,Magliacano,LOLB,JR,0,6-2,235,80,Berkeley Heights,New Jersey
+24,Jordan,Edgecomb,LOLB,SO,0,6-2,225,67,Atlanta,Georgia
+18,Trooper,Price,MLB,SR,0,6-3,230,80,Ponte Vedra,Florida
+38,Zach,Jones,MLB,JR,0,6-1,213,68,London,Ohio
+40,Justin,Davis,MLB,FR,0,6-2,230,64,Wall,New Jersey
+51,Cole,Toddings,MLB,SO,0,6-2,230,63,Barnegat,New Jersey
+35,Connor,Phelps,MLB,JR,0,6-3,235,63,Oklahoma City,Oklahoma
+34,Paul-Marie,Dogui,ROLB,JR,0,6-2,235,70,Quebec City,Canada
+43,Jeb,Koetting,ROLB,SO,0,6-2,230,66,Leawood,Kansas
+3,Taytum,Johnson,CB,JR,0,5-10,185,68,Katy,Texas
+26,Griffin,Gentner,CB,SR,0,6-0,180,64,New Canaan,Connecticut
+16,JJ,Johnson,CB,JR,0,6-1,185,63,LaGrange,Georgia
+17,Julian,Mellado,CB,FR,0,5-11,180,62,Miami,Florida
+6,Tymir,Wynn,FS,SR,0,6-0,195,80,Columbus,Ohio
+23,Reece,Allan,FS,JR,0,6-3,206,75,Seminole,Florida
+20,Chase,Jarrett,FS,SO,0,6-0,200,70,Tampa,Florida
+31,Josh,Stinespring,FS,SR,0,6-0,190,65,Baltimore,Maryland
+41,Reid,Burke,FS,JR,0,5-10,190,63,Alexandria,Virginia
+22,Kenny,Langston,SS,JR,0,6-0,205,78,Wilmette,Illinois
+10,Justyn,Toler,SS,SR,0,6-2,190,72,Toledo,Ohio
+39,Blake,Turner,SS,FR,0,6-3,190,67,Royersford,Pennsylvania
+8,Kaleb,Alexander,SS,SR,0,6-0,190,63,Palmdale,California
+95,Luke,Vogeler,K,SR,0,6-3,200,76,Caledonia,Michigan
+37,Tyler,Fontenot,P,JR,0,6-2,215,65,Falls Church,Virginia

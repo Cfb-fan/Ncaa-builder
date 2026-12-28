@@ -1,0 +1,75 @@
+# Auburn 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Rayshawn Pleasant, Fred Gaskin III, Bryce Cain, Omar Mabson II, Christian Neptune
+# PR: Bryce Cain, Christian Neptune, Rayshawn Pleasant, DeShawn Spencer, Jeremiah Koger
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+17,Byrum,Brown,QB,SR,2,6-3,235,81,Raleigh,North Carolina
+10,Tristan,Ti'a,QB,FR,2,6-2,217,74,Pleasanton,California
+3,Locklan,Hewlett,QB,FR,2,6-1,200,68,St. Augustine,Florida
+23,Jeremiah,Cobb,HB,SR,0,5-11,205,82,Montgomery,Alabama
+29,Omar,Mabson II,HB,SO,0,5-9,215,76,Auburn,Alabama
+30,Bryson,Washington,HB,JR,2,6-0,210,73,Franklin,Texas
+28,Tae,Meadows,HB,SR,2,5-10,200,72,Roanoke,Alabama
+36,Stuart,Andrews,HB,FR,0,5-9,185,70,Mountain Brook,Alabama
+11,Keshaun,Singleton,WR,JR,2,6-3,220,85,Norcross,Georgia
+5,Chas,Nimrod,WR,SR,2,6-2,200,81,Bentonville,Arkansas
+8,Christian,Neptune,WR,SO,0,5-11,190,76,Cantonment,Florida
+9,DeShawn,Spencer,WR,FR,0,5-11,175,75,Mobile,Alabama
+4,Jeremiah,Koger,WR,SO,0,6-3,213,74,Baltimore,Maryland
+13,Kory,Pettigrew,WR,FR,2,6-1,195,72,Kathleen,Georgia
+15,Brian,Williams Jr.,WR,FR,0,6-4,210,72,Orlando,Florida
+6,Bryce,Cain,WR,SO,2,5-10,165,70,Mobile,Alabama
+18,Sam,Turner,WR,FR,2,6-1,210,70,Lithonia,Georgia
+19,Jake,Johnson,TE,SR,2,6-6,245,77,Athens,Georgia
+82,Arlis,Boardingham,TE,SR,2,6-3,250,73,Van Nuys,California
+81,Jonathan,Echols,TE,SO,2,6-6,235,72,Franklin,Georgia
+85,Hunter,Herring,TE,SR,2,6-5,235,71,West Monroe,Louisiana
+65,Stanton,Ramil,LT,JR,2,6-7,313,82,Alabaster,Alabama
+69,Jacob,Strand,LT,SR,2,6-5,310,76,Canby,Oregon
+70,Parker,Pritchett,LT,FR,0,6-5,315,69,Fort Mitchell,Alabama
+55,Kenneth,McManus IV,LG,SO,0,6-2,315,80,Washington,District of Columbia
+76,Jack,Leyrer,LG,SR,2,6-5,314,76,Dallas,Texas
+52,Deryc,Plazz,LG,SO,2,6-4,320,71,Jacksonville,Florida
+72,Cole,Best,C,SR,2,6-4,322,82,Winter Park,Florida
+51,Kail,Ellis,C,SO,0,6-4,315,74,Canton,Georgia
+97,Jacobe',Ward,RG,FR,2,6-4,340,80,Savannah,Georgia
+56,Cole,Skinner,RG,SR,0,6-5,322,76,Point Pleasant,New Jersey
+77,Wilson,Zierer,RT,FR,0,6-6,315,79,Munich,Germany
+79,Jo,Simmons,RT,SR,2,6-5,330,76,Dover,Delaware
+78,Mason,Mathis,RT,FR,0,6-6,320,69,Pace,Florida
+13,Chris,Murray,LE,SR,2,6-3,256,81,Wichita Falls,Texas
+11,Darrion,Smith,LE,SO,0,6-2,263,80,Annapolis,Maryland
+90,Nate,Johnson,LE,SR,0,6-5,263,77,Gaffney,South Carolina
+15,Da'Shawn,Womack,RE,SR,0,6-5,265,82,Baltimore,Maryland
+41,Jared,Smith,RE,SO,0,6-6,260,81,Birmingham,Alabama
+19,Jaquez,Wilkes,RE,FR,0,6-4,245,72,Wadley,Alabama
+94,Cody,Sigler,DT,SR,2,6-2,308,82,New Hope,Alabama
+95,Jourdin,Crawford,DT,SO,0,6-0,330,82,Birmingham,Alabama
+35,Dallas,Walker IV,DT,SR,2,6-3,345,81,Nashville,Tennessee
+10,Walter,Mathis Jr.,DT,SO,0,6-2,290,78,Savannah,Georgia
+96,Malik,Autry,DT,SO,0,6-5,320,77,Opelika,Alabama
+99,Saint,Farrior,DT,JR,2,6-3,340,71,Durham,North Carolina
+24,Shadarius,Toodle,LOLB,FR,0,6-3,235,81,Mobile,Alabama
+9,Elijah,Melendez,MLB,SO,0,6-0,240,90,Kissimmee,Florida
+16,Bryce,Deas,MLB,SO,0,6-1,225,77,Prince George's County,Maryland
+51,Michael,Canty,MLB,JR,0,6-3,235,75,Fredericksburg,Virginia
+6,De'Marcus,Riddick,MLB,JR,0,6-2,225,73,Clanton,Alabama
+45,Antonio,Melendez,MLB,JR,0,5-11,241,70,Kissimmee,Florida
+54,Coleman,Granberry,ROLB,JR,2,5-11,210,75,Auburn,Alabama
+22,Andre,Jordan Jr.,CB,SR,0,6-1,185,81,Federal Way,Washington
+4,Rayshawn,Pleasant,CB,SR,2,5-11,200,81,West Monroe,Louisiana
+0,Sylvester,Smith-Reed,CB,JR,2,6-0,195,81,Munford,Alabama
+1,Champ,Anthony,CB,SR,2,5-11,195,76,Fort Worth,Texas
+20,Shamar,Arnoux,CB,SO,0,6-2,195,73,Fort Lauderdale,Florida
+12,Blake,Woodby,CB,SO,0,5-11,185,73,Upper Marlboro,Maryland
+21,Gavin,Jenkins,CB,FR,2,6-2,190,71,Lake Butler,Florida
+5,Eric,Winters,FS,SO,0,6-0,215,83,Enterprise,Alabama
+3,AnQuon,Fegans,FS,SO,0,6-0,200,79,Anniston,Alabama
+26,Wayne,Henry,FS,FR,0,5-10,175,70,Baltimore,Maryland
+8,Kaleb,Harris,SS,JR,0,6-1,204,80,Bessemer,Alabama
+23,Fred,Gaskin III,SS,JR,0,5-10,202,74,Ocala,Florida
+42,Cole,Colony,SS,SR,0,6-2,200,69,Lexington,Kentucky
+38,Alex,McPherson,K,SR,2,5-9,165,84,Fort Payne,Alabama
+41,Connor,Gibbs,K,SR,0,5-10,185,72,New Orleans,Louisiana
+14,Hudson,Kaak,P,SR,0,6-1,222,79,Seymour,Australia

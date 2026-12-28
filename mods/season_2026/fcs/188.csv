@@ -1,0 +1,70 @@
+# Bethune-Cookman 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Tyler,Jefferson,QB,JR,0,6-2,240,61,High Springs,Florida
+3,Amari,Jones,QB,SR,0,6-3,230,60,Starke,Florida
+12,Cordan,Patterson,QB,FR,0,6-4,220,63,Roanoke,Alabama
+30,Rashon,Brown,HB,FR,0,5-10,185,69,Pahokee,Florida
+27,Isaiah,Daniel,HB,FR,0,5-10,170,58,Tampa,Florida
+26,Deanwar,Johnson,HB,FR,0,5-11,170,58,Sarasota,Florida
+20,Jaylen,Johnson,HB,SR,0,5-10,200,56,Baxley,Georgia
+22,Zuberi,Mobley,HB,SR,0,5-10,190,56,Miami,Florida
+9,Josh,Evans,WR,SO,0,6-3,215,64,Orlando,Florida
+6,Rickie,Shaw II,WR,SR,0,6-2,180,62,Jacksonville,Florida
+17,Willie,Anderson,WR,FR,0,6-0,160,59,Miami,Florida
+8,Kobe,Stewart,WR,SR,0,6-3,195,58,Atlanta,Georgia
+10,Tarell,Short Jr,WR,SO,0,5-7,150,57,Opa Locka,Florida
+89,Victor,Jones,WR,SR,0,6-1,212,56,Orlando,Florida
+85,Javin,Dames,WR,SR,0,6-3,200,56,Stuart,Florida
+81,Cameron,Oxendine,WR,FR,0,5-9,165,56,Daytona Beach,Florida
+86,Ali,Joseph,WR,JR,0,5-8,155,56,Anchorage,Alaska
+15,Myles,Morales,TE,SR,0,6-4,230,61,New York,New York
+87,Jabari,Harris,TE,SO,0,6-3,215,59,Atlanta,Georgia
+36,Micheal,Walker,TE,SO,0,6-1,230,58,West Palm Beach,Florida
+43,Kenneth,Morgan,TE,FR,0,6-6,230,58,Tampa,Florida
+76,Jayadarshan,Kamalanathan,LT,JR,0,6-10,335,63,Edmonton,Canada
+58,Ben,Hollowell,LT,JR,0,6-6,265,60,Memphis,Tennessee
+65,Javarion,Henry,LG,JR,0,6-3,290,62,Cross City,Florida
+51,Noah,Devine,LG,FR,0,6-3,285,58,Lake Minneola,Florida
+55,Christian,Loving,C,SR,0,6-2,315,67,Selmer,Tennessee
+75,Verron,Clarke,C,SO,0,6-2,285,61,Nassau,-
+78,Amir,Hodzic,RG,SR,0,6-2,325,65,Berlin,-
+60,Tre,Gaines,RG,FR,0,6-2,320,58,Pierson,Florida
+77,Maleek,McNeil,RT,SR,0,6-8,330,65,Cortlandt Manor,New York
+52,Dexttre,Mincey,RT,FR,0,6-3,310,58,Atlanta,Georgia
+10,Lewon,Lurry Jr,LE,SO,0,6-3,240,66,Miami,Florida
+54,Quinton,Evans,LE,FR,0,6-1,230,57,Winter Garden,Florida
+92,Zane,Elliot,LE,FR,0,6-4,245,56,Fort Lauderdale,Florida
+0,Isaiah,Washburn,RE,SR,0,6-2,248,74,Clearwater,Florida
+21,Jaylen,Lewis,RE,JR,0,6-1,210,58,Pensacola,Florida
+97,Trevon,Chisholm,RE,FR,0,6-3,255,56,Deerfield Beach,Florida
+95,Noel,Brown,DT,SO,0,6-1,280,67,Clearwater,Florida
+66,Abram,Fofana,DT,SO,0,6-2,330,62,Orlando,Florida
+91,Timothy,Gulley,DT,JR,0,6-1,315,60,Pensacola,Florida
+99,Dairo,Melendez Jr,DT,JR,0,6-1,290,60,Miami,Florida
+32,Malakhi,Boone,DT,FR,0,6-2,285,58,Webster,Florida
+94,Christopher,Medina,DT,FR,0,6-2,305,57,Lake Worth,Florida
+93,Rayqwon,Smith,DT,JR,0,6-2,290,57,Tallahassee,Florida
+2,Joseph,Evans,LOLB,JR,0,6-2,210,67,Winter Garden,Florida
+14,Montravius,Lloyd,LOLB,JR,0,6-0,225,59,St. Petersburg,Florida
+1,Stephen,Sparrow,MLB,SR,0,6-1,215,74,Orlando,Florida
+5,Malik,Stinnett,MLB,SR,0,6-1,205,61,Las Vegas,Nevada
+44,Jamar,Dean,MLB,FR,0,6-1,190,57,Boynton Beach,Florida
+41,Citrus,Baker,MLB,FR,0,6-0,220,57,Miami,Florida
+35,Myron,Shafer III,ROLB,FR,0,6-0,210,67,Daytona Beach,Florida
+30,London,Hall,ROLB,SR,0,6-1,215,57,St. Petersburg,Florida
+25,Keontae,Byas,CB,FR,0,6-2,185,73,St. Petersburg,Florida
+15,Samuel,McCall,CB,SR,0,6-1,200,67,Lakeland,Florida
+9,Preston,Thompson,CB,JR,0,6-0,180,62,Clewiston,Florida
+12,Jaden,Williams,CB,JR,0,5-10,195,58,Broward County,Florida
+31,Xavien,Cox,CB,SR,0,5-11,180,58,Austin,Texas
+24,Auntrell,Ross,CB,JR,0,6-1,165,57,Lake Butler,Florida
+38,Nathaniel,Johnson,CB,SR,0,5-9,180,57,St. Petersburg,Florida
+6,Naim,Lassiter,FS,SR,0,5-11,185,74,Tampa,Florida
+18,Sadonnie,Gay,FS,SO,0,6-1,195,66,North Miami,Florida
+3,Jay,Cummings,FS,SO,0,5-11,175,58,Tampa,Florida
+29,Gabriel,Cash,FS,SO,0,6-1,200,57,Broward County,Florida
+7,Jaden,Davis,SS,JR,0,5-11,180,74,Tampa,Florida
+11,Tre,Rigby,SS,JR,0,5-9,160,63,Miramar,Florida
+16,Kwasie,Kwaku Jr.,SS,FR,0,6-0,175,58,Daytona Beach,Florida
+47,Aiden,Lanier,K,JR,0,5-9,150,74,Port Orange,Florida
+40,Isaac,Cheetham,P,SO,0,6-3,200,67,Brisbane,-

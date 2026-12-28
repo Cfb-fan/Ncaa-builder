@@ -1,0 +1,70 @@
+# Maine 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Eddie,Buehler,QB,SO,0,6-3,223,61,North Kingstown,Rhode Island
+10,Caden,Drezek,QB,JR,0,6-2,207,61,Seymour,Connecticut
+11,Michael,McMaugh,QB,FR,0,6-3,236,61,Moultonborough,New Hampshire
+5,Rashawn,Marshall,HB,SO,0,5-10,189,68,Newark,New Jersey
+20,Nick,Laughlin,HB,JR,0,5-10,200,61,Cape Elizabeth,Maine
+38,Aidan,Winter,HB,FR,0,6-1,198,56,Babylon,New York
+3,Daniel,Batch,HB,SO,0,6-0,208,55,Mckees Rocks,Pennsylvania
+27,Aamir,Dunbar,HB,FR,0,5-10,204,55,Mays Landing,New Jersey
+12,Evan,Wallace,WR,SR,0,5-11,196,63,Simsbury,Connecticut
+19,Keyon,Concepcion,WR,SO,0,5-8,166,60,Rochester,New York
+4,Malik,McNeely,WR,JR,0,6-4,196,60,Huntington,West Virginia
+81,Major,Leak,WR,FR,0,6-1,193,59,Charlotte,North Carolina
+1,Ty'ee,Stephens,WR,JR,0,6-2,194,58,Richmond,Virginia
+15,Corey,Rideout,WR,FR,0,6-4,187,58,Baltimore,Maryland
+25,Ty,Boone,WR,FR,0,5-11,188,57,Stillwater,Canada
+83,Thomas,Simard,WR,SR,0,5-11,193,57,Quebec City,Canada
+13,Kevin,Jackson,WR,JR,0,5-10,190,57,Springfield,Massachusetts
+88,Sebastian,Ramery,TE,FR,0,6-4,249,62,New Milford,Connecticut
+80,Elijah,Smalls,TE,JR,0,6-5,244,61,Mays Landing,New Jersey
+16,Eli,Mahan,TE,SR,0,6-4,246,60,Fryeburg,Maine
+84,Tyreek,Wood,TE,JR,0,6-3,247,59,Lexington Park,Maryland
+87,Isaiah,Jones,TE,SO,0,6-4,221,58,Columbia,South Carolina
+85,Connor,Hepperlen,TE,FR,0,6-4,217,58,Mount Laurel,New Jersey
+86,Alexander,Perez-Munoz,TE,FR,0,6-5,243,58,West New York,New Jersey
+66,Ian,Erickson,LT,SR,0,6-6,323,66,Atlanta,Georgia
+70,Liam,Reamer,LT,SO,0,6-6,324,61,Pittsburgh,Pennsylvania
+72,Tyler,Williams,LG,SR,0,6-4,320,66,Brooklyn,New York
+58,Noah,Stanley,LG,SO,0,6-4,311,62,Charlottetown,Canada
+68,Max,Gregor,C,SR,0,6-4,291,65,Easton,Connecticut
+62,Pius,Ejindu,C,JR,0,6-2,322,63,Lynn,Massachusetts
+64,Jack,Boutaugh,RG,SR,0,6-4,302,66,Turner,Maine
+74,Anthony,Iliano,RG,JR,0,6-3,320,63,Cleveland,Ohio
+57,Andrew,Kocan,RT,SR,0,6-4,321,66,Pittsburgh,Pennsylvania
+71,Kenny,Walz,RT,SO,0,6-5,307,61,Richmond,Virginia
+9,Chris,Bacon,LE,JR,0,6-3,241,69,Queens,New York
+98,Dillon,White,LE,SO,0,6-4,267,61,Brewster,Massachusetts
+55,Nathan,Lopez,LE,SO,0,6-3,235,57,Fort Valley,Virginia
+11,Kye,Pressley,RE,JR,0,6-0,239,70,Pine Hill,New Jersey
+0,Ta'kai,Chisolm,RE,JR,0,6-2,227,64,New Brunswick,New Jersey
+97,Cole,Baird,RE,SO,0,6-5,241,57,Fort Lauderdale,Florida
+27,Derek,Berlitz,DT,SR,0,6-2,281,72,Weatherly,Pennsylvania
+44,Bryce,Purnell,DT,SR,0,6-0,301,69,Annapolis,Maryland
+99,Farradj,Titikpina,DT,JR,0,6-4,302,64,Bochum,-
+95,Mike,Hamilton,DT,SR,0,6-3,287,60,Sicklerville,New Jersey
+53,Jace,Negley,DT,SO,0,6-3,301,57,Greene,Maine
+7,Noah,Carpenter,LOLB,SO,0,6-0,233,70,Greene,Maine
+32,Bryceson,Wise,LOLB,FR,0,6-2,230,58,Harlem,New York
+10,Sam,Oppenheimer,MLB,JR,0,5-11,222,75,Alpharetta,Georgia
+22,Shane,Keyes-Wilson,MLB,SO,0,6-1,209,59,Toronto,Canada
+40,Nate,Gunderson,MLB,SO,0,6-1,219,57,Olathe,Kansas
+48,Elijah,Alvarado,MLB,SO,0,6-2,214,57,Goodyear,Arizona
+47,Tony,Bongomin,MLB,FR,0,6-4,222,57,Westbrook,Maine
+18,Jayden,Brown,ROLB,SO,0,6-2,220,64,Middletown,New York
+41,Kemsley,Marsters,ROLB,SO,0,6-0,218,57,Dover Foxcroft,Maine
+21,Erv,Wiggins Jr.,CB,JR,0,5-10,180,64,Rochester,New York
+14,Alex,Nash-Lally,CB,JR,0,6-0,187,60,Harmony,Florida
+31,Kamden,Tiller,CB,FR,0,6-0,170,58,Richmond,Virginia
+24,Amahj,Walker,CB,SO,0,6-0,171,57,York,Pennsylvania
+35,Austin,West,CB,FR,0,6-0,185,57,Arundel,Maine
+34,Carlos,Diggs,CB,FR,0,5-11,164,57,Pittsburgh,Pennsylvania
+2,Jeremiah,McGill,FS,SR,0,6-0,195,75,Miami,Florida
+8,Jamaree,Gibson,FS,SR,0,6-0,204,69,Rochester,New York
+39,Amari,Mack,FS,JR,0,6-0,200,62,Raleigh,North Carolina
+6,Brayden,Isaiah,SS,SO,0,6-0,189,70,Charlotte,North Carolina
+15,Jake,Kucera,SS,SO,0,5-10,197,65,Downingtown,Pennsylvania
+23,Ronalon,Renwick,SS,FR,0,6-4,198,59,Clayton,North Carolina
+43,Samuel,Tremblay,K,SO,0,5-10,198,72,Quebec City,Canada
+82,Anthony,Pecorella,P,SR,0,6-3,220,68,Malverne,New York

@@ -1,0 +1,75 @@
+# Temple 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Demonte Greene, JoJo Bermudez, Hunter Smith, Coen Logan, Nakeel Lawrence
+# PR: JoJo Bermudez, Colin Chase, Reis Stocksdale, Demonte Greene, Coen Logan
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+13,Ajani,Sheppard,QB,JR,2,6-2,230,78,Bronx,New York
+14,Jaxon,Smolik,QB,JR,2,6-1,205,70,Van Meter,Iowa
+11,Camren,Boykin,QB,FR,2,6-2,200,68,Upper Marlboro,Maryland
+26,Keveun,Mason,HB,SO,0,5-10,190,76,Fort Meade,Florida
+21,De'Carlos,Young,HB,FR,2,5-11,210,68,Palmer Park,Maryland
+29,Hunter,Smith,HB,SR,2,5-11,190,67,Little Rock,Arkansas
+5,Sam,Brown V,HB,SR,2,6-1,215,66,Philadelphia,Pennsylvania
+22,Johnny,Martin,HB,SR,2,5-10,200,66,Lawnside,New Jersey
+1,Colin,Chase,WR,SR,2,6-0,195,72,Tustin,California
+10,Jayce,Freeman,WR,SR,2,6-4,225,71,Salisbury,Maryland
+17,JoJo,Bermudez,WR,SR,2,5-9,170,70,Egg Harbor City,New Jersey
+12,Demonte,Greene,WR,JR,2,6-1,180,66,Dallas,Texas
+81,Coen,Logan,WR,FR,0,6-1,205,66,Providence,Rhode Island
+86,Reis,Stocksdale,WR,SR,2,5-10,185,66,Morrow,Ohio
+85,Rameir,Hardy,WR,SO,0,6-2,185,66,Philadelphia,Pennsylvania
+82,Tylik,Mitchell,WR,FR,2,5-11,185,66,Bailey,North Carolina
+87,Kaegan,Chambers,WR,FR,2,5-11,170,66,Monroe,North Carolina
+0,Peter,Clarke,TE,SR,0,6-6,265,82,London,England
+33,Ryder,Kusch,TE,SO,0,6-4,250,71,White Rock B.C.,Canada
+18,Joey,Schlaffer,TE,JR,2,6-5,250,67,Reading,Pennsylvania
+30,Liam,Fuller,TE,FR,0,6-6,230,66,Harrisburg,Pennsylvania
+71,Giakoby,Hills,LT,SO,2,6-5,290,75,Morristown,New Jersey
+77,Ransom,McDermott,LT,SO,2,6-8,315,68,Noblesville,Indiana
+63,John,Watkins,LT,FR,0,6-5,300,67,Baltimore,Maryland
+52,Eric,King,LG,JR,2,6-3,300,75,Jersey City,New Jersey
+56,C.J.,Van Buren,LG,SR,2,6-3,290,70,Stafford,Virginia
+76,John,Stone,C,JR,2,6-2,300,75,Sewell,New Jersey
+74,Davray,Venu,C,SO,2,6-5,295,69,Montreal Quebec,Canada
+54,Jackson,Pruitt,RG,SR,2,6-5,315,76,Detroit,Michigan
+51,Mausa,Palu,RG,SR,2,6-4,335,70,Valencia,California
+57,Grayson,Mains,RT,SR,2,6-5,300,76,Cumming,Georgia
+70,Zach,Aamland,RT,JR,2,6-7,300,70,South Brunswick,New Jersey
+73,Karon,Spencer,RT,FR,0,6-6,310,66,Olney,Maryland
+99,Cameron,Jones,LE,SO,2,6-5,250,74,Leonardtown,Maryland
+97,Davier,Bishop,LE,JR,2,6-5,260,69,Akron,Ohio
+94,Quante,Gillians,LE,FR,2,6-3,290,66,Rochester,New York
+10,Jaylon,Joseph,RE,SR,0,6-2,235,75,Houston,Texas
+56,JaMair,Diaz,RE,JR,2,6-1,245,69,Passaic,New Jersey
+57,Michael,Holcomb Jr.,RE,FR,0,6-3,250,66,Forest Hill,Maryland
+98,Joseph,Auzenne,DT,SR,2,6-1,295,75,Atascocita,Texas
+52,Russell,Sykes IV,DT,SO,2,6-3,260,74,Rolesville,North Carolina
+93,Kevin,Hornbeak Jr.,DT,SR,2,6-2,295,71,Toledo,Ohio
+58,Kaleb,Artis,DT,SR,2,6-4,315,69,Westbury,New York
+88,Lamar,Fairfax,DT,FR,2,6-1,270,68,Detroit,Michigan
+33,Curly,Ordonez,LOLB,SR,0,6-1,220,86,Fort Lauderdale,Florida
+36,Wesley,Brown,LOLB,SO,2,6-2,210,65,Decatur,Georgia
+8,Eric,Stuart,MLB,SR,2,6-2,215,75,East Palo Alto,California
+30,Jayvant,Brown,MLB,JR,2,6-0,220,69,Deerfield Beach,Florida
+15,Jordan,Montgomery,MLB,JR,2,6-2,230,67,Philadelphia,Pennsylvania
+43,Aiden,Britton,MLB,SO,2,5-11,215,66,Stroudsburg,Pennsylvania
+40,Brendan,Farhat,MLB,FR,0,6-2,210,66,Ottawa Ontario,Canada
+44,Tyree,Alualu,ROLB,JR,0,6-0,230,68,Wexford,Pennsylvania
+32,Adrian,Laing,CB,SO,2,6-1,180,74,North Bergen,New Jersey
+21,Asa,Locks,CB,JR,2,6-0,185,74,Temple Hills,Maryland
+14,Nakeel,Lawrence,CB,JR,2,6-1,190,69,Pine Bluff,Arkansas
+11,Earl,Kulp,CB,SO,2,6-0,190,68,Canton,Ohio
+35,Dylan,Abram,CB,FR,0,6-0,170,66,Philadelphia,Pennsylvania
+20,Jett,White,CB,FR,2,6-2,175,66,Los Angeles,California
+27,Devontae,Ward-Grant,CB,FR,2,5-11,165,66,Florida City,Florida
+2,Saboor,Karriem,FS,SR,0,6-3,210,82,Newark,New Jersey
+22,Jaeden,Gould,FS,SR,2,6-2,210,75,Somerset,New Jersey
+18,Kolin,Dinkins,FS,SR,2,6-2,200,69,Wexford,Pennsylvania
+19,Josiah,Jackson,FS,SO,2,6-1,195,68,Fairfield,Ohio
+29,Avery,Powell,SS,SR,2,5-10,170,77,East Orange,New Jersey
+24,Jamarcus,Pierre,SS,FR,2,5-10,180,67,Deerfield Beach,Florida
+25,Orel,Gray,SS,JR,2,5-11,195,67,Jacksonville,Florida
+98,Carl,Hardin,K,JR,2,5-9,160,76,Raleigh,North Carolina
+32,Darren,Wu,K,JR,2,5-9,160,68,Medford,New Jersey
+7,Dante,Atton,P,SR,0,6-0,200,73,Melbourne Victoria,Australia

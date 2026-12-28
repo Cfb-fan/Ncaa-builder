@@ -1,0 +1,70 @@
+# Southern Illinois 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,DJ,Williams,QB,SR,0,6-3,218,71,Harvey,Illinois
+7,Jake,Curry,QB,JR,0,5-11,185,64,Edwardsville,Illinois
+17,Owen,Rann,QB,SO,0,6-4,205,59,Harrisburg,Illinois
+8,Chandler,Chapman,HB,SR,0,5-11,210,69,Bay St. Louis,Mississippi
+26,Quade,Chatmon,HB,SO,0,6-0,205,63,Kansas City,Missouri
+4,Edward,Robinson,HB,JR,0,5-11,195,62,Cleveland,Ohio
+24,Lem,Wash,HB,SR,0,5-10,220,60,Wichita,Kansas
+32,Jimmy,Athans,HB,SR,0,5-8,192,59,Lake Geneva,Wisconsin
+10,Tae,Marrero Jr.,WR,SR,0,5-10,187,75,Louisville,Kentucky
+6,Kyle,Thomas,WR,JR,0,6-3,190,74,Richton Park,Illinois
+5,Allen,Middleton,WR,SR,0,5-11,190,69,Mascoutah,Illinois
+11,Markell,Quick,WR,SR,0,5-10,167,66,Charlotte,North Carolina
+14,Traivon,Dyson,WR,SR,0,6-3,175,61,Las Vegas,Nevada
+88,Kam,White,WR,JR,0,6-1,195,61,Huntsville,Alabama
+16,ET,Harris,WR,SO,0,6-3,170,60,Louisville,Kentucky
+18,Blayne,Sisson,WR,SO,0,6-2,190,59,Mount Carmel,Illinois
+9,Aiden,Showers,WR,SO,0,6-3,185,59,Gibsonton,Florida
+47,Miles,Marshall,TE,SR,0,6-5,260,66,Kansas City,Missouri
+87,Karsen,Konkel,TE,SO,0,6-6,235,63,Pinckneyville,Illinois
+89,Aiden,Moriarty,TE,SO,0,6-4,250,61,Plainfield,Illinois
+42,Patrick,Carr,TE,SO,0,6-5,245,61,Louisville,Kentucky
+86,Logan,Minton,TE,SO,0,6-7,240,61,Wildwood,Missouri
+67,Blaine,Halley,LT,JR,0,6-7,300,68,Atlanta,Illinois
+75,Tristan,Cooke-Dennis,LT,SO,0,6-6,315,64,Westfield,Indiana
+63,Kellen,Francis,LG,JR,0,6-5,320,67,Princeville,Illinois
+79,Donte,Green,LG,SO,0,6-4,310,64,Plainfield,Illinois
+60,Luis,Gastelum,C,SR,0,6-3,287,68,Phoenix,Arizona
+71,Ostyn,Friday,C,JR,0,6-2,285,65,Iowa City,Iowa
+68,Derek,Harden Jr.,RG,SR,0,6-3,330,69,Lawrenceville,Georgia
+69,Aidan,Duerig,RG,JR,0,6-6,305,66,Lowell,Indiana
+73,Coleon,Smith,RT,SR,0,6-6,310,69,Romulus,Michigan
+53,Ethan,Goodin,RT,SO,0,6-5,300,65,Evansville,Indiana
+13,Camron,Miller,LE,JR,0,6-3,250,67,Missouri City,Texas
+20,Jake,Parrella,LE,SR,0,6-2,255,64,Cleveland,Ohio
+19,Sam,Farmer,LE,SO,0,6-4,225,61,Richmond,Kentucky
+9,Ibrahim,Sanogo,RE,SR,0,6-2,244,82,Darby Township,Pennsylvania
+3,Lukus,McDaniels,RE,SO,0,6-6,250,64,Louisville,Kentucky
+95,Caillou,Robinson,RE,FR,0,6-2,250,62,Batavia,Ohio
+90,Nate,Tronzo,RE,SO,0,6-4,255,61,Louisville,Kentucky
+94,Amir,Dwight,DT,JR,0,6-1,272,72,Cordele,Georgia
+98,Lance,Bassett,DT,SR,0,6-2,290,70,Lawrence,Kansas
+49,Max,Bremer,DT,JR,0,6-3,260,63,Metropolis,Illinois
+88,Kaden,Lewis,DT,SO,0,6-2,290,61,Louisville,Kentucky
+7,ShuMond,Johnson,DT,SO,0,6-5,310,60,Atlanta,Georgia
+45,Ben,Fiegel,LOLB,JR,0,6-3,230,75,Batavia,Illinois
+34,David,Obadein,LOLB,SO,0,6-2,195,62,Plainfield,Illinois
+46,Andrew,Behm,MLB,SR,0,6-2,230,78,Appleton,Wisconsin
+6,Chris,Presto,MLB,SR,0,6-2,230,68,Palm Beach Gardens,Florida
+44,Miles,Wash,MLB,JR,0,5-11,225,61,Wichita,Kansas
+10,Cole,Lalama,MLB,JR,0,6-1,220,61,Queen Creek,Arizona
+38,Stephen,Green,MLB,JR,0,5-11,200,61,Collinsville,Illinois
+15,Charles,Whelpley,ROLB,SO,0,6-2,230,71,Batavia,Illinois
+35,Alex,Broshears,ROLB,SO,0,5-11,205,62,Evansville,Indiana
+17,Sebastian,Vargas,CB,SR,0,6-1,190,70,Oviedo,Florida
+8,Cameron,Cason,CB,SO,0,6-0,170,68,Atlanta,Georgia
+12,Te'Nerrean,Jackson,CB,JR,0,6-0,180,67,Cleveland,Mississippi
+0,Gavin,Shepard,CB,SO,0,5-11,175,66,Miami Gardens,Florida
+28,Joshua,Newkirk,CB,JR,0,6-3,180,64,Fort Worth,Texas
+2,Naz,Hill,CB,JR,0,6-3,185,64,Kankakee,Illinois
+25,Brandon,Redmond,CB,JR,0,6-1,178,61,Batavia,Illinois
+21,Matthew,McClelland,FS,SR,0,6-2,200,78,Mesa,Arizona
+36,Clayton,Lakatos,FS,SO,0,6-1,190,62,Edwardsville,Illinois
+31,Grant,Thompson,FS,SO,0,6-0,190,60,Atlanta,Georgia
+4,Vinny,Pierre Jr.,SS,SR,0,6-1,200,77,Belle Glade,Florida
+39,Chase,Reynolds,SS,SO,0,5-11,191,60,Collinsville,Illinois
+22,Joshua,Tillman,SS,SO,0,6-4,200,60,Waterford,Michigan
+97,Weston,Schofield,K,FR,0,5-8,155,78,Jefferson City,Missouri
+92,Elijah,Gorman,P,SR,0,5-11,200,63,Kenosha,Wisconsin

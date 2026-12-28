@@ -1,0 +1,75 @@
+# Wisconsin 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Darrion Dupree, Nate Palmer, Bryan Jackson II, Jaylon Domingeaux, Eugene Hilton Jr.
+# PR: Tyrell Henry, Eugene Hilton Jr., Jaylon Domingeaux, Malachi Coleman, Donovan Dunmore
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Colton,Joseph,QB,JR,2,6-2,215,83,Newport Beach,California
+10,Ryan,Hopkins,QB,FR,0,6-3,205,74,Newport Beach,California
+8,Deuce,Adams,QB,SO,2,6-2,207,71,Austin,Texas
+6,Darrion,Dupree,HB,JR,0,5-11,218,81,Chicago,Illinois
+3,Abu,Sama III,HB,SR,0,5-11,214,76,Des Moines,Iowa
+21,Bryan,Jackson II,HB,JR,0,6-2,238,75,McKinney,Texas
+15,Nate,Palmer,HB,SO,2,5-10,205,70,Decatur,Texas
+32,Harrison,Bortolotti,HB,SO,0,5-9,202,70,Whitefish Bay,Wisconsin
+0,Tyrell,Henry,WR,SR,2,6-0,184,78,Roseville,Michigan
+2,Chris,Brooks Jr.,WR,SR,2,6-2,224,76,St. Louis,Missouri
+9,Jaylon,Domingeaux,WR,SR,0,6-3,211,76,Lafayette,Louisiana
+13,Eugene,Hilton Jr.,WR,SO,0,6-2,204,76,Zionsville,Indiana
+16,Malachi,Coleman,WR,JR,2,6-5,205,72,Lincoln,Nebraska
+7,Shamar,Rigby,WR,JR,0,6-4,198,72,St. Petersburg,Florida
+11,Kash,Brock,WR,FR,0,6-3,190,69,Kansas City,Missouri
+12,Zion,Kearney,WR,JR,0,6-3,210,69,Fresno,Texas
+87,Jackson,McGohan,WR,JR,2,6-4,220,69,Miamisburg,Ohio
+89,Jacob,Harris,TE,JR,2,6-6,265,85,Columbus,Ohio
+85,Grant,Stec,TE,SO,2,6-6,258,73,Sleepy Hollow,Illinois
+84,Ryan,Schwendeman,TE,SR,2,6-4,252,71,O'Fallon,Missouri
+17,Nizyi,Davis,TE,FR,2,6-5,237,70,Indianapolis,Indiana
+71,PJ,Wilkins,LT,JR,2,6-6,335,81,Atlanta,Georgia
+72,Lucas,Johansson,LT,JR,2,6-7,323,76,Stockholm,Sweden
+64,Evan,Brown,LT,JR,2,6-4,315,69,Tallahassee,Florida
+78,Colin,Cubberly,LG,SO,2,6-6,325,81,LaGrange,New York
+52,Hardy,Watts,LG,FR,2,6-5,321,74,Boston,Massachusetts
+76,Stylz,Blackmon,C,JR,0,6-4,316,81,Grain Valley,Missouri
+50,Ryan,Cory,C,SO,2,6-4,310,75,Gibsonia,Pennsylvania
+73,Blake,Cherry,RG,SO,0,6-5,310,80,Claremore,Oklahoma
+51,Austin,Kawecki,RG,SR,2,6-4,310,76,Frisco,Texas
+70,Barrett,Nelson,RG,SR,2,6-6,308,73,Stoughton,Wisconsin
+75,Emerson,Mandell,RT,SO,2,6-5,325,81,Moundsview,Minnesota
+77,Peyton,Lange,RT,JR,2,6-9,345,76,Minneapolis,Minnesota
+55,Kevin,Heywood,RT,SO,2,6-9,320,68,Limerick,Pennsylvania
+7,Tyreese,Fearbry,LE,SR,2,6-4,255,81,Pittsburgh,Pennsylvania
+0,Justus,Boone,LE,SR,2,6-5,278,75,Sumter,South Carolina
+77,Will,McDonald,LE,JR,2,6-4,270,72,Houlton,Wisconsin
+15,Sebastian,Cheeks,RE,SR,2,6-3,243,89,Skokie,Illinois
+12,Nicolas,Clayton,RE,SO,0,6-5,247,76,Gainesville,Florida
+51,Micheal,Garner,RE,SR,0,6-7,315,72,Chicago Heights,Illinois
+30,Charles,Perkins,DT,SR,2,6-2,333,81,Memphis,Tennessee
+91,Hammond,Russell IV,DT,SR,2,6-4,320,81,Columbus,Ohio
+97,Junior,Poyser,DT,JR,2,6-2,331,77,Brampton Ontario,Canada
+92,Nolan,Vils,DT,JR,2,6-2,305,77,Prairie Du Sac,Wisconsin
+76,Dillan,Johnson,DT,JR,0,6-2,315,72,Plainfield,Illinois
+8,Mason,Posa,LOLB,SO,0,6-3,235,90,Albuquerque,New Mexico
+59,Aaron,Witt,LOLB,SR,2,6-6,241,72,Winona,Minnesota
+44,Cooper,Catalano,MLB,SO,0,6-1,232,93,Richfield,Wisconsin
+28,Jon Jon,Kamara,MLB,SO,2,6-4,243,74,Goodyear,Arizona
+43,Taylor,Schaefer,MLB,JR,0,6-3,242,71,Sturgeon Bay,Wisconsin
+55,Drew,Braam,MLB,SO,2,6-1,230,70,Oak Creek,Wisconsin
+23,Landon,Gauthier,MLB,SO,2,6-3,237,70,Green Bay,Wisconsin
+19,Thomas,Heiberger,ROLB,SO,2,6-4,230,74,Sioux Falls,South Dakota
+5,Bryce,West,CB,SO,2,5-11,200,80,Cleveland,Ohio
+24,Jai'mier,Scott,CB,FR,2,6-1,192,79,Mt. Healthy,Ohio
+18,Donovan,Dunmore,CB,FR,0,6-1,202,78,Clovis,California
+2,Javan,Robinson,CB,SR,2,5-11,184,78,Orlando,Florida
+1,Eric,Fletcher Jr.,CB,SO,2,6-1,193,76,Fort Myers,Florida
+27,Raphael,Dunn,CB,SO,2,6-4,220,74,Lawrenceville,New Jersey
+3,Cai,Bates,CB,SO,2,6-3,200,70,West Orlando,Florida
+29,Matthew,Jung,FS,SR,2,6-3,213,85,Neenah,Wisconsin
+21,Cairo,Skanes,FS,SO,0,6-2,195,79,Asheville,North Carolina
+16,Grant,Dean,FS,SO,0,6-1,200,73,Neenah,Wisconsin
+4,Marvin,Burks Jr.,SS,SR,0,6-2,210,81,St. Louis,Missouri
+13,Matthew,Traynor,SS,JR,2,6-2,211,75,Marietta,Georgia
+11,Carson,Van Dinter,SS,SO,2,6-2,207,71,Kaukauna,Wisconsin
+97,Gavin,Lahm,K,SR,2,6-1,218,86,Kaukauna,Wisconsin
+94,Brady,Melum,K,FR,0,6-0,221,72,Sun Prairie,Wisconsin
+91,Sean,West,P,SO,2,6-2,205,79,Mequon,Wisconsin

@@ -1,0 +1,75 @@
+# Bowling Green 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jahai Johnson, Nakai Amachree, Leo Kemp, Nick Sowell, Winn Sharp
+# PR: Brennan Ridley, Jahai Johnson, Nick Sowell, Winn Sharp, Pauly Sadler
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+16,Austin,Novosad,QB,JR,2,6-3,203,72,Dripping Springs,Texas
+17,Jay,Kastantin,QB,JR,2,6-4,235,71,Needham,Massachusetts
+10,Hunter,Najm,QB,SO,2,6-1,190,67,Aliso Viejo,California
+2,Nakai,Amachree,HB,SO,2,5-10,195,73,Haslett,Michigan
+44,Leo,Kemp,HB,SR,0,5-11,239,73,Paso Robles,California
+4,Ke'Marion,Baldwin,HB,JR,2,5-9,205,68,St. Pauls,North Carolina
+1,Austyn,Dendy,HB,SO,2,6-1,230,68,Pine Bluff,Arkansas
+33,Tristin,Blackmon,HB,FR,0,6-1,220,65,Prattville,Alabama
+3,Trey,Johnson,WR,SR,2,6-0,200,69,Frankfort,Illinois
+5,Brennan,Ridley,WR,JR,0,5-11,177,69,Richmond,Virginia
+9,Nick,Sowell,WR,SR,2,6-5,205,69,Irmo,South Carolina
+18,Winn,Sharp,WR,SO,2,6-5,200,68,Whitehouse,Ohio
+14,Pauly,Sadler,WR,FR,0,6-1,190,65,Cleveland,Ohio
+19,Joseph,Saffold,WR,FR,0,6-1,185,65,Cleveland,Ohio
+25,Cade,Brooks,WR,FR,0,5-11,190,65,Portland,Tennessee
+11,Austin,Clay,WR,SO,2,6-0,175,65,Cleveland,Ohio
+6,Isaiah,Dawson,WR,SO,0,5-8,192,65,Garner,North Carolina
+8,Eli,Jacon-Duffy,TE,SO,2,6-4,245,82,Pleasant Plain,Ohio
+0,Jeremiah,Scoby,TE,SO,0,6-3,218,82,Dickinson,Texas
+89,Blane,Cleaver,TE,SR,2,6-2,235,65,Berwick,Pennsylvania
+47,Kentrell,White,TE,FR,0,6-4,215,65,Atlanta,Georgia
+88,Carsen,Melvin,TE,FR,2,6-3,225,65,Westfield,Indiana
+65,Gabe,Funk,LT,SO,2,6-6,320,73,Xenia,Ohio
+71,Travis,Robertson,LT,FR,0,6-7,310,65,Farmington Hills,Michigan
+64,MJ,Dillard,LT,SO,2,6-5,280,65,Buford,Georgia
+54,Brody,Bolyn,LG,JR,2,6-3,310,74,Uniondale,Indiana
+53,Masyn,Zahursky,LG,FR,2,6-4,305,66,Berea,Ohio
+66,Zane,Panchula,LG,FR,2,6-5,305,66,Rockford,Michigan
+78,Alexis,Sanchez,C,SR,0,6-3,335,74,Glendale,Arizona
+76,Theo,Andall,C,FR,0,6-3,295,65,London United Kingdom,-
+70,Alex,Harris,RG,SO,2,6-5,320,73,Cleveland,Ohio
+73,Caden,Campbell,RG,SO,2,6-4,295,67,Rochester,Michigan
+77,James,Thomas Jr.,RT,JR,2,6-5,295,74,Fairfield,Ohio
+50,Vincent,Giordano,RT,FR,2,6-5,310,66,West Chester,Ohio
+75,Maddux,Murphy,RT,FR,0,6-6,310,65,St. Joseph,Michigan
+4,Kade,Kostus,LE,SR,2,6-2,265,74,Rockford,Michigan
+52,Elijah,Durham-Smith,LE,FR,0,6-2,250,65,Pickerington,Ohio
+56,John,Baker IV,LE,FR,2,6-5,210,65,Clinton Township,Michigan
+23,Myles,Bradley,RE,SR,2,6-0,230,86,Mansfield,Ohio
+48,Quentin,Lewis,RE,FR,2,6-2,240,65,Snellville,Georgia
+17,Jaimion,Olverson,RE,FR,2,6-3,280,65,Cincinnati,Ohio
+5,Eriq,George,DT,SR,0,6-3,300,86,Nashville,Tennessee
+88,Selah,Brown,DT,SR,2,6-2,295,73,Louisville,Kentucky
+54,Dior,Garner,DT,FR,2,6-3,285,67,Canton,Ohio
+95,Jonathan,Hendrix,DT,FR,0,6-2,285,65,Mason,Ohio
+90,Bryce,Brewster,DT,FR,0,6-3,245,65,Cincinnati,Ohio
+8,Cashmire,Lewis,LOLB,FR,2,6-4,215,76,Hartford,Connecticut
+3,Dorian,Pringle,MLB,SO,2,6-0,225,86,Massillon,Ohio
+10,Andrew,Hines III,MLB,SO,2,6-1,230,67,Alpharetta,Georgia
+30,Caden,Carter,MLB,FR,0,6-1,215,65,Norton,Ohio
+20,Darian,Hawkins,MLB,FR,0,6-4,217,65,Culver City,California
+36,Jabari,Mitchell,MLB,JR,2,6-3,225,65,Reynoldsburg,Ohio
+6,Sanders,Ellis,ROLB,JR,0,6-2,250,73,Nashville,Tennessee
+1,Drey,Braxton,CB,JR,0,5-10,175,76,Highland Springs,Virginia
+26,Josira,Andrews,CB,SO,2,5-10,180,75,Brooklyn,New York
+18,Nick,Sawyer,CB,SR,2,5-11,178,73,Harvest,Alabama
+14,JayT,Jackson,CB,SR,2,6-1,179,67,Columbus,Georgia
+37,Garrison,Blair,CB,SO,2,5-10,185,66,Carrollton,Texas
+24,DeVenchi,Arnold II,CB,FR,2,6-1,190,65,District Heights,Maryland
+21,Cedarius,Christian,CB,FR,0,6-1,190,65,Dundee,Florida
+0,Kal-El,Pascal,FS,JR,0,6-0,190,86,Miami,Florida
+19,Jahai,Johnson,FS,FR,2,6-1,200,65,Piscataway,New Jersey
+11,Armahn,Hale,FS,SR,2,5-11,213,65,Akron,Ohio
+9,Preston,EstoEsta,SS,SO,0,6-1,190,72,Mason,Ohio
+15,D'kyah,Banks,SS,SO,2,6-5,185,69,Atlanta,Georgia
+22,Julian,Holt,SS,FR,0,6-1,200,65,Jacksonville,Florida
+12,Travis,Kenner,K,JR,2,5-10,178,74,Temperance,Michigan
+27,Treyton,McKee,K,FR,2,5-11,192,68,Lancaster,Ohio
+30,Ryan,Kingston,P,SR,2,6-6,220,72,South Bend,Indiana

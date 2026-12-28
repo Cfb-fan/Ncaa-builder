@@ -1,0 +1,70 @@
+# Bucknell 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Emmett,Dowling,QB,FR,0,6-0,185,61,Chicago,Illinois
+4,Christopher,Dietrich,QB,JR,0,6-4,210,63,Sparta,New Jersey
+9,Nicholas,Penuvchev,QB,SO,0,6-3,215,56,Toronto,Canada
+26,Michael,Cadden,HB,JR,0,5-10,190,66,Phoenixville,Pennsylvania
+27,Jack,Sullivan,HB,SO,0,5-11,185,59,Newburyport,Massachusetts
+5,Ty,Stauffer,HB,JR,0,5-10,202,57,Danville,Pennsylvania
+28,Anthony,DiLascio,HB,SR,0,5-11,195,56,Hasbrouck Heights,New Jersey
+33,Will,Freeman,HB,FR,0,6-0,205,55,Washington,Illinois
+84,Sam,Milligan,WR,SR,0,6-3,220,73,Swarthmore,Pennsylvania
+16,Owen,Garwood,WR,SR,0,6-2,193,62,Ambler,Pennsylvania
+21,TJ,Cadden,WR,SR,0,6-0,195,62,Phoenixville,Pennsylvania
+15,Jackson,Nowinski,WR,JR,0,6-0,170,58,Arlington,Virginia
+13,JJ,Gomez,WR,SO,0,5-8,170,57,Miami,Florida
+6,Jerry,Harrison,WR,FR,0,5-11,178,57,Sterling,Virginia
+8,Jack,McGill,WR,SR,0,6-1,205,57,Mamaroneck,New York
+83,Kaleb,Lampkins,WR,SO,0,5-9,175,57,Jacksonville,Florida
+80,Matthew,Giannantonio,WR,FR,0,6-1,192,57,Plain City,Ohio
+81,Jack,Squicciarini,TE,JR,0,6-4,234,61,Long Beach,California
+85,Tom,Arth,TE,FR,0,6-3,200,59,Cleveland,Ohio
+89,Chad,Martin,TE,FR,0,6-3,225,59,Lewisburg,Pennsylvania
+44,Caden,Allard,TE,JR,0,6-3,215,59,San Jose,California
+88,Will,Rich,TE,SO,0,6-3,225,58,Lexington,Kentucky
+56,Mark,Mulhern,LT,SR,0,6-6,331,68,Chicago,Illinois
+77,Danny,Aselton,LT,SO,0,6-4,285,60,Phoenixville,Pennsylvania
+50,Andrew,Erby,LG,JR,0,6-3,290,63,Harrisburg,Pennsylvania
+65,Georges,Monga Mande,LG,SO,0,6-3,310,61,Clarksburg,Maryland
+53,Tim,Andersen,C,SR,0,6-2,295,65,Madison,New Jersey
+54,Jake,Kiernan,C,JR,0,6-1,270,61,Greenwich,Connecticut
+74,Reuben,Logan,RG,JR,0,6-3,271,62,Wichita,Kansas
+55,Kulin,Ogelle,RG,SO,0,6-3,305,61,Highland,New York
+66,Herschel,Johal,RT,JR,0,6-4,296,63,Vancouver,Canada
+76,Shane,Toolan,RT,SO,0,6-4,285,60,Philadelphia,Pennsylvania
+35,Charlie,Meehleib,LE,JR,0,6-4,232,61,Elizabeth,Pennsylvania
+94,Francesco,Muscatello,LE,SO,0,6-2,240,58,Venetia,Pennsylvania
+90,Matti,Kruger,LE,SO,0,6-3,240,57,Berlin,-
+12,Jack,Inserra,RE,SR,0,6-2,235,72,Saddle River,New Jersey
+97,Peter,Lagemann,RE,SO,0,6-4,260,60,Glen Rock,New Jersey
+93,Liam,Rooney,RE,SO,0,6-4,255,57,Western Springs,Illinois
+92,Jason,Morbitzer,DT,SO,0,5-11,295,65,Hilliard,Ohio
+73,Calogero,LoGrasso,DT,SR,0,6-2,315,65,Lynnfield,Massachusetts
+99,Thomas,Gerke,DT,SO,0,6-2,285,60,Cincinnati,Ohio
+23,Nick,Hoying,LOLB,SR,0,6-0,207,67,Kings Mills,Ohio
+22,Logan,Busson,LOLB,SO,0,6-2,215,62,Lexington,Kentucky
+10,Brandon,Biagiarelli,MLB,JR,0,6-3,226,75,Pittsburgh,Pennsylvania
+91,Kato,Meissner,MLB,SO,0,6-2,240,64,South Lebanon,Ohio
+1,Ayden,Murray,MLB,JR,0,5-11,185,60,Shaker Heights,Ohio
+15,Carter,Enyard,MLB,JR,0,6-2,230,60,St. Louis,Missouri
+40,Cameron,Thomas,MLB,FR,0,6-1,205,59,West Hartford,Connecticut
+31,Michael,Bartasius,MLB,FR,0,6-2,200,58,Medford,New Jersey
+4,Deuce,Geter,ROLB,SR,0,6-1,214,67,Ashburn,Virginia
+46,Shane,Hulmes,ROLB,FR,0,6-1,215,62,Kutztown,Pennsylvania
+19,England,Allen,CB,SR,0,5-10,180,68,Monclova,Ohio
+2,Takai,Whitmore,CB,SR,0,5-11,180,65,Boston,Massachusetts
+26,Langston,Blair,CB,FR,0,5-10,175,62,Washington,District of Columbia
+3,Colton,Davis,CB,SO,0,5-10,170,61,Palmetto,Florida
+21,Chris,Flowers,CB,JR,0,6-0,180,59,Milwaukee,Wisconsin
+24,Rostand,Olama,CB,JR,0,6-3,202,58,Yaounde,-
+13,Tristano,Menconi,CB,JR,0,5-8,175,58,Frederick,Maryland
+37,Zachary,Corna,FS,SO,0,6-0,195,70,Columbus,Ohio
+41,James,Schlendorf,FS,SO,0,6-0,170,63,Salt Lake City,Utah
+38,Brad,Gerken,FS,SR,0,5-11,210,60,San Clemente,California
+20,Charlie,McIntyre,FS,SR,0,6-0,200,58,Wyomissing,Pennsylvania
+14,Lucas,Rost,SS,FR,0,5-11,185,69,Venetia,Pennsylvania
+42,Nate,Olson,SS,FR,0,6-2,190,60,Holliston,Massachusetts
+34,Darius,Day,SS,JR,0,5-11,185,59,Wayland,Massachusetts
+33,Michael,Crabtree,SS,SR,0,5-10,185,58,Winhall,Vermont
+45,Cooper,Bolton,K,SO,0,6-3,170,62,West Roxbury,Massachusetts
+17,Juan,Garanton,P,JR,0,5-11,170,62,Tampa,Florida

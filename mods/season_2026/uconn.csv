@@ -1,0 +1,75 @@
+# UConn 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-24). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Ky Wilson, Cyncir Bowers, JD Willoughby, Julian Allen, Ryder Treadway
+# PR: Julian Allen, Ky Wilson, Raymond Liggins III, Ryder Treadway, Cam Abshire
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Kalieb,Osborne,QB,SO,2,6-4,218,83,Pontiac,Michigan
+12,Tucker,McDonald,QB,JR,2,6-2,210,69,Holden,Massachusetts
+4,Jake,Merklinger,QB,SO,2,6-3,215,66,Savannah,Georgia
+23,Cyncir,Bowers,HB,JR,0,5-9,195,81,Harrisburg,Pennsylvania
+3,Kenji,Christian,HB,SR,2,6-1,205,74,Birmingham,Alabama
+6,Trey,Cornist,HB,JR,2,5-11,225,70,Cincinnati,Ohio
+24,Dashun,Reeder,HB,SO,2,6-0,196,67,Greenville,South Carolina
+22,Jaden,Hart,HB,JR,0,5-10,212,66,Michigan City,Indiana
+5,Shamar,Porter,WR,JR,2,6-3,210,75,Nashville,Tennessee
+2,JD,Willoughby,WR,JR,2,6-0,208,73,Fairburn,Georgia
+11,Ryder,Treadway,WR,SO,0,6-3,197,73,Frisco,Texas
+9,Julian,Allen,WR,JR,2,5-11,194,71,St. Petersburg,Florida
+14,Cam,Abshire,WR,SR,2,6-2,189,69,Roanoke,Virginia
+0,Ky,Wilson,WR,SR,0,5-8,181,69,Farrell,Pennsylvania
+19,Javon,Brown,WR,SO,2,6-4,204,68,Williston,Florida
+21,Raymond,Liggins III,WR,FR,0,5-9,162,66,Chicago,Illinois
+82,Logan,Burbank,WR,FR,0,6-0,173,66,Middletown,New Jersey
+83,Xavier,Watson,TE,FR,2,6-4,243,72,Waverly,New York
+80,Alex,Godavitarne,TE,SR,2,6-4,248,69,Washington,District of Columbia
+86,Matt,Ragan,TE,SR,2,6-5,247,69,Westboro,Massachusetts
+89,Jackson,Mangham,TE,FR,0,6-7,244,67,Columbus,Ohio
+78,Isiah,Switzer,LT,FR,2,6-5,295,75,Cleveland,Ohio
+67,Hannes,Hammer,LT,JR,2,6-7,310,71,Cologne,Germany
+76,Dominic,Rivera,LT,JR,2,6-8,328,66,Olmsted Falls,Ohio
+55,Fred,Johnson,LG,SO,2,6-4,292,76,Cleveland,Ohio
+73,Raphael,Greene-Nyarko,LG,FR,2,6-5,335,69,Cincinnati,Ohio
+52,Deron,McLaughlin,C,SO,2,6-3,291,76,Park Ridge,New Jersey
+58,Terrence,Moore,C,SR,2,6-5,310,71,Massillon,Ohio
+69,Ty,Chan,RG,SR,2,6-5,320,77,Lowell,Massachusetts
+62,Ben,Mulholland,RG,SO,2,6-4,325,70,Cypress,Texas
+79,Christian,Richter,RT,SR,2,6-6,315,77,Baltimore,Maryland
+77,Mason,Howard,RT,SR,2,6-7,302,71,Moseley,Virginia
+60,Nate,Benedict,RT,FR,0,5-10,200,65,Madison,Alabama
+52,Joshua,Mickens,LE,JR,2,6-3,255,80,Indianapolis,Indiana
+9,Zakaih,Saez,LE,JR,2,6-4,255,71,Lake Worth,Florida
+17,Shamar,Pressley,LE,SO,2,6-5,275,71,Detroit,Michigan
+15,Anas,Luqman,RE,SR,2,6-3,255,77,Cincinnati,Ohio
+97,Chamberlain,Campbell,RE,JR,2,6-6,256,70,St. Petersburg,Florida
+94,Matt,Hoffman,RE,SR,2,6-4,260,67,Wyncote,Pennsylvania
+2,Tahjae,Mullix,DT,SR,2,6-1,285,78,Covington,Georgia
+3,Esean,Carter,DT,SR,2,6-3,292,76,Detroit,Michigan
+14,Desmond,Aladuge,DT,JR,2,6-4,290,72,Milford,Delaware
+95,Melvin,Hills III,DT,SO,2,6-3,292,72,New Iberia,Louisiana
+55,Andrew,Laurich,DT,JR,2,6-3,290,67,Yorkville,Illinois
+37,Hayden,Pegg,LOLB,JR,2,6-3,211,86,Malvern,Pennsylvania
+5,Rickey,Williams,LOLB,SO,2,6-1,234,71,Akron,Ohio
+0,K'Von,Sherman,MLB,SR,0,6-3,240,86,Pearland,Texas
+20,Luke,Murphy,MLB,SR,2,6-2,237,70,Massillon,Ohio
+27,Terris,Dudley,MLB,FR,2,6-3,221,66,Hilliard,Ohio
+19,Ethan,Hogg,MLB,SO,2,6-3,233,66,Glenview,Illinois
+30,Charles,Johnson,MLB,FR,2,5-11,211,66,King George,Virginia
+44,John,Lista,ROLB,SR,2,6-1,223,85,Fair Haven,New Jersey
+18,Kylish,Hicks,ROLB,SR,2,6-0,211,67,Pikesville,Maryland
+7,Ty,McKinstry,CB,JR,0,5-9,185,75,Atlanta,Georgia
+13,Jayden,Price,CB,FR,2,6-4,207,75,Seven Fields,Pennsylvania
+24,Zion,Paret,CB,SO,0,5-9,175,73,Miami,Florida
+6,Renick,Dorilas,CB,FR,2,5-10,175,71,Newark,New Jersey
+29,Jalen,Brown,CB,SO,0,5-11,174,69,Orlando,Florida
+16,Moussa,Kane,CB,JR,2,6-1,197,67,Harlem,New York
+26,Shmar,Akande,CB,FR,0,6-1,172,66,Pembroke Pines,Florida
+22,Jalil,Martin,FS,SR,2,6-1,205,76,Chicago,Illinois
+10,Jayden,Davis,FS,SR,2,6-0,205,75,Fresno,California
+21,Tracy,Revels,FS,JR,2,6-0,190,70,Texarkana,Texas
+12,Saxton,Suchanic,SS,FR,2,6-3,204,75,York,Pennsylvania
+4,Braedyn,Moore,SS,JR,2,6-1,211,73,Hamilton,Ohio
+23,Steve,Miller,SS,FR,2,6-2,205,68,Greensboro,Georgia
+89,Mike,Baker,K,SO,2,5-9,183,72,Wilmette,Illinois
+98,Jack,O'Connor,K,FR,0,6-0,177,69,Elmhurst,Illinois
+49,Tommy,Warner,P,SO,0,6-3,199,74,Melbourne Victoria,Australia

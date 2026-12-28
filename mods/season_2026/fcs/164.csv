@@ -1,0 +1,70 @@
+# Central Arkansas 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Donovyn,Omolo,QB,SO,0,6-2,215,68,Conway,Arkansas
+18,Tyler,Dudden,QB,SO,0,6-4,205,59,Rancho Cucamonga,California
+13,Maddox,Berry,QB,FR,0,6-3,190,59,Morrilton,Arkansas
+9,Jalen,Washington,HB,SO,0,5-8,200,75,Houston,Mississippi
+36,Enoch,Assan,HB,FR,0,5-8,200,62,Greenbrier,Arkansas
+2,Cameron,Young,HB,SR,0,5-11,210,61,West Point,Mississippi
+5,James,Jointer,HB,SR,0,6-1,220,60,Little Rock,Arkansas
+29,Chapman,McKown,HB,JR,0,5-7,190,60,Norman,Oklahoma
+8,Dakarai,Anderson,WR,SO,0,5-9,190,71,Perry,Georgia
+11,Tyrell,Pollard,WR,SR,0,6-2,200,69,Hattiesburg,Mississippi
+0,Arlie,Lee,WR,SR,0,6-2,210,67,Stuttgart,Arkansas
+7,Ty,Durham,WR,JR,0,5-11,185,64,Bentonville,Arkansas
+4,Triston,Edwards,WR,SR,0,5-11,195,60,Red Oak,Texas
+85,Sam,Driggers,WR,SR,0,5-11,200,60,Medina,Tennessee
+1,Manny,Smith,WR,SR,0,5-7,175,60,Conway,Arkansas
+15,Nate,Spillman,WR,JR,0,6-2,205,59,Nashville,Tennessee
+81,Camron,Massey,WR,SO,0,6-0,195,59,Fort Smith,Arkansas
+6,Kealen,Juniel,TE,FR,0,6-4,250,64,Malvern,Arkansas
+19,Que,Tillman,TE,SO,0,6-0,235,61,West Point,Mississippi
+33,JT,Layton,TE,SO,0,6-3,235,61,Oak Grove,Louisiana
+45,Gage,Galbreath,TE,SO,0,6-3,250,61,Peoria,Arizona
+47,Noah,Butler,TE,FR,0,6-6,255,61,North Little Rock,Arkansas
+84,Dre,Walker,TE,FR,0,6-3,230,61,Alamo,Tennessee
+66,Chaylin,Peine,LT,SR,0,6-5,305,70,Garnett,Kansas
+75,Abrum,Lewis,LT,SO,0,6-5,320,65,Covington,Louisiana
+71,Bennett,Ringleb,LG,JR,0,6-4,300,66,Tulsa,Oklahoma
+54,Joey,Su'a,LG,JR,0,6-4,300,65,Bentonville,Arkansas
+52,Senon,Chapple,C,SR,0,6-0,295,68,Fort Worth,Texas
+60,Joey,Dickson,C,JR,0,6-3,300,65,McKinney,Texas
+55,Landon,Bridges,RG,SR,0,6-3,300,68,Flowood,Mississippi
+70,Leroy,Woolridge III,RG,SO,0,6-3,300,63,Cedar Hill,Texas
+72,LaJuan,Owens,RT,JR,0,6-4,335,67,Fort Worth,Texas
+74,Drayton,Knoll,RT,SO,0,6-4,310,64,Holcomb,Kansas
+0,Kaydin,Thomas,LE,JR,0,6-5,255,71,Apex,North Carolina
+10,Samuel,Horton,LE,SR,0,6-3,240,68,Gadsden,Alabama
+19,Darian,Slaughter,LE,SO,0,6-2,255,60,Pittsburgh,Pennsylvania
+8,Jakobe,Shell,RE,SR,0,6-2,255,73,Forrest City,Arkansas
+30,Deorius,Cobbs,RE,SR,0,6-3,240,68,Jacksonville,Arkansas
+99,Carmilo,Allen,RE,FR,0,6-3,245,67,Fordyce,Arkansas
+11,Trevion,Traylor,DT,JR,0,6-0,280,77,Russellville,Arkansas
+48,Reid,Jones,DT,FR,0,6-3,300,68,Tulsa,Oklahoma
+90,Jaylyn,Spencer,DT,SR,0,6-1,290,62,Hattiesburg,Mississippi
+94,Joseph,Washington,DT,FR,0,6-3,280,61,Conway,Arkansas
+97,Austin,Young,DT,SO,0,6-4,305,61,Metairie,Louisiana
+91,Jabreal,Woodall,DT,SR,0,6-1,270,61,Clinton,Mississippi
+51,Kyle,Vocque,LOLB,FR,0,6-0,220,66,Bauxite,Arkansas
+7,Jhace,Mallard,LOLB,SR,0,6-0,210,61,West Point,Mississippi
+34,Ashtyn,Williams,MLB,JR,0,6-0,220,78,Little Rock,Arkansas
+17,Jacorey,Jones,MLB,SR,0,6-1,220,62,Cleveland,Mississippi
+44,Cash,Archer,MLB,SO,0,6-2,220,61,Greenwood,Arkansas
+57,Stephen,Dicus,MLB,FR,0,5-10,205,60,North Little Rock,Arkansas
+28,Sam,Jackson,ROLB,SR,0,6-1,215,64,Summit,Mississippi
+9,Collin,Dunn,ROLB,SR,0,6-1,215,61,Tuscaloosa,Alabama
+5,Marcus,Washington,CB,SR,0,5-11,185,73,D'Iberville,Mississippi
+14,DaMari,Smith,CB,SR,0,6-0,180,67,Fort Smith,Arkansas
+2,Nylan,Harper,CB,SR,0,5-10,180,62,Pascagoula,Mississippi
+22,Michael,Hayes,CB,SO,0,5-9,180,60,Little Rock,Arkansas
+1,Tae,Bulock,FS,JR,0,6-2,210,75,Choctaw,Oklahoma
+21,Bryson,Adamoh,FS,FR,0,5-11,190,70,Bryant,Arkansas
+16,Cam,Hill,FS,JR,0,6-2,195,64,Farmerville,Louisiana
+4,Quentin,McDowell,FS,JR,0,5-11,195,63,Waco,Texas
+24,Roman,Hardin,FS,JR,0,5-10,190,62,Mission Viejo,California
+6,Jacob,Sekiyoba,SS,JR,0,6-0,195,72,Inglewood,California
+3,Sir,Johnson,SS,FR,0,6-1,190,68,Tyler,Texas
+12,Gabe,Bonner,SS,SR,0,6-0,195,63,Little Rock,Arkansas
+35,DeMardrick,Blunt,SS,JR,0,6-2,200,62,Monroe,Louisiana
+46,Caleb,Jones,K,SO,0,5-11,170,70,Texarkana,Texas
+37,Wyatt,Salter,P,JR,0,5-11,180,70,Brandon,Mississippi

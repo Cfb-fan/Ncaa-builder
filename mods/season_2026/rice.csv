@@ -1,0 +1,75 @@
+# Rice 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Max Mosey, Caden VerMaas, Jordan Clark, Chris Bruce, Bailey Fletcher
+# PR: Max Mosey, Jordan Clark, Chris Bruce, Bailey Fletcher, Jerrick Harper
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,Gael,Ochoa,QB,SO,2,6-1,197,75,El Paso,Texas
+15,Patrick,Crayton Jr.,QB,FR,2,6-0,201,68,Lewisville,Texas
+2,Lucas,Scheerhorn,QB,SO,2,6-0,200,65,Spring,Texas
+26,Tyvonn,Byars,HB,SO,0,5-10,217,74,Montgomery,Texas
+28,D'Andre,Hardeman Jr.,HB,SO,0,5-8,197,72,Houston,Texas
+8,Colin,Leahey,HB,FR,2,6-0,192,66,Magnolia,Texas
+27,Dionne,Sims,HB,FR,0,5-10,160,66,Humble,Texas
+30,Carson,Morgan,HB,JR,2,6-0,215,65,Bentonville,Arkansas
+11,Jacurri,Brown,WR,SR,2,6-4,227,70,Valdosta,Georgia
+5,Davis,Lane,WR,SR,2,6-1,201,70,Lynchburg,Virginia
+13,Max,Mosey,WR,SR,2,6-0,200,70,Harrisburg,Pennsylvania
+19,Jordan,Clark,WR,FR,2,5-10,187,69,Manor,Texas
+23,Chris,Bruce,WR,JR,2,6-3,201,66,Buda,Texas
+0,Payton,Matthews,WR,SO,0,5-11,185,66,San Antonio,Texas
+7,Barry,Jackson Jr.,WR,JR,2,5-11,198,65,Ellenwood,Georgia
+22,Michael,Sifford,WR,FR,0,5-11,164,65,Newton,North Carolina
+81,Braylen,Walker,WR,SR,2,5-10,181,65,Sulphur,Louisiana
+9,Preston,Zinter,TE,JR,2,6-3,254,71,North Andover,Massachusetts
+84,Will,Swartz,TE,FR,2,6-2,255,66,Huffman,Texas
+82,Colten,Cole,TE,FR,0,6-3,242,66,Sulphur,Oklahoma
+87,Jackson,DeAtley,TE,FR,0,6-1,258,66,Lake Jackson,Texas
+86,James,Falk,TE,JR,2,6-6,250,66,Springfield,Pennsylvania
+25,Rhys,Phillips,TE,SO,2,6-2,234,66,Katy,Texas
+17,Jake,Renda,TE,SR,2,6-5,225,66,Princeton,New Jersey
+58,Peyton,Farmer,LT,JR,2,6-6,300,75,Fresno,Texas
+73,Justin,Michaelis,LT,FR,2,6-3,321,67,Park City,Utah
+62,Cullen,Witt,LT,SO,2,6-2,291,67,Houston,Texas
+50,Patrick,Valent,LG,JR,2,6-2,330,82,Warren,Ohio
+60,Leo,Bluhm,LG,SR,2,6-4,315,69,St. Paul,Minnesota
+56,Nate,Bledsoe,C,JR,2,6-2,315,75,Collierville,Tennessee
+68,Scott,Becker,C,SR,2,6-2,309,69,Briarcliff Manor,New York
+59,Colter,Alberding,RG,FR,2,6-2,315,73,Allen,Texas
+71,Cole,Principe,RG,SO,0,6-3,310,68,Brea,California
+53,Luke,Miller,RT,SO,2,6-3,304,74,Round Rock,Texas
+67,Luke,Needham,RT,JR,2,6-3,320,69,Germantown,Tennessee
+78,Erben,Birkhoff,RT,FR,2,6-3,321,65,Katy,Texas
+8,Joseph,Mutombo,LE,JR,2,6-5,271,74,Fort Worth,Texas
+16,Chibby,Nwajuaku,LE,SR,2,6-2,246,69,Cypress,Texas
+98,Robert,Rooks,LE,FR,2,6-1,291,66,Petaluma,California
+56,Seth,Clarke,RE,FR,0,6-0,215,71,Lawrence,New Jersey
+13,Tariq,May,RE,SR,2,6-2,244,68,Baltimore,Maryland
+96,Dillan,Botts,DT,SR,0,6-1,286,74,Houston,Texas
+57,Aquantis,Clemmons,DT,JR,2,5-10,286,74,Columbus,Georgia
+94,Braden,Bays,DT,FR,2,6-1,269,74,Boerne,Texas
+15,Matthew,Aribisala,DT,SR,2,6-2,308,68,Cedar Hill,Texas
+92,Luca,Akirtava,DT,FR,2,6-1,267,66,Frisco,Texas
+54,Austin,Harnetiaux,LOLB,SR,2,6-2,228,78,Seattle,Washington
+33,Stone,Combs,MLB,SR,2,6-1,227,75,Park City,Utah
+2,Jo,Chavez,MLB,JR,0,6-0,194,74,Folsom,California
+44,Cooper,King,MLB,JR,2,5-10,211,69,Houston,Texas
+34,Kaleb,Blanton,MLB,SO,2,6-1,226,65,Manvel,Texas
+40,Jayden,Cupitt,MLB,FR,0,6-0,224,65,Mansfield,Texas
+14,Beau,Barton,ROLB,JR,2,6-2,205,68,Van,Texas
+12,Jamir,Benjamin,CB,SO,2,5-10,185,77,Lansing,Michigan
+10,Kyren,Condoll,CB,SO,2,6-1,186,73,Fontana,California
+20,Bailey,Fletcher,CB,SO,2,5-11,190,73,San Antonio,Texas
+5,Jerrick,Harper,CB,SR,0,6-0,191,68,Silsbee,Texas
+35,Elijah,Brown,CB,FR,0,5-10,165,65,Baytown,Texas
+1,Zach,Cody,CB,SO,2,5-11,172,65,Coppell,Texas
+24,Jordan,Mitchell,CB,FR,0,5-10,165,65,Missouri City,Texas
+7,AJ,Brown,FS,SR,2,6-0,188,80,Marietta,Georgia
+0,Daveon,Hook,FS,SR,2,6-1,190,68,Cibolo,Texas
+25,Caden,VerMaas,FS,FR,2,5-11,190,66,Omaha,Nebraska
+3,Koa,Akui,SS,SR,2,5-10,193,86,Hilo,Hawaii
+18,Ahran,Ogbor,SS,SO,0,5-10,205,67,Spring,Texas
+27,Michael,Amey III,SS,FR,2,6-0,195,65,Missouri City,Texas
+49,Tommy,Bauchiero,K,FR,0,5-11,197,73,Brentwood,Tennessee
+28,Enock,Gota,K,SR,2,6-0,209,68,Houston,Texas
+29,Charlie,Durkin,P,SR,2,6-0,190,73,Akron,Ohio

@@ -1,0 +1,75 @@
+# Charlotte 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Derrick Eley, Henry Rutledge, Jaylen Hampton, Tank Boston, Zyheem Collick
+# PR: Henry Rutledge, Jaden Barnes, Derrick Eley, Jaylen Hampton, Tank Boston
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Conner,Harrell,QB,SR,2,6-2,205,74,Alabaster,Alabama
+9,Cole,Gonzales,QB,SR,2,6-0,200,67,Ocala,Florida
+10,Jaylen,White,QB,FR,0,6-0,200,65,Clearwater,Florida
+21,Henry,Rutledge,HB,SR,2,5-8,190,75,Charlotte,North Carolina
+5,Khamani,Alexander,HB,SO,2,6-1,210,70,Homestead,Florida
+6,D'Mariun,Perteet,HB,JR,2,5-10,210,66,Courtland,Mississippi
+24,Jariel,Cobb,HB,SO,0,5-10,205,65,Reidsville,North Carolina
+27,Malachi,Drayton,HB,FR,0,5-10,230,65,Fort Mill,South Carolina
+1,Jaden,Barnes,WR,SR,0,5-8,175,82,McDonough,Georgia
+89,Derrick,Eley,WR,SO,2,6-0,170,76,Huntersville,North Carolina
+2,Jaylen,Hampton,WR,SO,2,6-2,210,69,Atlanta,Georgia
+4,Tank,Boston,WR,SO,2,5-11,200,65,Anderson,South Carolina
+8,Zyheem,Collick,WR,SO,2,5-11,175,65,Snow Hill,Maryland
+13,Caleb,Tucker,WR,FR,0,6-2,185,65,Bryant,Arkansas
+11,KD,Hunter-Gibson,WR,JR,2,6-1,185,65,Tupelo,Mississippi
+0,Cam,Pedro,WR,SR,2,5-11,180,65,Suwanee,Georgia
+18,Seth,Franklin,WR,JR,2,5-10,165,65,Fayetteville,North Carolina
+19,Brody,Dawyot,TE,FR,0,6-5,245,70,Salem,Virginia
+3,Logan,Mauldin,TE,SR,2,6-4,230,66,Charlotte,North Carolina
+88,Lane,Wadle,TE,JR,0,6-4,255,65,Greenfield,Indiana
+17,Gus,McGee,TE,SR,2,6-5,245,65,Newburyport,Massachusetts
+74,J'Ven,Williams,LT,JR,2,6-5,325,74,Reading,Pennsylvania
+54,Isaac,Sikes-Rasby,LT,FR,2,6-5,300,67,Kennesaw,Georgia
+56,Jake,Allen,LT,FR,0,6-2,305,65,Jackson,Ohio
+57,Luke,Sandy,LG,SR,2,6-2,310,75,Elizabeth,Colorado
+50,Rod,Green,LG,SR,2,6-5,310,69,Dayton,Ohio
+64,O'Shea,Stroman,LG,JR,0,6-2,295,68,Lithonia,Georgia
+65,Nic,Cruji,C,SR,2,6-4,310,75,Toronto Ontario,Canada
+67,Dom,Silvia,C,SO,2,6-6,325,68,Bridgewater,Massachusetts
+76,Isaiah,Bullerdick,RG,SR,2,6-2,305,75,Harrisburg,North Carolina
+61,Reginhard,Pierre-Nau,RG,JR,2,6-2,305,69,Jonesboro,Georgia
+75,Kristos,Fernandez,RT,SR,2,6-5,310,75,New Hyde Park,New York
+77,Dylan,Nolan-Cook,RT,JR,0,6-5,315,68,Scottsdale,Arizona
+66,Omarion,Davis,RT,SR,2,6-5,295,68,Vero Beach,Florida
+7,DJ,Burgess,LE,SR,2,6-2,250,74,Lafayette County,Mississippi
+55,Shaku,Sangarie,LE,JR,2,6-2,250,68,Jacksonville,Florida
+8,Calif,Spencer,LE,SR,0,6-3,250,65,Harrington,Delaware
+2,Jaylon,Johnson,RE,SR,0,6-4,250,74,Antioch,Tennessee
+9,Curtis,Simpson,RE,SO,2,6-4,245,69,Shelby,North Carolina
+23,Darius,Wallace,RE,SO,2,6-4,250,65,Suwanee,Georgia
+95,Devin,Ancrum,DT,FR,2,6-1,315,74,Buford,Georgia
+51,Jamarrion,Solomon,DT,SR,2,6-0,270,74,Miami,Florida
+15,Ayo,Tifase,DT,SR,2,6-4,285,68,Baltimore,Maryland
+88,D'Nas,White,DT,SO,2,6-4,315,68,Concord,North Carolina
+35,Jamil,Davis,DT,SO,0,6-0,275,66,Humble,Texas
+85,Caleb,Irving,DT,SO,2,6-1,295,66,Glenn Heights,Texas
+19,Kadin,Schmitz,LOLB,SR,0,6-1,235,80,Ashland,Ohio
+13,Gavin,Willis,MLB,SR,0,6-0,230,84,Louisville,Kentucky
+30,Stellan,Bowman,MLB,SO,2,6-0,225,67,Grand Rapids,Michigan
+36,Parker,Startz,MLB,SO,2,6-3,235,65,Mokena,Illinois
+45,Mikey,Domanik,MLB,FR,0,6-0,225,65,Marietta,Georgia
+46,Will,Estes,MLB,FR,2,6-1,220,65,Cary,North Carolina
+10,Jerry,Wall III,ROLB,JR,0,6-1,230,69,Olive Branch,Mississippi
+1,Jameel,Croft Jr.,CB,JR,2,6-1,200,76,Detroit,Michigan
+5,Jonathan,Patterson,CB,JR,0,6-0,195,74,McKinney,Texas
+18,Chase,Usher,CB,FR,0,5-8,185,71,Tyrone,Georgia
+12,CJ,Clinkscales,CB,SR,2,5-8,180,68,Buford,Georgia
+27,Kevin,Beckham Jr.,CB,JR,0,6-0,185,67,Mobile,Alabama
+11,DeQuinder,Williams II,CB,SO,2,6-0,190,67,Charlotte,North Carolina
+22,Kaden,Catoe,CB,FR,0,6-0,165,65,Greensboro,North Carolina
+3,Dy'Lon,Womack,FS,SO,0,6-0,185,75,Powder Springs,Georgia
+28,Cornell,Allen,FS,SO,2,5-10,185,67,Ashland,Virginia
+24,Josh,Hines,FS,FR,0,6-2,210,65,Charlotte,North Carolina
+0,Collin,Gill,SS,JR,2,6-0,205,84,Fort Washington,Maryland
+16,Shamar,McIntosh,SS,SO,2,6-0,195,68,Washington,District of Columbia
+26,Devon,St. Clair,SS,FR,2,6-2,200,65,Orlando,Florida
+84,Aiden,Bui,K,FR,2,5-9,150,74,Pearland,Texas
+99,Charlie,Birtwistle,K,SO,2,6-0,200,68,Belmont,North Carolina
+44,Ian,Kelly,P,FR,2,6-0,180,72,Bluffton,South Carolina

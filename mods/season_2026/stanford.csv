@@ -1,0 +1,75 @@
+# Stanford 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Chris Davis Jr., Jordan Onovughe, JonAnthony Hall, Zion Robinson, Dre Pollard
+# PR: Liam Thorpe, Jordan Onovughe, JonAnthony Hall, Zion Robinson, Dre Pollard
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Davis,Warren,QB,SR,2,6-2,200,80,Manhattan Beach,California
+9,Michael,Mitchell Jr.,QB,FR,0,5-11,180,71,San Francisco,California
+17,Charlie,Mirer,QB,SR,2,6-6,220,68,Rancho Santa Fe,California
+20,Micah,Ford,HB,JR,0,6-0,225,90,Toms River,New Jersey
+26,Sedrick,Irvin,HB,SR,0,5-10,205,72,Miami,Florida
+34,Champ,Hampton,HB,JR,2,5-10,225,69,Ooltewah,Tennessee
+6,Tuna,Altahir,HB,SR,2,6-0,225,67,Kennewick,Washington
+5,Chris,Davis Jr.,HB,SO,2,5-10,195,67,Picayune,Mississippi
+23,Nico,Brown,WR,SR,2,6-0,190,76,Huntington Beach,California
+0,Caden,High,WR,SR,0,5-10,175,76,Atlanta,Georgia
+4,Jordan,Onovughe,WR,JR,2,6-2,210,73,Pomona,California
+11,JonAnthony,Hall,WR,FR,2,6-1,190,72,Fishers,Indiana
+2,Zion,Robinson,WR,FR,0,6-2,195,69,Mansfield,Texas
+13,Liam,Thorpe,WR,SO,0,6-0,195,69,New York City,New York
+89,Atticus,Joseph,WR,FR,0,6-0,190,68,Snellville,Georgia
+19,David,Pantelis,WR,SR,2,5-11,200,67,Pittsburgh,Pennsylvania
+22,Daylen,Sharper,WR,FR,0,6-2,225,67,Phoenix,Arizona
+88,Benji,Blackburn,TE,JR,0,6-6,265,80,Miami,Florida
+87,Aiden,Black,TE,SO,2,6-4,245,71,Dingmans Ferry,Pennsylvania
+84,Chico,Holt,TE,JR,2,6-5,255,69,Houston,Texas
+85,Zach,Giuliano,TE,FR,2,6-6,245,68,Corona del Mar,California
+66,Niki,Prongos,LT,SR,2,6-7,310,78,Novato,California
+65,Jay,Miller,LT,FR,0,6-4,330,69,Goodyear,Arizona
+73,Charlie,Symonds,LT,JR,2,6-8,305,67,South Kent,Connecticut
+62,Josh,Williams,LG,SO,0,6-4,315,77,Radnor,Pennsylvania
+51,Ziron,Brown,LG,SO,2,6-3,310,71,Waveland,Mississippi
+74,Fisher,Anderson,C,SR,2,6-7,320,78,Franklin,Tennessee
+59,Charlie,Hoitink,C,SO,2,6-4,310,71,Slinger,Wisconsin
+55,Simione,Pale,RG,JR,2,6-4,330,78,Elk Grove,California
+60,Nick,Fattig,RG,JR,2,6-4,300,72,League City,Texas
+58,Kahlil,House,RT,JR,0,6-5,300,78,Warner Robins,Georgia
+56,Hayden,Gunter,RT,SO,2,6-7,305,71,Denton,Texas
+79,Kai,Greer,RT,SO,2,6-6,290,66,Charlotte,North Carolina
+11,Tevarua,Tafiti,LE,SR,2,6-2,240,78,Honolulu,Hawaii
+44,Ernest,Cooper,LE,SR,2,6-4,260,72,Arlington,Texas
+95,Adam,Shovlin,LE,FR,2,6-4,270,68,Wilkes-Barre,Pennsylvania
+45,Omar,Staples,RE,JR,2,6-3,265,77,Oakland,California
+49,Gabe,Kaminski,RE,FR,2,6-3,255,76,Riverside,Illinois
+48,Drew,Cunningham,RE,SO,2,6-3,255,69,Orinda,California
+75,Braden,Olayinka,DT,JR,2,6-3,310,77,Melrose,Massachusetts
+97,Zach,Rowell,DT,SR,2,6-3,275,77,San Diego,California
+96,Connor,Bachhuber,DT,SO,2,6-5,285,73,San Clemente,California
+57,Kole,Briehler,DT,FR,2,6-2,285,70,Pennington,New Jersey
+42,Jacobi,Murray,DT,SO,2,6-1,330,68,Conyers,Georgia
+0,Jahsiah,Galvan,LOLB,SR,2,6-2,230,77,West Liberty,Iowa
+52,Sarrel,Howard,LOLB,FR,0,6-1,235,68,Los Angeles,California
+10,Sam,Mattingly,MLB,JR,0,6-2,235,81,Magnolia,Texas
+35,Matt,Rose,MLB,SR,2,6-2,230,72,Brecksville,Ohio
+43,Landon,McComber,MLB,FR,2,6-2,230,69,Las Vegas,Nevada
+25,Bo,Tate,MLB,SO,2,6-0,220,67,Salt Lake City,Utah
+32,Chase,Cahoon,MLB,FR,0,6-0,220,67,Los Gatos,California
+38,Zach,Johnson,ROLB,JR,2,6-3,225,71,Coeur D'Alene,Idaho
+36,Tre,Williams,ROLB,JR,2,6-2,240,68,Farmers Branch,Texas
+4,Leroy,Bryant,CB,JR,2,6-0,185,80,Fairfield,California
+6,Darrius,Davis,CB,JR,0,6-0,200,77,Metairie,Louisiana
+14,Dre,Pollard,CB,FR,0,6-1,180,75,Las Vegas,Nevada
+28,Sam,Neely III,CB,SO,2,5-11,185,70,Matthews,North Carolina
+8,Cam,Richardson,CB,SO,2,6-2,185,70,Irvington,New Jersey
+9,Brandon,Nicholson,CB,JR,0,6-0,190,70,Memphis,Tennessee
+24,Lonnie,McAllister,CB,FR,2,5-11,180,69,Upper Marlboro,Maryland
+39,Charlie,Eckhardt,FS,SO,2,6-2,205,82,Centennial,Colorado
+21,Scotty,Edwards,FS,SR,2,6-1,210,72,Holladay City,Utah
+29,Caleb,Carson,FS,FR,0,5-11,200,67,Atlanta,Georgia
+5,Jay,Green,SS,SR,2,6-3,215,82,Houston,Texas
+3,Jaylen'Dai,Sumlin,SS,SO,2,6-2,205,70,Castaic,California
+17,Omari,Gaines,SS,FR,2,6-2,200,67,Newark,New Jersey
+13,Emmet,Kenney,K,SR,2,6-3,220,78,Fargo,North Dakota
+92,AJ,Seidler,K,SO,2,6-1,225,70,Appleton,Wisconsin
+37,Aidan,Flintoft,P,SR,0,6-2,215,76,Pacific Palisades,California

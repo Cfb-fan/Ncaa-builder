@@ -1,0 +1,75 @@
+# Utah State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Pac-12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Noah White, Javen Jacobs, Javon Robinson, Demick Starling, Kaina Watson
+# PR: Javen Jacobs, Talan Arnett, Javon Robinson, Demick Starling, Kaina Watson
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,McCae,Hillstead,QB,JR,2,5-10,190,75,Lehi,Utah
+9,Grady,Brosterhous,QB,SR,2,6-3,210,71,Charlotte,North Carolina
+17,Crew,Cacciacarne,QB,FR,0,6-0,200,65,Pleasant View,Utah
+8,Javen,Jacobs,HB,SR,2,5-10,210,77,Chandler,Arizona
+23,Noah,White,HB,SO,0,5-9,195,70,Millville,Utah
+28,Nehemiah,Washington,HB,FR,2,6-0,225,67,Federal Way,Washington
+25,Ravian,Larry,HB,FR,2,5-11,205,67,Idabel,Oklahoma
+38,Clyde,Taulapapa,HB,FR,2,6-0,225,67,Kahuku,Hawaii
+1,Anthony,Garcia,WR,SR,2,6-2,200,74,Sacramento,California
+7,Eli,Wood,WR,SR,2,6-2,210,74,Lynchburg,Virginia
+0,Javon,Robinson,WR,SR,0,5-6,160,72,Florida City,Florida
+6,Demick,Starling,WR,SR,2,6-0,195,70,Nashville,Tennessee
+12,Kaina,Watson,WR,FR,0,6-2,190,69,Las Vegas,Nevada
+4,Nikko,Boncore,WR,FR,2,5-11,190,67,Peoria,Arizona
+5,Rex,Haynes,WR,SR,2,6-5,215,67,San Diego,California
+13,Talan,Arnett,WR,FR,0,5-10,190,66,Mesa,Arizona
+83,Trent,Call,WR,SO,0,6-2,200,66,Lehi,Utah
+11,Collin,Remenowsky,TE,SR,2,6-1,250,72,Pleasant Plain,Ohio
+18,Kache,Kaio,TE,JR,0,6-3,250,68,Laie,Hawaii
+95,Tyler,Masdea,TE,SR,2,6-0,285,67,Carnegie,Pennsylvania
+84,Preston,McDaniel,TE,FR,0,6-4,225,67,Idaho Falls,Idaho
+96,K'leyone,Iosua,LT,JR,2,6-3,320,77,Lehi,Utah
+64,Evan,Nesmith,LT,SR,2,6-3,290,71,Rochester,New York
+77,Clay,Jacobson,LT,FR,0,6-3,275,65,Buckeye,Arizona
+75,Kauasi,Hansen,LG,FR,2,6-4,305,75,Herriman,Utah
+59,Cole,Keele,LG,JR,2,6-3,285,71,Morgan,Utah
+52,Jimmy,Liston,C,SR,2,6-4,300,77,Hinsdale,Illinois
+57,Chantz,Chargualaf,C,FR,0,6-1,295,68,Ewa Beach,Hawaii
+72,George,Maile,RG,SR,2,6-4,310,77,West Valley City,Utah
+69,Kadin,Lynch,RG,SR,2,6-3,305,71,Weaverville,North Carolina
+56,Seth,Wilfred,RT,JR,2,6-6,300,77,Las Vegas,Nevada
+51,Easton,Hammond,RT,FR,0,6-3,290,68,Millville,Utah
+54,Jackson,Nelson,RT,SO,2,6-7,290,65,Salem Hills,Utah
+55,Tevita,Tuha,LE,SR,0,6-2,285,76,Salt Lake City,Utah
+32,Adonis,Jackson,LE,SR,0,6-3,265,70,Las Vegas,Nevada
+10,Paxton,Naegle,LE,FR,2,6-4,275,66,Draper,Utah
+28,Carson,Tujague,RE,SO,2,6-3,280,84,Crozet,Virginia
+90,Ronnie,Mageo,RE,SR,2,6-5,310,70,Daphne,Alabama
+27,Blake,Barnes,RE,SO,2,6-1,200,66,Milford,Utah
+9,Tyree,Morris,DT,SR,2,6-5,305,84,Mechanicsburg,Pennsylvania
+51,Ta'avili,Tuitama,DT,SR,2,6-1,310,70,Mapusaga American Samoa,-
+88,Tiki,Bell,DT,FR,0,6-3,320,66,Hamilton Ontario,Canada
+93,Tanner,Jolley,DT,JR,2,6-2,260,66,Fruita,Colorado
+92,Joshua,Papu,DT,SO,2,6-3,305,66,Fagatogo American Samoa,-
+18,James,Jennette,LOLB,SR,2,6-5,225,76,Durham,North Carolina
+16,Mataira,Brown,LOLB,JR,0,6-2,230,70,Pleasant Grove,Utah
+11,Asher,Cunningham,MLB,JR,2,6-2,240,87,Asheville,North Carolina
+0,Harrison,Taggart,MLB,SR,2,6-1,235,75,Draper,Utah
+14,Bronson,Olevao Jr.,MLB,SR,2,6-1,225,74,Salt Lake City,Utah
+25,Chris,Joe,MLB,SO,0,6-4,235,69,Brentwood,California
+6,Luke,Durfey,MLB,FR,2,5-11,230,66,Salt Lake City,Utah
+17,Jordan,Pendleton,ROLB,SR,2,6-4,240,76,Memphis,Tennessee
+23,BJ,Diakite,ROLB,SR,2,6-4,240,70,Birmingham,Alabama
+15,D'Angelo,Mayes,CB,JR,0,6-1,190,86,Syracuse,Utah
+8,David,Kabongo,CB,SO,2,5-11,190,77,Fort Worth,Texas
+5,Markie,Grant,CB,SO,2,5-11,170,75,Houston,Texas
+2,Kye,Stokes,CB,SR,2,6-0,195,71,Tampa,Florida
+22,John,Shepard,CB,JR,2,6-3,215,70,Oak Park,Illinois
+41,Crew,DeMartini,CB,FR,0,6-0,190,66,Provo,Utah
+20,Dontae,Dyson,CB,FR,0,6-0,185,66,Layton,Utah
+21,Chapman,Lewis,FS,JR,2,6-1,175,76,Fort Worth,Texas
+7,Bobby,Arnold,FS,SR,2,5-9,185,75,Newark,Delaware
+12,Chika,Ebunoha,FS,SR,2,5-11,190,66,Tucson,Arizona
+4,Brevin,Hamblin,SS,SR,0,6-5,205,87,Syracuse,Utah
+3,Charger,Doty,SS,SO,0,5-11,210,69,South Jordan,Utah
+44,Steven,Sannieniola,SS,SR,2,6-0,205,66,Bowie,Maryland
+19,Kian,Afrookhteh,K,SR,2,5-7,195,73,Laguna Niguel,California
+21,Tyler,Haley,K,SO,0,5-10,180,69,Santee,California
+3,Landon,Rehkow,P,JR,2,6-1,195,80,Veradale,Washington

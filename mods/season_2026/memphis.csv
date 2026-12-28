@@ -1,0 +1,75 @@
+# Memphis 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Alante Brown, Manny Covey, Ian Foster, Stonka Burnside, Tychaun Chapman
+# PR: Alante Brown, Manny Covey, Stonka Burnside, Tychaun Chapman, Brady Kluse
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Marcus,Stokes,QB,JR,2,6-2,209,86,St. Augustine,Florida
+3,Air,Noland,QB,SO,2,6-2,214,70,College Park,Georgia
+9,Denzel,Gardner,QB,FR,2,6-0,205,67,Waldorf,Maryland
+6,Jaylin,Carter,HB,SO,0,5-11,190,87,Valdosta,Georgia
+28,Manny,Covey,HB,JR,2,5-11,190,75,Starke,Florida
+23,Jordan,Thompson,HB,FR,0,6-0,201,69,Pompano Beach,Florida
+7,Dallan,Hayden,HB,SR,2,5-11,208,69,Memphis,Tennessee
+30,Isaiah,McGill,HB,FR,2,5-9,190,67,Nashville,Tennessee
+13,Jemyri,Davis,WR,JR,2,5-11,170,84,Fort Worth,Texas
+11,Jermane,Hayes,WR,SO,0,5-10,160,84,Orange City,Florida
+5,Stonka,Burnside,WR,SO,2,6-1,192,77,Starkville,Mississippi
+1,Tychaun,Chapman,WR,SR,2,5-9,178,70,Virginia Beach,Virginia
+12,Brady,Kluse,WR,JR,0,6-2,199,69,Acworth,Georgia
+17,Alante,Brown,WR,SR,2,5-11,196,68,Chicago,Illinois
+4,Terrell,Timmons Jr.,WR,SR,2,6-2,184,68,Greensboro,North Carolina
+85,Jamar,Jenkins,WR,FR,2,5-10,166,67,Memphis,Tennessee
+21,Zechariah,Jenkins,WR,FR,0,6-1,192,67,Laurel,Mississippi
+0,Hunter,Tipton,TE,SR,2,6-5,241,86,Timpson,Texas
+14,Aidan,O'Callaghan,TE,SO,2,6-3,231,72,Huntington Beach,California
+86,Jonathan,Harding,TE,FR,2,6-3,241,67,The Villages,Florida
+10,TJ,Johnson,TE,JR,2,6-4,235,67,Chesapeake,Virginia
+71,Xavier,Allen,LT,SR,0,6-5,299,78,Silver Spring,Maryland
+59,Aaron,Karas,LT,SR,2,6-5,322,67,Arvada,Colorado
+56,Jordan,Foy,LT,JR,0,6-5,340,66,Pleasant Grove,Alabama
+75,Skyler,Grant,LG,SR,2,6-2,308,82,Fredericksburg,Virginia
+76,Parker,Mitchell,LG,SR,2,6-3,299,72,Alabaster,Alabama
+73,Phillip,Gray,C,SR,2,6-3,300,78,Nashville,Tennessee
+50,Koby,Keenum,C,JR,2,6-3,313,72,Florence,Alabama
+55,Maarten,Woudsma,RG,SR,2,6-5,305,78,Amersfoort,Netherlands
+77,Brian,Grant,RG,SR,2,6-7,318,70,Fort Walton Beach,Florida
+78,Riley,McGehee,RT,JR,0,6-5,295,77,New Hope,Alabama
+66,Carde,Smith,RT,FR,2,6-6,300,70,Mobile,Alabama
+70,Jabarius,Oliver,RT,SO,0,6-4,285,66,Louise,Mississippi
+14,J'Mond,Tapp,LE,SR,2,6-3,256,84,Donaldsonville,Louisiana
+93,Jabari,Ishmael,LE,SR,2,6-5,264,71,Miami,Florida
+10,Justin,Wallace,LE,SR,2,6-2,250,69,West Palm Beach,Florida
+15,Elijah,Kinsler,RE,SO,2,6-3,256,87,Oradell,New Jersey
+34,Kadan,Spratling,RE,FR,0,6-1,240,82,Carrollton,Georgia
+4,Joseph,Head Jr.,RE,JR,2,6-4,228,71,Lexington,Mississippi
+90,Taylor,Burton,DT,SR,0,6-2,283,79,Memphis,Tennessee
+11,Jaden,McKinney,DT,SR,0,6-4,285,77,Collierville,Tennessee
+56,KJ,Miles,DT,SR,2,6-4,289,71,Orange,New Jersey
+97,Jacari,Gatling,DT,FR,2,6-4,291,70,Hyattsville,Maryland
+99,Devan,Lowe,DT,SR,0,6-2,367,68,Kansas City,Missouri
+22,Zach,Ruffin,LOLB,SO,0,6-4,199,82,Philadelphia,Mississippi
+41,Tylon,Nash,LOLB,SR,2,6-2,231,68,Memphis,Tennessee
+9,Mike,Montgomery,MLB,SR,0,6-3,247,86,Seattle,Washington
+43,Wolf,Walker,MLB,FR,2,6-0,205,69,Atlanta,Georgia
+40,Trey,McDonald,MLB,SR,2,6-4,235,68,Chattanooga,Tennessee
+39,Desmond,Cox,MLB,FR,0,5-11,225,67,Red Oak,Texas
+46,Elijah,Fernandez,MLB,FR,0,6-1,220,67,Franklin,Tennessee
+25,JJ,Clayton,ROLB,SO,0,6-2,210,71,Perry,Florida
+16,Jah'keevi,Garnett,ROLB,JR,0,6-2,220,66,Charlotte,North Carolina
+1,Ellis,Ellis Jr.,CB,SR,2,6-0,187,82,Hendersonville,Tennessee
+0,Ian,Foster,CB,JR,2,5-10,181,77,Brundidge,Alabama
+2,Chauncey,Logan Jr.,CB,SR,2,6-1,200,77,Salem,Virginia
+12,Beni,Mwamba,CB,JR,0,6-0,200,71,Elsmere,Kentucky
+8,Anthony,Richard Jr.,CB,SR,2,6-1,193,71,Lafayette,Louisiana
+31,Johnny,Moody,CB,FR,0,6-2,180,68,Birmingham,Alabama
+7,Darius,Malcolm Jr.,CB,SO,2,5-9,181,67,Atlanta,Georgia
+5,Ahmere,Foster,FS,SR,0,5-10,173,77,Miami,Florida
+6,Dylan,King,FS,SR,2,6-2,188,71,Nashville,Tennessee
+29,Tim,Sims,FS,FR,0,6-1,194,67,Hampton,Georgia
+3,Dylan,Smith,SS,JR,2,6-0,185,84,Little Elm,Texas
+17,Chase,Pinkston,SS,SO,2,6-0,190,70,Hattiesburg,Mississippi
+27,Jordan,Bell,SS,SO,2,6-2,189,67,Munford,Tennessee
+80,Philippe,Laforge,K,SO,0,6-1,206,78,Chattanooga,Tennessee
+33,Oliver,Castaneda,K,SO,2,5-8,181,69,Hiram,Georgia
+30,Harrison,Tuck,P,SR,0,6-2,236,75,Mt. Crawford South Australia,Australia

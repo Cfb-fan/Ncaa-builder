@@ -1,0 +1,70 @@
+# Holy Cross 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+16,David,Lynch,QB,JR,0,6-3,215,68,East Greenwich,Rhode Island
+6,Cal,Swanson,QB,JR,0,6-3,210,60,Ardmore,Oklahoma
+19,Dominic,Campanile,QB,SO,0,6-1,220,59,Fair Lawn,New Jersey
+0,Joseph,Williams,HB,SO,0,5-7,180,76,Clarksburg,Maryland
+1,Datrell,Jones,HB,JR,0,5-10,185,64,Dorchester,Massachusetts
+40,Jake,Croce,HB,JR,0,5-11,208,63,Point Pleasant,New Jersey
+23,Luke,Foster,HB,SO,0,5-8,190,58,Chicago,Illinois
+30,Nick,Diamond,HB,FR,0,5-8,200,58,Waxhaw,North Carolina
+3,Ty,Curran,WR,JR,0,5-11,190,71,Chelmsford,Massachusetts
+2,Lincoln,Fisher,WR,SO,0,6-2,200,67,Upper Marlboro,Maryland
+88,SirCharles,Gordon,WR,JR,0,6-3,195,63,Akron,Ohio
+18,Myles,Abernathy,WR,JR,0,6-3,210,62,Suwanee,Georgia
+11,RJ,Newton,WR,JR,0,6-4,190,61,Glen Burnie,Maryland
+89,Chandler,Dicks,WR,SR,0,6-1,185,60,Derby,Connecticut
+13,Lucas,Weir,WR,SO,0,6-0,180,60,Oakville,Canada
+86,Crosby,Thurmond,WR,SO,0,6-4,220,59,Westwood,Massachusetts
+17,Malachi,Streeter,WR,SO,0,6-0,185,59,Washington,District of Columbia
+84,Drae,Tyme,TE,SO,0,6-5,250,67,Toronto,Canada
+44,Mason,McSweeney,TE,JR,0,6-2,235,65,Topsfield,Massachusetts
+83,Luke,Petitta,TE,SR,0,6-4,250,63,Sarasota,Florida
+24,Keating,Oliver,TE,SR,0,6-1,260,62,Auburn,Massachusetts
+85,Mark,Schoonmaker,TE,JR,0,6-4,235,62,Old Saybrook,Connecticut
+47,Matthew,Boucher,TE,JR,0,6-2,230,62,North Andover,Massachusetts
+72,Bradford,Blattner,LT,SR,0,6-6,310,69,Shrewsbury,Massachusetts
+75,Theo,Bachelder,LT,JR,0,6-6,315,66,Marblehead,Massachusetts
+60,Brendan,Gay,LG,SR,0,6-4,305,69,Mendham,New Jersey
+65,Kuba,Tyszka,LG,JR,0,6-6,300,66,Norridge,Illinois
+61,Cam,Nolan,C,SR,0,6-3,305,70,Oxford,Massachusetts
+67,Sean,Woods,C,SR,0,6-3,300,68,Saddle River,New Jersey
+77,Jayden,Joyce,RG,SR,0,6-4,305,69,Annapolis,Maryland
+63,Will,Janis,RG,SR,0,6-4,305,68,Cos Cob,Connecticut
+71,Bennett,Nunnally,RT,SR,0,6-5,300,70,Fort Worth,Texas
+79,Billy,Molloy,RT,JR,0,6-6,300,66,Washington,District of Columbia
+6,Carlo,Crocetti,LE,SR,0,6-3,240,72,Bridgewater,Massachusetts
+43,Mateo,Brink,LE,FR,0,6-4,240,64,Tampa,Florida
+51,Daniel,Zlatanov,LE,JR,0,6-5,230,61,Bloomingdale,Illinois
+55,Cooper,Ackerman,RE,JR,0,6-4,260,78,Shrewsbury,Massachusetts
+42,Rushaune,Vilane,RE,JR,0,6-1,235,71,Woonsocket,Rhode Island
+33,Ross,Dansdill,RE,SR,0,6-4,250,61,Wheaton,Illinois
+91,Brady,Fodor,DT,JR,0,6-3,285,68,Sandy Hook,Connecticut
+50,Gabe,Flores,DT,JR,0,6-1,270,68,West Chester,Ohio
+97,Vin,Ferrara,DT,SO,0,6-1,280,66,Cedar Grove,New Jersey
+95,Aidan,Horodnik,DT,JR,0,6-2,285,66,River Edge,New Jersey
+92,Dylan,Manuilow,DT,FR,0,6-2,290,60,Corte Madera,California
+15,Jalen,Rambert,LOLB,JR,0,6-1,240,68,Powdersville,South Carolina
+22,Ron,Burton,LOLB,JR,0,6-0,205,64,Hubbardston,Massachusetts
+8,Adam,Due,MLB,SR,0,6-2,220,79,Prosper,Texas
+5,Tyler,Georgs,MLB,SO,0,6-1,235,65,Ridgefield,Connecticut
+54,Billy,Matan,MLB,FR,0,6-2,220,60,Chevy Chase,Maryland
+39,Mack,Vinton,MLB,SO,0,6-1,215,60,Holden,Massachusetts
+26,Troy,Bailey,MLB,SO,0,6-1,190,60,Parsippany,New Jersey
+53,Will,Miller,ROLB,JR,0,6-2,220,66,Lutz,Florida
+32,Daniel,Leupold,ROLB,SO,0,6-2,220,62,San Francisco,California
+31,Julian,Jones,CB,FR,0,5-10,175,66,Upper Marlboro,Maryland
+37,Cameron,Mills,CB,SR,0,6-0,180,66,Viera,Florida
+27,Chase,Fountain,CB,JR,0,5-10,185,64,West Hartford,Connecticut
+4,Amari,Gardner,CB,JR,0,6-0,180,63,Baltimore,Maryland
+12,Cam,Boone,CB,SO,0,5-11,180,63,Elyria,Ohio
+38,Travon,Chardonet,CB,FR,0,6-0,175,63,Spring Valley,New York
+19,Marco,Coleman,CB,JR,0,5-9,180,62,Los Angeles,California
+20,Garrett,Baldwin,FS,SR,0,6-0,190,75,Ann Arbor,Michigan
+14,Braden,Haas,FS,JR,0,6-1,205,74,Windermere,Florida
+21,Anthony,Redfern,FS,SO,0,6-0,210,67,Parkville,Maryland
+10,Juju,Tackie,SS,JR,0,5-11,210,75,Durham,North Carolina
+7,Chisom,Onwuzurigbo,SS,SR,0,6-1,200,69,Missouri City,Texas
+29,Omarr,Dixon,SS,JR,0,6-3,190,61,Jacksonville,Florida
+36,Owen,Saraceno,K,SO,0,5-8,170,71,Leesburg,Virginia
+48,Alessandro,Garrett,P,SO,0,5-9,170,63,West Hills,California

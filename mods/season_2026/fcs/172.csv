@@ -1,0 +1,70 @@
+# Drake 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Riley,Warzynski,QB,SR,0,6-3,215,66,Stevens Point,Wisconsin
+7,Braylon,Wilson,QB,FR,0,6-3,205,60,Reno,Nevada
+14,Chase,Spellman,QB,JR,0,6-4,215,57,Wales,Wisconsin
+27,Kavaughn,Clark,HB,SO,0,5-9,185,62,Glendale,Arizona
+9,Cody,Blicharz,HB,SO,0,5-10,190,59,Mazomanie,Wisconsin
+34,Adrien,Robbins,HB,SO,0,5-10,190,57,Prairie City,Iowa
+13,Jake,Metze,HB,SR,0,5-9,190,56,Johnsburg,Illinois
+5,Shakur,Wright,HB,JR,0,6-4,215,56,Waterloo,Iowa
+85,Willis,Nofsinger,WR,SO,0,5-10,190,70,Louisville,Kentucky
+10,Mitchell,January,WR,SR,0,6-0,200,65,Excelsior,Minnesota
+80,Lincoln,DeLaere,WR,SO,0,5-11,195,64,Atlanta,Georgia
+18,Hank,Foley,WR,JR,0,6-0,195,62,Santa Monica,California
+16,Aidan,Garcia,WR,SR,0,6-3,190,61,Queen Creek,Arizona
+83,Kobe,Lewis,WR,FR,0,5-10,180,60,Marietta,Georgia
+11,Lucci,Fidone,WR,SR,0,5-7,175,60,Council Bluffs,Iowa
+6,Walker,Tart,WR,SR,0,6-1,195,58,Dubuque,Iowa
+0,Judah,Mallette,WR,JR,0,6-2,195,57,Chicago,Illinois
+89,Chase,Schutty,TE,JR,0,6-3,245,61,Ankeny,Iowa
+86,Jake,Scobey,TE,JR,0,6-2,240,60,Denver,Colorado
+4,Parker,Olthoff,TE,SR,0,6-2,225,59,Irvine,California
+87,Vance,Hoffmann,TE,SO,0,6-6,250,59,Las Vegas,Nevada
+44,Jake,Leonard,TE,JR,0,6-3,230,59,Madrid,Iowa
+74,Justin,Newman,LT,SR,0,6-6,300,66,Morris,Illinois
+66,Ray,Marshall,LT,JR,0,6-5,310,63,Pasadena,California
+75,Will,Hendricks,LG,JR,0,6-3,320,66,Lawrence,Kansas
+61,Armand,Voloder-Munoz,LG,JR,0,6-4,295,62,Itasca,Illinois
+73,Tyler,Tortorich,C,SR,0,6-2,290,65,Plainfield,Illinois
+63,Brandon,Maxwell,C,JR,0,6-2,300,63,Winterset,Iowa
+60,Parker,Matiyow,RG,SR,0,6-3,290,67,Council Bluffs,Iowa
+55,Daniel,Hawkins,RG,SR,0,6-3,250,63,Forrest,Illinois
+77,Drew,Heiss,RT,SR,0,6-4,305,67,Arlington Heights,Illinois
+76,Jackson,Reasoner,RT,JR,0,6-4,305,63,Third Lake,Illinois
+37,Zach,Adamo,LE,JR,0,6-2,240,65,Elgin,Illinois
+32,Chase,Lamb,LE,JR,0,6-2,250,61,Urbandale,Iowa
+57,Hadley,Holmes,LE,JR,0,6-2,265,58,Overland Park,Kansas
+93,Tyson,Shivers,RE,SO,0,6-2,230,71,Boone,Iowa
+97,Devyn,Davis,RE,FR,0,6-0,260,64,Olathe,Kansas
+90,Mitchell,Grider,RE,SO,0,6-2,255,60,Ankeny,Iowa
+52,Brody,Harriff,DT,SO,0,6-2,290,64,San Marcos,California
+99,Owen,Pins,DT,SO,0,5-11,275,61,Ankeny,Iowa
+65,Tequan,Kemp,DT,JR,0,6-2,285,60,Augusta,Georgia
+98,Kannon,Matthews,DT,SR,0,6-3,280,59,Sandy,Utah
+54,Ayden,Chabak,DT,JR,0,6-3,270,58,Lowell,Massachusetts
+7,J.R.,Flood,LOLB,SR,0,6-0,230,68,Northbrook,Illinois
+15,Ronan,Poynton,LOLB,SR,0,6-1,235,60,Solon,Iowa
+8,Skylar,James,MLB,SR,0,5-11,215,72,Des Moines,Iowa
+24,Jack,Ward,MLB,SR,0,6-3,240,62,Houston,Texas
+45,Reed,Anderson,MLB,SO,0,6-1,215,59,Ankeny,Iowa
+22,Derrick,Bunkelman,MLB,JR,0,5-11,225,58,De Pere,Wisconsin
+26,Louden,Huisenga,MLB,SO,0,6-3,205,58,Wayland,Iowa
+46,Trenton,Radloff,ROLB,JR,0,6-0,230,65,Plymouth,Minnesota
+10,Christian,Aguilar,ROLB,SR,0,6-1,225,59,Peoria,Arizona
+1,Garrison,Codde,CB,JR,0,5-11,175,65,Verona,Wisconsin
+31,Nicholas,Humphries,CB,SO,0,5-11,175,63,Wexford,Pennsylvania
+23,Karson,Kindred,CB,SO,0,5-8,175,60,Villa Rica,Georgia
+20,Cameron,Cunningham,CB,SO,0,5-8,170,58,Rogers,Arkansas
+35,Zion,Ward,CB,JR,0,5-7,170,58,Chicago,Illinois
+39,Payton,Aukland,CB,SO,0,5-10,180,58,Elizabeth,Colorado
+25,Maksym,Makota,CB,SO,0,5-10,185,57,Des Plaines,Illinois
+36,Brody,Shuss,FS,SO,0,6-2,210,74,Elizabeth,Colorado
+5,Tommy,Williams,FS,SR,0,6-0,195,68,Dubuque,Iowa
+17,Shawn,Smith,FS,SR,0,5-11,200,62,Farmington Hills,Michigan
+11,Casey,Midcap,FS,SO,0,6-2,195,59,Wray,Colorado
+9,Dax,Wiskur,SS,FR,0,6-2,200,74,Sedalia,Missouri
+3,Taye,Proctor,SS,JR,0,6-0,195,68,Johnston,Iowa
+41,Spencer,Halvorson,SS,JR,0,6-2,215,61,Phoenix,Arizona
+91,Griffin,Kollhoff,K,SR,0,5-10,180,71,Burlington,Illinois
+83,Sam,Bruno,P,SO,0,6-0,185,62,Sugar Grove,Illinois

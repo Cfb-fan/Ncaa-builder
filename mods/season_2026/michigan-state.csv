@@ -1,0 +1,75 @@
+# Michigan State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Kenneth Williams, Fredrick Moore, Bryson Williams, Braylon Collier, Michael Richard
+# PR: Chrishon McCray, Braylon Collier, Fredrick Moore, Bryson Williams, Michael Richard
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,Alessio,Milivojevic,QB,SO,2,6-3,223,80,Naperville,Illinois
+10,Kayd,Coffman,QB,FR,0,6-2,206,74,Kentwood,Michigan
+2,Cam,Fancher,QB,SR,2,6-0,207,71,Dayton,Ohio
+0,Cam,Edwards,HB,SR,2,5-11,206,80,Norwalk,Connecticut
+4,Jaziun,Patterson,HB,SR,2,5-10,214,77,Pompano Beach,Florida
+7,Brandon,Tullis,HB,JR,0,6-1,224,74,Dallas,Texas
+32,Kenneth,Williams,HB,JR,2,5-9,191,72,Detroit,Michigan
+21,Marvis,Parrish,HB,SO,0,5-11,209,72,Valdosta,Georgia
+13,Chrishon,McCray,WR,SR,2,5-10,180,78,Avon,Indiana
+3,Rodney,Bullard Jr.,WR,SR,2,5-11,188,76,Albany,Georgia
+6,Fredrick,Moore,WR,JR,2,6-1,187,76,St. Louis,Missouri
+14,Bryson,Williams,WR,FR,2,6-2,225,73,Canton,Michigan
+17,Braylon,Collier,WR,FR,2,6-0,187,72,Sandusky,Ohio
+5,Samson,Gash,WR,FR,0,6-0,185,72,South Lyon,Michigan
+19,Charles,Taplin,WR,FR,2,6-1,184,71,Red Oak,Texas
+8,KK,Smith,WR,JR,2,6-0,180,70,Frisco,Texas
+81,Colin,Charles,WR,FR,0,6-0,202,69,Northville,Michigan
+31,Jayden,Savoury,TE,FR,2,6-5,253,78,Canton,Michigan
+82,Brennan,Parachek,TE,JR,2,6-5,249,72,Dexter,Michigan
+88,Kai,Rios,TE,SR,2,6-6,262,71,Rock Island,Illinois
+12,Carson,Gulker,TE,SR,2,6-3,245,71,Zeeland,Michigan
+75,Ben,Murawski,LT,SR,2,6-7,340,81,Harleysville,Pennsylvania
+54,Antonio,Johnson,LT,FR,2,6-5,287,73,Detroit,Michigan
+61,Collin,Campbell,LT,FR,0,6-6,295,69,Gilbert,Arizona
+58,Conner,Moore,LG,SR,2,6-6,311,81,Millbury,Ohio
+73,Rustin,Young,LG,SO,2,6-4,308,74,Honolulu,Hawaii
+63,Trent,Fraley,C,SR,2,6-1,306,88,Moon Township,Pennsylvania
+76,Drew,Nichols,C,FR,2,6-4,298,73,Murrieta,California
+52,Nick,Sharpe,RG,SR,2,6-2,351,81,Gastonia,North Carolina
+70,Luka,Vincic,RG,SR,2,6-5,306,76,Bothell,Washington
+55,Rakeem,Johnson,RT,SO,2,6-4,296,80,Boise,Idaho
+71,Robert,Wright Jr.,RT,JR,2,6-5,294,75,Stockbridge,Georgia
+65,Cole,Bertke,RT,FR,0,6-5,285,66,East Grand Rapids,Michigan
+9,Keahnist,Thompson,LE,SR,2,6-3,266,80,Lakeland,Florida
+13,Isaac,Smith,LE,SR,2,6-6,260,75,Wagoner,Oklahoma
+47,Jaxson,Wilson,LE,JR,2,6-5,258,70,Hartland,Michigan
+1,Kenny,Soares Jr.,RE,SR,2,6-2,234,84,Trumbull,Connecticut
+11,Anelu,Lafaele,RE,SO,2,6-2,240,81,Kalihi,Hawaii
+8,Trey,Lisle,RE,SO,2,6-6,254,74,Fayetteville,Arkansas
+96,Eli,Coenen,DT,JR,2,6-6,287,82,Baldwin,Wisconsin
+55,Ben,Roberts,DT,SR,2,6-3,325,80,Salt Lake City,Utah
+98,Derrick,Simmons,DT,FR,2,6-3,305,75,Indianapolis,Indiana
+52,Mikeshun,Beeler,DT,SO,2,6-2,290,73,Chicago,Illinois
+25,Carlos,Hazelwood,DT,SO,2,6-4,290,71,Markham,Illinois
+18,Dion,Crawford,LOLB,SR,0,6-1,243,82,Lawrenceville,Georgia
+10,DiMari,Malone,LOLB,FR,2,6-1,238,70,Macomb Township,Michigan
+5,Jordan,Hall,MLB,SR,0,6-3,249,80,Fredericksburg,Virginia
+12,Cam,Stodghill,MLB,SR,0,6-3,222,78,Rensselaer,New York
+44,Caleb,Wheatland,MLB,SR,2,6-1,244,76,Centreville,Virginia
+16,Adam,Shaw,MLB,FR,0,6-3,223,70,River Vale,New Jersey
+6,Leonard,Ah You,MLB,FR,2,6-3,250,69,Laie,Hawaii
+45,Brady,Pretzlaff,ROLB,SO,2,6-3,238,75,Gaylord,Michigan
+23,DeJae,White,ROLB,FR,2,6-3,225,70,Pontiac,Michigan
+3,Tre,Bell,CB,SR,2,6-1,200,80,Ballwin,Missouri
+4,Charles,Brantley,CB,SR,2,6-0,170,80,Sarasota,Florida
+7,Michael,Richard,CB,SR,0,5-10,179,80,New Orleans,Louisiana
+0,NiJhay,Burt,CB,SR,2,5-11,188,76,Munhall,Pennsylvania
+34,Khalil,Majeed,CB,SR,2,5-11,201,75,Moorestown,New Jersey
+24,Jeremiah,Favorite,CB,FR,0,5-11,172,73,Myrtle Beach,South Carolina
+22,Tyran,Chappell,CB,SO,2,6-3,189,72,Denton,Texas
+21,Nikai,Martinez,FS,SR,2,5-11,196,81,Apopka,Florida
+17,Jonathan,Granby,FS,FR,0,5-10,200,71,Roswell,Georgia
+15,Caleb,Gash,FS,JR,2,6-0,193,70,South Lyon,Michigan
+2,Devin,Vaught,SS,JR,2,6-0,212,82,Charlotte,North Carolina
+30,Aveon,Grose,SS,SR,2,5-11,187,75,Mansfield,Ohio
+35,Eliyjah,Caldwell,SS,FR,0,6-0,188,69,Jacksonville,Florida
+37,Liam,Boyd,K,SR,2,6-1,200,81,Asheville,North Carolina
+85,Stephen,Gonzales,K,FR,0,5-10,182,71,Monroe,North Carolina
+9,Rhys,Dakin,P,JR,0,6-4,235,81,Melbourne Victoria,Australia

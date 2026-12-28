@@ -1,0 +1,70 @@
+# Montana State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Justin,Lamson,QB,SR,0,6-2,222,83,El Dorado Hills,California
+15,Patrick,Duchien,QB,SR,0,6-2,215,75,Florence,Montana
+5,Jake,Hamilton,QB,SR,0,6-2,200,65,Colfax,California
+23,Adam,Jones,HB,SR,0,6-1,202,81,Missoula,Montana
+3,Jared,White,HB,SR,0,5-10,209,73,Frisco,Texas
+28,Colson,Coon,HB,SR,0,5-9,195,69,Sheridan,Wyoming
+25,Cale,Breslin,HB,SO,0,5-11,209,65,Las Vegas,Nevada
+26,Malachi,Claunch,HB,SO,0,6-1,204,63,Billings,Montana
+13,Carter,Dahlke,WR,FR,0,5-9,175,82,Bozeman,Montana
+84,Dane,Steel,WR,JR,0,5-10,185,79,Sheridan,Wyoming
+14,Taco,Dowler,WR,SR,0,5-9,171,69,Billings,Montana
+12,Jordan,Reed,WR,SR,0,6-6,228,67,El Centro,California
+6,Parker,Mady,WR,SO,0,5-10,186,66,University Place,Washington
+10,Jabez,Woods,WR,JR,0,5-11,185,66,Spanaway,Washington
+19,Tom,Carter,WR,SR,0,6-0,176,65,Helena,Montana
+1,Maxwell,Hendrick,WR,SO,0,5-11,196,64,Tomball,Texas
+11,Kash,Embry,WR,SO,0,6-1,186,64,Bozeman,Montana
+89,Rocky,Lencioni,TE,JR,0,6-3,247,85,Bozeman,Montana
+88,Rylan,Schlepp,TE,SR,0,6-4,245,68,Bozeman,Montana
+99,Bruin,Fleischmann,TE,SR,0,6-5,235,67,Pocatello,Idaho
+85,Carter,Curnow,TE,SO,0,6-4,245,67,Dillon,Montana
+66,Titan,Fleischmann,LT,SR,0,6-4,295,81,Pocatello,Idaho
+63,Dylan,Rollins,LT,SR,0,6-6,291,72,Missoula,Montana
+64,Burke,Mastel,LG,SR,0,6-5,310,74,Red Lodge,Montana
+61,Aiden,Kaplan,LG,JR,0,6-3,290,70,Montgomery,Texas
+60,Tommy,Nilson,C,SR,0,6-3,296,73,Missoula,Montana
+56,Samora,Ezekiel,C,SR,0,6-2,292,72,Fort Worth,Texas
+57,Everett,Carr,RG,SR,0,6-4,305,73,Bozeman,Montana
+54,Zac,Nyland,RG,SR,0,6-4,296,72,Meridian,Idaho
+72,Braden,Zimmer,RT,JR,0,6-6,290,81,Billings,Montana
+51,Dalton,Noble,RT,JR,0,6-4,290,70,Clancy,Montana
+91,Seth,Brock,LE,JR,0,6-3,235,79,Eagle,Idaho
+58,Dominic,Solano,LE,SR,0,6-4,250,69,Glendale,Arizona
+44,Jake,Vigen,LE,SR,0,6-2,240,67,Bozeman,Montana
+36,Zac,Crews,RE,SR,0,6-4,240,87,Missoula,Montana
+48,Blaine,Downing,RE,SO,0,6-3,215,76,Saco,Montana
+46,Logan,Fredericksen,RE,SR,0,6-4,236,68,Rigby,Idaho
+99,Talon,Marsh,DT,SR,0,6-1,280,75,Helena,Montana
+50,Zack,Black,DT,SR,0,6-4,285,74,Meridian,Idaho
+90,Hunter,Sharbono,DT,SR,0,6-2,281,71,Fairview,Montana
+96,John,Hurst-Daniels,DT,FR,0,6-4,240,71,Texas City,Texas
+94,Josaiah,Asuega,DT,SO,0,6-4,310,68,Port Orchard,Washington
+10,Bryce,Grebe,LOLB,SR,0,6-2,235,76,Melstone,Montana
+19,Neil,Daily,LOLB,SR,0,6-3,232,68,Billings,Montana
+34,Cole,Taylor,MLB,SR,0,6-3,230,83,Great Falls,Montana
+27,Brock,Steel,MLB,SR,0,6-2,220,70,Sheridan,Wyoming
+42,Ryan,Krahe,MLB,SR,0,6-2,230,66,Great Falls,Montana
+49,Zac,Waible,MLB,SR,0,6-2,215,66,Lake Oswego,Oregon
+31,Vinnie,Souza,MLB,SO,0,6-2,215,65,Billings,Montana
+43,Xavier,Ahrens,ROLB,SO,0,6-2,233,74,Tacoma,Washington
+37,Josh,Woodberry,ROLB,JR,0,5-11,217,67,Bozeman,Montana
+0,Takhari,Carr,CB,SR,0,5-10,182,79,Compton,California
+18,Brian,Harris,CB,FR,0,5-10,180,78,La Marque,Texas
+7,Tayden,Gray,CB,SR,0,6-0,187,74,Arlington,Texas
+5,JJ,Dolan,CB,SR,0,6-0,186,74,Missoula,Montana
+6,Bryant,Meredith,CB,SR,0,5-10,171,74,Concord,California
+2,Taki,Uluilakepa,CB,SR,0,6-0,181,71,Provo,Utah
+15,Gianni,Edwards,CB,SO,0,5-11,158,71,Forney,Texas
+3,Kory,Boyd,CB,JR,0,6-0,185,68,Dallas,Texas
+16,Brendon,Ross,CB,JR,0,5-10,175,67,Rockwall,Texas
+41,Caden,Dowler,FS,SR,0,6-0,205,81,Billings,Montana
+4,Tim,Thomas II,FS,SO,0,5-11,202,70,Houston,Texas
+25,Luke,Oxarart,FS,SO,0,5-11,196,66,Montana City,Montana
+24,Colter,Petre,SS,SR,0,6-1,205,77,Helena,Montana
+9,Mason,Dethman,SS,JR,0,6-4,205,67,Brockton,Montana
+11,Kayden,Steptoe,SS,FR,0,6-0,200,66,College Station,Texas
+39,Myles,Sansted,K,SR,0,6-3,195,80,Alexandria,Minnesota
+30,Colby,Frokjer,P,SO,0,6-3,201,75,West Haven,Utah

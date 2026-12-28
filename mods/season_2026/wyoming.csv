@@ -1,0 +1,75 @@
+# Wyoming 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Mountain West teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Eric Richardson, Deion DeBlanc, Jayden Williams, Dainsus Miller, Tyson Shamsid-Deen
+# PR: Charlie Coenen, Deion DeBlanc, Eric Richardson, Jayden Williams, Dainsus Miller
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+14,Landon,Sims,QB,JR,2,6-3,217,73,Evergreen,Alabama
+6,Tyler,Hughes,QB,SR,2,6-0,214,72,Marietta,Georgia
+7,Mason,Drube,QB,FR,2,6-3,220,68,Gillette,Wyoming
+1,Samuel,Harris,HB,SO,0,5-11,202,75,Cibolo,Texas
+8,Markell,Holman,HB,SR,0,6-0,214,74,Philadelphia,Pennsylvania
+29,Ryken,Banks,HB,FR,0,6-0,206,66,Parker,Colorado
+26,Dontae,Burch,HB,SO,2,5-7,196,66,Kansas City,Missouri
+22,Diore,Hubbard,HB,SO,2,5-10,188,66,Gahanna,Ohio
+19,Charlie,Coenen,WR,SR,2,6-0,195,70,Chanhassen,Minnesota
+9,Jackson,Holman,WR,JR,2,6-3,205,70,Irvine,California
+2,Eric,Richardson,WR,SR,2,5-11,181,70,Saint Robert,Missouri
+11,Jayden,Williams,WR,FR,0,5-8,171,70,Las Vegas,Nevada
+3,Deion,DeBlanc,WR,SO,0,5-10,185,66,Houston,Texas
+5,Justin,Popovich,WR,JR,2,6-3,203,66,Louisville,Kentucky
+4,Ke'Lyn,Washom,WR,FR,2,6-1,205,66,Houston,Texas
+12,Bricen,Brantley,WR,JR,2,6-3,190,65,Houston,Texas
+24,Jarell,Gary,WR,FR,0,5-11,196,65,Round Rock,Texas
+83,Kyle,Frendt,TE,FR,2,6-5,240,78,Woodbury,Minnesota
+89,Jake,Wilson,TE,SO,2,6-5,243,74,Montgomery,Texas
+87,Isaac,Schoenfeld,TE,SR,2,6-5,260,66,Rock Springs,Wyoming
+86,Colin,Ford,TE,FR,0,6-4,232,66,Naperville,Illinois
+44,Tyler,Hampton,TE,SR,2,6-4,247,66,Huntington Beach,California
+70,Rex,Johnsen,LT,SR,2,6-5,308,83,Logan,Iowa
+60,Grant,Lott,LT,FR,0,6-4,300,66,St. Peter's,Missouri
+71,Jake,Davies,LT,JR,2,6-7,308,65,Yorkville,Illinois
+77,Josiah,Petaia,LG,SO,2,6-3,313,74,Long Beach,California
+55,Kalvin,Janssen,LG,FR,2,6-3,307,65,Gretna,Nebraska
+52,Chandler,Donaway,C,SR,2,6-1,305,76,Klein,Texas
+66,Johnathan,Bush,C,FR,2,6-2,310,67,Whitehouse,Texas
+50,Giovanni,Panozzo,RG,SO,2,6-5,314,74,Arvada,Colorado
+75,Cooper,Lawson,RG,FR,2,6-4,300,67,Afton,Wyoming
+63,Braylon,Jenkins,RT,SO,2,6-4,315,74,West Des Moines,Iowa
+73,Caleb,Hall,RT,SO,2,6-5,305,68,Carmichael,California
+72,Pierce,Decker,RT,FR,0,6-7,295,65,Fort Collins,Colorado
+21,Jack,Dunkley,LE,SR,0,6-4,253,74,Penndel,Pennsylvania
+90,Cade,Brook,LE,FR,2,6-3,256,73,Aurora,Colorado
+99,Donnie,Wingate,LE,SR,2,6-3,251,69,Choctaw,Oklahoma
+11,Esaia,Bogar,RE,SR,0,6-2,255,83,Rancho Cucamonga,California
+55,Kevin,Sjogren,RE,SR,2,6-5,251,69,Palisade,Colorado
+51,Thaddeus,Gianaris,RE,SR,2,6-2,252,66,Park Ridge,Illinois
+98,Jayden,Williams,DT,JR,2,6-3,294,77,Bryan,Texas
+92,Dante,Drake,DT,JR,2,6-3,296,74,Robinson,Texas
+44,Ja'Quan,Redfern,DT,JR,2,6-3,288,71,Vineland,New Jersey
+50,Tanielu,Barbasa,DT,FR,0,6-1,281,67,Las Vegas,Nevada
+53,Tegen,Seeds,DT,SO,2,6-0,302,67,Douglas,Wyoming
+26,Gary,Rutherford,LOLB,SO,2,6-1,237,81,Peoria,Illinois
+33,Parker,Moore,LOLB,FR,2,6-2,238,65,Lawrence,Kansas
+42,Ethan,Stuhlsatz,MLB,SR,2,6-4,237,85,Wichita,Kansas
+46,Dash,Bauman,MLB,SO,2,6-2,237,67,Lincoln,Nebraska
+40,Dante,Bruley,MLB,FR,0,6-1,232,65,Chandler,Arizona
+16,Karson,Butts,MLB,SO,0,6-2,237,65,Wichita,Kansas
+28,Boston,Gable,MLB,FR,0,6-0,216,65,Gering,Nebraska
+34,Steven,Perez,ROLB,FR,2,6-1,231,76,Wilmington,California
+1,Desman,Hearns,CB,SR,2,6-0,190,75,Clearwater,Florida
+25,Therman,Williams,CB,FR,0,5-10,186,75,Riverside,California
+9,Dainsus,Miller,CB,SR,0,5-10,180,74,Fairburn,Georgia
+0,Tyson,Shamsid-Deen,CB,SO,0,5-10,180,72,San Antonio,Texas
+2,Travis,Franklin Jr.,CB,SR,0,5-11,185,69,Riverdale,Georgia
+3,Ian,Bell,CB,SR,0,6-1,190,69,La Verne,California
+15,David,Leonard,CB,SO,2,5-11,188,67,St. Louis,Missouri
+23,Jones,Thomas,FS,JR,2,6-2,205,82,Fort Collins,Colorado
+22,Jaden,DaCosta,FS,JR,2,6-0,205,71,Los Angeles,California
+5,Brooklyn,Cheek,FS,SO,2,6-1,205,69,Oakdale,California
+4,Jett,Vincent,SS,JR,2,6-2,203,73,Grinnell,Kansas
+6,Kaiden,Kimble-Turner,SS,FR,2,5-10,197,66,Kuna,Idaho
+13,Elvin,Ampofo,SS,FR,2,6-0,182,65,Aurora,Colorado
+47,Erik,Sandvik,K,JR,2,6-1,201,80,Steamboat Springs,Colorado
+99,Keelan,Anderson,K,SO,2,5-10,178,68,Cheyenne,Wyoming
+18,Bart,Edmiston,P,SR,0,6-0,200,79,Ocean Springs,Mississippi

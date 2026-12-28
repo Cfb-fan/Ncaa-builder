@@ -1,0 +1,70 @@
+# Florida A&M 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Armond,Parker,QB,FR,0,6-0,176,69,Locust Grove,Georgia
+6,Isaiah,Knowles,QB,SR,0,5-11,205,64,Tampa,Florida
+12,James,Hayes,QB,JR,0,6-3,233,61,Ft. Lauderhill,Florida
+2,Jamal,Hailey,HB,SR,0,5-11,191,64,Benton Harbor,Michigan
+7,Chase,Gillespie,HB,SR,0,5-10,196,62,Tallahassee,Florida
+41,Willie,Queen,HB,SR,0,5-8,195,57,Zephyrhills,Florida
+20,De'Roderick,Hepburn,HB,JR,0,6-0,192,57,Tallahassee,Florida
+29,Kyjuan,Taylor,HB,SO,0,6-1,194,56,Miami Gardens,Florida
+0,Corey,Petty,WR,SR,0,5-11,189,68,Warner Robins,Georgia
+3,Kieren,Jackson,WR,SR,0,5-10,165,66,Jacksonville,Florida
+87,Armand,Burris,WR,SO,0,6-1,194,65,Lincolnshire,Illinois
+21,Jaquan,Lee,WR,SR,0,5-11,184,60,Gainesville,Florida
+13,Jamar,Taylor,WR,JR,0,6-2,200,60,Lakeland,Florida
+4,Maliek,Denmark,WR,FR,0,6-2,185,59,Tallahassee,Florida
+5,Ace,Cobb,WR,SR,0,6-3,208,59,Orlando,Florida
+88,Luke,Collins,WR,SR,0,5-11,174,58,Boynton Beach,Florida
+11,Tian,Wynche,WR,FR,0,6-2,180,58,Jacksonville,Florida
+18,Lawrence,Wright IV,TE,SO,0,6-1,251,62,Miami,Florida
+19,Tamez,Young,TE,SO,0,6-4,211,60,Tampa,Florida
+89,Myron,Ward,TE,SR,0,6-3,232,60,Tallahassee,Florida
+24,Andrew,Ritter,TE,JR,0,6-0,225,59,St. Mary's,Georgia
+54,Christian,Wingfield,LT,SR,0,6-7,366,67,Riverdale,Georgia
+51,Caleb,Riley,LT,SO,0,6-5,325,62,Miami,Florida
+55,Michael,Marshall,LG,SR,0,6-4,280,67,Miami,Florida
+77,Caleb,Smith,LG,SO,0,6-3,330,62,Hampton,Georgia
+66,Wyatt,Crosby,C,JR,0,6-2,318,66,Tallahassee,Florida
+65,Tommy,Bridgewater,C,SR,0,6-2,279,64,Jacksonville,Florida
+64,Ca'Marion,Bush,RG,JR,0,6-3,300,66,Havana,Florida
+73,Kai,Gadson,RG,JR,0,6-3,286,64,Tampa,Florida
+70,Christopher,Williams,RT,SR,0,6-4,311,67,Tampa,Florida
+75,Jeremy,Fishkin,RT,SO,0,6-5,293,61,Parkland,Florida
+8,Antonio,Camon,LE,JR,0,6-3,232,67,Tampa,Florida
+4,Isaiah,Morrison,LE,SR,0,6-1,248,64,Daytona Beach,Florida
+20,Caden,Brown,LE,JR,0,6-4,216,60,Brooklyn,New York
+98,Xavier,Perkins,LE,SO,0,6-4,242,59,Tampa,Florida
+26,Adeon,Farmer,RE,SR,0,6-0,247,69,Lake City,Florida
+95,DJ,Jones,RE,SO,0,6-3,287,65,Tampa,Florida
+91,Terrell,James,RE,SR,0,6-3,245,63,Lake Wales,Florida
+33,Anthony,Rosier,RE,SO,0,6-4,245,60,Windemere,Florida
+96,Paul,Gatley,DT,JR,0,6-2,310,68,Pensacola,Florida
+99,Roderick,McFadden,DT,FR,0,6-0,310,64,Miami,Florida
+94,Mazio,Randall,DT,SR,0,6-5,307,61,Nassau,-
+93,Adrien,Medine,DT,SO,0,6-2,286,60,Jacksonville Beach,Florida
+57,Ethan,Eugene,DT,SO,0,6-3,270,59,Tampa,Florida
+0,Omari,Kinsler,LOLB,JR,0,6-4,205,65,Port Saint Lucie,Florida
+5,Justice,Cross,LOLB,SR,0,6-2,213,60,Lauderhill,Florida
+12,Denzel,Johnson,MLB,JR,0,5-11,215,74,Ft. Lauderhill,Florida
+16,Jaiden,Roper,MLB,FR,0,6-1,220,61,Hollywood,Florida
+10,Xavier,Herndon,MLB,SR,0,6-3,258,59,Norcross,Georgia
+1,Jaylen,Blackwell,MLB,SR,0,6-1,227,59,Atlanta,Georgia
+54,Darrick,McGhee Jr,MLB,SO,0,5-11,226,58,Tallahassee,Florida
+44,Ryan,Johnson,ROLB,SO,0,5-11,225,65,Tampa,Florida
+17,Guiseann,Mirtil,ROLB,SO,0,6-2,207,60,Winter Haven,Florida
+23,Dion,Villiers,CB,SR,0,6-0,187,69,Lakeland,Florida
+14,Daylyn,Diston,CB,JR,0,6-1,172,69,Lake Butler,Florida
+3,Caleb,McKenzie,CB,SR,0,5-8,170,64,Carver Ranches,Florida
+2,Semaj,Jackson,CB,JR,0,5-9,168,61,Ft. Lauderhill,Florida
+27,Johnny,Hutton III,CB,JR,0,6-0,173,61,Cleveland,Ohio
+25,Jaden,Outar,CB,JR,0,5-9,186,61,Miami,Florida
+36,Jahel,Alexis,CB,FR,0,6-0,172,59,Miami Gardens,Florida
+13,Justin,Bostic,FS,JR,0,5-10,193,71,West Palm Beach,Florida
+7,Andre,Powell Jr.,FS,SR,0,5-11,199,68,Naples,Florida
+11,Isiah,Davis,FS,SR,0,6-1,202,62,Fairburn,Georgia
+31,Anthony,Baxter,SS,JR,0,6-3,195,70,Lehigh,Florida
+37,David,Okechuwku,SS,SR,0,6-2,210,62,Washington,District of Columbia
+34,Kareem,Maycock,SS,JR,0,6-0,200,58,Miami,Florida
+44,Gabriel,Caison,K,SO,0,6-2,225,70,Kingsland,Georgia
+99,Gunnar,Trout,P,JR,0,5-11,197,68,Merritt Island,Florida

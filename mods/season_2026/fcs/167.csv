@@ -1,0 +1,70 @@
+# South Dakota 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Austyn,Modrzewski,QB,FR,0,6-5,215,80,Littleton,Colorado
+12,Jackson,Proctor,QB,SR,0,6-2,210,64,Kent,Washington
+13,Nevan,Cremascoli,QB,SR,0,6-3,225,64,Winnetka,Illinois
+3,Charles,Pierre Jr.,HB,SR,0,5-10,210,78,Orlando,Florida
+33,Carson,Fletcher,HB,SO,0,5-10,215,75,Racine,Wisconsin
+7,Keyondray,Jones-Logan,HB,JR,0,5-7,175,68,Orlando,Florida
+18,Courtney,Rivers,HB,FR,0,5-9,190,66,St. Louis,Missouri
+5,Reid,Watkins,HB,SO,0,5-11,200,65,Fort Worth,Texas
+2,Brayden,White,WR,FR,0,5-11,180,78,Tarentum,Pennsylvania
+9,Tennel,Bryant,WR,SR,0,5-7,170,76,Cincinnati,Ohio
+6,Tysen,Boze,WR,SR,0,6-4,205,72,Dublin,Ohio
+4,Bryce,Cohoon,WR,JR,0,6-2,200,68,Wichita,Kansas
+17,Troy,Bounting,WR,SR,0,5-9,185,64,Hudson,Wisconsin
+0,Andre,Jacobs,WR,JR,0,6-0,195,63,Baltimore,Maryland
+80,Judeah,Kniskern,WR,FR,0,6-1,200,62,Green Bay,Wisconsin
+15,Dyllan,Malone,WR,FR,0,6-3,185,62,Montgomery,Illinois
+89,Kolby,Hodnefield,WR,FR,0,6-0,185,62,Clear Lake,Iowa
+86,Chris,Herrin,TE,FR,0,6-5,230,73,Terre Haute,Indiana
+83,Jesse,Miller,TE,JR,0,6-6,255,72,Scranton,Iowa
+87,Caden,Frey,TE,JR,0,6-6,250,65,Red Cloud,Nebraska
+81,Mason,Cowgill,TE,SO,0,6-4,240,65,Erie,Colorado
+65,Caden,Ellingson,LT,SR,0,6-7,310,73,Tea,South Dakota
+67,Brendon,Crispe,LT,SO,0,6-9,320,67,Castle Pines,Colorado
+71,Lucas,Feldkamp,LG,FR,0,6-5,305,76,Sioux Falls,South Dakota
+72,Grant,Chapman,LG,JR,0,6-5,305,69,Andover,Minnesota
+56,Jack,Rons,C,JR,0,6-3,310,71,Littleton,Colorado
+76,Brock,Woolf,C,JR,0,6-5,290,69,Brewster,Kansas
+74,Nick,Herzog,RG,SR,0,6-4,300,72,Stilwell,Kansas
+70,Caleb,Lange,RG,JR,0,6-5,300,69,Brainerd,Minnesota
+79,Jake,Utley,RT,JR,0,6-6,315,71,College Station,Texas
+77,Sam,Hawker,RT,SO,0,6-9,305,67,Monona,Wisconsin
+46,Nathan,Laperi,LE,JR,0,6-3,260,74,Plano,Texas
+15,Tyler,Sapit,LE,JR,0,6-2,240,66,Batavia,Illinois
+91,Evan,Adams,LE,SO,0,6-4,255,64,Breda,Iowa
+57,Isaiah,Wray,RE,JR,0,6-5,255,77,Racine,Wisconsin
+45,Sam,Same,RE,JR,0,6-5,225,70,Wichita,Kansas
+90,Calen,Presser,RE,JR,0,6-7,245,65,Liberty,Missouri
+50,Chris,Dixon,DT,SR,0,6-2,310,83,Toronto,Canada
+44,John,Starman,DT,SR,0,6-3,285,80,Miami,Florida
+93,Jeff,Bowie,DT,SR,0,6-5,280,72,West Branch,Iowa
+99,Asher,Tomaszewski,DT,JR,0,6-4,295,71,Schererville,Indiana
+97,AuVon,Sager,DT,JR,0,6-5,285,65,Minneapolis,Minnesota
+3,Gabriel,Hardman,LOLB,JR,0,5-10,230,75,Miami,Florida
+38,Lincoln,Adams,LOLB,SO,0,6-1,215,66,Lake Zurich,Illinois
+49,Wade,Abrams,MLB,SR,0,6-0,235,85,Fox River Grove,Illinois
+11,Cain,Wallner,MLB,FR,0,6-2,225,67,Canton,South Dakota
+34,Beau,Ryan,MLB,SO,0,5-11,220,64,Omaha,Nebraska
+28,QJ,Moore Jr.,MLB,SO,0,6-1,230,64,Lakeland,Florida
+53,Jevyn,Higman,MLB,FR,0,6-0,225,63,Mission Bay,California
+37,Crew,Heier,ROLB,SO,0,6-4,255,71,Hartford,South Dakota
+18,Dylan,Hudgens,ROLB,FR,0,6-2,220,65,Minnetonka,Minnesota
+25,RJ,Stewart,CB,SO,0,6-0,180,70,Accokeek,Maryland
+13,Kevin,Dodard,CB,JR,0,5-11,180,70,Fort Worth,Texas
+20,Kameron,Hawkins,CB,JR,0,6-0,175,67,East Palo Alto,California
+6,Ty,Morris,CB,JR,0,5-11,180,65,Fillmore,California
+5,Jaden,Brown,CB,SO,0,5-9,175,64,Orlando,Florida
+27,Jamichael,Hill,CB,FR,0,6-2,180,63,Orlando,Florida
+42,Levi,Harris,CB,FR,0,5-11,180,63,Elk River,Minnesota
+4,Jaylen,Peterson,FS,JR,0,6-3,190,83,Minneapolis,Minnesota
+9,Tim,White,FS,SR,0,5-10,205,80,Miami Gardens,Florida
+0,Josh,Grant,FS,JR,0,6-2,190,76,Powder Springs,Georgia
+31,DJ,Kennard,FS,SO,0,6-3,200,66,Falls Church,Virginia
+2,Kael,Kolarik,SS,SR,0,6-0,210,82,Indianola,Iowa
+24,Harrison,Brun,SS,SO,0,6-1,205,80,Buffalo,Minnesota
+14,Dawson,Sechser,SS,SO,0,6-0,190,69,Sioux Falls,South Dakota
+22,Ethan,Carrier,SS,SO,0,6-1,200,65,Detroit Lakes,Minnesota
+19,Bohdie,Ing,K,SO,0,6-0,190,80,Newbury Park,California
+16,Brook,Honore Jr.,P,SR,0,6-0,190,76,Manvel,Texas

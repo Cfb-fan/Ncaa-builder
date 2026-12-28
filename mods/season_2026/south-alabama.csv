@@ -1,0 +1,75 @@
+# South Alabama 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Keenan Phillips, PJ Martin, Trae Stevenson, Jeremiah Jones-Thomas, Noah Toster
+# PR: Jeremiah Jones-Thomas, Jayvon Henderson, Trae Stevenson, Noah Toster, Tre Webb III
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,Bishop,Davenport,QB,SR,2,6-2,210,77,Spring,Texas
+7,Jared,Hollins,QB,SO,2,6-4,210,76,Semmes,Alabama
+18,Jerry,Horne,QB,SO,0,6-0,200,65,Denham Springs,Louisiana
+0,PJ,Martin,HB,JR,2,5-10,205,83,New Orleans,Louisiana
+3,Keenan,Phillips,HB,JR,0,5-10,185,75,Bainbridge,Georgia
+21,Trae'von,Dunbar,HB,SO,2,5-10,205,73,Graniteville,South Carolina
+26,Donovan,Crow,HB,FR,0,5-11,215,66,Phenix City,Alabama
+17,Anthony,Jeffery,HB,SO,0,5-8,190,66,Thomson,Georgia
+12,Brendan,Jenkins,WR,SR,0,6-0,195,81,Hoschton,Georgia
+1,Anthony,Eager,WR,JR,2,6-1,185,78,Mobile,Alabama
+11,Trae,Stevenson,WR,FR,2,5-11,190,70,Madison,Mississippi
+2,Jeremiah,Jones-Thomas,WR,SO,0,5-11,180,69,Crawfordville,Florida
+8,Noah,Toster,WR,JR,2,6-4,200,66,Apex,North Carolina
+13,Jarvis,Washington,WR,FR,0,6-4,190,66,Baton Rouge,Louisiana
+6,Micah,Woods,WR,SR,2,6-0,190,66,Birmingham,Alabama
+27,Tylen,Campbell,WR,SR,2,5-10,185,65,Jackson,Alabama
+85,Brian,Barnes,WR,JR,0,6-1,215,65,Pascagoula,Mississippi
+9,Rod,Gibbs,TE,SR,0,6-4,250,71,Atlanta,Georgia
+83,Everett,Hunter,TE,SR,2,6-4,250,67,Manteca,California
+84,Nate,Forystek,TE,SR,2,6-5,260,66,Green Bay,Wisconsin
+82,Julius,Mathis,TE,FR,0,6-4,230,66,Lexington,Mississippi
+87,Jordan,Morris,TE,JR,2,6-4,230,66,Apache Junction,Arizona
+88,Owen,Carlson,TE,FR,2,6-2,230,66,Chelsea,Alabama
+14,Maddox,Lynch,TE,FR,2,6-5,240,66,Vicksburg,Mississippi
+34,Cam,McFarlin,TE,JR,0,6-4,240,66,Hoover,Alabama
+68,Reese,Osei-Wusu,LT,JR,2,6-4,310,75,Cypress,Texas
+71,Jaylen,Booker,LT,SO,2,6-5,305,68,Jacksonville,Florida
+77,Kearius,Bivens,LT,FR,2,6-5,295,65,Chatham,Alabama
+70,Elliott,Chaney,LG,FR,0,6-5,290,73,Oxford,Mississippi
+74,Aydan,Newell,LG,FR,0,6-3,315,66,Brandon,Mississippi
+69,Kenton,Jerido,C,SR,2,6-3,340,83,Tuscaloosa,Alabama
+60,Devon,Waller,C,JR,2,6-3,290,69,Detroit,Michigan
+57,Shalik,Hubbard,RG,SR,2,6-4,330,81,Patterson,New Jersey
+66,Devin,White,RG,FR,2,6-2,280,67,Tuscaloosa,Alabama
+72,Ethan,Hubbard,RT,JR,2,6-6,295,75,Hoover,Alabama
+56,Naol,Andarge,RT,JR,0,6-5,300,69,Fairfax,Virginia
+62,Kyle,Greak,RT,FR,0,6-2,293,65,Orange Beach,Alabama
+90,E'Mauri,Smiley,LE,SO,0,6-1,265,73,Opelika. AL,-
+9,Emmanuel,Waller,LE,SR,0,6-3,275,69,Birmingham,Alabama
+85,Andrew,Washburn,LE,SR,2,6-2,270,66,Mooresville,North Carolina
+25,Tre'Mon,Henry,RE,JR,2,6-1,235,74,Columbus,Georgia
+10,William,Felton IV,RE,SO,2,6-1,225,71,Pelham,Alabama
+17,Christian,Ross,RE,SR,2,6-2,235,70,Teaneck,New Jersey
+18,Masey,Lewis,DT,SR,2,6-3,275,83,Breaux Bridge,Louisiana
+56,Stephen,Johnson,DT,JR,2,6-3,310,74,Fayetteville,Georgia
+49,Tre,Brown,DT,JR,2,6-3,295,69,Natchitoches,Louisiana
+41,Tyler,Carter,DT,SO,2,6-4,290,67,Vicksburg,Mississippi
+39,Rodney,Hunter,DT,JR,0,6-2,305,65,Memphis,Tennessee
+26,Xavious,Anderson Jr.,LOLB,FR,0,6-0,225,76,Hogansville,Georgia
+48,Jordan,Williams,MLB,JR,2,6-2,230,77,Metairie,Louisiana
+11,Parker,Shattuck,MLB,JR,0,6-1,220,70,LaGrange,Georgia
+6,Kaydon,Degraffenreid,MLB,JR,0,6-0,225,65,Jacksonville,Florida
+16,Seidrion,Langston,ROLB,SR,0,6-1,220,75,Lanett,Alabama
+24,Damyrion,Darby,CB,JR,0,5-11,180,83,Bassfield,Mississippi
+2,Jayvon,Henderson,CB,SR,2,5-10,190,77,Auburn,Georgia
+3,Tre,Webb III,CB,JR,2,6-0,190,74,New Orleans,Louisiana
+12,Jaylen,Moson,CB,JR,2,5-11,175,74,Kennesaw,Georgia
+34,Bradley,Thomas,CB,SR,2,5-11,175,69,Montgomery,Alabama
+15,Colby,Williams,CB,JR,2,6-0,185,68,Plainfield,Illinois
+21,Deon,Callins,CB,FR,0,5-10,190,65,Birmingham,Alabama
+13,Kam,Robinson,FS,SR,0,5-11,185,74,Winona,Mississippi
+8,Dallas,Young,FS,JR,2,6-0,205,74,Gardendale,Alabama
+14,Cole,Blaylock,FS,JR,2,6-0,190,71,Mobile,Alabama
+32,Camen,Upshaw,SS,FR,0,6-0,200,75,Perry,Florida
+29,Kaleb,Jackson,SS,SO,2,5-10,185,67,Bessemer,Alabama
+1,DJ,Moore,SS,SR,2,6-0,200,66,Loganville,Georgia
+37,Dylan,Freebury,K,FR,2,5-10,180,82,Rancho Palos Verdes,California
+35,Davis,Little,K,SO,2,6-0,175,75,Cumming,Georgia
+40,Aleksi,Pulkkinen,P,SR,0,6-4,215,73,Helsinki,Finland

@@ -1,0 +1,70 @@
+# Alabama State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Aaron,Frye,QB,FR,0,6-1,170,68,Pinson,Alabama
+1,Andrew,Body,QB,SR,0,6-0,205,68,Corpus Christi,Texas
+13,Landon,Vessel,QB,JR,0,6-0,210,60,League City,Texas
+2,Jamarie,Hostzclaw,HB,JR,0,5-8,183,69,Ft. Lauderhill,Florida
+23,Jareese,Howard,HB,JR,0,6-1,220,65,St. Louis,Missouri
+5,TJ,Ramsey,HB,JR,0,5-10,180,63,Schaumburg,Illinois
+20,DJ,Brown,HB,SR,0,5-10,186,60,Hurtsboro,Alabama
+6,Ashton,Ashford,HB,JR,0,5-5,184,60,Birmingham,Alabama
+10,Randall,King,WR,SO,0,6-2,205,68,Battleboro,North Carolina
+3,Kareem,Keye,WR,SO,0,5-8,165,65,Adamsville,Alabama
+17,Israel,Tate,WR,JR,0,6-2,185,65,Memphis,Tennessee
+87,Daionte,Hicks,WR,FR,0,5-8,160,63,Orlando,Florida
+7,Franck,Pierre,WR,SR,0,6-2,205,63,Immokalee,Florida
+4,Nehemiah,Hixon,WR,SO,0,5-8,180,62,Spanish Fort,Alabama
+86,John,Austin,WR,FR,0,6-0,200,61,Mobile,Alabama
+0,Eric,Horn,WR,SO,0,5-10,162,60,New Orleans,Louisiana
+12,Dylan,Vickerson,WR,SO,0,6-1,210,60,Miami,Florida
+88,Jordan,Brown,TE,JR,0,6-4,250,64,Euless,Texas
+85,Manny,Thompson,TE,SR,0,6-6,266,63,Warner Robins,Georgia
+81,Mario,Andrews,TE,SR,0,6-6,215,63,Independence,Louisiana
+19,Kameron,Pittman,TE,JR,0,6-3,230,62,Clarksdale,Mississippi
+76,Marvin,Lee Jr.,LT,JR,0,6-6,308,67,Huntsville,Alabama
+64,Austin,Candler,LT,SO,0,6-5,286,63,Jacksonville,Florida
+73,Elijah,Baker,LG,SR,0,6-4,323,70,Phoenix,Arizona
+63,Camden,Coleman,LG,SO,0,6-2,297,64,Atlanta,Georgia
+50,Dezmond,Penn,C,JR,0,6-2,300,67,Delray Beach,Florida
+65,Jvyon,Tatum,C,JR,0,6-2,284,65,Forsyth,Georgia
+75,Marc,O'Bannon,RG,JR,0,6-4,295,68,Gilbert,Arizona
+58,Michael,Moore Jr.,RG,JR,0,6-2,296,66,Loganville,Georgia
+79,Phillip,McLean,RT,JR,0,6-5,320,68,Myrtle Beach,South Carolina
+62,Jayden,Jones,RT,FR,0,6-3,375,64,Pinson,Alabama
+15,Eldridge,Shelton,LE,SO,0,6-3,212,69,Birmingham,Alabama
+59,Quinten,Beamon,LE,JR,0,6-2,230,64,Philadelphia,Mississippi
+90,Amarion,Fuller,LE,FR,0,6-1,252,63,Manvel,Texas
+48,Myles,Richardson,RE,SR,0,6-4,247,71,Montgomery,Alabama
+24,Jaxon,Lee,RE,SO,0,6-3,230,64,Frisco,Texas
+45,Patrick,Smith Jr.,RE,SO,0,6-2,225,64,Birmingham,Alabama
+97,Kendarius,Frazier,RE,SO,0,6-2,260,63,Hollywood,Florida
+55,Jaylan,Jarrett,DT,SO,0,6-0,281,71,Pike Road,Alabama
+96,Thad,Parson,DT,JR,0,6-2,310,69,Birmingham,Alabama
+99,Brekien,Harold,DT,SO,0,6-1,337,67,Hollywood,Florida
+95,Cornell,Harris Jr.,DT,JR,0,6-1,309,65,Kennedy Heights,Louisiana
+47,TMarrion,Phillips,DT,JR,0,6-2,290,64,Roanoke,Alabama
+26,Michael,Joiner Jr.,DT,SO,0,6-1,283,63,Ocilla,Georgia
+32,Rashad,Watson,LOLB,SR,0,5-11,205,69,Apopka,Florida
+8,Dillyn,Blakey,LOLB,SO,0,6-0,200,62,South Fulton,Georgia
+5,Mitchell,Robinson Jr.,MLB,JR,0,6-0,210,78,Chicago,Illinois
+35,Azariel,Todd,MLB,SO,0,6-0,218,63,Webb,Alabama
+18,Ricky,Nichols,MLB,FR,0,5-11,217,61,Mobile,Alabama
+52,Jerimia,Collier,MLB,FR,0,6-2,185,61,Jonesboro,Georgia
+1,Joseph,Hampton,MLB,FR,0,6-0,240,60,Pelham,Alabama
+13,Corey,Lucius,ROLB,SR,0,6-2,208,69,Tampa,Florida
+42,Justin,Horne,ROLB,JR,0,6-0,225,61,New Orleans,Louisiana
+37,Zion,Crawford,CB,FR,0,6-1,183,73,Hapeville,Georgia
+7,Zach,Williams,CB,JR,0,6-1,170,73,Memphis,Tennessee
+14,Omari,Russell,CB,FR,0,6-1,186,69,Fort Meade,Florida
+12,Mekhi,Butler,CB,JR,0,5-10,172,66,Bowie,Maryland
+19,Greg,Mangle,CB,JR,0,5-9,175,64,Memphis,Tennessee
+3,Trent,Henry,CB,SR,0,5-11,194,63,Miami,Florida
+16,Adrian,Fitts,CB,FR,0,6-0,192,63,Acworth,Georgia
+22,Montel,Campbell,FS,SO,0,6-1,200,72,Louisville,Kentucky
+0,Zaquan,Patterson,FS,JR,0,6-0,195,68,Hollywood,Florida
+33,Jace,Mcdonald,FS,JR,0,5-11,200,63,Gainesville,Florida
+6,Ta'Shaun,Sims,SS,JR,0,6-0,188,70,Chipley,Florida
+11,Zamari,Hall,SS,SO,0,5-11,186,67,Tampa,Florida
+38,Jonathan,Roach,SS,JR,0,6-0,195,63,Milledgeville,Georgia
+39,Andrew,Abu-Akel,K,FR,0,5-10,190,73,Miami,Florida
+26,Trevor,Bywater,P,JR,0,6-1,185,71,Rockledge,Florida

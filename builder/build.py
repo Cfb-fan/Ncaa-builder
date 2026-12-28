@@ -3,6 +3,7 @@
   python build.py --root FOLDER --iso IMAGE     build, or rebuild what has changed since the last time
   python build.py --root FOLDER --check         is there a newer version than this one?
   python build.py --root FOLDER --update        get it and build it
+  python build.py --root FOLDER --add FILE ...  put mods the person has downloaded into the game (addmods.py)
 
 FOLDER\\game    the game: launcher, exe, saves, mods
 FOLDER\\online  the league server
@@ -12,7 +13,7 @@ Nothing from the disc is in this repository. The game's program is read out of t
 and compiled here. The rest of the disc stays in the image, which the game reads while it runs.
 
 Lines that start with @ are for the window (builder.cpp):
-  @p PERMILLE TEXT    @error TEXT    @new VERSION|NOTES    @latest VERSION    @done VERSION
+  @p PERMILLE TEXT    @error TEXT    @new VERSION|NOTES    @latest VERSION    @done VERSION    @added NAME|NAME
 """
 import argparse
 import ctypes
@@ -46,6 +47,9 @@ TOOLS = [
     ('ninja-1.13.2', 'https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-win.zip',
      291570, '07fc8261b42b20e71d1720b39068c2e14ffcee6396b76fb7a795fb460b78dc65'),
 ]
+# what paints the uniforms, fields and logos of the 2026 season; only for Revamped. A Python package: one program in a zip
+FFMPEG = ('ffmpeg-imageio-0.8.2', 'https://files.pythonhosted.org/packages/d9/07/73b19acba7237928a8199c5526d9370b842bf51db457c4cbe835d7d2b9cd/'
+          'imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl', 38893844, 'c5d528e1daa9c17c71d7a600c31e1a0983ca739a20dd014159b2b7431b0b1ea7')
 # XenonRecomp and its libraries: folder, repository, commit, fingerprint of the contents (see tree_hash; GitHub may pack the same files differently)
 SOURCES = [
     ('', 'hedge-dev/XenonRecomp', 'ddd128bcca99fe8bfbb99bea583c972351fa6ace', 'b2403852f0d475730e76880a53e9bc035cc34e7c717eda1bd04d35cccd34aa03'),
@@ -357,7 +361,7 @@ class Build:
                 os.replace(to + '.part', to)
                 os.remove(z)
             done += size
-        names = [t[0] for t in TOOLS]
+        names = [t[0] for t in TOOLS] + [FFMPEG[0]]
         for old in os.listdir(os.path.join(self.work, 'tools')):
             if old not in names:
                 remove(os.path.join(self.work, 'tools', old))
@@ -490,6 +494,78 @@ class Build:
                 say('the new builder could not be put in place: %s' % e)
         self.save(version=version())
 
+    # College Football Revamped, if the person has added it: the 2026 season on top (rosters, conferences, schools, playoff)
+    def revamped(self):
+        return os.path.join(self.game, 'ncaa14_data', 'mods', 'cfbr')
+
+    def season_key(self):
+        """Changes with everything the season is made of; None: no Revamped here."""
+        if not all(os.path.exists(os.path.join(self.revamped(), n)) for n in ('qkl_boot.ast', 'qkl_fe2ig.ast', 'mod.txt')):
+            return None
+        return key('1', *(os.path.join(SOURCE, f) for f in ours(SOURCE) if f.startswith('mods')))
+
+    def season(self):
+        have, to = self.season_key(), self.revamped()
+        if have == self.state.get('season') and os.path.exists(os.path.join(to, 'bracket.bin')):
+            return
+        name, url, size, good = FFMPEG
+        tool = os.path.join(self.work, 'tools', name)
+        if not os.path.exists(os.path.join(tool, 'ffmpeg.exe')):
+            z = os.path.join(self.work, 'downloads', os.path.basename(url))
+            download(url, z, size, lambda p: os.path.getsize(p) == size and sha(p) == good, lambda n: self.steps.show(.05 * n / size, '%d of %d MB' % (n >> 20, size >> 20)))
+            with zipfile.ZipFile(z) as f:
+                write(os.path.join(tool, 'ffmpeg.exe'), f.read(next(n for n in f.namelist() if re.search(r'/ffmpeg[^/]*\.exe$', n))))
+            os.remove(z)
+        new, art = os.path.join(self.work, 'season'), os.path.join(self.work, 'art')
+        if not os.path.exists(os.path.join(art, 'painted.json')):       # stopped while painting: files may be cut off
+            remove(art)
+        remove(new)
+        os.makedirs(new)
+
+        def line(t):
+            if m := re.match(r'%(\d+) (.*)', t):
+                self.steps.show(.05 + .95 * int(m[1]) / 1000, m[2])
+        self.run([sys.executable, '-B', os.path.join(SOURCE, 'mods', 'update_2026.py'), self.state['iso'], to, new], line=line,
+                 env={'NCAA_ART': art, 'PATH': tool + os.pathsep + self.env['PATH']})
+        for n in os.listdir(new):
+            os.replace(os.path.join(new, n), os.path.join(to, n))
+        remove(new)
+        self.save(season=have)
+
+    def add(self, paths):
+        import addmods
+        work = os.path.join(self.work, 'unpacked')
+        remove(work)
+        os.makedirs(work)
+        try:
+            print('@p 0 Looking at the files', flush=True)
+            mods = [addmods.identify(p, work) for p in paths]
+            mods = list({m.folder: m for m in mods}.values())       # (several of Revamped's files are one mod)
+            steps = [('Adding ' + m.name, m.weight) for m in mods]
+            self.steps = Steps(*steps, *[('Adding the 2026 season', 500)] * any(m.folder == addmods.FOLDER for m in mods))
+            for m, (name, _) in zip(mods, steps):
+                self.steps.start(name)
+                say(name)
+                m.add(self, work, self.steps.show)
+                for n in os.listdir(work):
+                    remove(os.path.join(work, n))
+            if 'Adding the 2026 season' in self.steps.steps:
+                self.steps.start('Adding the 2026 season')
+                say('Adding the 2026 season')
+                self.save(season=None)
+                try:
+                    self.season()
+                except Problem as e:
+                    raise Problem('College Football Revamped is in the launcher\'s list now, but the 2026 season could not be put on it. %s' % e)
+        except addmods.Unknown as e:
+            raise Problem(str(e))
+        except PermissionError as e:
+            raise Problem('%s is in use. Close the game and the launcher, then try again.' % os.path.basename(e.filename2 or e.filename or 'A file'))
+        finally:
+            remove(work)
+        print('@p 1000 Finished', flush=True)
+        say('@added ' + '|'.join(m.name for m in mods))
+
     def everything(self, iso):
         free = shutil.disk_usage(self.root).free
         if not self.state.get('version') and free < 3e9:
@@ -498,8 +574,9 @@ class Build:
             remove(os.path.join(self.work, 'obj'))
         self.save(root=self.root)
         self.steps = Steps(('Checking the disc image', 3), ('Getting the tools', 60), ('Building the recompiler', 40), ('Translating the game', 90),
-                           ('Compiling the game', 500), ('Building the launcher', 10), ('Installing', 10))
-        for name, do in zip(self.steps.steps, (lambda: self.disc(iso), self.tools, self.recompiler, self.translate, self.compile, self.windows, self.install)):
+                           ('Compiling the game', 500), ('Building the launcher', 10), ('Installing', 10),
+                           *[('Updating the 2026 season', 500)] * (self.season_key() not in (None, self.state.get('season'))))
+        for name, do in zip(self.steps.steps, (lambda: self.disc(iso), self.tools, self.recompiler, self.translate, self.compile, self.windows, self.install, self.season)):
             t = time.time()
             self.steps.start(name)
             say(name)
@@ -512,10 +589,10 @@ class Build:
 def ours(folder):
     """The source's files. Only kinds of files that belong to it, whatever else lies there."""
     files = [n for n in ('VERSION', 'README.md', 'LICENSE', 'THIRD_PARTY.md') if os.path.exists(os.path.join(folder, n))]
-    for top in ('builder', 'launcher', 'online', 'recomp', 'runtime_latest', 'tools'):
+    for top in ('builder', 'launcher', 'mods', 'online', 'recomp', 'runtime_latest', 'tools'):
         for at, folders, names in os.walk(os.path.join(folder, top)):
-            folders[:] = [f for f in folders if f == 'compat']
-            files += [os.path.relpath(os.path.join(at, n), folder) for n in names if n.endswith(('.py', '.cpp', '.h', '.c', '.txt', '.toml', '.patch', '.cmake', '.rc'))]
+            folders[:] = [f for f in folders if f in ('compat', 'season_2026', 'fcs')]
+            files += [os.path.relpath(os.path.join(at, n), folder) for n in names if n.endswith(('.py', '.cpp', '.h', '.c', '.txt', '.toml', '.patch', '.cmake', '.rc', '.csv', '.json'))]
     return sorted(files)
 
 
@@ -596,6 +673,7 @@ def main():
     a.add_argument('--jobs', type=int, default=0)
     a.add_argument('--check', action='store_true')
     a.add_argument('--update', action='store_true')
+    a.add_argument('--add', nargs='+')
     o = a.parse_args()
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     root = os.path.abspath(o.root)
@@ -608,6 +686,11 @@ def main():
     say('--- %s, version %s' % (time.strftime('%Y-%m-%d'), version()))
     source = os.path.join(root, 'build', 'source')
     away = os.path.normcase(os.path.realpath(SOURCE)) != os.path.normcase(os.path.realpath(source))
+    if o.add:
+        b = Build(root, o.jobs)
+        if b.state.get('version') != version() or not os.path.exists(os.path.join(b.game, 'ncaa14.exe')):
+            raise Problem('Press Build first: the game in that folder is not made yet, or by an older version of this builder.')
+        return b.add([os.path.abspath(p) for p in o.add])
     new = o.update and update(root)
     if away and not new:                    # started from a copy of the repository: it is always build\source that gets compiled
         renew(source, SOURCE)

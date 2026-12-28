@@ -1,0 +1,70 @@
+# Central Connecticut 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Brett,Griffis,QB,SR,0,6-0,195,75,Ashburn,Virginia
+16,Conner,Kenyon,QB,SR,0,6-3,195,66,Austin,Texas
+6,Romelo,Tables,QB,SO,0,6-1,200,61,Clifton,New Jersey
+25,Davon,Smith Jr.,HB,SO,0,6-0,190,76,Baltimore,Maryland
+4,Isaac,Stopke,HB,SR,0,5-11,215,64,Lake Havasu City,Arizona
+29,Gabriel,Wiggins,HB,FR,0,5-11,190,64,Washington,District of Columbia
+21,John,Manning IV,HB,SO,0,5-6,185,63,Windsor,Connecticut
+14,Kendal,Donovan,HB,SR,0,6-1,200,62,Buffalo,New York
+5,Michael,Trovarelli,WR,SR,0,6-0,195,72,Stratford,Connecticut
+0,Donovan,Wadley,WR,SR,0,5-8,180,66,Newark,New Jersey
+2,Damani,Williams,WR,SO,0,6-0,180,66,Englewood,New Jersey
+9,David,Pardo,WR,SR,0,6-5,215,65,East Hartford,Connecticut
+1,Elijah,Daniels,WR,SR,0,6-4,190,65,Staten Island,New York
+8,Austyn,Howe,WR,SR,0,6-1,200,63,Newington,Connecticut
+85,Amarri,Pitts,WR,SR,0,6-4,190,62,Syracuse,New York
+82,Bailey,Coleman,WR,JR,0,6-3,200,62,Bridgeport,Connecticut
+89,Jesus,Martell,WR,SO,0,6-2,170,61,Meriden,Connecticut
+44,Ryan,Turley,TE,SR,0,6-6,255,66,Merrimack,New Hampshire
+87,Arturo,Johnson Jr.,TE,SR,0,6-5,220,65,Rutland,Massachusetts
+88,Sean,O'Brien,TE,JR,0,6-7,255,64,Walpole,Massachusetts
+45,Brady,Gambee,TE,SO,0,6-3,240,63,Watertown,Connecticut
+53,La-Quann,Gaddy,LT,JR,0,6-6,290,70,Newark,New Jersey
+67,Daniel,McCLees,LT,SO,0,6-7,310,66,Hillside,New Jersey
+79,Karl,Khuns,LG,SR,0,6-5,305,71,Hilton,New York
+64,Thades,Crump,LG,JR,0,6-4,325,68,East Hartford,Connecticut
+71,Ryan,Pemberton,C,SR,0,6-4,275,69,Londonderry,New Hampshire
+66,Kayden,Banker,C,SO,0,6-0,280,65,Moline,Illinois
+77,Stathi,Gianniotis,RG,SR,0,6-5,305,71,North Branford,Connecticut
+75,George,Wiley V,RG,SO,0,6-3,300,66,Lockport,New York
+70,Everett,Michalski,RT,SR,0,6-5,320,71,Woodstock,Connecticut
+63,Kellen,Wilson,RT,JR,0,6-5,315,68,Simsbury,Connecticut
+5,LaZaryus,Toombs,LE,SO,0,6-2,235,73,Philadelphia,Pennsylvania
+57,Shin,Tanaka,LE,SR,0,6-1,260,63,Kyoto,-
+52,Kyon,Wynter,LE,JR,0,6-2,220,63,New Britain,Connecticut
+1,Wayne,Coleman Jr.,RE,SR,0,6-2,245,74,Mount Vernon,New York
+99,Marcus,Simmons Jr.,RE,SR,0,6-1,260,63,Germantown,Maryland
+90,Javere,Cannonier,RE,JR,0,6-2,260,63,New Haven,Connecticut
+55,Sharod,Watkins,DT,SR,0,6-0,305,70,Rochester,New York
+51,Dylan,Jones,DT,SR,0,6-3,275,68,West Chester,Pennsylvania
+94,Javez,Caldwell,DT,FR,0,6-2,300,63,Montgomery,Alabama
+9,Nevin,Earl,DT,SR,0,6-1,270,63,Paterson,New Jersey
+72,David,Rivera Jr.,DT,SO,0,6-5,310,62,Waterbury,Connecticut
+0,Daren,Omoregie,LOLB,SR,0,6-0,205,70,Lynn,Massachusetts
+47,Malachai,Mapp,LOLB,SR,0,5-9,215,67,Vernon,Connecticut
+23,Jacob,Staton,MLB,JR,0,6-1,230,73,Hamden,Connecticut
+11,TJ,Shittu,MLB,JR,0,6-3,240,67,Houston,Texas
+15,Carter,Banks,MLB,SR,0,6-4,225,67,Lynchburg,Virginia
+8,Jared,Massay,MLB,SR,0,6-2,235,64,West Orange,New Jersey
+37,Jaden,Langford,MLB,SO,0,6-3,200,64,Windsor,Connecticut
+24,Tymaine,Smith,MLB,SR,0,6-2,215,64,New Haven,Connecticut
+17,Breon,Askins,ROLB,SR,0,6-4,210,69,Philadelphia,Pennsylvania
+50,JJ,Gibson,ROLB,JR,0,6-1,215,67,Hamden,Connecticut
+6,Davion,Jennings,CB,SR,0,5-11,190,76,Akron,Ohio
+38,Deonte,Douglas,CB,JR,0,5-11,185,74,White Plains,New York
+3,Keith,Moko,CB,SR,0,6-0,170,71,Philadelphia,Pennsylvania
+26,Amir,Proctor,CB,SR,0,5-11,170,69,Rochester,New York
+28,James,Mankaka,CB,JR,0,5-9,175,65,Rochester,Minnesota
+18,Mykhi,Davis,CB,SO,0,5-11,175,65,Washington,District of Columbia
+10,Jaden,Sasu,CB,JR,0,6-0,185,64,Frederick,Maryland
+35,Kyle,Greene,CB,SO,0,5-10,185,64,Baltimore,Maryland
+7,Chris,Jean,FS,SR,0,5-10,190,76,Rochester,New York
+2,Eric,Jackson,FS,SR,0,5-10,195,70,Paterson,New Jersey
+34,Jayden,Herbert,FS,SR,0,6-2,195,63,Broward County,Florida
+4,Navon,Mitchell,SS,SR,0,6-0,195,72,Staten Island,New York
+12,Mel,Jacobs,SS,SR,0,6-0,195,65,PG County,Maryland
+36,Kevin,Exilhomme,SS,SO,0,6-1,220,62,Malden,Massachusetts
+42,Jack,Hennessey,K,JR,0,5-10,190,72,Endwell,New York
+93,Colby,Bernier,P,SR,0,5-11,175,73,Auburn,New Hampshire

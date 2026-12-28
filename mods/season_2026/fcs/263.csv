@@ -1,0 +1,70 @@
+# Hampton 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Tre'Von,Taylor,QB,SR,0,6-0,185,62,Palm Beach,Florida
+12,Xavier,Brookins,QB,FR,0,6-2,180,58,Owings Mills,Maryland
+4,Jalen,Woods,QB,SR,0,6-2,210,57,College Park,Georgia
+23,Donovan,Shepard,HB,SR,0,5-9,175,58,Raleigh,North Carolina
+5,Gracen,Goldsmith,HB,SO,0,5-10,215,56,Hamilton,Ohio
+20,Amari,Pryear,HB,FR,0,5-6,185,54,Hampton,Virginia
+22,Mekhi,Madison,HB,SO,0,5-11,190,52,Akron,Ohio
+21,Ja'Sean,Lindsey,HB,SO,0,5-10,190,52,Youngstown,Ohio
+7,Isaiah,Smith,WR,SR,0,6-2,212,61,Hampton,Virginia
+13,Sejhe,Jackson,WR,SR,0,6-2,205,60,Seattle,Washington
+19,Chaz,Portis,WR,FR,0,5-10,160,58,Charlotte,North Carolina
+11,MarShawn,Ferguson Jr,WR,SR,0,5-9,185,56,Princeton,New Jersey
+6,Noah,Colon,WR,FR,0,5-10,160,55,Virginia Beach,Virginia
+14,Nare,Means,WR,SO,0,5-11,185,55,Huntersville,North Carolina
+86,Jalen,Walker,WR,SR,0,6-0,175,54,Annandale,Virginia
+84,Jordan,Richburg,WR,SR,0,5-7,160,54,Midlothian,Texas
+9,Matt,Patchin,WR,FR,0,6-0,170,53,Douglasville,Georgia
+2,Khaioz,Watford,TE,JR,0,6-3,215,60,Hampton,Virginia
+82,Damon,Short,TE,SO,0,6-3,231,58,Bennettsville,South Carolina
+8,Dedrick,Borden,TE,SR,0,6-4,245,58,Birmingham,Alabama
+10,TK,Paisant,TE,SR,0,6-5,250,56,Chapel Hill,North Carolina
+33,Zane,Williams,TE,SO,0,6-0,225,56,Plano,Texas
+79,Collen,Jackson,LT,SR,0,6-6,325,64,Dinwiddle,Virginia
+72,Dakari,Bryant,LT,SO,0,6-4,300,57,Springtown,Texas
+56,Sam,Young III,LG,SR,0,6-5,300,62,Fort Wayne,Indiana
+66,Kaisarra,Breeland,LG,JR,0,6-4,260,58,Modesto,California
+74,Damarius,Stewart,C,SR,0,6-3,310,62,South Holland,Illinois
+51,Jalen,Thomas,C,SR,0,6-2,275,60,White Plains,New York
+53,Aaron,Garnett,RG,SR,0,6-3,340,62,Upper Marlboro,Maryland
+61,Christian,Hood,RG,JR,0,6-3,290,58,New Rochelle,New York
+75,Omari,Allen,RT,SR,0,6-6,300,62,Durham,North Carolina
+73,Emery,D'Urso,RT,JR,0,6-4,290,60,Hampton,Virginia
+6,Marcellus,Nash,LE,JR,0,6-2,251,63,Chesterfield,Virginia
+31,Malachi,Calhoun,LE,SR,0,6-4,237,59,Carrollton,Texas
+57,Chase,Robinson,LE,SO,0,6-3,255,54,Raleigh,North Carolina
+10,Korede,Sogbesan,RE,SR,0,6-3,245,66,Laurel,Maryland
+9,Jaqui,Vaughan,RE,SO,0,6-2,250,60,Richmond,Virginia
+14,BreShun,Hall,RE,SO,0,6-4,230,58,Hogansville,Georgia
+90,Chris,Jackson II,DT,SR,0,6-2,275,66,Cleveland,Ohio
+58,Tyher,Thompson,DT,SR,0,6-3,275,65,Oakland,California
+99,Javen,Johnson,DT,SR,0,6-3,300,59,Courtland,Virginia
+95,Jackson,Ford,DT,SO,0,6-3,310,54,Millington,Tennessee
+98,Tripp,Alexander III,DT,FR,0,6-2,285,54,Edmond,Oklahoma
+12,Daniel,Ufua,LOLB,SR,0,6-1,210,61,Baltimore,Maryland
+11,Antonio,Armstrong,LOLB,SO,0,6-2,225,57,Kings Mountain,North Carolina
+32,Cole,Smith,MLB,SO,0,6-0,215,65,McKinney,Texas
+21,Peyton,Jones,MLB,SO,0,5-11,205,58,Spartanburg,South Carolina
+8,Andre,Phillips Jr,MLB,SR,0,6-2,230,56,Apopka,Florida
+44,Carsen,Allen,MLB,JR,0,6-2,200,54,Newnan,Georgia
+30,Joshua,Lawson,MLB,FR,0,6-0,202,54,Yorktown,Virginia
+4,Temond,Marcus,ROLB,SO,0,6-2,215,60,Tifton,Georgia
+18,Iman,Davis,ROLB,SR,0,6-3,225,56,Woodbine,Georgia
+2,Anthony,Hightower III,CB,SR,0,5-11,177,69,Youngstown,Ohio
+3,Brandon,Parnell Jr.,CB,SO,0,6-1,173,62,Richmond,Texas
+5,Nijay,Gay,CB,SO,0,6-0,180,59,Hampton,Virginia
+13,Kobe,Davis,CB,SO,0,6-2,184,58,Washington,District of Columbia
+28,Kyle,Molett,CB,JR,0,5-10,180,56,Cedar Hill,Texas
+25,Antonio,Turner Jr,CB,FR,0,5-10,160,55,North Chesterfield,Virginia
+27,Larrell,Sharp,CB,JR,0,6-1,190,54,Lawrenceville,Georgia
+46,Derien,Terry,CB,FR,0,5-9,170,54,Brandywine,Maryland
+1,Cam,Sturdifen,FS,SR,0,6-2,200,71,Richmond,Virginia
+26,Caden,Rice,FS,FR,0,6-2,180,59,Chapel Hill,North Carolina
+16,Jordan,Watkins,FS,SR,0,6-2,195,56,High Point,North Carolina
+24,Qwae,Willis,SS,FR,0,6-0,175,70,Waco,Texas
+7,Caimon,Mathis,SS,SR,0,5-11,177,59,Desoto,Texas
+29,Keyon,Stoutemire,SS,SR,0,6-2,170,55,Pensacola,Florida
+49,Brett,Starling,K,SR,0,6-6,230,66,Hampton,Virginia
+48,Will,Monument,P,FR,0,5-10,150,63,Suffolk,Virginia

@@ -1,0 +1,70 @@
+# UT Martin 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Tate,Surber,QB,FR,0,6-3,200,66,Mckenzie,Tennessee
+4,Julian,Calvez,QB,SR,0,6-3,195,60,Orlando,Florida
+10,Aidan,Glover,QB,SO,0,6-4,210,59,Olive Branch,Mississippi
+2,Chris,Franklin,HB,JR,0,5-11,195,71,Little Rock,Arkansas
+20,Jaydon,Peete,HB,FR,0,5-8,190,66,Milan,Tennessee
+39,Tommy,Ansley,HB,JR,0,6-1,220,62,Palm Desert,California
+9,Greg,Ard,HB,FR,0,5-10,185,58,New Orleans,Louisiana
+16,Jordan,Beasley,HB,SO,0,6-0,185,58,Cedartown,Georgia
+7,Makhia,Sherrard,WR,SR,0,5-11,175,68,Elizabethtown,Kentucky
+1,Deuce,Oliver,WR,SO,0,5-10,150,67,Alabaster,Alabama
+3,Kaleb,Washington,WR,SR,0,6-1,200,64,Charlotte,North Carolina
+11,Anthony,Carter,WR,SO,0,6-0,170,63,Lawrenceville,Georgia
+6,Keyshaun,Pipkin,WR,SR,0,6-2,210,63,Indianapolis,Indiana
+5,Phaizon,Wilson,WR,SR,0,6-4,210,61,Rochester,New York
+15,Jamauri,Brice,WR,FR,0,5-10,190,59,Cartersville,Georgia
+80,Isaac,Moore,WR,SO,0,6-2,185,59,Camden,Tennessee
+89,Jack,Irwin,WR,SO,0,5-8,165,59,Monroe,Washington
+0,Kaleb,Costner,TE,SR,0,6-3,245,68,Daytona Beach,Florida
+88,Connie,Hewitt II,TE,SO,0,6-3,250,64,Murfreesboro,Tennessee
+87,Dawson,Adams-Grenier,TE,SR,0,6-4,240,62,Redondo Beach,California
+85,Jaren,Bowling,TE,JR,0,6-4,230,61,Carmel,Indiana
+82,Ololade,Adeduro,TE,SO,0,6-4,255,61,Calabasas,California
+75,Logan,Crouch,LT,SR,0,6-6,330,69,Tullahoma,Tennessee
+76,Bryan,Wallace,LT,SO,0,6-6,335,63,Miami,Florida
+64,Dolapo,Egunjobi,LG,SR,0,6-5,320,70,Winnipeg,Canada
+77,Riley,Turner,LG,SO,0,6-5,310,63,Tuscaloosa,Alabama
+68,Garrett,Smith,C,SR,0,6-3,305,68,Portland,Tennessee
+70,Andrew,Smithberger,C,JR,0,6-5,290,65,Tampa,Florida
+55,Eric,Lane,RG,SR,0,6-3,315,69,Mobile,Alabama
+79,Christopher,Jones,RG,SO,0,6-5,295,63,Washington,District of Columbia
+71,Travis,Gray,RT,SR,0,6-6,325,69,Aurora,Colorado
+74,Santiago,Macias,RT,SO,0,6-6,315,63,Chula Vista,California
+23,Duston,Chavis,LE,JR,0,6-3,260,71,Clarksville,Tennessee
+99,Baasel,Al-Absi,LE,FR,0,6-2,265,59,Trussville,Alabama
+48,Jeffery,Parker,LE,FR,0,6-3,245,59,Stanton,Tennessee
+51,Chris,Wilson,RE,SO,0,6-3,260,74,Sylacauga,Alabama
+94,RJ,Harrison,RE,JR,0,6-5,225,60,Washington,District of Columbia
+98,Fungani,Aho,RE,FR,0,6-5,260,59,Pelehake,-
+93,Broderick,Tommie Jr,DT,JR,0,6-3,280,66,Marietta,Georgia
+96,Rasheen,Duncan,DT,SO,0,6-3,315,66,Millersville,Maryland
+95,Daveon,Johnson,DT,FR,0,6-3,255,62,Jackson,Tennessee
+54,Andre,Morris Jr,DT,JR,0,6-4,305,61,Tampa,Florida
+90,Jordyn,Jackson,DT,FR,0,6-3,270,60,Hueytown,Alabama
+20,Brylan,Jordan,LOLB,SR,0,6-1,215,69,Birmingham,Alabama
+46,Kennarius,Chandler,LOLB,JR,0,6-2,230,63,Kankakee,Illinois
+0,Jamarcus,Smith,MLB,JR,0,6-1,225,69,Fort Lauderdale,Florida
+8,Reginald,Allen Jr.,MLB,JR,0,6-2,215,64,Palatka,Florida
+32,Stefan,Ponder,MLB,JR,0,6-0,215,62,Nashville,Tennessee
+11,Porter,Reynolds,MLB,SO,0,6-1,230,61,Queen Creek,Arizona
+45,Tyson,Hornbuckle,MLB,JR,0,6-1,220,61,Paris,Tennessee
+43,Malik,Brown,ROLB,JR,0,6-3,240,68,Birmingham,Alabama
+41,Bryce,Dailey,ROLB,SR,0,6-4,215,63,Memphis,Tennessee
+2,LaMarion,Pierce,CB,SR,0,6-0,180,69,Lewisburg,Tennessee
+10,Jamal,Mayers,CB,JR,0,5-10,170,69,Madison,Alabama
+17,Wendell,Smith,CB,SO,0,6-0,160,66,Detroit,Michigan
+16,Farand,Washington,CB,JR,0,6-0,175,66,St. Louis,Missouri
+14,Ant,Fisher,CB,JR,0,5-11,180,65,Richmond,Virginia
+13,CJ,Cobbins,CB,SO,0,5-11,165,61,Springfield,Tennessee
+15,Tre'Marcus,Webb,CB,JR,0,5-9,170,61,Montgomery,Alabama
+3,Joel,Castleberry,FS,JR,0,6-0,180,77,Cleveland,Ohio
+5,Trey,Cotton,FS,SO,0,6-1,190,68,Louisville,Kentucky
+19,Nissi,Mukulu,FS,JR,0,6-1,195,63,Lawrenceville,Georgia
+26,AJ,Robinson Jr.,FS,SR,0,5-10,190,61,Memphis,Tennessee
+4,Zamaryion,Farmer-McCray,SS,SO,0,6-0,180,72,Ocala,Florida
+22,Quincy,Hamilton,SS,JR,0,6-0,185,68,Martin,Tennessee
+28,Cam,Robertson,SS,SR,0,6-1,205,62,Memphis,Tennessee
+37,Brandon,Sims,K,SO,0,6-0,190,73,Jacksonville,Illinois
+34,Max,Zuluaga,P,SO,0,6-0,225,70,Madison,Mississippi

@@ -1,0 +1,75 @@
+# Ohio 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Darren Hamilton, Irving Brown, Preston Bowman, Delaney Crawford, Blake Guffey
+# PR: Darren Hamilton, Dom Dorwart, Riley Neer, Preston Bowman, Delaney Crawford
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Nick,Poulos,QB,SR,2,6-5,235,78,Granite Bay,California
+7,Levi,Davis,QB,FR,0,6-0,190,76,Lewis Center,Ohio
+9,Matt,Vezza,QB,JR,2,6-0,200,71,Elmhurst,Illinois
+6,Duncan,Brune,HB,JR,0,5-11,210,75,Cologne,Germany
+4,Victor,Rosa,HB,SR,2,5-11,205,71,Bristol,Connecticut
+28,Irving,Brown,HB,FR,2,5-10,215,67,Teachey,North Carolina
+23,James,Kelly,HB,FR,0,5-11,210,66,Trussville,Alabama
+22,Mike,Taylor Jr.,HB,FR,2,5-9,185,65,Pickerington,Ohio
+3,Dom,Dorwart,WR,SO,2,6-0,200,86,Leonardtown,Maryland
+15,Riley,Neer,WR,SO,2,6-0,185,82,Bellefontaine,Ohio
+2,Preston,Bowman,WR,FR,2,6-0,205,80,Pickerington,Ohio
+0,Delaney,Crawford,WR,SR,2,6-2,200,66,Fontana,California
+37,Blake,Guffey,WR,SR,2,6-0,210,66,Glouster,Ohio
+12,Eian,Pugh,WR,SR,2,6-3,185,66,Naperville,Illinois
+18,Miles,Cremascoli,WR,SO,2,6-2,215,65,Winnetka,Illinois
+31,Khamani,Debrow,WR,JR,2,6-2,200,65,Killeen,Texas
+88,Marcus,Cain,WR,FR,0,6-2,204,65,Batavia,Ohio
+84,AJ,Miller,TE,SO,2,6-4,240,71,Pickerington,Ohio
+33,Jake,Furtney,TE,SO,2,6-4,250,69,St. Charles,Illinois
+85,Riley,Palmeter,TE,SR,2,6-4,240,66,Edinburgh,Indiana
+87,Tim,Boals,TE,FR,2,6-2,235,66,Sandusky,Ohio
+44,Aiden,Lowery,TE,SO,2,6-2,210,66,Dublin,Ohio
+75,Jarian,Shelby,LT,SR,2,6-4,295,75,Luling,Louisiana
+56,Ben,Maldonado,LT,SR,2,6-4,305,69,Miami,Florida
+72,Trumain,Lawson,LT,SO,0,6-5,295,68,Clifton,New Jersey
+55,CJ,Dawson II,LG,SR,2,6-2,328,75,Green,Ohio
+65,Josh,Waite,LG,SR,2,6-2,295,70,Roaring Springs,Pennsylvania
+76,Bryce,Parson,C,SO,2,6-3,308,74,Bellefontaine Neighbors,Missouri
+71,Cassius,Hulbert,C,SR,2,6-3,316,67,Edon,Ohio
+51,Job,Mavrick,C,FR,0,6-1,290,66,Westfield,Indiana
+63,Seth,Anstead,RG,SO,2,6-3,310,74,Chelsea,Michigan
+77,Sandro,Malicevic,RG,SR,0,6-5,315,70,Saratoga,California
+74,Tigana,Cisse,RT,SR,2,6-3,314,75,Oakland,California
+53,Lance,Blakely Jr.,RT,FR,0,6-4,290,66,Columbus,Ohio
+70,Joshua,Johnson,RT,SR,2,6-2,320,66,Westerville,Ohio
+14,Ike,Ackerman,LE,FR,2,6-4,255,76,Omaha,Nebraska
+11,Evan,Herrmann,LE,JR,2,6-5,245,69,Sussex,Wisconsin
+92,RJ,Keuchler,LE,JR,2,6-5,270,65,Pickerington,Ohio
+9,Tyler,Gillison,RE,SR,2,6-3,250,74,Pickerington,Ohio
+51,Isaiah,Street,RE,SR,2,6-4,253,70,Brownsburg,Indiana
+23,Joseph,Marsh,RE,JR,2,6-3,240,65,Simi Valley,California
+0,Nehemiah,Dukes,DT,SR,2,6-1,285,74,Douglasville,Georgia
+99,Ty,Neubert,DT,FR,2,6-2,290,73,Columbus,Ohio
+57,Nathan,Hale,DT,SR,2,6-4,280,69,Wichita,Kansas
+98,Derek,Reagans,DT,SR,0,6-0,285,69,San Francisco,California
+44,Austin,Adkins,DT,FR,0,6-2,275,65,Strongsville,Ohio
+27,Jack,Fries,LOLB,SR,2,6-2,225,82,Cincinnati,Ohio
+25,Michael,Molnar,MLB,SR,2,6-3,227,86,Mason,Ohio
+30,Charlie,Christopher,MLB,SO,0,6-0,225,73,Uniontown,Ohio
+12,Jermaine,Minnis,MLB,FR,2,6-0,225,67,Hyattsville,Maryland
+35,Mac,Capen,MLB,FR,0,6-3,215,65,Newfane,New York
+15,Will,Marzolf,MLB,SO,0,6-0,213,65,Orlando,Florida
+32,Alex,Brown,ROLB,FR,0,6-1,215,65,Mason,Ohio
+20,Kendall,Bannister,CB,JR,2,6-0,190,78,Woodbridge,Virginia
+3,JT,Haskins,CB,SO,2,6-0,185,73,Lexington,Kentucky
+8,Barry,Dillon,CB,SO,2,6-2,190,73,Vicksburg,Mississippi
+5,KJ,Sejour,CB,SO,0,5-11,175,72,Hollywood,Florida
+21,Ronald,Jackson Jr.,CB,SR,2,6-0,195,69,Detroit,Michigan
+19,Bobby,Miller,CB,FR,2,6-3,180,66,Orlando,Florida
+24,Cam,Cope,CB,SR,2,5-11,190,66,Cincinnati,Ohio
+4,Darren,Hamilton,FS,JR,2,5-11,185,80,Charlotte,North Carolina
+13,DJ,Morton,FS,SO,2,6-0,185,67,Indianapolis,Indiana
+22,Brandon,Jenkins,FS,FR,0,5-11,190,65,Chicago,Illinois
+2,DJ,Walker,SS,JR,2,6-1,195,80,Aliquippa,Pennsylvania
+17,Caleb,Chamberlin,SS,SO,2,6-1,195,67,Jupiter,Florida
+6,Tony,Mathis,SS,SO,2,5-11,180,65,Macon,Georgia
+47,Will,Hryszko,K,SR,2,5-11,183,76,Strongsville,Ohio
+43,Brack,Peacock,K,JR,2,5-7,175,68,Granbury,Texas
+42,Magnus,Haines,P,SR,2,5-11,200,73,Massillon,Ohio

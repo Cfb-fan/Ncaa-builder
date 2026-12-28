@@ -1,0 +1,75 @@
+# East Carolina 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Ray Ray Joseph Jr., Michael Allen, Jason Dickerson, Tyler Johnson, Jeremiah Melvin
+# PR: Ray Ray Joseph Jr., Jason Dickerson, Tyler Johnson, Jeremiah Melvin, Jonathan Akins
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Emory,Williams,QB,JR,2,6-5,222,71,Milton,Florida
+12,Mitch,Griffis,QB,SR,2,6-0,204,69,Ashburn,Virginia
+13,Trey,Burke,QB,FR,0,6-3,210,66,Spartanburg,South Carolina
+4,TJ,Engleman Jr.,HB,SO,2,5-9,190,78,Atlanta,Georgia
+3,Ashton,Gray,HB,SO,2,6-0,220,74,Marion,Arkansas
+21,Michael,Allen,HB,SR,2,5-11,209,68,Greenville,North Carolina
+26,DaMari,Gantt,HB,SO,2,5-10,197,67,Jacksonville,North Carolina
+5,DeJuan,Lacy,HB,SO,2,5-8,194,65,Fort Worth,Texas
+7,Landon,Sides,WR,SR,0,5-11,194,74,Denton,Texas
+1,Ray Ray,Joseph Jr.,WR,JR,2,5-11,186,72,Miami,Florida
+24,Jason,Dickerson,WR,SO,2,5-10,187,71,Knightdale,North Carolina
+2,Tyler,Johnson,WR,SR,2,6-0,188,71,Martinsville,Virginia
+11,Jeremiah,Melvin,WR,SO,2,6-4,205,68,Fayetteville,North Carolina
+14,Dillon,Lorick,WR,SO,2,6-1,200,67,Thompson's Station,Tennessee
+10,Brock,Spalding,WR,SR,2,5-11,193,67,Lorton,Virginia
+15,Ja'Keith,Hamilton,WR,JR,2,6-2,212,66,Shelby,North Carolina
+19,Jaquaize,Pettaway,WR,SR,0,6-0,193,66,Houston,Texas
+6,Kanen,Hamlett,TE,SR,2,6-4,239,72,Madison,Alabama
+8,Ismael,Smith Flores,TE,JR,2,6-5,250,67,Crowley,Texas
+45,Mason,Brown,TE,JR,2,6-5,261,67,Warsaw,North Carolina
+82,Gage,Reale,TE,SR,2,6-3,238,67,Charlotte,North Carolina
+66,Marleo,Neolien,LT,JR,2,6-7,316,76,Oakdale,Connecticut
+52,Zach,Caulder,LT,SR,2,6-1,270,71,Cheraw,South Carolina
+72,Christian,Harris,LT,JR,2,6-7,308,66,Richmond,Virginia
+71,Bryce,Weaver,LG,JR,2,6-4,323,76,Greenville,North Carolina
+73,Karson,Jones,LG,SR,2,6-4,298,71,Lubbock,Texas
+58,Brandon,Best,C,SR,2,6-4,313,76,Tucker,Georgia
+54,Niko,Paic,C,SR,2,6-2,297,71,Crown Point,Indiana
+55,Ethan,Kramer,RG,SR,2,6-4,310,76,Colorado Springs,Colorado
+68,Tre,Hardison,RG,SR,2,6-4,308,71,Jacksonville,North Carolina
+75,Hayes,Creel,RT,SR,2,6-7,320,76,Mount Hermon,Louisiana
+56,Bryson,Esser,RT,JR,2,6-8,295,70,Denver,North Carolina
+50,Joshua,Battle,RT,FR,0,6-5,285,65,College Park,Georgia
+5,Kieran,Davis,LE,JR,2,6-2,253,76,Roswell,Georgia
+0,Jasiyah,Robinson,LE,SR,2,6-3,259,75,Groveport,Ohio
+50,Evan,Powell,LE,FR,2,6-4,247,67,Huntington,Maryland
+42,Julien,Davis,RE,JR,2,6-2,239,78,McDonough,Georgia
+9,Kendrick,DuJour,RE,SR,2,6-5,223,75,Jonesboro,Georgia
+56,Dylon,Worthen,RE,FR,2,6-2,246,66,Bradenton,Florida
+44,Preston,Carr,DT,SR,2,6-3,313,75,Timberlake,-
+99,J.D.,Lampley,DT,SR,2,6-3,285,75,Rockingham,North Carolina
+98,Torin,Brazell,DT,SO,2,6-2,279,72,Starke,Florida
+88,Rion,Roseborough,DT,JR,2,6-2,312,69,Greeenville,North Carolina
+55,Dominick,Moody,DT,FR,2,6-2,290,67,Kennesaw,Georgia
+10,Crews,Law,LOLB,SO,2,6-1,226,78,Nashville,Tennessee
+52,LJ,Porter,LOLB,FR,0,6-0,212,66,Cornelius,North Carolina
+11,DJ,Johnson Jr.,MLB,JR,2,6-0,227,79,Hampton,Georgia
+20,Cade,Law,MLB,SR,2,6-1,233,70,Nashville,Tennessee
+43,Jordan,Miles,MLB,SO,0,6-1,220,68,Huntsville,Alabama
+49,Chad,Fairchild,MLB,FR,0,6-0,232,66,Hampton,Georgia
+54,Jayden,Olden,MLB,SO,2,6-1,229,66,Monroe,North Carolina
+1,Jackson,Barker,ROLB,SR,2,6-2,230,70,Fuquay-Varina,North Carolina
+47,Samuel,Dankah,ROLB,SR,2,6-6,230,65,Lorton,Virginia
+7,Ashton,Mitchell,CB,SR,2,6-1,177,75,DeSoto,Texas
+22,Angelo,Ross,CB,FR,2,6-1,187,74,Baltimore,Maryland
+21,Jonathan,Akins,CB,JR,2,5-11,199,69,Madison,Florida
+17,Rae'mon,Mosby,CB,SO,2,6-0,190,69,Marrero,Louisiana
+2,Jaylen,Bowden,CB,SR,0,6-1,192,67,Charlotte,North Carolina
+14,Derrion,Horsley,CB,FR,2,6-2,196,66,Sharpsburg,Georgia
+19,Jurnee,Lattimore,CB,SO,2,5-10,171,66,Dallas,North Carolina
+8,Kamaurri,McKinley,FS,JR,2,6-2,186,78,Lakeland,Florida
+4,Kevon,Merrell,FS,JR,0,6-1,199,77,Cordele,Georgia
+13,Ayden,Duncanson,FS,JR,2,6-0,194,68,Atlanta,Georgia
+3,Zyeir,Gamble,SS,JR,2,5-10,191,78,Sumter,South Carolina
+12,Myles,Pollard,SS,SR,2,6-2,198,70,Nashville,Tennessee
+15,Christian,Peterson,SS,JR,0,5-10,185,69,Dothan,Alabama
+43,Noah,Perez,K,SR,2,5-7,167,78,Phoenix,Arizona
+95,Andrew,Conrad,K,SR,2,5-10,194,68,Kernersville,North Carolina
+48,Tomas,O'Halloran,P,SO,2,6-3,210,74,Onkaparinga Hills,Australia

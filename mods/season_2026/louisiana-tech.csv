@@ -1,0 +1,75 @@
+# Louisiana Tech 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Rayshun Hurt, Marcus Calwise Jr., Ahkhari Johnson, Dedrick Latulas, Talyn Shettron
+# PR: Dedrick Latulas, Marcus Calwise Jr., Talyn Shettron, Luke Watkins, Kameron Carter
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Blake,Baker,QB,JR,2,6-5,220,86,Cypress,Texas
+2,Trey,Kukuk,QB,SR,0,6-1,201,75,Mission Viejo,California
+7,Jackson,Bradley,QB,FR,2,6-3,220,66,Oak Grove,Louisiana
+20,Rayshun,Hurt,HB,FR,0,5-10,185,74,San Antonio,Texas
+1,Andrew,Burnette,HB,SR,2,6-2,238,73,Jensen Beach,Florida
+26,Dylone,Brooks,HB,FR,2,5-10,200,70,Ruston,Louisiana
+23,Sergio,Snider,HB,JR,2,5-11,200,67,Fort Worth,Texas
+0,Jaden,Miller,HB,JR,2,6-0,202,67,Miami,Florida
+11,Jalen,Mickens,WR,SO,0,5-9,187,86,Willis,Texas
+6,Marcus,Calwise Jr.,WR,JR,0,5-10,190,75,Youngstown,Ohio
+86,Talyn,Shettron,WR,SR,2,6-2,195,72,Edmond,Oklahoma
+3,Dedrick,Latulas,WR,JR,2,5-7,165,67,New Iberia,Louisiana
+15,Luke,Watkins,WR,SO,0,6-4,205,67,Prosper,Texas
+47,Jay,Wilkerson,WR,SR,2,6-1,175,67,Midlothian,Texas
+17,Dane,Benedix,WR,SR,0,6-0,195,66,Mission Viejo,California
+85,Johnny,Casey Jr.,WR,FR,0,5-9,165,66,Shreveport,Louisiana
+31,Brayden,Curry,WR,SO,2,5-7,161,66,Shreveport,Louisiana
+84,Eli,Finley,TE,SR,0,6-6,246,88,Heath,Texas
+87,Brayden,Bockler,TE,JR,0,6-4,237,68,San Juan Capistrano,California
+81,William,Mayes,TE,FR,0,6-6,240,67,Katy,Texas
+45,Skylar,Kirk,TE,FR,0,6-3,235,67,Aledo,Texas
+72,Hayden,Christman,LT,JR,2,6-6,331,86,Tioga,Louisiana
+57,Tadan,Bingham,LT,FR,0,6-5,290,68,Houma,Louisiana
+77,Aric,Adcock,LT,FR,0,6-3,290,65,Fort Worth,Texas
+79,Ashanti,Cole,LG,SR,2,6-3,312,86,Coushatta,Louisiana
+74,Jamon,Lee Jr.,LG,JR,2,6-3,300,71,New Iberia,Louisiana
+60,Roy,Brackins III,C,JR,2,6-3,308,77,Baton,Louisiana
+56,Andrew,Richard,C,SO,2,6-3,304,70,Central,Louisiana
+53,Austin,Ellis,RG,SO,2,6-4,305,76,Whitehouse,Texas
+66,Will,Hutchens,RG,JR,2,6-3,305,71,Lindale,Texas
+52,Troy,Smith III,RT,JR,2,6-3,301,77,New Orleans,Louisiana
+58,Tye,Hylton,RT,SO,2,6-5,290,70,Oviedo,Florida
+63,Kaleb,Campbell,RT,FR,0,6-7,305,65,Lafayette,Louisiana
+98,Donovan,Rieman,LE,SR,2,6-4,265,76,Enid,Oklahoma
+90,Jojo,Odom,LE,SO,0,6-4,265,69,Jasper,Alabama
+99,Judd,Rouyea,LE,JR,2,6-2,267,67,Baton Rouge,Louisiana
+11,Emmanuel,Oguns,RE,SR,2,6-5,260,76,Alief,Texas
+92,Lane,Condry,RE,SO,2,6-4,270,73,Broken Arrow,Oklahoma
+44,Kaleb,Coleman,RE,SO,2,6-4,255,71,Trophy Club,Texas
+54,Justice,Williams,DT,SR,2,6-3,310,81,Wesley Chapel,Florida
+93,Jacob,Bradford,DT,SO,2,6-1,290,75,Pass Christian,Mississippi
+91,Za'Qwaun,Nunn,DT,FR,0,6-1,285,68,Houston,Texas
+51,Amery,Edwards,DT,JR,2,6-2,285,66,Alexandria,Louisiana
+96,Ashton,Dawson,DT,FR,0,6-2,285,65,Shreveport,Louisiana
+24,Alonzo,Jackson Jr.,LOLB,SO,2,6-1,227,88,Haynesville,Louisiana
+22,Jadon,Mayfield,LOLB,SO,2,5-11,225,82,Ruston,Louisiana
+21,Zheric,Hill,MLB,SO,0,6-0,230,81,Grambling,Louisiana
+40,Ayden,Combs,MLB,FR,0,6-2,220,68,Cypress,Texas
+49,James,Predtechenski,MLB,SO,2,6-1,200,66,Dallas,Texas
+28,Jeremiah,Smith,MLB,FR,0,6-1,220,66,Katy,Texas
+25,Colton,Deckard,MLB,JR,2,6-2,220,65,Muenster,Texas
+10,Kolbe,Fields,ROLB,SR,2,6-0,225,83,New Orleans,Louisiana
+35,Cole,Watson,ROLB,SO,2,6-0,220,69,Marshall,Texas
+0,Jordan,McRae,CB,JR,0,5-11,180,86,McRae,Georgia
+7,Janard,Lockhardt,CB,JR,2,6-1,180,83,Baltimore,Maryland
+3,Kameron,Carter,CB,SR,0,6-1,175,76,Natchez,Mississippi
+2,Amari,Butler,CB,SR,0,5-10,186,70,Petal,Mississippi
+5,Ahkhari,Johnson,CB,JR,0,5-11,191,70,Texarkana,Texas
+17,Demario,Bookhart,CB,SO,2,6-1,175,69,Spartanburg,South Carolina
+18,Jaitlin,Hampton,CB,JR,2,5-11,170,66,Lancaster,Texas
+16,Taeden,Rogers,FS,SO,0,6-0,170,82,Los Alamitos,California
+13,MJ,Moultrie II,FS,JR,2,5-11,195,74,Fort Lauderdale,Florida
+27,Grayson,Hardy,FS,FR,0,6-3,215,66,Sulphur Springs,Texas
+1,Sam,Fongang,SS,SR,0,6-2,195,78,Mansfield,Texas
+4,Kam,Franklin,SS,JR,2,6-2,211,77,Oak Grove,Louisiana
+20,Ty,Jones,SS,SR,0,6-2,200,67,Hollywood,Florida
+38,Kaegan,Kent,K,FR,2,5-8,160,71,Shreveport,Louisiana
+31,Hunter,Rioux,K,JR,2,5-10,170,69,Austin,Texas
+29,Lexington,Matthews,P,JR,2,6-3,196,82,Atlanta,Georgia

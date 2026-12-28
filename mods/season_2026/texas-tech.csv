@@ -1,0 +1,75 @@
+# Texas Tech 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: J'Koby Williams, Malcolm Simmons, Coy Eakin, Chase Campbell, Davin Martin
+# PR: Kenny Johnson, Malcolm Simmons, Coy Eakin, Chase Campbell, Davin Martin
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,Thomas,Castellanos,QB,SR,0,5-10,190,87,Waycross,Georgia
+15,Will,Hammond,QB,SO,2,6-2,210,81,Austin,Texas
+18,Kirk,Francis,QB,JR,2,6-2,205,72,Tulsa,Oklahoma
+20,J'Koby,Williams,HB,JR,0,5-10,185,88,Beckville,Texas
+8,Cameron,Dickey,HB,JR,0,5-10,215,79,Austin,Texas
+0,Quinten,Joyner,HB,JR,2,5-11,220,75,Austin,Texas
+28,Ashton,Rowden,HB,FR,0,5-11,205,72,New Boston,Texas
+33,Loic,Tshibangu,HB,JR,2,6-0,210,71,Uccle,Belgium
+2,Kenny,Johnson,WR,SR,0,6-1,200,88,York,Pennsylvania
+1,Micah,Hudson,WR,JR,0,6-0,205,78,Temple,Texas
+3,Coy,Eakin,WR,SR,2,6-2,205,77,Stephenville,Texas
+11,Malcolm,Simmons,WR,JR,0,6-0,180,76,Montgomery,Alabama
+13,Chase,Campbell,WR,FR,0,6-0,200,73,Lubbock,Texas
+14,Bryson,Jones,WR,SO,0,6-3,195,73,Frisco,Texas
+6,Jalen,Jones,WR,JR,2,5-8,180,71,Birmingham,Alabama
+9,Donte,Lee Jr.,WR,SR,2,6-3,190,71,Baltimore,Maryland
+84,Imari,Jehiel,WR,FR,0,6-0,190,70,Heartland,Texas
+7,Terrance,Carter Jr.,TE,SR,2,6-2,245,88,Killeen,Texas
+85,Jett,Carpenter,TE,SR,2,6-3,255,74,Medford,Oregon
+5,Matt,Ludwig,TE,FR,0,6-4,255,74,Billings,Montana
+89,Jason,Llewellyn,TE,SR,2,6-5,250,70,Aledo,Texas
+79,Howard,Sampson,LT,SR,2,6-8,330,90,Houston,Texas
+51,Felix,Ojo,LT,FR,0,6-6,295,73,Mansfield,Texas
+78,Ellis,Davis,LT,SO,2,6-7,305,69,Prosper,Texas
+52,Cash,Cleveland,LG,JR,0,6-2,300,82,Rockwall,Texas
+65,D'Anthis,Upshaw Jr.,LG,SO,2,6-5,305,75,Irving,Texas
+72,Sheridan,Wilson,C,SR,2,6-5,300,85,Argyle,Texas
+50,Patrick,McMath,C,FR,2,6-4,290,74,Katy,Texas
+54,Jordan,Church,RG,JR,2,6-4,320,82,Fort Myers,Florida
+77,Elias,Gillen,RG,FR,2,6-6,315,74,Rapid City,South Dakota
+70,Jacob,Ponton,RT,SO,2,6-8,315,90,Dripping Springs,Texas
+74,Daniel,Sill,RT,JR,2,6-5,310,76,College Station,Texas
+68,Ren,Brown,RT,FR,2,6-4,300,68,Stanton,Nebraska
+20,Adam,Trick,LE,SR,2,6-4,250,82,Dayton,Ohio
+97,Charles,Anderson Jr.,LE,SO,2,6-6,275,75,Houston,Texas
+33,Ansel,Nedore,LE,JR,2,6-3,260,72,Round Rock,Texas
+2,Trey,White,RE,SR,2,6-2,250,86,San Diego,California
+32,LaDamion,Guyton,RE,FR,0,6-4,235,83,Savannah,Georgia
+8,Jamond,Mathis,RE,JR,2,6-1,250,78,Saint Charles,Missouri
+10,A.J.,Holmes Jr.,DT,SR,2,6-3,300,93,Houston,Texas
+98,Mateen,Ibirogba,DT,SR,2,6-4,300,88,Clarksburg,Maryland
+1,Julien,Laventure,DT,SR,2,6-0,290,82,Upper Darby,Pennsylvania
+92,Bryce,Butler,DT,SR,2,6-4,320,77,Toronto Ontario,Canada
+51,Jayden,Cofield,DT,JR,2,6-2,330,75,Austin,Texas
+15,Austin,Romaine,LOLB,SR,0,6-2,240,90,Hillsboro,Missouri
+40,Wesley,Smith,LOLB,SR,2,5-10,225,73,Midland,Texas
+13,Ben,Roberts,MLB,SR,2,6-3,245,93,Haslet,Texas
+6,John,Curry,MLB,JR,2,6-2,235,88,Lubbock,Texas
+45,Brock,Golwas,MLB,SO,0,6-1,240,74,Flower Mound,Texas
+35,Adam,Hill,MLB,SO,2,6-1,230,71,Albany,Texas
+31,Cord,Nolan,MLB,FR,0,6-0,220,71,Bixby,Oklahoma
+9,Corey,Platt Jr.,ROLB,SR,2,6-1,215,76,Little Rock,Arkansas
+14,Brice,Pollock,CB,SR,0,6-0,195,88,Snellville,Georgia
+27,Amier,Boyd,CB,SR,2,6-2,185,86,Tempe,Arizona
+4,Davin,Martin,CB,JR,2,6-2,185,82,Houston,Texas
+18,S'Vioarean,Martin,CB,FR,0,6-2,200,72,Palestine,Texas
+12,Tarrion,Grant,CB,SO,2,6-2,190,72,Sumter,South Carolina
+16,Ashton,Hampton,CB,SO,2,6-0,175,71,Pearland,Texas
+29,Luke,Hamilton,CB,FR,0,5-11,185,70,Fayetteville,North Carolina
+3,Peyton,Morgan,FS,SO,2,6-0,185,85,Round Rock,Texas
+24,Malik,Esquerra,FS,SO,2,6-3,210,82,Killeen,Texas
+22,Marcus,Ramon-Edwards,FS,JR,2,6-3,225,75,Abilene,Texas
+28,Jordan,Rogers,FS,SR,2,5-10,180,73,Bellmead,Texas
+7,Brenden,Jordan,SS,SR,0,6-0,205,84,Mansfield,Texas
+5,Oliver,Miles III,SS,SO,2,6-2,190,74,El Campo,Texas
+23,Maddox,Quiller,SS,FR,0,6-0,205,71,Pflugerville,Texas
+48,Stone,Harrington,K,SR,2,6-3,210,86,Colleyville,Texas
+39,Jacob,Hand,K,JR,2,6-1,180,72,Mansfield,Texas
+49,Will,Karoll,P,SR,0,6-4,215,80,Mosman NSW,Australia

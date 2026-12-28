@@ -1,0 +1,70 @@
+# Davidson 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Casey,Bullock,QB,JR,0,6-2,210,59,Medina,Ohio
+7,Jim,Franklin,QB,SO,0,6-4,225,53,Augusta,Georgia
+4,Blaine,Stansberry,QB,FR,0,6-0,180,52,Norris,Tennessee
+24,Brodey,Berg,HB,JR,0,6-0,210,58,Cincinnati,Ohio
+28,Will,Jones,HB,JR,0,5-11,205,57,Davidson,North Carolina
+21,Caiden,Collins,HB,SO,0,5-8,190,52,Frisco,Texas
+22,Caden,Chase,HB,FR,0,5-11,200,52,Pelham,New Hampshire
+23,Andrew,Pearce,HB,FR,0,5-10,195,52,Wayne,New Jersey
+3,Jacary,Lightsey,WR,SR,0,5-10,180,65,Fayetteville,North Carolina
+10,AJ,Adams,WR,JR,0,5-9,170,64,Shelby,North Carolina
+81,Alani,Ajigbotosho,WR,SR,0,6-4,195,62,East Brunswick,New Jersey
+8,Andrew,Frazier,WR,SR,0,6-0,200,59,New Bern,North Carolina
+12,Brendan,Ravin,WR,FR,0,6-0,165,55,Charlotte,North Carolina
+84,Tanner,Waring,WR,SO,0,5-11,190,54,Sorrento,Florida
+26,Tristan,Hollins,WR,SO,0,5-8,175,54,Chesterfield,Virginia
+15,Austen,Frattura,WR,SR,0,6-2,185,53,Sparta,New Jersey
+9,Tahir,Henry,WR,SR,0,5-10,170,53,Durham,North Carolina
+85,Jack,Perozek,TE,JR,0,6-3,240,58,Toledo,Ohio
+19,Caden,Glenn,TE,SO,0,6-2,225,56,Putnam Valley,New York
+86,Drew,Taylor,TE,JR,0,6-2,220,55,Fairfax,Virginia
+80,Xavier,Vela,TE,SO,0,6-2,245,55,College Station,Texas
+78,George,Reinhard,LT,SR,0,6-4,290,61,Westampton,New Jersey
+79,Collin,Kilgore,LT,FR,0,6-9,315,55,Dallas,Texas
+65,Russell,Hutchens,LG,JR,0,6-3,290,59,Boulder,Colorado
+54,Jack,DiFilippo,LG,FR,0,6-3,295,54,West Newbury,Massachusetts
+72,Liam,Turner,C,SR,0,6-2,300,62,Fairfax,Virginia
+52,Vincenzo,Verdi,C,JR,0,6-1,275,58,Patchogue,New York
+77,Alex,Jones,RG,JR,0,6-3,280,59,Greensboro,North Carolina
+50,Carson,Coffman,RG,JR,0,6-3,265,57,Signal Mountain,Tennessee
+55,Parker,Nichols,RT,JR,0,6-3,290,61,Troy,Ohio
+68,David,Brooks,RT,SO,0,6-4,310,57,Waynesville,North Carolina
+5,Michael,Leonard,LE,SR,0,6-3,230,62,Jacksonville,Florida
+44,Robert,Jones,LE,JR,0,6-2,225,58,Houston,Texas
+98,Jeramy,Stith,LE,SO,0,6-0,225,57,Gainesville,Virginia
+90,Jarmal,Gilmore,RE,SO,0,6-0,250,68,Charlotte,North Carolina
+45,Cam,Jackson,RE,JR,0,6-1,265,59,Cincinnati,Ohio
+88,Kyce,Shamma,RE,SO,0,6-3,220,58,Ann Arbor,Michigan
+53,Drew,Rozier,RE,JR,0,6-1,230,56,Dublin,Georgia
+97,Ethan,Harris,DT,FR,0,6-0,270,63,Mount Juliet,Tennessee
+59,Danzel,Chukwuemeka,DT,JR,0,6-3,285,62,Beaumont,Texas
+99,Christian,Hayes,DT,SR,0,5-11,310,55,Rockville,Maryland
+58,Lincoln,Wilmore,DT,JR,0,6-2,290,54,Seattle,Washington
+21,Jalen,Gist,LOLB,SO,0,5-11,200,61,Suwanee,Georgia
+0,Hunter,Brooks,LOLB,SR,0,6-0,200,58,Gum Spring,Virginia
+14,Ayden,Bell,MLB,SO,0,6-0,215,62,Cornelius,North Carolina
+2,Robert,Lamar,MLB,SR,0,6-1,220,59,Los Angeles,California
+10,Gavin,Brandwood,MLB,SO,0,6-0,210,55,Fort Mill,South Carolina
+36,Jordan,Mays,MLB,FR,0,6-1,215,54,Kennesaw,Georgia
+11,Tre,Johnson,MLB,JR,0,5-11,235,54,Murfreesboro,Tennessee
+32,Ryan,Bassani,ROLB,SO,0,6-0,215,61,Denver,North Carolina
+17,Rodney,Unnasch,ROLB,JR,0,6-3,200,56,Kings Mountain,North Carolina
+1,Christian,Lyons,CB,SO,0,5-9,160,64,McKinney,Texas
+26,Erick,Bonner,CB,FR,0,5-9,155,62,Durham,North Carolina
+6,Shay,Ragland,CB,JR,0,5-10,185,57,High Point,North Carolina
+27,Revis,McClairen,CB,SO,0,6-2,195,57,Woodstock,Georgia
+16,Aydan,Cannon,CB,SO,0,5-10,170,56,Charlotte,North Carolina
+15,Justin,Caudle,CB,SR,0,5-9,190,55,Harvest,Alabama
+20,Quinton,Cancel,CB,SR,0,5-11,190,55,Asheville,North Carolina
+7,Lamar,Bolden Jr.,CB,JR,0,5-9,185,54,Gonzales,Louisiana
+4,Hudson,Altenburg,FS,SO,0,6-1,185,70,Mount Dora,Florida
+22,Hayden,Meese,FS,SO,0,5-10,170,63,Wooster,Ohio
+34,Brice,Baker,FS,JR,0,6-0,200,58,Reidsville,North Carolina
+13,Teghan,Cole,FS,JR,0,5-11,195,55,Anderson,South Carolina
+33,Jamal,Fuller,SS,SR,0,5-11,190,66,Newnan,Georgia
+8,Hayden,Bender,SS,SR,0,6-0,190,59,Kingwood,Texas
+9,Landon,Glezen,SS,SR,0,6-3,190,55,Denver,North Carolina
+35,Christos,Tzoumakas,K,SR,0,5-9,175,64,Birmingham,Michigan
+46,Chace,Benoist,P,SR,0,6-1,185,64,Odessa,Florida

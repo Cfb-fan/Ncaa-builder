@@ -1,0 +1,70 @@
+# Furman 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Connor,Ackerley,QB,JR,0,6-0,182,69,Tempe,Arizona
+11,Jake,Garcia,QB,SR,0,6-2,210,65,Whittier,California
+1,Trey,Smith,QB,FR,0,6-0,205,64,Roswell,Georgia
+25,Ben,Croasdale,HB,SR,0,5-11,202,71,Dallas,Texas
+23,C.J.,Stokes,HB,SR,0,5-10,205,62,Columbia,South Carolina
+6,CJ,Nettles,HB,SO,0,5-9,185,62,Pensacola,Florida
+26,Isaiah,Davis,HB,SO,0,5-10,185,61,Cleveland,Tennessee
+20,Kevin,Everhart,HB,JR,0,5-8,214,60,Lakewood Ranch,Florida
+12,Daniel,Haughton,WR,SR,0,6-0,195,71,Charlotte,North Carolina
+13,Luke,Shields,WR,SR,0,6-1,185,70,Centreville,Virginia
+3,Ethan,Harris,WR,SR,0,6-2,194,66,Raleigh,North Carolina
+87,John,Holbrook,WR,JR,0,6-4,200,63,Bradenton,Florida
+80,Gram,Smithson,WR,SR,0,5-10,180,61,Brentwood,Tennessee
+8,Dwartney,Wortham,WR,SR,0,6-0,175,61,LaGrange,Georgia
+89,Brooks,Whitmer,WR,SR,0,6-0,190,61,Alexandria,Virginia
+39,A'jani,Mainer,WR,SR,0,6-1,175,61,Graniteville,South Carolina
+2,Connor,Morin,WR,SO,0,5-9,183,61,Centreville,Virginia
+15,Cameron,James,TE,FR,0,6-2,226,66,Gainesville,Georgia
+17,Jackson,Pryor,TE,JR,0,6-5,231,65,Boone,North Carolina
+82,Nick,Segarra,TE,JR,0,6-5,254,64,Charlotte,North Carolina
+86,Preston,Ross,TE,SR,0,6-6,252,63,Fort Wayne,Indiana
+77,Parker,Peterson,LT,SR,0,6-7,306,71,Alpharetta,Georgia
+71,Edwin,Gaulding,LT,SO,0,6-7,302,64,Bradenton,Florida
+70,Hayden,Garner,LG,SR,0,6-5,303,69,Roanoke Rapids,North Carolina
+76,Chase,Gregorek,LG,JR,0,6-4,303,66,Anderson,South Carolina
+72,Chris,Luna,C,SR,0,6-3,290,77,Wesley Chapel,Florida
+64,Jackson,Gagnon,C,JR,0,6-3,266,64,Charlotte,North Carolina
+54,Alofaletaui,Maluia,RG,SR,0,6-2,295,69,Henderson,Nevada
+73,Noah,Akinsola,RG,JR,0,6-5,305,66,Frisco,Texas
+66,Eli,Brasher,RT,SR,0,6-4,294,69,Black Mountain,North Carolina
+74,Steven,O'Dell,RT,JR,0,6-7,293,66,Jonesville,South Carolina
+41,Tanner,Schuck,LE,SR,0,6-2,246,63,Brentwood,Tennessee
+92,Robert,Lange Jr.,LE,FR,0,6-4,230,61,Greensboro,North Carolina
+95,Joshua,Stoneking,RE,SR,0,6-3,258,77,Raleigh,North Carolina
+8,Malaki,Dobbins,RE,JR,0,6-3,252,62,Elm City,North Carolina
+53,Mason,Keely,RE,SO,0,6-0,238,61,Centerville,Ohio
+93,Demetrius,Baldwin,DT,JR,0,6-1,278,71,Waycross,Georgia
+7,Garrison,Butler,DT,JR,0,6-1,272,70,Jacksonville,Florida
+94,Caldwell,Bussey,DT,SR,0,6-3,290,69,Hoover,Alabama
+0,Ty,Kauserud,DT,JR,0,6-4,288,66,Apex,North Carolina
+99,Bruce,Knauber,DT,JR,0,6-1,298,63,Greenville,South Carolina
+19,Ryan,Earl,LOLB,SR,0,6-1,235,72,Peachtree City,Georgia
+38,Will,McQueen,LOLB,JR,0,5-9,202,62,Columbia,South Carolina
+24,Raleigh,Herbert,MLB,SR,0,6-2,227,78,Cumming,Georgia
+33,Nick,Simmons,MLB,SO,0,5-11,226,65,Waycross,Georgia
+47,Jacob,Hanson,MLB,SO,0,5-11,208,61,Green Bay,Wisconsin
+51,Preston,Patterson,MLB,FR,0,5-11,215,60,Brentwood,Tennessee
+52,Braylon,Hood,MLB,FR,0,6-0,212,60,Richmond,Virginia
+17,Caleb,Ellison,ROLB,SO,0,5-11,230,66,Murfreesboro,Tennessee
+48,Luke,Smith,ROLB,SR,0,6-2,225,62,Brentwood,Tennessee
+1,Caleb,Easterling,CB,SO,0,5-9,175,76,Richmond Hill,Georgia
+5,Jordan,Miller,CB,JR,0,5-10,181,68,Conyers,Georgia
+4,Daco,Coleman,CB,JR,0,5-9,176,65,Lawrenceville,Georgia
+16,Michael,Woods Jr.,CB,JR,0,6-0,180,62,Farmington Hills,Michigan
+28,Ethan,Washington,CB,FR,0,6-3,182,62,Missouri City,Texas
+22,Connor,Adams,CB,SO,0,5-11,184,61,Glen Burnie,Maryland
+25,Caden,Wilson,CB,SO,0,5-10,175,61,Hampstead,North Carolina
+3,AK,Burrell,FS,SR,0,5-11,208,76,Baton Rouge,Louisiana
+6,Joshua,Tarver,FS,SR,0,6-2,217,72,Richmond,Texas
+10,Braylon,Peebles,FS,FR,0,5-10,184,70,Raleigh,North Carolina
+14,Aaron,Davis,FS,SR,0,5-10,190,66,Upper Marlboro,Maryland
+12,Javaris,Jones,FS,JR,0,5-11,192,62,Rocky Mount,North Carolina
+9,Eli,Lipscomb,SS,SO,0,6-1,236,76,Kings Mountain,North Carolina
+11,Trevor,Short,SS,JR,0,6-3,247,71,San Antonio,Texas
+21,Billy,Lewis,SS,SR,0,6-0,189,67,Athens,Georgia
+2,Trae,Williams,SS,FR,0,5-10,178,66,Denton,Texas
+81,Nathan,Chapman,K,JR,0,5-11,198,79,Roswell,Georgia
+96,Gray,Gitter,P,SR,0,5-11,160,72,Durham,North Carolina

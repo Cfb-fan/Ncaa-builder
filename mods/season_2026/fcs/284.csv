@@ -1,0 +1,70 @@
+# North Carolina A&T 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+0,Kevin,White,QB,JR,0,6-0,180,70,Newport News,Virginia
+17,Braxton,Thomas,QB,FR,0,6-3,220,57,Sarasota,Florida
+7,Champ,Long,QB,JR,0,6-0,205,58,Jersey City,New Jersey
+1,J.T.,Smith,HB,SR,0,6-0,210,66,Charlotte,North Carolina
+9,Shimique,Blizzard,HB,SR,0,5-8,191,63,Chesapeake,Virginia
+44,Jayden,Williams,HB,JR,0,6-0,223,58,Richmond,Virginia
+41,RJ,Baker,HB,JR,0,5-9,175,58,Greensboro,North Carolina
+24,Jailen,Hicks,HB,JR,0,6-3,210,57,Greensboro,North Carolina
+88,Elijah,Kennedy,WR,SR,0,5-11,180,69,High Point,North Carolina
+5,Jayvonne,Dillard,WR,JR,0,6-2,205,66,Lithonia,Georgia
+2,Michael,Williams,WR,SO,0,6-4,190,65,Jacksonville,North Carolina
+80,Jayden,White,WR,FR,0,5-11,170,60,Cornelius,North Carolina
+16,Rory,Hetep,WR,JR,0,6-2,185,60,Raleigh,North Carolina
+3,Amonte,Jones,WR,SR,0,6-0,170,60,Chesapeake,Virginia
+15,Cortez,Lane,WR,JR,0,5-11,185,58,Camden,South Carolina
+12,Mark,Tillman,WR,JR,0,6-3,205,58,Greensboro,North Carolina
+33,Xzavion,Walton,WR,JR,0,6-5,200,58,Emporia,Virginia
+13,Anthony,Rucker,TE,SR,0,6-3,211,66,Orlando,Florida
+8,Antoine,Bell,TE,SR,0,6-4,230,61,Charlotte,North Carolina
+10,Nebanye,Moore,TE,JR,0,6-3,245,61,Statesville,North Carolina
+83,Jaylen,Baker,TE,SR,0,6-5,230,60,Long Beach,California
+48,RJ,Williams,TE,JR,0,6-5,250,60,Cordele,Georgia
+73,Phinnell,Marshall,LT,JR,0,6-5,292,64,Providence,Rhode Island
+71,Jodi,Freeman,LT,SO,0,6-6,340,62,Lumberton,North Carolina
+55,Qae'Shon,Sapp,LG,JR,0,6-4,305,65,Albany,Georgia
+70,Eli,Williams,LG,SO,0,6-6,280,61,Irmo,South Carolina
+54,Andrew,Dorsey,C,SR,0,6-3,300,67,Atlanta,Georgia
+72,Andre,Oben,C,SO,0,6-5,290,61,Montclair,New Jersey
+62,Ahmarion,McLeod,RG,JR,0,6-3,310,65,Fort Mill,South Carolina
+60,Tim,Hammonds,RG,SO,0,6-5,290,61,Red Springs,North Carolina
+74,Desmond,Jackson,RT,JR,0,6-4,305,65,Winston-Salem,North Carolina
+76,Noah,Okoye,RT,SO,0,6-6,310,62,Bowie,Maryland
+15,Travon,Dye,LE,SO,0,6-2,220,67,Wayne,New Jersey
+59,Jordan,Muhanyi,LE,FR,0,6-4,250,61,Lorton,Virginia
+91,Marley,Gordy,LE,JR,0,6-2,230,59,Brambleton,Virginia
+13,Eddie,Conover,RE,FR,0,6-1,218,68,Summerville,South Carolina
+37,Mitchell,Etheridge III,RE,SR,0,6-2,245,62,Birmingham,Alabama
+58,Chance,Pickard,RE,JR,0,6-3,240,60,Greensboro,North Carolina
+92,Cadricus,Stanley,DT,JR,0,6-1,325,69,Macon,Georgia
+97,Amondi,James,DT,JR,0,6-6,290,67,Oxon Hill,Maryland
+94,Sidiq,Cabaniss-Ali,DT,SO,0,6-2,270,64,Charlotte,North Carolina
+77,Dawson,James,DT,FR,0,6-3,305,63,Indian Trail,North Carolina
+66,Emmanuel,Ilechukwu,DT,FR,0,6-7,370,58,North Bridgton,Maine
+7,Tyrek,Brown,LOLB,SO,0,6-0,225,74,Charlotte,North Carolina
+23,Cameren,Dalrymple,LOLB,SR,0,6-0,174,61,Rose Hill,North Carolina
+9,Donavan,Frederick,MLB,FR,0,6-2,230,74,Fayetteville,North Carolina
+38,Terry,Radford,MLB,FR,0,6-1,230,62,Chester,South Carolina
+53,Ryheem,Benton,MLB,FR,0,6-5,250,59,Washington,District of Columbia
+35,Michael,Davis,MLB,FR,0,6-1,205,59,Chester,Virginia
+47,Elijah,Clayton,MLB,FR,0,6-1,220,58,Cameron,North Carolina
+1,Kamari,Blankumsee,ROLB,SR,0,5-10,190,72,Dixie,Georgia
+0,Terien,George,ROLB,JR,0,6-2,225,61,Douglasville,Georgia
+14,Dray,Duncan,CB,JR,0,6-1,185,67,Columbus,Georgia
+22,Tycorien,Gist,CB,JR,0,6-1,180,62,Duncan,South Carolina
+30,Bryson,Hughley,CB,FR,0,6-2,180,61,Fort Valley,Georgia
+36,Ryan,Strickland,CB,JR,0,6-2,170,60,Powder Springs,Georgia
+32,Kartrell,Townsend,CB,SO,0,6-2,180,59,Latta,South Carolina
+42,Ameer,Bateman,CB,SO,0,5-11,185,58,Paulsboro,New Jersey
+24,Braeden,Grant,CB,SO,0,6-0,175,58,Akron,Ohio
+2,Steven,Davis II,FS,SR,0,6-1,170,76,Greensboro,North Carolina
+21,Mykell,Harvey,FS,FR,0,6-0,185,67,Roanoke,Virginia
+33,Kyle,Carpenter,FS,FR,0,6-2,200,61,Buford,Georgia
+34,Willie,Hamilton,FS,SR,0,6-1,200,59,South Jordan,Utah
+27,Jonathan,Campbell,SS,SR,0,5-11,170,75,Daytona Beach,Florida
+17,DeAndre,Nance,SS,FR,0,6-3,210,64,Fayetteville,North Carolina
+20,Jamaal,Thaxton,SS,SO,0,6-0,195,60,Chapel Hill,North Carolina
+31,Asher,Holland,K,FR,0,6-1,180,70,Durham,North Carolina
+46,DJ,Page,P,JR,0,6-0,185,62,Lithia,Florida

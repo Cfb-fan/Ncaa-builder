@@ -1,0 +1,75 @@
+# Virginia 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jacquon Gibson, Solomon Beebe, Xay Davis, Isaiah Robinson, Josiah Abdullah
+# PR: Josiah Abdullah, Jacquon Gibson, Isaiah Robinson, Jam Jackson, Josiah Persinger
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Beau,Pribula,QB,SR,2,6-2,209,86,York,Pennsylvania
+10,Eli,Holstein,QB,JR,2,6-4,234,73,Zachary,Louisiana
+6,Cole,Geer,QB,FR,2,6-1,209,70,Griswold,Connecticut
+21,Jekail,Middlebrook,HB,JR,2,5-10,198,81,Atlanta,Georgia
+0,Xavier,Brown,HB,SR,2,5-10,202,76,Lexington,Kentucky
+25,Xay,Davis,HB,FR,2,5-10,205,74,Richmond,Virginia
+28,Solomon,Beebe,HB,JR,0,5-10,199,72,Montgomery,Alabama
+3,Noah,Vaughn,HB,JR,2,5-9,196,71,Maryville,Tennessee
+18,Da'Shawn,Martin,WR,JR,0,6-0,180,78,Springfield,Ohio
+5,Kameron,Courtney,WR,JR,0,5-11,195,75,Manassas,Virginia
+11,Isaiah,Robinson,WR,SO,0,6-2,215,75,Chester,Virginia
+4,Jacquon,Gibson,WR,SR,2,5-11,196,73,Fayetteville,North Carolina
+13,Josiah,Abdullah,WR,FR,2,5-10,192,72,Columbus,Georgia
+1,Rico,Flores Jr.,WR,SR,2,6-2,211,72,North Highlands,California
+8,Ty'Lyric,Coleman,WR,JR,2,6-2,198,71,Danville,Virginia
+26,Jack,Rhodes,WR,FR,0,6-1,198,70,Augusta,Georgia
+22,Tyson,Davis,WR,SR,2,5-10,187,69,Flint,Michigan
+9,Dakota,Twitty,TE,SR,2,6-5,247,76,Columbus,North Carolina
+89,John,Rogers,TE,SO,2,6-4,239,75,The Plains,Virginia
+88,Connor,Cox,TE,SR,0,6-6,250,70,Jacksonville,Florida
+86,Lukas,Ungar,TE,SR,2,6-4,234,70,Mendham,New Jersey
+52,McKale,Boley,LT,SR,2,6-5,329,90,Hattiesburg,Mississippi
+76,Alex,Payne,LT,FR,2,6-5,312,73,Gainesville,Georgia
+75,Dylan,Biehl,LT,FR,0,6-4,296,66,Suwanee,Georgia
+72,Ben,York,LG,SO,2,6-5,314,80,Burke,Virginia
+64,Cole,Surber,LG,JR,2,6-5,305,75,Bristow,Virginia
+61,Dane,Steele,LG,JR,2,6-4,312,72,Charlotte,North Carolina
+77,Noah,Josey,C,SR,2,6-5,315,90,Brentwood,Tennessee
+51,Grayson,Reid,C,FR,2,6-3,309,73,Washington,District of Columbia
+54,Makilan,Thomas,RG,SR,2,6-3,317,88,Little Rock,Arkansas
+70,Dane,Wleklinski,RG,SO,2,6-6,302,74,Dublin,Ohio
+71,Monroe,Mills,RT,SR,2,6-7,322,93,Columbia,Missouri
+79,Jon,Adair,RT,FR,2,6-5,308,73,Franklin,Tennessee
+55,Jim,Harris Jr.,RT,FR,2,6-5,295,70,Muskegon,Michigan
+14,Fisher,Camac,LE,SR,2,6-7,262,85,Gilbert,Arizona
+33,Nnanna,Anyanwu,LE,SR,2,6-5,251,77,Hampton,Georgia
+95,Cazeem,Moore,LE,SR,2,6-4,252,72,Vanceboro,North Carolina
+16,Matthew,Fobbs-White,RE,SR,0,6-3,245,85,Monroe,Louisiana
+94,Ezekiel,Larry,RE,SR,2,6-2,240,74,Palmdale,California
+85,Jewett,Hayes,RE,SO,2,6-4,241,72,Cincinnati,Ohio
+55,Anthony,Britton,DT,JR,2,6-3,308,80,Norfolk,Virginia
+44,Darrion,Henry-Young,DT,SR,2,6-4,295,80,Cincinnati,Ohio
+51,Sichan,John,DT,FR,2,6-3,312,76,Lawrenceville,Georgia
+88,Kervins,Choute,DT,SR,2,6-4,306,74,Fort Lauderdale,Florida
+92,Jonathan,Allen,DT,JR,2,6-2,304,70,Birmingham,Alabama
+13,Myles,Brown,LOLB,SO,2,6-3,226,79,Columbia,South Carolina
+5,Kam,Robinson,MLB,SR,0,6-2,239,88,Tappahannock,Virginia
+11,Maddox,Marcellus,MLB,SR,0,6-2,232,77,Miami,Florida
+32,Landon,Danley,MLB,JR,2,6-3,225,74,Irmo,South Carolina
+45,Justin,Rowe,MLB,FR,2,6-2,239,73,Ottawa Ontario,Canada
+28,Dallas,Brannon,MLB,FR,0,6-2,219,70,Charlotte,North Carolina
+26,Caleb,Hardy,ROLB,SR,0,6-4,226,74,McDonough,Georgia
+10,Jacobie,Henderson,CB,SR,2,5-11,198,81,Charlotte,North Carolina
+17,Justin,Ross,CB,JR,0,6-2,187,80,Gastonia,North Carolina
+9,Jam,Jackson,CB,SR,2,6-2,184,74,Plant City,Florida
+7,Josiah,Persinger,CB,SO,0,5-11,179,73,Roanoke,Virginia
+20,Omillio,Agard,CB,SO,2,5-11,187,72,Philadelphia,Pennsylvania
+31,Patrick,Campbell,CB,SR,2,6-0,206,69,Snellville,Georgia
+29,Jayden,Covil,CB,FR,0,5-11,161,69,Chesapeake,Virginia
+30,Ethan,Minter,FS,SO,2,6-0,195,79,Chester,Virginia
+8,Christian,Ellis,FS,SR,2,6-0,206,77,Jacksonville,Florida
+23,Jaylen,Jones,FS,JR,2,6-1,205,74,Matthews,North Carolina
+21,Keke,Adams,FS,SO,2,6-0,198,73,Hartford,Connecticut
+6,Brandyn,Hillman,SS,SR,0,6-0,190,81,Portsmouth,Virginia
+2,Donavon,Platt,SS,SR,2,5-11,212,80,Jamestown,North Carolina
+1,Montino,Williams,SS,SO,0,6-3,211,80,Chesterfield,Virginia
+41,Will,Bettridge,K,SR,2,5-11,191,84,Miami,Florida
+43,Chris,Messmore,K,SR,0,6-2,185,71,Richmond,Virginia
+38,Daniel,Sparks,P,SR,2,6-7,226,86,Gadsden,Alabama

@@ -1,0 +1,70 @@
+# Campbell 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Kamden,Sixkiller,QB,SR,0,6-3,210,77,Norman,Oklahoma
+12,Grayson,Harvey,QB,SO,0,6-1,205,61,Huntersville,North Carolina
+16,Zach,Lawrence,QB,SO,0,6-0,200,61,Charlotte,North Carolina
+5,JJ,Cowan,HB,JR,0,5-11,215,74,Erwin,North Carolina
+21,Jon,Gullette,HB,JR,0,5-10,180,67,Winston-Salem,North Carolina
+7,Ethan,Lawrence,HB,JR,0,5-8,195,64,Oklahoma City,Oklahoma
+22,De'Von,Thomas,HB,SO,0,5-8,210,63,Raleigh,North Carolina
+24,Taeshon,Martin,HB,FR,0,5-8,195,60,Mount Airy,North Carolina
+9,Jyron,Waiters,WR,JR,0,5-11,185,77,Florence,South Carolina
+19,Chinua,Ezeigbo,WR,SO,0,6-3,220,71,Concord,North Carolina
+81,Christian,Campbell,WR,FR,0,6-4,200,69,Suwanee,Georgia
+2,Evan,Austin,WR,JR,0,6-1,180,66,Frederick,Maryland
+1,Spencer,Jones,WR,SR,0,6-5,210,65,Columbia,Maryland
+11,Stevie,Keener,WR,SO,0,6-1,200,64,Pilot Mountain,North Carolina
+83,Aaryn,Tate,WR,FR,0,6-0,195,64,Burlington,North Carolina
+10,Keynan,Cook,WR,SR,0,6-3,200,63,Beckley,West Virginia
+3,Barry,Tate,WR,JR,0,5-7,160,61,Greensboro,North Carolina
+88,Brady,Ambrose,TE,SO,0,6-4,240,69,Tega Cay,South Carolina
+18,Connor,Adair,TE,JR,0,6-4,240,65,Warrenton,Virginia
+86,Adam,McIntosh,TE,SR,0,6-2,215,63,Beaufort,North Carolina
+8,Chandler,Coe,TE,JR,0,6-6,250,63,Lakeside,Connecticut
+82,Cion,Kelly,TE,SO,0,6-3,225,63,Lillington,North Carolina
+68,Jeremiah,McCrimmon,LT,SR,0,6-6,320,70,Apex,North Carolina
+78,Andrew,Guthrie,LT,SR,0,6-9,305,69,Washington Court House,Ohio
+53,Kameron,Durant,LG,SR,0,6-4,315,72,Summerville,South Carolina
+74,John,Rodriguez,LG,JR,0,6-2,320,67,Bellflower,California
+52,Mason,Merriwether,C,SR,0,6-3,310,70,Inglewood,California
+66,Carver,Banker,C,SR,0,6-2,215,67,Moline,Illinois
+71,Zy'Terrio,Lee,RG,SR,0,6-4,310,72,Atlanta,Georgia
+57,Jayden,Colvin,RG,SR,0,6-2,290,68,Ontario,California
+64,Christian,Schliemann,RT,SR,0,6-6,310,70,North Rhine-Westphalia,-
+72,Matthew,Reyes,RT,JR,0,6-3,305,67,Riverside,California
+40,Justin,Garza,LE,SR,0,6-1,235,70,Brenham,Texas
+27,Davis,Prichard,LE,FR,0,6-5,250,63,Apex,North Carolina
+90,Daniel,Felton,LE,JR,0,6-3,235,62,Elizabeth City,North Carolina
+1,Ebenezer,Bedada,RE,SR,0,6-4,260,73,Calgary,Canada
+37,DaVonyae,Pettis,RE,SR,0,6-2,245,68,Shelby,North Carolina
+4,Jayvian,Sickles,RE,SO,0,6-3,215,62,Angier,North Carolina
+15,Jordan,Jones,DT,SO,0,6-3,295,71,Thomson,Georgia
+9,Logan,Wright,DT,SR,0,5-10,290,70,Greensboro,North Carolina
+5,Tavales,Curry,DT,SR,0,6-1,275,69,Belle Glade,Florida
+91,Mario,Kljajic,DT,SR,0,6-3,290,65,Sibenik,-
+11,Hezekiah,Kinard,DT,SR,0,6-2,275,63,Mountville,South Carolina
+50,Jadon,Best,DT,SO,0,6-2,290,63,Pikeville,North Carolina
+7,AJ,Benton,LOLB,SO,0,5-10,220,77,Roswell,Georgia
+44,Landon,Sargent,LOLB,JR,0,6-2,235,63,Fayetteville,North Carolina
+33,Charles,Battaglia,MLB,SR,0,6-0,235,76,Massapequa,New York
+24,Jack,Butler,MLB,JR,0,6-2,230,64,Oro Valley,Arizona
+43,Will,Picquet,MLB,JR,0,5-10,215,62,Holly Springs,North Carolina
+48,Ryder,Willcox,MLB,SO,0,6-1,225,62,Hampstead,North Carolina
+51,Julian,Platt,MLB,SO,0,6-0,215,62,Charlotte,North Carolina
+3,Kalen,Villanueva,ROLB,SR,0,6-3,235,68,Falls Church,Virginia
+31,Michael,McGill,ROLB,FR,0,5-11,170,63,Charlotte,North Carolina
+16,Michael,Gilliam,CB,SO,0,5-11,170,71,Hampton,Georgia
+23,Kyle,Nguyen,CB,JR,0,5-11,190,68,Fountain Valley,California
+20,Gavin,Harris,CB,SO,0,6-1,190,66,High Point,North Carolina
+22,Greg,Ransome,CB,FR,0,6-0,175,64,Greenville,North Carolina
+26,Timi,Bello,CB,JR,0,5-9,175,62,Durham,North Carolina
+19,Dominic,McLean,CB,FR,0,5-11,180,62,Huntersville,North Carolina
+46,Joah,Booker,CB,FR,0,5-11,175,61,Fuquay-Varina,North Carolina
+13,O'Marion,Lewis,FS,JR,0,6-3,205,79,Tarboro,North Carolina
+6,Kareem,Williams,FS,SO,0,6-4,185,72,Asheville,North Carolina
+25,Kyle,Scott,FS,SO,0,5-11,190,62,Middletown,New York
+17,Ravel,Cato,SS,SR,0,6-1,200,74,San Diego,California
+12,Kaleb,Simpkins,SS,FR,0,6-2,205,71,North Augusta,South Carolina
+0,Evan,Spivey,SS,SR,0,6-1,210,64,Philadelphia,Pennsylvania
+38,Alex,Crabb,K,JR,0,5-10,190,68,Ashburn,Virginia
+30,Brandon,Bowman,P,SR,0,6-2,220,72,Harrisburg,North Carolina

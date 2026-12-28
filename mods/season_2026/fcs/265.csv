@@ -1,0 +1,70 @@
+# Houston Christian 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Cutter,Stewart,QB,JR,0,6-0,195,68,Alice,Texas
+18,Maddox,Kopp,QB,SR,0,6-5,235,62,Houston,Texas
+12,Reilly,Garcia,QB,SR,0,6-4,216,58,Gilbert,Arizona
+1,Champ,Dozier,HB,JR,0,5-8,180,66,Dallas,Texas
+26,Elijah,Harris,HB,SO,0,5-9,180,61,Webster,Texas
+4,Jaylen,Middleton,HB,JR,0,6-0,208,59,Houston,Texas
+30,Hayden,Drinkard,HB,FR,0,5-8,170,58,Richmond,Texas
+9,Corey,Landers Jr.,HB,JR,0,5-8,195,57,Montgomery,Alabama
+14,Jamaal,Hall II,WR,JR,0,6-0,172,72,Mansfield,Texas
+7,Trayjen,Llanas-Wilcox,WR,SR,0,5-10,170,68,Cameron,Texas
+3,Ja'Ryan,Wallace,WR,JR,0,6-3,190,64,Braswell,Texas
+5,Keith,Wheeler,WR,SR,0,6-1,185,61,Humble,Texas
+10,Brice,Turner,WR,JR,0,6-2,210,58,Bay City,Texas
+17,Jackson,White,WR,SR,0,5-11,190,58,Houston,Texas
+19,Jarred,Sample,WR,JR,0,5-11,190,58,Houston,Texas
+2,Terrell,Bradshaw,WR,SO,0,6-3,218,58,Inglewood,California
+89,Andre,Moron,WR,JR,0,6-1,190,58,San Antonio,Texas
+15,Mason,Graham,TE,JR,0,6-5,250,63,Amarillo,Texas
+88,Jett,Runion,TE,JR,0,6-4,240,60,Aubrey,Texas
+86,Luka,Matamoros,TE,SO,0,6-5,275,59,Pflugerville,Texas
+87,Brody,Gunn,TE,FR,0,6-3,235,59,Celina,Texas
+71,Cullen,Montgomery,LT,SR,0,6-4,330,67,Pearland,Texas
+74,Gannon,Ostrander,LT,JR,0,6-5,300,64,Irvine,California
+78,Daniel,Ademisoye,LG,SR,0,6-4,295,66,Canoga Park,California
+50,Marcus,Smith,LG,JR,0,6-3,315,64,Bellville,Texas
+70,Michael,Eneh,C,SR,0,6-2,305,67,Houston,Texas
+51,Josiah,Drake,C,JR,0,6-2,285,63,Duncanville,Texas
+77,Scotty,Parker,RG,JR,0,6-3,310,67,Lewisville,Texas
+55,Ramsey,Qishta,RG,JR,0,6-3,300,64,Upland,California
+73,Chizara,Alegbe,RT,SR,0,6-4,300,67,Houston,Texas
+75,Briley,Brown,RT,SO,0,6-4,300,61,San Antonio,Texas
+36,Hope,Tita,LE,JR,0,6-2,220,67,Houston,Texas
+32,Rufus,Toe,LE,SR,0,6-2,255,65,San Antonio,Texas
+40,Daylin,Boyd,LE,FR,0,6-0,180,58,Houston,Texas
+10,Ejike,Brown,RE,SR,0,6-1,290,68,Houston,Texas
+34,Calvin,Alexander,RE,SO,0,6-3,262,65,Missouri City,Texas
+99,Mi'Jai,Mickles,RE,JR,0,6-1,255,60,Houston,Texas
+41,Daniel,Amasha,DT,SR,0,6-2,270,68,Clifton Park,New York
+44,Amari,Deason,DT,SR,0,6-0,300,67,Pearland,Texas
+52,Julius,Davis,DT,SR,0,6-2,285,64,Manvel,Texas
+92,Tobi,Akintade,DT,FR,0,6-1,290,62,Arlington,Texas
+90,Taveon,Chatman,DT,FR,0,6-2,300,59,Port Arthur,Texas
+7,Jayven,Anderson,LOLB,SR,0,6-0,204,77,Houston,Texas
+31,Josiah,Stuard,LOLB,SO,0,5-11,195,61,Spring,Texas
+4,Trent,Zappe,MLB,SR,0,6-0,224,75,Victoria,Texas
+23,Jadon,Ducos,MLB,SO,0,5-11,205,63,Humble,Texas
+6,Grady,Catanzano,MLB,SO,0,6-2,225,60,Mount Prospect,Illinois
+25,Nicholas,Weaver,MLB,SO,0,6-3,225,59,Royse City,Texas
+11,Drake,Hudson,MLB,SO,0,6-2,215,59,Flower Mound,Texas
+0,Mike,Sylvalie,ROLB,SO,0,6-4,210,71,League City,Texas
+43,Tyran,Magee,ROLB,JR,0,6-1,230,61,Fort Worth,Texas
+27,Jeremiah,Queen,CB,FR,0,5-10,185,69,Inglewood,California
+5,Josh,Wiggins,CB,JR,0,6-0,170,67,Spring,Texas
+1,Thio,Georges,CB,SR,0,6-2,180,63,Bradenton,Florida
+17,Jaden,King,CB,SR,0,5-11,170,62,Tulsa,Oklahoma
+2,Matthew,Bess,CB,JR,0,6-1,185,61,Tomball,Texas
+21,Jamarion,Clark,CB,JR,0,6-1,176,59,Temple,Texas
+13,Rashid,Mansour,CB,JR,0,6-0,163,59,Fresno,California
+8,Javon,Bejarano,FS,JR,0,5-10,190,75,Cibolo,Texas
+9,Matai,Tomas,FS,JR,0,5-11,185,69,Houston,Texas
+12,Gabe,White,FS,FR,0,6-0,180,63,Carrollton,Texas
+18,Daylan,Chichester,FS,JR,0,6-1,193,59,Mesa,Arizona
+3,Darius,Bean,SS,JR,0,6-0,180,74,Woodville,Texas
+16,Brenden,Bradshaw,SS,JR,0,6-1,202,67,Denton,Texas
+14,Micah,Henderson,SS,JR,0,6-0,185,62,Waco,Texas
+20,Nate,Davis,SS,FR,0,5-11,175,59,Katy,Texas
+42,Lukasz,Smolen,K,SO,0,5-10,184,71,London,-
+35,Julian,Maceri,P,FR,0,6-0,195,68,Perth,-

@@ -1,0 +1,75 @@
+# Purdue 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Travis Terrell Jr., Izaiah Wright, Antonio Harris, Bisi Owens, Chauncey Magwood
+# PR: Xavier Townsend, Asaad Waseem, Chauncey Magwood, De'Nylon Morrissette, Tra'Mar Harris
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Ryan,Browne,QB,JR,2,6-4,225,78,Birmingham,Michigan
+1,Evans,Chuba,QB,SO,2,6-4,225,71,Montreal Quebec,Canada
+18,Bennett,Meredith,QB,SR,2,6-3,200,69,Hoover,Alabama
+2,Fame,Ijeboi,HB,SO,2,6-0,215,85,Folcroft,Pennsylvania
+22,Antonio,Harris,HB,JR,0,6-1,213,73,Chandler,Indiana
+20,Travis,Terrell Jr.,HB,JR,0,5-9,180,70,Atlanta,Georgia
+4,Jerrick,Gibson,HB,SO,2,5-10,205,68,Gainesville,Florida
+24,Izaiah,Wright,HB,FR,0,5-11,214,68,Inkster,Michigan
+19,Asaad,Waseem,WR,JR,2,5-11,185,82,Apopka,Florida
+3,Xavier,Townsend,WR,SR,2,5-11,195,76,Tampa,Florida
+5,Chauncey,Magwood,WR,SR,2,6-0,204,73,Albany,Georgia
+8,De'Nylon,Morrissette,WR,SR,2,6-1,205,73,Stone Mountain,Georgia
+11,Tra'Mar,Harris,WR,SO,2,6-1,200,73,Cincinnati,Ohio
+17,Bisi,Owens,WR,SR,2,6-4,217,69,Cooksville,Maryland
+80,Brandon,Kinsey,WR,FR,0,6-1,200,68,Miami,Florida
+10,Jesse,Watson,WR,SO,2,5-9,175,68,St. Louis,Missouri
+13,Ricky,Sampson,WR,JR,0,6-4,210,68,Las Vegas,Nevada
+81,George,Burhenn,TE,JR,2,6-5,245,74,McCordsville,Indiana
+16,Kylan,Fox,TE,JR,0,6-4,245,70,Valdosta,Georgia
+87,Cooper,McCutchan,TE,FR,0,6-4,251,69,Cincinnati,Ohio
+43,Jackson,Berryman,TE,SO,2,6-8,280,68,Fort Worth,Texas
+68,Nuku,Mafi,LT,SO,2,6-4,325,78,Rose Park,Utah
+71,Terrell,Berryhill Jr.,LT,FR,0,6-5,275,70,St. Louis,Missouri
+57,Tom,Ewing,LT,JR,2,6-2,305,68,Westfield,Indiana
+56,Marques,Easley,LG,SO,2,6-6,315,78,Peoria,Illinois
+65,Brock,Brownfield,LG,FR,0,6-4,300,70,New Palestine,Indiana
+70,Max,Parrott,LG,SO,2,6-5,310,70,Centennial,Colorado
+50,Boaz,Stanley,C,SR,2,6-4,305,79,Bogart,Georgia
+76,Ethan,Trent,C,JR,2,6-2,295,73,Carmel,Indiana
+59,Micah,Banuelos,RG,JR,2,6-2,310,79,Auburn,Washington
+73,Makai,Saina,RG,SO,2,6-4,300,72,Arlington,Texas
+51,Mason,Vicari,RG,JR,0,6-4,305,70,Sacramento,California
+75,Rico,Schrieber,RT,FR,0,6-8,330,76,Chicago,Illinois
+72,Jude,McCoskey,RT,SR,0,6-8,310,73,Terre Haute,Indiana
+77,Jatavius,Shivers,RT,JR,2,6-6,316,68,Villa Rica,Georgia
+33,Jeremy,Lewis,LE,JR,0,6-4,260,78,St. Louis,Missouri
+11,Keyshawn,Burgos,LE,SR,2,6-5,285,75,Chesterfield,Virginia
+34,Tre,Moore,LE,SR,2,6-5,235,72,Chandler,Arizona
+23,Trey,Smith,LE,JR,2,6-4,266,70,Apopka,Florida
+8,CJ,Madden,RE,SR,2,6-4,273,78,Ellenwood,Georgia
+58,Breeon,Ishmail,RE,JR,2,6-4,264,74,Hamilton,Ohio
+91,Aiden,Solecki,RE,FR,0,6-5,271,68,Downers Grove,Illinois
+40,Ian,Jeffries,DT,JR,2,6-4,303,78,Southaven,Mississippi
+92,Curt,Neal,DT,SR,2,6-0,301,78,Cornelius,North Carolina
+94,Rodney,Lora,DT,JR,2,6-3,302,72,North Arlington,New Jersey
+9,TJ,Lindsey,DT,SO,2,6-3,308,71,Little Rock,Arkansas
+99,Josiah,Hope,DT,FR,0,6-3,308,69,Radcliff,Kentucky
+0,Jojo,Hayden,LOLB,JR,2,6-2,245,83,East St. Louis,Illinois
+5,Charles,Correa,MLB,JR,0,6-3,230,85,Las Vegas,Nevada
+16,Anthony,Speca,MLB,JR,0,6-2,231,72,Bridgeville,Pennsylvania
+25,Hudson,Miller,MLB,SR,2,6-0,235,69,Indianapolis,Indiana
+30,Parker,Meese,MLB,FR,2,6-2,233,68,Dallas,Texas
+42,Brayden,Sweeney,MLB,FR,0,6-2,230,68,Grand Rapids,Michigan
+20,Winston,Berglund,ROLB,JR,2,6-2,233,72,Carmel,Indiana
+7,Don,Saunders,CB,SR,2,6-4,201,81,San Diego,California
+1,Smiley,Bradford,CB,JR,0,6-0,200,77,St. Louis,Missouri
+4,Hudauri,Hines,CB,JR,0,6-1,201,77,Indianapolis,Indiana
+6,Mister,Clark,CB,JR,2,6-0,195,72,Opa-locka,Florida
+29,Dee,Newsome,CB,JR,2,6-3,185,72,Tuscumbia,Alabama
+3,Jett,Goldsberry,CB,FR,0,6-0,206,69,Lincoln City,Indiana
+12,Ryan,Turner,CB,SR,2,6-0,200,69,Broward County,Florida
+13,John,Slaughter,FS,SR,0,6-2,210,80,Clarksdale,Mississippi
+2,Jaden,Mangham,FS,SR,2,6-2,210,72,Birmingham,Michigan
+26,Dax,Noles,FS,SO,2,6-0,205,68,Norman,Oklahoma
+21,Justin,Denson Jr.,SS,SO,2,6-2,207,79,Providence,Rhode Island
+14,Emoni,Smith,SS,FR,0,6-0,185,70,Hilltop,Ohio
+92,Jacobo,Echeverria,K,FR,0,5-11,180,84,Pittsburgh,Pennsylvania
+26,Jack,Weeter,K,SO,2,5-11,180,69,Indianapolis,Indiana
+42,Dylan,Drennan,P,SO,2,6-2,207,76,Dallas,Texas

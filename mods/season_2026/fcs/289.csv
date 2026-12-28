@@ -1,0 +1,70 @@
+# Portland State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Gabe,Downing,QB,JR,0,6-0,185,64,Olympia,Washington
+9,John-Keawe,Sagapolutele,QB,JR,0,6-1,205,66,Ewa Beach,Hawaii
+14,Tyrese,Smith,QB,SO,0,6-2,225,65,Henderson,Nevada
+24,Delon,Thompson,HB,JR,0,5-9,200,73,Newbury Park,California
+23,Niall,Raby,HB,JR,0,5-10,200,60,Cottonwood,California
+19,Bo,Gionet,HB,SO,0,6-4,215,57,Seattle,Washington
+4,Micah,Avery,HB,SO,0,5-10,185,57,Antioch,California
+46,Pablo,Escamilla,HB,SO,0,6-1,185,57,Milwaukie,Oregon
+3,Terence,Loville,WR,SR,0,6-0,185,77,San Mateo,California
+8,Zui,Shelton,WR,FR,0,5-9,160,63,San Francisco,California
+6,Cru,Newman,WR,SO,0,6-0,185,63,Portland,Oregon
+16,Darius,Bailey,WR,JR,0,6-2,205,60,Tacoma,Washington
+1,Devon,Anderson,WR,SO,0,6-2,180,59,Eugene,Oregon
+2,Jason,Robinson Jr.,WR,SO,0,5-10,150,59,Long Beach,California
+0,Jaylen,Lynch,WR,SR,0,6-2,185,59,Murrieta,California
+17,Jeremiah,Hill,WR,JR,0,5-9,170,58,Fairfield,California
+12,Andre,Miller,WR,SO,0,6-0,180,58,Happy Valley,Oregon
+10,Tanner,Beaman,TE,JR,0,6-4,235,74,Vancouver,Washington
+83,Landon,Bailey,TE,FR,0,6-6,235,61,Prosser,Washington
+81,Joshua,Feuerbach,TE,JR,0,6-5,225,60,El Dorado,California
+82,Tyson,Hunt,TE,SO,0,6-4,235,60,Tualatin,Oregon
+85,Gage,Williams,TE,FR,0,6-4,230,59,Pasco,Washington
+71,Braylon,Cornell,LT,SR,0,6-6,285,66,West Linn,Oregon
+77,Trevor,Newkirk,LT,SO,0,6-7,310,63,Ladera Ranch,California
+69,Kapeliele,Hausia,LG,SR,0,6-4,305,67,Moreno Valley,California
+74,Pule,Leatigaga,LG,SO,0,6-4,335,64,Seattle,Washington
+52,James,Minot,C,SR,0,6-2,290,67,Sacramento,California
+70,Sebastian,Santana,C,JR,0,6-1,280,63,Encino,California
+68,Semisi,Latu,RG,SR,0,6-2,305,67,San Mateo,California
+65,Ben,Kapelka,RG,JR,0,6-4,260,62,Vancouver,Washington
+64,Tristan,Lewis,RT,JR,0,6-5,305,67,Eatonville,Washington
+63,Mohammad,Othman,RT,SO,0,6-6,305,62,Sacramento,California
+34,Brogan,De'Asis,LE,SR,0,6-3,235,65,Sumner,Washington
+93,Oliver,Macy,LE,FR,0,6-3,230,60,Lake Oswego,Oregon
+99,Elijah,Eason,LE,JR,0,6-5,250,59,Fresno,California
+94,Avery,Ducsik,RE,FR,0,6-5,225,70,West Linn,Oregon
+44,Kekama,Cosma,RE,JR,0,6-4,245,63,Kaneohe,Hawaii
+42,Jaylun,Nowickas,RE,JR,0,6-3,240,60,Salem,Oregon
+80,Eddie,Vega,DT,JR,0,6-3,290,65,Dinuba,California
+97,Javon,Taylor,DT,JR,0,6-1,280,63,Corona,California
+90,Herbert,Ware,DT,SO,0,6-4,290,61,Henderson,Nevada
+95,Siaosi,Langi,DT,JR,0,6-2,255,60,Merced,California
+59,Zeliah,Wade,DT,FR,0,6-4,260,60,Yakima,Washington
+31,Logan,Lisherness,LOLB,JR,0,6-2,230,72,Puyallup,Washington
+56,Caine,Elroy,LOLB,SR,0,6-0,225,60,Fountain Valley,California
+6,Jaxton,Helmstetler,MLB,SR,0,6-2,220,77,Seattle,Washington
+9,Davin,Beason,MLB,JR,0,6-1,235,60,Bellingham,Washington
+36,Solomon,McDaniel,MLB,JR,0,5-11,225,60,Milwaukie,Oregon
+17,Jonathan,Epperson Jr.,MLB,FR,0,6-0,225,59,Meridian,Mississippi
+32,Carson,Cox,MLB,JR,0,6-2,230,59,Redondo Beach,California
+33,Jonah,Henry,ROLB,SR,0,6-2,200,62,Kapahulu,Hawaii
+39,Henry,Amposta,ROLB,SR,0,6-2,225,60,Mission Viejo,California
+5,Marcellous,Ryan,CB,FR,0,6-0,155,73,Gardena,California
+13,Lamarr,Stephens,CB,JR,0,6-1,195,64,Downey,California
+19,Zyon,Floyd,CB,FR,0,5-10,175,62,Lake Oswego,Oregon
+26,Sanborne,Melson,CB,JR,0,6-2,195,62,Portland,Oregon
+22,DaMari,Washington,CB,SO,0,6-1,185,60,Las Vegas,Nevada
+27,Quincy,Springs,CB,SR,0,6-2,185,60,San Jose,California
+15,Ki'Mauri,Washington,CB,JR,0,6-2,175,59,Fresno,California
+4,Isaac,Redford,FS,JR,0,5-11,200,76,Everett,Washington
+30,Lono,Solomon,FS,FR,0,5-11,170,72,Waianae,Hawaii
+12,Deryk,Farmer,FS,FR,0,6-2,190,63,Medford,Oregon
+43,Chaz,Katoanga,FS,FR,0,6-2,190,60,Oregon City,Oregon
+7,Gio,Kafentzis,SS,SO,0,5-10,190,75,Puyallup,Washington
+2,Terahiti,Wolfe,SS,JR,0,5-10,175,65,Kahalu'u,Hawaii
+28,Dionte,West,SS,FR,0,6-1,195,62,Perris,California
+37,Joshua,Hossmann Lees,K,JR,0,6-1,185,74,La Mesa,California
+88,Emiliano,Rodriguez,P,FR,0,6-2,175,68,Cupertino,California

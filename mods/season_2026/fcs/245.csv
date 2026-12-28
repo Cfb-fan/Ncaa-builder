@@ -1,0 +1,70 @@
+# Bryant 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Brennan,Myer,QB,JR,0,6-1,207,72,Frisco,Texas
+10,Jaden,Keefner,QB,SR,0,6-1,215,61,Pittsfield,Massachusetts
+5,James,Anderson,QB,SR,0,6-2,185,61,Barrington,Rhode Island
+4,OJ,Ross,HB,SR,0,5-10,196,72,Cocoa,Florida
+28,Jordan,Bennett,HB,FR,0,6-1,235,66,Frederick,Maryland
+23,Kendrick,Agenor,HB,SR,0,5-10,200,65,Fort Myers,Florida
+27,Deshon,Jenkins,HB,FR,0,5-11,250,60,Fort Myers,Florida
+49,Ethan,O'Brien,HB,SR,0,6-2,218,60,Madison,Connecticut
+6,Shamar,Fowles,WR,SO,0,6-1,193,72,Miami,Florida
+2,Sean,Wilson Jr.,WR,JR,0,6-4,215,70,Queens,New York
+11,Jose,Leon,WR,JR,0,5-11,175,65,Miami,Florida
+1,Keylijah,Williams,WR,SR,0,6-0,183,63,Naples,Florida
+16,Brian,Williams,WR,SO,0,6-2,205,62,Pompano Beach,Florida
+19,Alfredo,Perez,WR,SR,0,5-11,180,61,New York,New York
+82,Maurice,Crutchfield,WR,SR,0,6-5,213,61,Clinton,Maryland
+14,Zachary,Powell,WR,SR,0,6-0,176,61,Stamford,Connecticut
+8,Nate,Owens,WR,SR,0,5-11,172,61,Birmingham,Alabama
+83,Koby,Keenan,TE,SR,0,6-7,255,69,Bradenton,Florida
+88,Maximus,Nosler,TE,JR,0,6-3,236,65,Westfield,Indiana
+87,Noah,Braham,TE,JR,0,6-3,254,63,Morgantown,West Virginia
+81,Connor,Lennon,TE,JR,0,6-6,233,63,Bedford,New Hampshire
+18,Logan,Rubel,TE,SO,0,6-6,255,62,Kamloops,Canada
+79,Jack,Funke,LT,SR,0,6-7,323,72,Needham,Massachusetts
+50,Hector,Vasquez,LT,SO,0,6-7,318,65,Odessa,Texas
+65,Wyatt,Whalen,LG,SR,0,6-5,317,70,Fort Myers,Florida
+62,Destyn,Hoggard,LG,SO,0,6-4,323,65,Parkesburg,Pennsylvania
+75,Jake,Waltman,C,SR,0,6-4,303,70,San Diego,California
+73,Ayaan,Sharfudeen,C,SO,0,6-4,318,65,Augusta,Georgia
+78,Aden,Smith,RG,JR,0,6-4,316,70,Winter Park,Florida
+61,Vladimir,Acosta,RG,SO,0,6-4,320,65,New Britain,Connecticut
+63,Aleks,Freyman,RT,SO,0,6-5,323,66,Lake Mary,Florida
+70,Silas,Tiedermann,RT,SO,0,6-6,302,65,Butzbach,-
+7,Gideon,Bedada,LE,SR,0,6-3,240,71,Calgary,Canada
+22,Scott,Walker,LE,SO,0,6-4,225,66,Winston-Salem,North Carolina
+57,Jack,Buttine,LE,SR,0,6-3,235,62,New Canaan,Connecticut
+56,Toby,Brown Jr.,RE,SR,0,6-3,255,76,Nashua,New Hampshire
+19,Anthony,Schettino,RE,SR,0,6-3,237,69,Glen Cove,New York
+6,Dixon,Hudson,RE,SR,0,6-4,237,64,Frisco,Texas
+93,Lucian,DePino,DT,JR,0,6-3,285,69,North Branford,Connecticut
+98,Gustavo,Bravo,DT,SR,0,6-1,300,68,Weston,Florida
+68,Jayden,Hazelwood,DT,JR,0,6-2,295,67,Evansville,Indiana
+54,Tatum,McBall,DT,FR,0,6-4,340,64,Linwood,New Jersey
+90,Jaden,Roper,DT,JR,0,6-4,285,64,Goose Creek,South Carolina
+1,Nathan,LaPlante,DT,SR,0,6-3,293,64,Taunton,Massachusetts
+53,Anthony,Ottinot,LOLB,SO,0,5-11,217,70,Coral Springs,Florida
+47,Michael,Fileppo,LOLB,SR,0,6-1,226,63,Doylestown,Pennsylvania
+41,Drake,Lusk,MLB,JR,0,6-1,225,79,Saint Augustine,Florida
+59,Ryan,Geary,MLB,JR,0,5-11,207,64,Weston,Florida
+43,Brendan,Flanagan,MLB,JR,0,5-11,220,62,La Grange,Illinois
+29,Joshua,Smith,MLB,JR,0,6-0,222,62,Lakeland,Florida
+58,Thomas,Stanley,MLB,SO,0,6-2,225,61,East Windsor,Connecticut
+18,Tyler,Scott,ROLB,SO,0,6-3,232,67,Savannah,Georgia
+32,Brandon,Soleau,ROLB,JR,0,6-0,225,62,Huntington Beach,California
+2,Omaris,McMiller Jr.,CB,SO,0,5-10,183,72,Gastonia,North Carolina
+4,Ryan,Williams,CB,JR,0,6-0,186,70,Chicago,Illinois
+21,Nelson,Sparrow,CB,SO,0,5-11,172,68,Saint Petersburg,Florida
+13,Javian,Jones,CB,SO,0,6-1,184,67,Royal Palm Beach,Florida
+20,Amare,Townsend,CB,SR,0,6-0,185,65,Louisville,Kentucky
+31,Jahmir,Campfield,CB,FR,0,6-0,180,63,Atlantic City,New Jersey
+15,Jalen,Johnson,CB,SR,0,6-0,187,63,Ansonia,Connecticut
+3,Olatunde,Mkparu,FS,SR,0,6-1,210,77,London,-
+5,Duke,Bradley,FS,SR,0,6-0,200,71,Springfield,Ohio
+12,Samuel,Isiguzo,FS,SR,0,6-0,190,62,London,-
+0,Dedric,Walker,SS,SR,0,6-3,208,74,Jacksonville,Florida
+8,Ezra,Carter,SS,JR,0,6-1,195,70,Baltimore,Maryland
+17,Jean,Calixte,SS,FR,0,6-1,190,62,Miami,Florida
+22,Nicholas,Stoyanovich,K,SO,0,5-11,189,74,South Lyon,Michigan
+16,Ronit,Chandra,P,FR,0,5-10,182,64,Nashville,Tennessee

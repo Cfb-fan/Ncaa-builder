@@ -1,0 +1,75 @@
+# Troy 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: TJ Lott, Jordan Lovett, Jace Petty, Noreel White, TK Keyes
+# PR: Noreel White, Jywon Boyd, TK Keyes, Mojo Dortch, Jonathan Pennix
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Goose,Crowder,QB,SR,2,6-2,214,70,Gardendale,Alabama
+10,Tucker,Kilcrease,QB,SR,2,6-0,208,69,Brantley,Alabama
+11,Rodge,Waldrop,QB,SO,2,6-5,216,67,Thomasville,Georgia
+1,Jordan,Lovett,HB,JR,2,5-10,186,75,Statesboro,Georgia
+0,Gavin,Griffin,HB,JR,0,5-10,198,72,Canton,Mississippi
+3,Jaheim,Merriweather,HB,JR,0,6-2,210,70,Jackson,Tennessee
+26,DeWhitt,Betterson Jr.,HB,SR,2,6-0,214,66,Ocala,Florida
+25,Dennis,Palmer,HB,SO,2,5-10,197,66,Jensen Beach,Florida
+21,AC,Walters,HB,FR,2,5-10,199,66,Montgomery,Alabama
+18,Howard,Kinchen,WR,SR,0,6-3,190,69,Lafayette,Louisiana
+17,Jace,Petty,WR,SR,2,5-11,180,69,Frisco,Texas
+4,Noreel,White,WR,SO,2,6-1,195,69,Moss Point,Mississippi
+8,TK,Keyes,WR,SO,2,6-2,207,69,Taylorsville,Mississippi
+5,Mojo,Dortch,WR,SR,2,6-0,167,67,Lucedale,Mississippi
+15,TJ,Lott,WR,JR,2,5-11,163,66,Pahokee,Florida
+2,Jywon,Boyd,WR,SO,2,6-0,178,65,Troy,Alabama
+7,Kristian,Tate,WR,JR,2,6-2,171,65,Seat Pleasant,Maryland
+82,Dylan,Denson,WR,FR,0,5-10,183,65,Miami Gardens,Florida
+19,Nick,Hampton,TE,FR,0,6-3,225,70,Gulf Shores,Alabama
+85,Fabian,Rogosch,TE,SR,2,6-5,243,66,Hamburg,Germany
+80,JT,Tang,TE,SR,0,6-5,260,66,Sydney,Australia
+86,Jayvin,Bennett,TE,SO,0,6-2,232,66,Buford,Georgia
+74,Tra'jon,Townsend,LT,JR,0,6-6,292,74,Los Angeles,California
+77,Darion,Rivers,LT,JR,2,6-6,323,69,Charlotte,North Carolina
+71,Antwone,Breland,LT,JR,0,6-6,299,65,Hattiesburg,Mississippi
+51,Luke,Petit,LG,SR,2,6-3,299,75,Akron,Ohio
+66,Jatorian,Blackmon,LG,FR,2,6-5,320,67,LaGrange,Georgia
+65,Tyler,Cappi,C,SR,2,6-3,295,75,Priceville,Alabama
+57,Noah,Mercer,C,JR,2,6-3,308,69,Marianna,Florida
+58,Elijah,Prather,RG,JR,2,6-4,291,75,LaVergne,Tennessee
+72,Patrick,Screws Jr.,RG,JR,2,6-5,320,69,Eufaula,Alabama
+55,Jordon,Jones,RT,SR,2,6-3,315,75,Ashland,Kentucky
+54,Caleb,Ash,RT,SO,2,6-6,301,68,Atlanta,Georgia
+78,Hayden,Dozier,RT,JR,2,6-2,290,65,Amory,Mississippi
+25,Kavion,Henderson,LE,SO,2,6-2,256,73,Leeds,Alabama
+41,Makel,Green,LE,FR,2,6-2,242,66,Phenix City,Alabama
+34,Dontaye,Bush,LE,FR,0,6-4,245,65,Mobile,Alabama
+22,Donnie,Smith,RE,SR,0,6-4,234,86,Greenville,Mississippi
+53,Ashton,Diggs,RE,JR,0,6-3,220,67,Loganville,Georgia
+45,Jordan,Ferrell,RE,JR,0,6-4,221,65,Lawrenceville,Georgia
+11,Ty,Clemons,DT,SR,2,6-3,296,74,Decatur,Alabama
+0,Kam,Curry,DT,SR,0,6-2,302,74,Midland,Texas
+98,Delvin,Whitaker,DT,JR,2,6-3,300,71,St. Francisville,Louisiana
+93,RaKeem,Davis,DT,JR,0,6-3,313,69,Port Gibson,Mississippi
+95,Miquon,Merriweather,DT,SR,0,6-2,306,68,Columbus,Georgia
+4,TJ,Thompson,LOLB,SR,2,6-0,219,75,Bolton,Mississippi
+42,Jaden,Mosley,LOLB,SR,2,6-2,230,65,Mobile,Alabama
+15,Keno,Jones,MLB,SR,0,6-2,228,83,Rocky Mount,North Carolina
+18,Jordan,Perry,MLB,SR,2,6-2,219,79,Jefferson,Georgia
+3,Doug,Nelson,MLB,JR,0,6-3,213,73,Hazlehurst,Mississippi
+44,Luke,Hodge,MLB,SR,2,6-2,220,69,Oneonta,Alabama
+46,Gavyn,Baker,MLB,SO,2,6-1,222,67,Moody,Alabama
+2,Bryce,Steele,ROLB,SR,2,6-1,227,68,Raleigh,North Carolina
+1,Jabari,Strait,CB,SR,0,6-2,175,74,McCalla,Alabama
+12,Shemar,Welch,CB,SO,2,6-1,162,73,Mobile,Alabama
+14,Jonathan,Pennix,CB,JR,2,6-0,178,68,Concord,Virginia
+17,Marlin,Odom,CB,SO,2,6-2,179,67,Lucedale,Mississippi
+7,Jordan,Turner,CB,JR,0,6-2,186,66,Goose Creek,South Carolina
+32,Jermaine,McCree,CB,FR,0,5-11,166,65,Mobile,Alabama
+28,Jaxon,Penn,CB,FR,0,5-10,191,65,Florence,Alabama
+6,Justin,Powe,FS,SR,2,6-0,210,86,Mobile,Alabama
+19,Jon,Bocchino,FS,FR,2,6-0,201,66,Niceville,Florida
+30,Keivay,Foster,FS,FR,0,6-4,191,65,Muscle Shoals,Alabama
+9,Jamarion,Keyes,SS,JR,0,6-1,205,74,Laurel,Mississippi
+8,Marcus,Goree Jr.,SS,SO,2,6-1,185,73,Chattanooga,Tennessee
+10,Knai,Cook,SS,JR,0,6-0,203,65,Duncan,South Carolina
+38,Hayden,Wolfe,K,JR,0,5-9,161,70,Clinton,Mississippi
+33,Ethan,Head,K,JR,0,6-1,186,68,Glen Ellyn,Illinois
+28,Evan,Crenshaw,P,SR,2,6-4,184,79,Ponte Vedra Beach,Florida

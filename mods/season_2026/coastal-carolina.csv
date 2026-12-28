@@ -1,0 +1,75 @@
+# Coastal Carolina 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Robby Washington, Dominic Lee-Knicely, Colton Hinton, Karmello English, Tristian Gardner
+# PR: Robby Washington, Karmello English, Colton Hinton, Tristian Gardner, Damill Bostic Jr.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Deuce,Bailey,QB,FR,2,6-1,190,77,Bowling Green,Kentucky
+4,Tre,Guerra,QB,JR,2,6-2,195,68,Keller,Texas
+12,Osiris,Lopez,QB,FR,0,6-2,200,65,Leominster,Massachusetts
+20,Jevon,Edwards,HB,SO,0,5-10,210,74,Aiken,South Carolina
+23,Dominic,Lee-Knicely,HB,SO,0,5-10,205,73,Vienna,Virginia
+22,Breyahn,Townsend,HB,JR,2,5-11,195,66,Midlothian,Illinois
+25,Jaden,Allen-Hendrix,HB,SO,2,6-2,235,66,Columbia,South Carolina
+21,Kente,Edwards,HB,SR,0,5-9,197,66,Annandale,New Jersey
+8,Clayton,Coppock Jr.,WR,SO,0,6-1,170,81,Atlanta,Georgia
+14,Colton,Hinton,WR,JR,2,6-0,185,73,Ashburn,Virginia
+0,Karmello,English,WR,SR,0,6-0,200,70,Phenix City,Alabama
+3,Tristian,Gardner,WR,SO,0,6-2,185,70,Dallas,Texas
+1,Robby,Washington,WR,JR,2,5-11,185,70,Miami,Florida
+5,Goldie,Lawrence,WR,JR,2,6-1,195,66,Sanford,Florida
+80,Trishstin,Glass,WR,FR,2,6-6,205,65,Copperas Cove,Texas
+83,KD,Hainsworth,WR,FR,0,6-0,165,65,Spartanburg,South Carolina
+87,Jayden,Johnson,WR,FR,0,6-2,175,65,Texas City,Texas
+33,Zach,Courtney,TE,SR,2,6-6,253,71,Post,Texas
+85,Ben,Verges,TE,FR,2,6-5,250,66,Franklin,Wisconsin
+88,Jackson,Kohl,TE,FR,2,6-6,245,66,Ellisville,Missouri
+86,Bryson,Wood,TE,JR,0,6-4,235,66,Los Angeles,California
+70,Daniel,Jones,LT,SO,2,6-6,320,74,Valdosta,Georgia
+68,Mason,Barton,LT,JR,0,6-7,340,69,West Memphis,Arkansas
+62,Beau,Gwynn,LT,FR,2,6-2,330,65,Bluffton,South Carolina
+76,Cristian,Loaiza,LG,SR,2,6-5,330,75,Wesley Chapel,Florida
+65,Joshua,Daniel,LG,JR,2,6-4,330,69,Birmingham,Alabama
+66,Kain,McDonald,C,SO,0,6-2,300,74,Tullahomoa,Tennessee
+72,Dominic,Rijos,C,FR,2,6-2,315,65,Springfield,Massachusetts
+58,Apisa,Poumele,RG,SR,2,6-0,295,75,Pago Pago American Samoa,-
+56,Tray,Franklin,RG,SR,2,6-5,320,69,Columbia,South Carolina
+78,Daughtry,Richardson,RT,SR,2,6-6,320,75,Miami Gardens,Florida
+77,Johnathan,Ashley,RT,JR,2,6-4,300,69,Augusta,Georgia
+75,Kyler,Johnson,RT,FR,0,6-5,340,65,Darlington,South Carolina
+1,Ibrahim,Diawara,LE,SR,2,6-4,275,86,Philadelphia,Pennsylvania
+94,Donovan,Grayson,LE,JR,2,6-4,245,72,Stafford,Virginia
+93,Obinna,Onwuka,LE,SO,2,6-5,245,66,Upper Marlboro,Maryland
+50,Mitchell,Toney,RE,JR,2,6-3,275,74,Louisville,Kentucky
+0,Chandavian,Bradley,RE,JR,2,6-6,240,68,Kansas City,Missouri
+99,Jordan,Stevens,RE,FR,0,6-4,245,65,Hyattsville,Maryland
+92,Ahmad,Poole,DT,SR,2,6-0,305,74,Danville,Virginia
+7,DJ,Wesolak,DT,SR,2,6-4,290,74,Boonville,Missouri
+35,Xzavier,Booker,DT,JR,0,6-2,325,73,Mooresville,North Carolina
+90,Reggie,Jean,DT,SR,2,6-3,305,70,Orlando,Florida
+98,Dezmond,Barnes,DT,SO,0,6-3,320,67,Millbrook,Alabama
+16,Jesse,Powell II,LOLB,SR,2,6-5,225,74,Cary,North Carolina
+19,Se'Von,McDowell,LOLB,JR,0,6-1,225,71,Dinwiddie,Virginia
+4,Marcellius,Pulliam,MLB,JR,2,6-3,240,86,Atlanta,Georgia
+11,Braxton,Starnes,MLB,SO,0,6-3,235,67,Hamshire,Texas
+37,Cameron,Avery,MLB,JR,2,6-0,210,65,Summerville,South Carolina
+55,Tray,Brown,MLB,SR,2,6-1,255,65,Margate,Florida
+34,Wyatt,Gedeon,MLB,JR,2,6-1,230,65,Avon Lake,Ohio
+18,Jordan,Thompson,ROLB,JR,2,6-0,230,74,Charlotte,North Carolina
+9,Donald,Quist,ROLB,FR,2,6-4,220,66,Allen,Texas
+2,Ja'Marion,Wayne,CB,SR,2,6-3,210,83,St. Louis,Missouri
+14,Myles,Woods,CB,JR,0,5-11,190,74,Grayson,Georgia
+5,Damill,Bostic Jr.,CB,SO,2,6-0,185,73,Washington,District of Columbia
+10,Travis,Roman,CB,JR,2,6-1,180,73,Nederland,Texas
+23,Azarel,Juste,CB,JR,0,6-3,210,68,Columbus,Georgia
+21,King,White,CB,JR,2,6-0,195,68,Killeen,Texas
+3,Ryan,Grayson,CB,FR,2,6-1,180,65,Beggs,Oklahoma
+25,Brandon,Rose,FS,SO,0,5-11,195,73,Charlotte,North Carolina
+33,Zeke,Marshall,FS,FR,0,6-5,195,69,Anderson,South Carolina
+17,Chris,Henry,FS,SO,2,6-1,205,67,Dunnellon,Florida
+6,Jalen,Lee,SS,SR,2,6-1,205,73,Wentzville,Missouri
+26,Chase,Jackson,SS,SO,2,6-2,195,69,Moody,Alabama
+45,Kadon,Crawford,SS,SO,2,6-2,205,65,Clinton,South Carolina
+30,Nico,Alti,K,SR,0,6-0,200,77,Madrid,Spain
+90,Daniel,Porto,K,SR,0,6-0,202,68,Recife,Brazil
+42,Roland,Podesta,P,FR,2,6-3,210,73,West Sydney NSW,Australia

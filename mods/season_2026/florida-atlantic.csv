@@ -1,0 +1,75 @@
+# Florida Atlantic 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Leonard Farrow, Derrick Rogers, Dominique Henry, Branden Hoch, Tucker Holloway
+# PR: Dominique Henry, Branden Hoch, Tucker Holloway, Travis Jackson, Ahlston Ware
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Caden,Veltkamp,QB,SR,2,6-5,245,86,Bowling Green,Kentucky
+18,Drew,Devillier,QB,SO,2,6-5,230,69,Plano,Texas
+7,Jordan,Magwood,QB,FR,2,6-0,205,66,Tampa,Florida
+5,Leonard,Farrow,HB,SR,2,5-10,195,77,Mount Hope,West Virginia
+21,Ethan,Ervin,HB,FR,2,6-1,195,74,Buford,Georgia
+22,Brady,Tillman III,HB,JR,2,6-0,190,68,Newnan,Georgia
+28,Kaden,Dutton,HB,JR,0,5-11,215,67,Orlando,Florida
+34,Germanuel,Tanelus,HB,SR,2,5-10,210,67,North Lauderdale,Florida
+8,Easton,Messer,WR,SR,2,5-9,190,88,Louisville,Kentucky
+2,Kelby,Valsin,WR,JR,2,6-2,195,86,Arlington,Texas
+9,Dominique,Henry,WR,SR,2,5-11,190,77,St. Augustine,Florida
+0,Branden,Hoch,WR,SO,0,6-3,200,71,Fort Lauderdale,Florida
+3,Tucker,Holloway,WR,SR,2,6-2,190,71,Andrews,North Carolina
+4,Antojuan,Woody,WR,JR,0,5-10,180,71,Camp Hill,Alabama
+13,Jahmari,Powell-Wonson,WR,SO,2,5-11,195,67,Baltimore,Maryland
+16,Elijah,West,WR,FR,0,6-3,194,67,Pensacola,Florida
+82,Dveyoun,Bonwell-Witte,WR,FR,0,6-2,200,66,Brandon,South Dakota
+1,AJ,Johnson,TE,SR,2,6-4,255,72,Fort Lauderdale,Florida
+86,Owen,Pollock,TE,FR,0,6-4,245,67,Sunbury,Ohio
+11,Brooks,Johnson,TE,SR,2,6-5,235,67,Fort Mill,South Carolina
+93,Maika,Kurkowski,TE,FR,0,6-5,235,67,Ogden,Utah
+88,Marcus,Vinson,TE,SR,2,6-4,250,66,DeSoto,Texas
+57,Ja'Kavion,Nonar,LT,SR,2,6-8,315,77,Belle Glades,Florida
+55,Rain,Banick,LT,FR,2,6-5,300,65,Lilburn,Georgia
+51,Aedyn,Buchanan,LT,FR,0,6-6,265,65,Greensboro,North Carolina
+73,Kortez,Winslow,LG,JR,2,6-5,315,76,Humble,Texas
+58,Aiden,Jones,LG,SO,2,6-4,315,69,Chester,Virginia
+62,Vincent,Fiacable,C,SR,2,6-4,320,77,Fort Wayne,Indiana
+65,Braden,Cunningham,C,SO,2,6-6,315,65,Orange Park,Florida
+60,Aqil,Smith,RG,SO,0,6-3,310,75,Elizabeth,New Jersey
+64,Vincent,Forney,RG,SO,2,6-5,302,69,Buford,Georgia
+74,Ben,Galloway,RT,JR,2,6-4,310,86,Powder Springs,Georgia
+75,Mauricio,Hinds,RT,SO,2,6-5,305,69,Porters Lake Nova Scotia,Canada
+50,Owen,Cheatham,RT,FR,0,6-6,265,65,Durango,Colorado
+5,Deshaun,Batiste,LE,SR,2,6-3,258,76,New Orleans,Louisiana
+10,Josh,Roberts,LE,SO,0,6-4,220,75,Melbourne,Florida
+11,Gavench,Marcelin,LE,JR,0,6-3,260,69,Miami,Florida
+9,Jonathan,Bax,RE,SR,0,6-3,245,78,New Orleans,Louisiana
+12,Jay,Crable,RE,JR,2,6-3,240,73,Massillon,Ohio
+31,Kenyon,Garner,RE,JR,0,6-3,238,68,Okeechobee,Florida
+98,Blake,Burris,DT,SR,2,6-5,320,76,Irving,Texas
+1,CJ,Doggette Jr.,DT,SR,2,6-2,295,76,Pickerington,Ohio
+14,Tycoolhill,Luman,DT,SO,2,6-3,264,72,Montreal Quebec,Canada
+2,Wilky,Denaud,DT,JR,2,6-3,285,71,Stuart,Florida
+13,Earl,Miller Jr.,DT,SR,2,6-4,310,71,Rivera Beach,Florida
+62,Enyce,Sledge,DT,SR,2,6-3,320,70,Monroe,Louisiana
+6,Leon,Hart Jr.,LOLB,SR,2,6-0,215,76,Miami Gardens,Florida
+43,Hector,Chavez,LOLB,SO,0,5-10,215,66,Miami,Florida
+18,Joseph,Sipp Jr.,MLB,SR,2,6-0,220,81,Tampa,Florida
+21,Nate,Fischer,MLB,JR,0,6-2,230,72,Sammamish,Washington
+28,Zyere,Horton,MLB,SR,2,6-3,225,67,Woodstock,Georgia
+40,Josiah,Farmer,MLB,FR,2,5-11,195,66,Ocala,Florida
+42,Larry,Spring,MLB,FR,0,6-1,190,66,Miami,Florida
+7,Khmari,Johnson,ROLB,SR,0,6-1,220,74,Memphis,Tennessee
+23,JK,Johnson,CB,SR,2,6-0,185,76,St. Peters,Missouri
+8,Chris,Tooley III,CB,JR,2,6-0,180,75,Orlando,Florida
+27,Travis,Jackson,CB,FR,0,5-11,180,73,Wellington,Florida
+24,Ahlston,Ware,CB,JR,0,6-0,185,73,Orlando,Florida
+3,Derrick,Rogers,CB,JR,2,6-1,175,72,Orlando,Florida
+4,Damarius,McGhee,CB,SR,2,6-0,183,70,Pensacola,Florida
+26,Amar,Reynolds,CB,SO,2,6-0,190,69,Fort Pierce,Florida
+16,Wallace,Foster IV,CB,SO,2,5-10,175,68,New Orleans,Louisiana
+20,Bo,Simpson-Nealy,FS,JR,2,5-10,190,76,Altamonte Springs,Florida
+22,Jayden,Sweeney,FS,SR,2,5-11,190,73,Birmingham,Alabama
+19,Tyson,Rooks,SS,SR,2,6-4,215,76,St. Simons Island,Georgia
+0,Damon,Allen,SS,SO,0,6-1,200,73,Boca Raton,Florida
+41,Collin,Rogers,K,SR,2,6-4,215,73,Prattville,Alabama
+96,Lliam,Peterson,K,FR,0,6-1,180,69,Naples,Florida
+91,Reed,Chandley,P,JR,0,6-1,205,74,Canton,Georgia

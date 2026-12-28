@@ -1,0 +1,75 @@
+# ULM 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Nic Trujillo, Zy Jackson, Parker Fulghum, LT Robinson, Jay Harper
+# PR: Nic Trujillo, Zy Jackson, Parker Fulghum, LT Robinson, Jay Harper
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Aidan,Armenta,QB,JR,2,6-3,210,72,Albuquerque,New Mexico
+12,Austin,Carlisle,QB,FR,2,5-10,190,68,Missouri City,Texas
+9,Landon,Graves,QB,JR,2,5-11,190,65,Monroe,Louisiana
+20,Don,Chaney,HB,SR,2,5-11,235,73,Homestead,Florida
+25,Bryson,Roland,HB,SO,0,5-8,180,69,Waco,Texas
+23,CJ,Phillip,HB,JR,0,5-11,195,65,Des Moines,Iowa
+3,Derrick,Jameson,HB,SR,2,6-0,215,65,Maple Grove,Minnesota
+24,Zach,Palmer-Smith,HB,SR,0,6-0,215,65,Delran,New Jersey
+29,Trevon,Kinchen,HB,JR,2,5-10,225,65,Hampton,Georgia
+26,Makin,Lenard,HB,SO,0,5-11,200,65,Monroe,Louisiana
+1,Marcellus,Jackson,WR,JR,2,5-8,160,70,Knoxville,Tennessee
+4,JP,Coulter,WR,SR,0,5-11,185,69,Ocean Springs,Mississippi
+13,Parker,Fulghum,WR,SO,2,6-1,205,69,Shreveport,Louisiana
+7,Nic,Trujillo,WR,JR,2,6-1,185,69,Rio Rancho,New Mexico
+0,LT,Robinson,WR,JR,0,5-10,170,67,Wichita,Kansas
+83,Darrion,Gilliam,WR,JR,0,6-5,201,65,Chicago,Illinois
+82,Jaiden,Tucker,WR,FR,0,5-11,170,65,Lexington,Mississippi
+5,Brandon,Buckhaulter,WR,SR,2,6-1,205,65,Jackson,Mississippi
+6,Demarcco,Blanton,WR,JR,2,6-0,185,65,Summit,Mississippi
+8,Bryce,Anderson,TE,JR,2,6-5,250,73,West Des Moines,Iowa
+89,Cade,Callahan,TE,JR,0,6-3,220,65,Townsend,Massachusetts
+15,Steven,Gorski,TE,JR,2,6-3,240,65,Milwaukee,Wisconsin
+84,Quad,Harrison,TE,SR,2,6-5,225,65,Birmingham,Alabama
+55,David,Applewhite,LT,SO,2,6-4,305,73,Hampton,Virginia
+69,Bright,Fagbamiye,LT,JR,2,6-6,295,68,Indianapolis,Indiana
+58,Nolan,Anderson,LT,SO,2,6-5,320,65,West Des Moines,Iowa
+56,Kaliem,Croswell,LG,SR,0,6-3,310,74,Philadelphia,Pennsylvania
+62,Adameon,Botley,LG,SR,2,6-3,295,68,Oberlin,Louisiana
+72,Sean,Dugery,C,JR,2,6-3,310,74,Glen Mills,Pennsylvania
+64,Drew,Hutchinson,C,SR,2,6-4,305,68,Springhill,Louisiana
+50,Quentis,Griffin Jr.,RG,SR,2,6-5,325,74,Centreville,Mississippi
+54,Nate,Green,RG,SO,2,6-5,320,67,West Monroe,Louisiana
+67,AJ,Vinson,RT,JR,2,6-5,305,74,Social Circle,Georgia
+70,John Curtis,Goodman Jr.,RT,SR,2,6-6,310,68,Alexandria,Louisiana
+65,Freddie,Gavin,RT,JR,0,6-5,290,65,Heidelberg,Mississippi
+31,Kevontay,Wells,LE,SR,0,6-3,255,74,Jackson,Mississippi
+25,Moses,Madubuike,LE,JR,0,6-4,250,68,Arlington,Texas
+44,CJ,Wilson Jr.,LE,SR,2,6-2,250,66,Detroit,Michigan
+27,Billy,Pullen,RE,SR,2,6-3,255,73,Kaufman,Texas
+9,Jaeden,Calender,RE,JR,0,6-0,230,73,Brandon,Mississippi
+35,Ethan,Bailey,RE,FR,2,6-3,225,65,Montgomery,Alabama
+92,James,Smith,DT,SR,2,6-3,275,73,Virginia Beach,Virginia
+90,Zyan,Tremont,DT,JR,0,6-5,300,73,Prairieville,Louisiana
+97,Tyrell,Brown,DT,JR,0,6-4,280,70,Killeen,Texas
+99,Marvin,Hall,DT,JR,2,6-3,300,67,St. Louis,Missouri
+98,Colton,Vatne,DT,SR,2,6-3,275,65,Flower Mound,Texas
+3,Noah,Flemmings,LOLB,SR,0,6-4,250,83,Austin,Texas
+30,Marcus,Ross,MLB,SR,2,6-2,230,75,New Hebron,Mississippi
+15,TJ,Williams,MLB,SR,0,6-2,210,68,Houston,Texas
+23,LaZavier,Amos,MLB,JR,0,6-1,220,65,Waco,Texas
+49,Ryan,Baskerville,MLB,SR,0,6-1,225,65,Shreveport,Louisiana
+22,Fred,Clark,MLB,FR,2,6-3,205,65,Monroe,Louisiana
+10,Rickey,Banks,ROLB,JR,0,6-1,220,67,Madison,Mississippi
+13,Armoni,Rue,CB,JR,2,5-11,175,76,Lakeland,Florida
+5,Zy,Jackson,CB,SR,0,5-11,165,73,Hazlehurst,Mississippi
+6,Jay,Harper,CB,SO,2,5-11,180,72,Valley,Alabama
+14,DJ,Jester,CB,JR,2,6-2,185,67,Homestead,Florida
+12,Jayden,Lewis,CB,JR,0,6-2,180,67,Pinson,Alabama
+38,Gavin,Howard,CB,FR,0,5-11,180,66,Goodman,Mississippi
+24,Navarion,Benson,CB,SR,2,6-0,160,65,Crystal Springs,Mississippi
+1,Jabari,Tiller,FS,SR,0,6-1,190,76,Sumter,South Carolina
+18,Taijh,Overton,FS,FR,2,6-2,185,71,Mobile,Alabama
+16,RJ,Hall,FS,JR,0,5-10,185,66,Terry,Mississippi
+17,Chris,Payne,SS,SO,2,6-0,184,72,Cincinnati,Ohio
+8,Carl,Fauntroy,SS,SR,2,6-0,190,68,Mobile,Alabama
+7,Ameyr,Adams,SS,SO,2,6-0,200,65,Fairhope,Alabama
+27,Abram,Murray,K,SO,2,6-0,200,71,Shreveport,Louisiana
+34,Gavin,Polk,K,FR,0,6-2,170,68,Monroe,Louisiana
+47,Makenzie,Ryan,P,JR,0,6-1,210,72,Kyabram,Australia

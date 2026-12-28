@@ -1,0 +1,75 @@
+# Western Michigan 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Joshua Franklin, Cole Cabana, Keivin Boone-Nelson, Egypt Nelson, Terence Marshall
+# PR: Kordell Gouldsby, Cole Cabana, Egypt Nelson, Keivin Boone-Nelson, Terence Marshall
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Broc,Lowry,QB,JR,2,6-1,210,82,Canfield,Ohio
+13,Mason,Reynolds,QB,SO,2,6-1,220,68,Avon,Indiana
+16,Jaxson,Dosh,QB,FR,0,6-0,200,65,Davison,Michigan
+6,Jalen,Buckley,HB,SR,2,5-11,225,86,Aurora,Illinois
+4,Cole,Cabana,HB,JR,2,5-11,197,70,Dexter,Michigan
+24,Lolo,Mataele,HB,SR,0,6-0,219,68,East Palo Alto,California
+23,AJ,Green Jr.,HB,SR,2,5-10,216,67,Tulsa,Oklahoma
+22,Donovan,Triplett,HB,FR,0,5-7,190,66,Walled Lake,Michigan
+2,Aveion,Chenault,WR,SO,0,6-0,190,82,Lexington,Kentucky
+7,Baylin,Brooks,WR,JR,2,6-1,207,70,Pasadena,California
+8,Egypt,Nelson,WR,JR,2,6-4,200,70,Norfolk,Virginia
+3,Keivin,Boone-Nelson,WR,SR,0,5-10,180,66,Sacramento,California
+11,Terence,Marshall,WR,SO,2,6-2,192,66,Navarre,Florida
+5,Kordell,Gouldsby,WR,JR,2,5-9,170,66,Tulsa,Oklahoma
+17,Elijah,Lucas,WR,FR,0,6-2,200,66,St. Louis,Missouri
+84,Cole,Wellington,WR,FR,0,5-10,150,66,Detroit,Michigan
+19,Angelo,Chapman,WR,FR,0,5-11,160,65,Grand Blanc,Michigan
+88,Nate,Levicki,TE,SR,2,6-2,245,80,Annapolis,Maryland
+15,Adam,Parks,TE,JR,2,6-4,245,71,Kansas City,Missouri
+83,Ryan,Brotherton,TE,SO,2,6-4,228,66,Lawrenceburg,Indiana
+81,Michael,Dersa,TE,FR,0,6-5,215,66,Detroit,Michigan
+76,Chad,Schuster,LT,SR,2,6-6,305,86,Franklin,Wisconsin
+78,Jacob,Wilk,LT,FR,2,6-6,295,68,Lake Zurich,Illinois
+55,Jacob,Bailey,LT,FR,2,6-4,309,65,Schoolcraft,Michigan
+77,Hunter,Whitenack,LG,SR,2,6-6,340,80,New Carlisle,Indiana
+64,Nolan,Miller,LG,FR,2,6-3,295,68,Rockford,Michigan
+75,Spencer,Beckeman,C,FR,2,6-5,305,74,Rochester,Michigan
+58,Liam,Vaughan,C,FR,2,6-1,295,68,Walled Lake,Michigan
+72,Gavin,Dabo,RG,SO,2,6-5,305,80,Grove City,Ohio
+70,KJ,Kotalik,RG,FR,2,6-8,328,68,Lykens,Ohio
+73,Ben,Roebuck,RT,SO,2,6-7,330,82,Youngstown,Ohio
+60,Brandon,Smith,RT,SR,2,6-4,315,70,Indianapolis,Indiana
+68,Gavin,Beachner,RT,FR,0,6-6,324,65,Carl Junction,Missouri
+2,Scoop,Gardner Jr.,LE,JR,0,6-1,255,82,Long Island,New York
+31,DeJuan,Echoles Jr.,LE,SR,2,6-1,235,71,Indianapolis,Indiana
+9,Will,Gerig,LE,SR,2,6-4,250,66,Fishers,Indiana
+4,Austin,Alexander,RE,SO,0,6-3,255,82,Burlington,Kentucky
+15,KJ,Burley,RE,SO,2,6-3,245,70,Pompano Beach,Florida
+7,Gian,Carter,RE,FR,2,6-3,231,68,Indianapolis,Indiana
+94,Ahmed,Tounkara,DT,SO,2,6-0,292,77,Dublin,Ohio
+41,Zavian,Tibbs,DT,SR,0,6-1,290,75,Killeen,Texas
+98,Dakari,Frazier,DT,SR,2,6-3,280,70,Columbus,Ohio
+96,Dalton,Gustwiller,DT,JR,2,6-3,305,69,Dayton,Ohio
+55,Blair,Alexander,DT,SR,2,6-2,270,66,Cary,North Carolina
+90,Jori,Benson,DT,SR,2,6-3,290,66,New York City,New York
+12,Dillon,Moore,LOLB,SR,2,6-2,223,83,Indianapolis,Indiana
+42,Gabe,Welch,LOLB,JR,2,6-1,225,68,Arkansas City,Kansas
+47,Domanick,Moon,MLB,SR,2,6-2,235,78,Fort Wayne,Indiana
+0,Brenden,Anes,MLB,SO,0,6-2,233,72,Nolensville,Tennessee
+39,Teegan,Haines,MLB,JR,0,6-3,210,66,McPherson,Kansas
+38,Breck,Mallory,MLB,FR,0,6-2,210,66,Indianapolis,Indiana
+45,Andrew,Baker,MLB,SO,2,6-1,225,65,Spring Lake,Michigan
+10,Justyce,Betts,ROLB,SO,2,5-11,220,80,Kansas City,Kansas
+1,Joshua,Franklin,CB,SR,0,6-0,175,80,Crete,Illinois
+8,Jarvarius,Sims,CB,SR,2,6-0,188,75,Decatur,Georgia
+13,Jordon,Thomas,CB,SR,2,6-0,181,75,Atlanta,Georgia
+17,Cam'ron,Barber,CB,SO,0,5-10,170,69,Atlanta,Georgia
+20,Willard,Ferrell,CB,SR,0,6-1,155,69,Homestead,Florida
+21,CJ,Miles Jr.,CB,SO,2,6-1,201,67,Lansing,Illinois
+16,Brodon,Moore,CB,FR,0,5-9,165,66,Lakewood,Ohio
+6,Joey,Pope,FS,JR,2,5-11,165,74,Glenn Ellyn,Illinois
+22,Amarian,Louis,FS,JR,2,5-8,166,70,Miami,Florida
+26,Kouri,Crump,FS,SR,2,6-3,205,68,Charlotte,North Carolina
+14,Daeh,McCullough,SS,JR,2,6-1,180,76,South Bend,Indiana
+18,Micah,Davis,SS,JR,2,6-1,200,74,Dexter,Michigan
+30,Keegan,McCue,SS,FR,0,5-10,170,66,Kalamazoo,Michigan
+32,Dieter,Kelly,K,JR,0,5-11,200,82,Irvine,California
+20,Palmer,Domschke,K,SR,2,5-10,186,68,Bolingbrook,Illinois
+25,Ryan,Millmore,P,JR,2,6-3,200,73,Bloomington,Illinois

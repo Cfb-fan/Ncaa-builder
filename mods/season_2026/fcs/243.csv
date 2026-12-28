@@ -1,0 +1,70 @@
+# Arkansas-Pine Bluff 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Jack,Schierholz,QB,SO,0,6-3,225,75,Summit County,Colorado
+15,Garrison,Davis,QB,SO,0,5-11,201,71,Jackson,Mississippi
+16,Champion,Edwards,QB,SR,0,6-1,195,62,Los Angeles,California
+5,Za'Marion,Webber,HB,JR,0,6-0,185,69,Franklin,Louisiana
+1,Jaylen,Jennings,HB,SR,0,5-10,210,68,Columbus,Ohio
+3,Jalen,Williams,HB,SO,0,5-9,185,67,Rayville,Louisiana
+4,BJ,Curry,HB,SR,0,5-9,195,61,Magnolia,Arkansas
+20,Brandon,Giron,HB,JR,0,5-10,192,61,Downey,California
+17,Demetric,Whitlock,WR,JR,0,6-0,185,76,Gilbert,Louisiana
+2,D'Avery,Robinson,WR,FR,0,5-8,170,70,Logansport,Louisiana
+6,Jordan,Jackson,WR,SR,0,6-3,205,66,Pine Bluff,Arkansas
+18,Daedae,Allen,WR,SR,0,5-10,185,63,Westchester,New York
+86,Bryce,Robinson,WR,SR,0,6-5,205,63,Massapequa,New York
+10,Chris,Hicks Jr.,WR,SR,0,5-10,180,62,Dallas,Texas
+7,JoQwan,West,WR,SR,0,6-1,195,62,Houston,Texas
+80,Cameron,Harris,WR,SR,0,6-2,195,62,Benton,Arkansas
+19,Josh,Richards,WR,SR,0,6-3,185,62,East Orange,New Jersey
+87,Dwayne,Simmons,TE,FR,0,6-3,230,66,Summerville,South Carolina
+89,Camden,Redd,TE,SO,0,6-5,250,63,Laurelville,Ohio
+85,Owen,Colpaert,TE,SO,0,6-3,220,63,Detroit,Michigan
+33,Montrell,Martin,TE,SO,0,6-4,260,63,Little Rock,Arkansas
+42,Dakylan,Hampton,TE,FR,0,6-0,175,63,Junction City,Ohio
+74,Aydan,Blair,LT,SR,0,6-7,280,70,Dallas,Texas
+62,Russell,Brooks,LT,JR,0,6-4,350,68,Meridian,Mississippi
+78,EJ,Pullins,LG,SR,0,6-2,316,71,East Orange,New Jersey
+73,Daylon,Harris,LG,JR,0,6-3,315,68,Little Rock,Arkansas
+55,Sean,Turner,C,JR,0,6-2,280,69,Jacksonville,Florida
+71,Jamerious,Austin,C,JR,0,6-1,320,68,Memphis,Tennessee
+75,Kyndall,McKenzie,RG,SR,0,6-2,310,71,Little Rock,Arkansas
+57,Mohammed,Kamara,RG,JR,0,6-3,290,67,Newark,New Jersey
+70,Darren,Durand,RT,SR,0,6-4,300,71,Houston,Texas
+69,TyEric,Bernal,RT,JR,0,6-3,330,68,Waco,Texas
+90,Derick,Simon Jr.,LE,JR,0,6-3,255,75,Orangeburg,South Carolina
+58,Javien,Blanks,LE,SR,0,6-0,255,68,Demopolis,Alabama
+92,Robert,Lewis,LE,JR,0,6-2,252,63,Jacksonville,Florida
+11,Tylan,Cole,RE,SR,0,6-2,250,81,Meridian,Mississippi
+98,Keiyhaun,Wilks,RE,JR,0,6-5,260,72,Carrollton,Mississippi
+43,KJ,Sims,RE,JR,0,6-1,230,65,Pine Bluff,Arkansas
+91,Marquis,Cagle,DT,SR,0,6-1,295,70,La Crosse,Wisconsin
+93,Josh,Narcisse,DT,JR,0,6-0,275,69,Chicago,Illinois
+99,Malachi,McDonald,DT,FR,0,6-0,290,67,Little Rock,Arkansas
+60,Randall,Davis,DT,SO,0,5-11,325,63,Little Rock,Arkansas
+95,Nathan,Deming,DT,JR,0,6-3,285,63,Boyertown,Pennsylvania
+14,Derron,Moore,LOLB,SR,0,6-0,230,71,Woodbury,New Jersey
+46,Jameson,Mosley,LOLB,JR,0,6-0,220,67,Madison Heights,Michigan
+0,Danarius,Hilliard,MLB,SR,0,5-11,210,78,Hazlehurst,Mississippi
+49,Amajah,Lewis,MLB,JR,0,6-2,220,68,Carthage,Texas
+56,Chamar,Wade,MLB,SR,0,5-10,220,63,Trenton,New Jersey
+44,Derrick,Murdock,MLB,FR,0,6-0,195,63,Little Rock,Arkansas
+47,Arsenio,Bolds Jr,MLB,FR,0,6-0,215,63,New Orleans,Louisiana
+51,Mohammed,Kelleh,ROLB,SR,0,6-2,235,69,Newark,New Jersey
+50,Nate,Walker,ROLB,JR,0,6-0,220,67,Amory,Mississippi
+35,Michael,Henderson,CB,JR,0,6-2,180,74,East Orange,New Jersey
+24,Raylen,Spratt,CB,SO,0,6-0,170,71,Dumas,Arkansas
+28,Camare,Jackson,CB,FR,0,5-11,180,70,Montgomery,Alabama
+21,JaiTeriyas,Robinson,CB,JR,0,5-10,185,69,Lumberton,Mississippi
+32,Azayvonne,Stribling,CB,SO,0,6-0,170,65,Pine Bluff,Arkansas
+25,Bryson,Boulden,CB,JR,0,5-11,175,65,Eldorado,Arkansas
+23,Tomorrio,Bilberry Jr,CB,SO,0,6-0,170,63,Franklin,Louisiana
+27,Du'Wayne,Paulhill Jr.,FS,SR,0,6-2,205,78,Bryan,Texas
+20,Chase,Smith,FS,JR,0,5-10,190,68,Longview,Texas
+22,Trevor,Walton,FS,JR,0,6-2,190,64,Horn Lake,Mississippi
+36,Isaac,Robinson,FS,JR,0,6-1,195,63,Oceanside,California
+38,Na'il,Johnson,SS,JR,0,5-11,190,70,East Orange,New Jersey
+37,Bryson,Williams,SS,JR,0,6-0,190,65,Conyers,Georgia
+30,Machai,Campbell,SS,SR,0,6-2,210,64,Apopka,Florida
+48,Trey,Glymph,K,SR,0,5-8,190,80,Alpharetta,Georgia
+97,George,Wiles-Koehler,P,SR,0,6-0,180,73,Monrovia,California

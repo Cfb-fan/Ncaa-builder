@@ -1,0 +1,75 @@
+# Ole Miss 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Traylon Ray, Johntay Cook II, Caleb Cunningham, Jalyn Crawford, Nick Cull
+# PR: Deuce Alexander, Traylon Ray, Horatio Fields, Caleb Cunningham, Johntay Cook II
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Trinidad,Chambliss,QB,SR,2,6-0,210,88,Grand Rapids,Michigan
+2,Deuce,Knight,QB,FR,2,6-5,230,75,Lucedale,Mississippi
+14,Walker,Howard,QB,SR,2,6-0,195,72,Lafayette,Louisiana
+25,Makhi,Frazier,HB,JR,0,5-10,210,81,McKinney,Texas
+5,Kewan,Lacy,HB,JR,0,5-11,205,77,Dallas,Texas
+28,Joshua,Dye,HB,JR,2,5-10,195,75,Gilbert,Arizona
+33,Shekai,Mills-Knight,HB,FR,2,6-1,220,74,Montreal,Canada
+26,JT,Lindsey,HB,FR,2,5-11,190,73,Alexandria,Louisiana
+1,Deuce,Alexander,WR,JR,2,6-0,180,86,Douglasville,Georgia
+11,Horatio,Fields,WR,SR,2,6-2,205,81,Douglasville,Georgia
+7,Traylon,Ray,WR,JR,2,6-2,205,77,Tallahassee,Florida
+3,Caleb,Cunningham,WR,FR,2,6-1,215,76,Weir,Mississippi
+0,Johntay,Cook II,WR,SR,0,5-11,185,73,DeSoto,Texas
+81,Samari,Reed,WR,FR,2,6-2,205,73,Margate,Florida
+15,Darrell,Gill Jr.,WR,SR,0,6-1,180,72,Atascocita,Texas
+84,Dillon,Alfred,WR,FR,2,5-11,180,71,Gautier,Mississippi
+88,Jase,Mathews,WR,FR,0,6-2,200,70,Leakesville,Mississippi
+4,Caleb,Odom,TE,JR,0,6-5,245,89,Carrollton,Georgia
+9,Luke,Hasz,TE,SR,0,6-2,240,74,Bixby,Oklahoma
+82,Michael,Smith,TE,SO,2,6-4,255,74,Savannah,Georgia
+80,Hayden,Bradley,TE,FR,2,6-4,235,70,Buford,Georgia
+55,Terez,Davis,LT,SO,2,6-4,310,81,Hyattsville,Maryland
+71,Emanuel,Faulkner,LT,FR,0,6-6,305,73,New Albany,Mississippi
+79,Roman,Womack,LT,SO,0,6-5,310,71,Southaven,Mississippi
+51,Delano,Townsend,LG,JR,2,6-4,325,82,Flint,Michigan
+50,Troy,Everett,LG,SR,2,6-2,310,77,Daleville,Virginia
+62,Brycen,Sanders,C,JR,2,6-5,310,82,Chattanooga,Tennessee
+69,Joe,Koury,C,SO,2,5-11,270,75,Madison,Mississippi
+76,John Wayne,Oliver,RG,SO,2,6-5,305,81,Nashville,Tennessee
+56,Mason,Waddle,RG,FR,2,6-0,255,74,Tupelo,Mississippi
+65,Connor,Howes,RT,SO,0,6-6,315,81,St. Cloud,Florida
+61,Tommy,Kinsler IV,RT,JR,2,6-6,355,76,Ocala,Florida
+67,Kane,Mankins,RT,FR,0,6-5,295,70,Attleboro,Massachusetts
+5,Kam,Franklin,LE,JR,0,6-5,300,81,Lake Cormorant,Mississippi
+15,Landon,Barnes,LE,FR,0,6-4,245,74,Baton Rouge,Louisiana
+1,Jordan,Renaud,LE,JR,2,6-3,270,74,Tyler,Texas
+55,Cam,Clark,RE,SO,2,6-2,255,70,Medina,Tennessee
+54,Tre,Ellis,RE,FR,0,6-1,250,70,Georgetown,Mississippi
+52,Will,Echoles,DT,JR,0,6-3,315,88,Houston,Mississippi
+96,Jamarious,Brown,DT,JR,2,6-1,305,81,Moss Point,Mississippi
+88,Michai,Boireau,DT,JR,0,6-5,340,76,Atlanta,Georgia
+9,Jehiem,Oatis,DT,SR,2,6-5,335,76,Columbia,Mississippi
+90,Jayden,Curtis,DT,FR,0,6-4,285,73,Perkinston,Mississippi
+49,Tah'j,Butler,LOLB,JR,0,6-1,235,87,New Orleans,Louisiana
+4,Suntarine,Perkins,LOLB,SR,0,6-1,220,85,Raleigh,Mississippi
+45,Talib,Graham,LOLB,FR,2,6-1,255,73,Daphne,Alabama
+12,Luke,Ferrelli,MLB,SO,2,6-3,230,85,Carlsbad,California
+11,Keaton,Thomas,MLB,SR,2,6-1,235,81,Jacksonville,Florida
+22,Raymond,Collins,MLB,SR,2,6-1,245,76,Gulfport,Mississippi
+48,Mark,Trigg Jr.,MLB,JR,2,6-2,200,71,Roswell,Georgia
+53,Ford,Beeker,MLB,FR,2,6-0,210,70,Tuscaloosa,Alabama
+3,Blake,Purchase,ROLB,JR,2,6-3,245,87,Green Valley Ranch,Colorado
+17,Jonathan,Maldonado,ROLB,SR,2,6-6,250,77,Monrovia,California
+2,Jaylon,Braxton,CB,SR,0,5-11,190,83,Frisco,Texas
+8,Antonio,Kite,CB,SR,2,6-0,190,82,Anniston,Alabama
+0,Jalyn,Crawford,CB,JR,0,6-0,180,81,Atlanta,Georgia
+29,Nick,Cull,CB,SR,2,5-11,175,78,Donalsonville,Georgia
+28,Dante,Core,CB,FR,2,5-11,175,73,Fort Walton Beach,Florida
+13,Cedrick,Beavers,CB,SR,2,5-10,185,73,Taylorsville,Mississippi
+31,Ladarian,Clardy,CB,SO,0,5-11,190,73,Pensecola,Florida
+6,Joenel,Aguero,FS,SR,0,6-0,200,81,Lynn,Massachusetts
+24,Andy,Jaffe,FS,SO,2,6-0,200,74,Tampa,Florida
+14,Edwin,Joseph,FS,JR,2,6-0,195,74,Tamarac,Florida
+7,Sharif,Denson,SS,SR,0,5-11,195,81,Jacksonville,Florida
+20,Anthony,Robinson III,SS,SO,2,6-0,200,74,St. Rose,Louisiana
+19,MJ,Preston,SS,FR,2,6-0,190,72,Petersburg,Virginia
+17,Lucas,Carneiro,K,SR,2,5-11,195,82,Cornelius,North Carolina
+41,Peter,McStravick,K,FR,0,6-2,185,73,Dundalk,Ireland
+33,Oscar,Bird,P,SO,0,6-3,220,80,Sydney NSW,Australia

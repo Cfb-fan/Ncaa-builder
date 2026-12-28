@@ -1,0 +1,75 @@
+# Northwestern 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Joseph Himon II, Gavin Sawchuk, Drew Wagner, Ricky Ahumaraeze, Frank Covey IV
+# PR: Drew Wagner, Carson Grove, Ricky Ahumaraeze, Frank Covey IV, Montae Pate
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+0,Aidan,Chiles,QB,SR,0,6-4,225,90,Long Beach,California
+4,Nicco,Marchiol,QB,SR,2,6-2,220,80,Chandler,Arizona
+2,Ryan,Boe,QB,SO,2,6-3,215,74,Batavia,Illinois
+5,Caleb,Komolafe,HB,JR,2,5-11,210,88,Katy,Texas
+6,Joseph,Himon II,HB,SR,2,5-9,195,78,Little Rock,Arkansas
+27,Gavin,Sawchuk,HB,SR,2,6-0,205,74,Littleton,Colorado
+41,Robby,Preckel,HB,SO,0,6-3,230,72,Wildwood,Missouri
+22,Daniel,Anderson,HB,FR,2,5-11,210,71,Alexander,Arkansas
+17,Griffin,Wilde,WR,SR,0,6-2,200,87,Sioux Falls,South Dakota
+8,Hayden,Eligon II,WR,JR,0,6-4,210,76,Lakewood,California
+19,Drew,Wagner,WR,JR,0,5-10,195,76,Delafield,Wisconsin
+10,Ricky,Ahumaraeze,WR,JR,2,6-4,210,72,Liberty,Missouri
+3,Frank,Covey IV,WR,JR,2,6-1,200,72,Mount Prospect,Illinois
+87,Carson,Grove,WR,SO,2,5-11,195,72,Arlington Heights,Illinois
+14,Dube,Enongene,WR,FR,2,6-1,200,69,Atlanta,Georgia
+20,Chase,Farrell,WR,SO,2,5-10,180,69,Thousand Oaks,California
+11,Keaton,Reinke,WR,FR,0,6-3,210,69,St. Charles,Illinois
+84,Luke,Dehnicke,TE,SO,2,6-6,240,88,Andover,Minnesota
+86,Alex,Honig,TE,SR,2,6-6,275,79,Bavaria,Germany
+83,Blake,Van Buren,TE,SR,2,6-4,245,70,Middleton,Wisconsin
+48,Tyler,Kielmeyer,TE,FR,2,6-6,240,70,Westerville,Ohio
+74,Grant,Seagren,LT,JR,2,6-7,320,82,Oakland,Nebraska
+78,Trey,Boyd,LT,FR,2,6-5,300,74,Shakopee,Minnesota
+61,David,Anchondo,LT,JR,2,6-7,315,69,Sterling Heights,Michigan
+71,Dennis,Rahouski,LG,SO,2,6-5,300,81,Eden Prairie,Minnesota
+75,Arkel,Anugwom,LG,JR,2,6-7,330,76,Antioch,Tennessee
+65,Jackson,Carsello,C,SR,2,6-4,300,82,Northbrook,Illinois
+64,Anthony,Birsa,C,JR,2,6-5,305,76,Plainfield,Illinois
+77,Idrys,Cotton,RG,SO,2,6-4,305,81,Canton,Michigan
+67,Jace,Borcherding,RG,SO,2,6-4,300,75,Cedar Rapids,Iowa
+73,Deuce,McGuire,RT,SR,2,6-5,310,82,Chicago,Illinois
+76,Michael,O'Connell,RT,FR,2,6-7,315,74,Glen Ellyn,Illinois
+69,Patrick,Schaller,RT,SO,2,6-6,310,68,Northbrook,Illinois
+47,Michael,Kilbane,LE,JR,2,6-5,280,83,Lakewood,Ohio
+5,Dominic,Kirks,LE,SO,2,6-5,275,75,Painesville,Ohio
+44,Callen,Campbell,LE,SO,2,6-4,260,71,Sault Sainte Marie,Michigan
+24,Jamaal,Johnson,RE,SR,2,6-2,250,81,Miami,Florida
+32,Matthew,Smith,RE,SO,2,6-2,225,74,Durham,North Carolina
+91,Caden,O'Rourke,RE,FR,2,6-5,250,73,Mokena,Illinois
+90,Jack,Trautmann,RE,SO,2,6-3,250,72,Elmhurst,Illinois
+15,Brendan,Flakes,DT,SR,2,6-4,295,81,Winter Garden,Florida
+54,Tyler,Gant,DT,JR,2,6-3,300,81,St. Louis,Missouri
+55,Dylan,Roberts,DT,JR,2,6-3,300,75,Phoenix,Arizona
+95,Mason,Mayne,DT,FR,2,6-3,290,74,Lawton,Michigan
+88,Migo,Jackson,DT,SR,2,6-0,305,71,Pittsburgh,Pennsylvania
+33,Braydon,Brus,LOLB,SR,2,6-1,230,88,Glendora,California
+2,Kobie,McKinzie,MLB,SR,2,6-2,235,85,Lubbock,Texas
+34,Payton,Roth,MLB,JR,2,6-4,230,75,Portland,Oregon
+45,Jack,Sadowsky V,MLB,SR,0,6-2,230,74,Batavia,Illinois
+42,Nigel,Glover,MLB,JR,2,6-3,225,70,Clayton,Ohio
+49,Amare,Jordan,MLB,FR,0,6-1,210,70,Cedar Park,Texas
+51,Miles,Crutchley,ROLB,SR,2,6-0,220,75,Scottsdale,Arizona
+9,Braden,Turner,CB,SR,2,5-10,200,86,Mobile,Alabama
+7,Ore,Adeyi,CB,SR,2,5-11,200,84,Mansfield,Texas
+4,Montae,Pate,CB,SR,2,6-2,175,84,North Las Vegas,Nevada
+25,Marquet,Dorsey Jr.,CB,SO,0,6-2,195,74,Wayne,New Jersey
+35,Sean,Martin,CB,SO,2,6-1,190,74,Cleveland,Ohio
+28,Timi,Oke,CB,SO,2,6-1,190,74,London,England
+13,Josh,Fussell,CB,JR,2,6-0,190,74,West Chester,Ohio
+3,Brenden,Deasfernandes,CB,SR,2,6-2,200,72,Detroit,Michigan
+6,Robert,Fitzgerald,FS,SR,2,6-0,210,93,Dallas,Texas
+21,Damon,Walters,FS,JR,2,6-1,195,83,Bolingbrook,Illinois
+31,Tito,Williams Jr.,FS,SO,2,6-2,190,71,Chattanooga,Tennessee
+29,Jon Jon,Stevens Jr.,SS,SO,0,6-0,200,80,Columbus,Ohio
+0,Alijah,Jones,SS,SO,0,6-0,195,74,Baltimore,Maryland
+27,Jack,Oyola,SS,SR,2,5-11,200,70,Alpharetta,Georgia
+90,Jackson,Kleather,K,SR,0,5-10,190,84,Tipp City,Ohio
+98,Noah,Sur,K,FR,0,6-0,185,72,Western Springs,Illinois
+92,Nikola,Dugandzic,P,FR,2,6-5,215,79,Winnetka,Illinois

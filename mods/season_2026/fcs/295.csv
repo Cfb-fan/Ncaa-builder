@@ -1,0 +1,70 @@
+# Southern Utah 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Will,Burns,QB,JR,0,6-2,215,73,Mission Viejo,California
+19,Jackson,Stevens,QB,FR,0,6-5,225,60,Fruit Heights,Utah
+1,Jackson,Rasmussen,QB,FR,0,6-3,210,60,Draper,Utah
+3,Floyd,Chalk,HB,SR,0,5-8,205,81,Mission Hills,California
+20,Camury,Reid,HB,SR,0,5-11,200,62,Gastonia,North Carolina
+25,Talmage,Brown,HB,SR,0,5-10,210,61,Bluffdale,Utah
+21,Niko,Alailefaleula,HB,JR,0,5-11,225,61,Anchorage,Alaska
+26,Isaiah,Hemmings,HB,JR,0,5-9,200,61,South Jordan,Utah
+5,Mark,Bails,WR,SR,0,6-3,200,72,Rahway,New Jersey
+15,David,Spjut,WR,SO,0,5-11,190,69,Kaysville,Utah
+14,Jack,Fairchild,WR,JR,0,6-3,205,65,Irvine,California
+6,Devin,Downing,WR,JR,0,6-1,200,62,American Fork,Utah
+87,Chance,Arbon,WR,SR,0,6-2,210,62,Moab,Utah
+11,Anson,Kraut,WR,SR,0,6-0,190,62,Beaumont,California
+17,Zachary,Dodson-Greene,WR,SR,0,6-2,190,62,Salem,Oregon
+16,K.J.,Jones,WR,SR,0,5-10,185,62,Beckley,West Virginia
+85,Caden,Lettis,WR,JR,0,6-3,205,61,Erie,Colorado
+8,Joshua,Acord,TE,SR,0,6-2,245,76,North Salt Lake,Utah
+88,Hayden,George,TE,SO,0,6-4,245,66,Lebanon,Oregon
+44,Joey,Garza,TE,SR,0,6-3,255,64,Nipomo,California
+82,Logan,Dunfield,TE,FR,0,6-5,240,64,Riverton,Utah
+70,Siale,Uluave,LT,JR,0,6-5,390,69,Northridge,California
+73,Kauai,Victorian,LT,JR,0,6-6,275,66,Los Angeles,California
+51,Gabe,Ofisa,LG,JR,0,6-3,305,68,Herriman,Utah
+66,Krush,Sowers,LG,SO,0,6-3,300,65,Phoenix,Arizona
+69,AJ,Dutchover,C,JR,0,6-3,295,68,Gilbert,Arizona
+65,Jack,Beardall,C,FR,0,6-2,290,62,Sammamish,Washington
+77,Jalani,Liva,RG,JR,0,6-3,300,68,Rancho Santa Margarita,California
+63,Sirri,Kandiyeli,RG,JR,0,6-3,280,66,Mesa,Arizona
+74,Elijah,Harvey,RT,JR,0,6-5,320,69,Fresno,California
+64,Boston,Willden,RT,FR,0,6-3,305,63,St. George,Utah
+11,Myles,Amey,LE,SR,0,6-3,240,74,Phoenix,Arizona
+46,Kealamaikah,Loo,LE,FR,0,6-3,225,64,St. George,Utah
+48,Ashton,Wysokinski,LE,FR,0,6-4,230,61,Leonardtown,Maryland
+96,Aiden,Hall,RE,SR,0,6-4,250,74,Sparks,Nevada
+41,Keenan,Eck,RE,SR,0,6-4,220,67,Apple Valley,California
+97,Colten,Swanson,RE,JR,0,6-3,250,63,Chandler,Arizona
+24,Christian,Sampson,DT,JR,0,6-0,195,76,Altadena,California
+55,Seni,Tuiaki,DT,SR,0,6-1,290,69,Salt Lake City,Utah
+54,Parker,Andrus,DT,JR,0,6-2,285,67,St. George,Utah
+12,Kasahn,Johnson,DT,FR,0,5-11,180,66,Los Angeles,California
+98,Jayden,Wells,DT,SO,0,6-2,285,64,North Bend,Washington
+50,Rocky,Shields,DT,JR,0,6-3,280,64,Littleton,Colorado
+18,Deon,Jackson II,DT,FR,0,6-1,180,63,Westmont,California
+4,Lincoln,Mariner,LOLB,SR,0,6-1,215,71,Las Vegas,Nevada
+43,Manasa,Pela,LOLB,SO,0,6-2,215,63,Salt Lake City,Utah
+6,Mason,Stromstad,MLB,SR,0,6-3,220,74,Tempe,Arizona
+45,Jesse,Garza,MLB,SR,0,6-2,235,65,Nipomo,California
+56,Sal,Avila,MLB,SO,0,6-0,190,62,Oceanside,California
+31,Romin,Gates,MLB,JR,0,6-1,225,62,Pleasanton,California
+1,Will,Little,MLB,FR,0,6-3,210,61,Salt Lake City,Utah
+44,Logalima,Lesa,ROLB,SO,0,6-2,225,67,Provo,Utah
+8,Khaleb,Purifoy,ROLB,JR,0,6-3,215,62,Berkeley,California
+7,Tim,Christian,CB,SR,0,5-10,190,74,Akron,Ohio
+3,Sean,Mays,CB,JR,0,6-3,180,70,Fort Worth,Texas
+30,Jonathan,Landry,CB,JR,0,5-11,180,68,Vancouver,Washington
+13,Jakobi,Spence,CB,SO,0,6-0,190,66,Phoenix,Arizona
+36,Ty,Pringle,CB,FR,0,5-10,170,66,Manti,Utah
+5,Jaishon,Bledsoe,CB,FR,0,5-11,180,63,Covina,California
+9,Tristan,Krank,CB,JR,0,5-11,180,62,Las Vegas,Nevada
+22,Parker,Vance,FS,FR,0,6-2,200,81,El Cajon,California
+15,Tim,Malo,FS,SR,0,6-0,200,66,Bellingham,Washington
+34,Wyatt,Humphrey,FS,JR,0,6-1,190,62,Syracuse,Utah
+2,Amarion,York,SS,SR,0,6-1,200,74,Fairfield,California
+38,Tavian,Edwards,SS,SO,0,6-0,185,64,Lehi,Utah
+28,Latrell,Cannon,SS,JR,0,6-0,185,62,Carson,California
+42,Jayden,Rogers,K,JR,0,5-10,170,78,Phoenix,Arizona
+37,Danny,Valencia,P,JR,0,5-10,225,72,Carlsbad,California

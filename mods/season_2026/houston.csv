@@ -1,0 +1,75 @@
+# Houston 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: DJ Butler, Amare Thomas, Jaquise Martin, Koby Young, Harvey Broussard III
+# PR: Trent Walker, Amare Thomas, Koby Young, Harvey Broussard III, Stephon Johnson
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Conner,Weigman,QB,SR,2,6-3,210,87,Cypress,Texas
+5,Keisean,Henderson,QB,FR,0,6-5,195,85,Houston,Texas
+17,Luke,Carney,QB,FR,2,6-2,205,74,Mesquite,Texas
+21,Makhi,Hughes,HB,SR,2,6-0,210,86,Birmingham,Alabama
+6,Re'Shaun,Sanford II,HB,JR,2,5-9,190,83,Harker Heights,Texas
+25,DJ,Butler,HB,JR,0,6-0,190,72,Mobile,Alabama
+23,John,Hebert,HB,FR,0,5-11,180,71,Houston,Texas
+37,Zane,Smith,HB,FR,2,5-9,235,71,Fulshear,Texas
+32,Nehemiah,Warmate,HB,FR,2,6-0,190,71,Denton,Texas
+16,JayShon,Ridgle,HB,JR,0,6-0,197,70,Athens,Alabama
+0,Amare,Thomas,WR,SR,0,6-0,205,88,Birmingham,Alabama
+4,Trent,Walker,WR,SR,2,6-2,195,80,Portland,Oregon
+2,Koby,Young,WR,SO,2,6-0,180,78,New Orleans,Louisiana
+3,Harvey,Broussard III,WR,SR,0,6-3,185,72,St. Martinville,Louisiana
+12,Stephon,Johnson,WR,SR,0,6-2,190,72,Houston,Texas
+10,Jaquise,Martin,WR,SO,0,5-10,180,72,Bryan,Texas
+8,Tyson,Turner,WR,SO,2,6-2,215,70,Bryan,Texas
+27,Braeden,Robinson,WR,FR,0,6-0,180,70,Houston,Texas
+22,Dorian,Barnes,WR,FR,0,5-8,155,69,Houston,Texas
+9,Patrick,Overmyer,TE,JR,2,6-5,240,93,Kingwood,Texas
+87,Luke,McGary,TE,SR,0,6-4,250,75,Plano,Texas
+19,Kaleb,Thomas,TE,SO,2,6-4,250,70,Houston,Texas
+85,Traville,Frederick Jr.,TE,JR,0,6-3,240,70,Jeanerette,Louisiana
+79,Alvin,Ebosele,LT,SR,2,6-6,312,82,Coppell,Texas
+72,RJ,Lee,LT,FR,2,6-8,335,74,Houston,Texas
+62,Ricardo,Cordova,LT,SO,2,6-0,270,68,Pasadena,Texas
+56,Shadre,Hurst,LG,SR,2,6-2,304,93,Cartersville,Georgia
+70,Larry,Crawford,LG,JR,2,6-5,300,76,Monroe,Georgia
+52,Anthony,Boswell,C,SO,2,6-2,301,93,Indianapolis,Indiana
+50,Aaron,Wolford,C,FR,0,6-4,310,66,Groves,Texas
+66,McKenzie,Agnello,RG,SR,2,6-4,314,82,Copperas Cove,Texas
+57,Hayden,Wright,RG,FR,2,6-5,285,74,Kingwood,Texas
+73,Drew,Terrill,RT,SR,2,6-6,300,82,Lebanon,Indiana
+53,Ronnell,McLain,RT,SO,2,6-4,325,75,DeSoto,Texas
+55,Demetris,Dean II,RT,FR,2,6-4,300,67,Jasper,Texas
+9,Ashton,Porter,LE,JR,2,6-3,280,83,Cypress,Texas
+47,DK,Mays,LE,FR,2,6-4,250,73,Baton Rouge,Louisiana
+49,Darius,Washington,LE,SO,2,6-6,265,70,Mansfield,Texas
+4,Brandon,Mack II,RE,SR,2,6-4,255,82,Montgomery,Alabama
+10,Latreveon,McCutchin,RE,SR,0,6-3,245,81,Austin,Texas
+45,Chance,Bryant,RE,SO,0,6-2,255,70,Fulshear,Texas
+18,Khalil,Laufau,DT,SR,0,6-3,290,82,Salt Lake City,Utah
+98,Myles,Parker,DT,JR,0,6-1,325,80,Snellville,Georgia
+99,Quindario,Lee,DT,SR,2,6-5,295,75,McKenzie,Alabama
+90,De'Marion,Thomas,DT,JR,2,6-2,340,75,Tulsa,Oklahoma
+92,Travis,Buhake,DT,FR,2,6-2,290,72,Arlington,Texas
+1,Jaden,Yates,LOLB,SR,0,6-1,225,83,Columbus,Ohio
+30,Richmond,Ugochukwu,LOLB,FR,2,6-2,220,70,Richardson,Texas
+12,Sione,Fotu,MLB,SR,0,6-0,230,81,Salt Lake City,Utah
+25,Carmycah,Glass,MLB,SR,2,6-4,230,75,Monroe,Louisiana
+31,Tristan,Jackson,MLB,FR,2,6-0,215,70,Fort Walton Beach,Florida
+19,Miller,Malone,MLB,JR,0,6-2,220,70,Mont Belvieu,Texas
+34,Bryson,Castile,MLB,FR,0,6-2,210,69,Arlington,Texas
+17,Christian,Brathwaite,ROLB,JR,2,6-2,220,75,Cypress,Texas
+5,Will,James,CB,JR,2,6-0,185,88,Grand Bay,Alabama
+2,Jalen,Mayo,CB,SR,2,6-2,190,88,Hampton,Virginia
+0,Javion,White,CB,JR,0,5-11,190,86,Winnsboro,Louisiana
+24,Keany,Parks,CB,SR,0,6-1,180,75,Kenosha,Wisconsin
+3,JD,Rhym,CB,SR,2,6-2,190,75,Valdosta,Georgia
+14,Paris,Melvin Jr.,CB,FR,0,5-11,185,72,Cypress,Texas
+22,Zaylen,Cormier,CB,FR,2,5-11,190,70,Houston,Texas
+6,Jordan,Allen,FS,SR,2,5-11,200,85,Lafayette,Louisiana
+33,Johnsley,Barbas,FS,JR,2,5-11,190,75,Atlanta,Georgia
+8,Kentrell,Webb,SS,SR,2,5-11,190,86,Katy,Texas
+21,Myles,Rowser,SS,SR,2,6-1,195,75,Detroit,Michigan
+13,C.J.,Douglas,SS,SR,0,5-11,200,72,Leeds,Alabama
+49,Jonathan,Dimas,K,SO,2,5-10,185,84,Houston,Texas
+96,Zac,Yoakam,K,SR,2,5-8,195,72,Upper Arlington,Ohio
+91,Liam,Dougherty,P,JR,0,6-2,205,79,Geelong Victoria,Australia

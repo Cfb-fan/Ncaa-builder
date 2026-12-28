@@ -1,0 +1,75 @@
+# Tulsa 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Trequan Jones, Damari Alston, Jimmy Calloway, David Wells Jr., Josh Smith
+# PR: Oran Singleton Jr., DJ McKinney, Jimmy Calloway, David Wells Jr., Josh Smith
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Baylor,Hayes,QB,SO,2,6-0,185,83,Brentwood,Tennessee
+5,Dexter,Williams II,QB,SR,2,6-1,220,76,Macon,Georgia
+16,Andrew,Alford,QB,FR,2,6-0,200,70,Columbus,Georgia
+6,Damari,Alston,HB,SR,2,5-10,205,79,Atlanta,Georgia
+3,Trequan,Jones,HB,SR,0,5-9,180,76,Bartow,Florida
+4,DJ,McKinney,HB,JR,2,5-9,190,68,Tulsa,Oklahoma
+23,Seth,Davis,HB,JR,2,5-7,185,68,Katy,Texas
+21,Jamarcea,Plater,HB,FR,0,5-9,190,67,Shreveport,Louisiana
+2,Oran,Singleton Jr.,WR,SR,2,5-8,165,86,Clewiston,Florida
+9,Javon,Ross,WR,JR,0,5-8,170,78,DeLand,Florida
+7,Jimmy,Calloway,WR,SR,2,6-0,190,75,Morrow,Georgia
+1,David,Wells Jr.,WR,JR,2,6-2,170,69,Lakewood,Washington
+15,Josh,Smith,WR,SO,2,6-4,225,68,Heartland,Texas
+19,Grayson,Tempest,WR,SR,0,5-10,190,68,Tulsa,Oklahoma
+0,Donnell,Gee Jr.,WR,SO,0,5-11,180,67,Allen,Texas
+85,Cole,Greene,WR,JR,2,5-9,180,67,Edmond,Oklahoma
+13,Joshua,Rushing,WR,FR,0,6-3,195,67,Lawton,Oklahoma
+82,Chris,Gacayan II,TE,JR,2,6-3,245,73,Axtell,Texas
+84,Jewlyen,Roberts,TE,SO,2,6-5,255,68,Dallas,Texas
+87,Jackson,Shockley,TE,FR,2,6-3,235,67,Lantana,Texas
+89,Kuba,Malecki,TE,FR,0,6-8,245,67,Drogheda,Ireland
+72,JaQuan,Adams,LT,SR,2,6-4,300,82,Raleigh,North Carolina
+73,Cam,East,LT,SR,2,6-8,330,72,Marrero,Louisiana
+54,Ross,Johnston,LT,JR,0,6-6,315,69,Blanchard,Oklahoma
+51,Javion,Antai,LG,FR,2,6-4,300,76,Tulsa,Oklahoma
+70,Alan,Pond,LG,JR,0,6-5,300,71,Storm Lake,Iowa
+50,Malachi,Preciado,C,SR,2,6-2,305,84,New Orleans,Louisiana
+63,Chaden,Sullivan,C,JR,0,6-2,300,71,Chandler,Oklahoma
+52,Ian,Mayes,RG,SO,0,6-3,300,76,Grand Prairie,Texas
+75,Evan,McClure,RG,SO,2,6-4,310,70,Bixby,Oklahoma
+77,Brody,Duffel,RT,JR,0,6-5,310,77,Bixby,Oklahoma
+78,Davis,Dotson,RT,SR,2,6-6,305,72,Tulsa,Oklahoma
+53,Jack,Hood,RT,SO,2,6-5,295,69,Rabun,Georgia
+0,Kyran,Duhon,LE,JR,0,6-2,265,88,Lafayette,Louisiana
+41,Will,Upshaw,LE,SO,2,6-3,255,69,Flower Mound,Texas
+21,Aquavious,Dunbar,LE,SO,2,6-1,255,68,Lake Village,Arkansas
+15,Thomas,Davis,RE,SR,2,6-2,235,88,Valdosta,Georgia
+32,Hudson,Ball,RE,SO,0,6-3,255,72,Springdale,Arkansas
+44,Kadin,Fossung,RE,FR,0,6-3,220,66,Gainesville,Georgia
+11,Jaylen,George,DT,SR,2,6-3,295,81,Suwanee,Georgia
+10,Arias,Nash,DT,SR,2,6-2,275,78,Charlotte,North Carolina
+99,Tai,Newhouse,DT,SR,2,6-3,320,72,Lawrence,Kansas
+58,Tyler,Rich,DT,JR,2,6-2,290,72,Owasso,Oklahoma
+88,Dailen,Howard,DT,SR,0,6-1,275,71,Athens,Georgia
+9,Dax,Collins,LOLB,JR,0,6-0,210,85,Poteau,Oklahoma
+50,Ty,Anderson,LOLB,SR,0,6-1,210,68,Thomasville,Georgia
+6,Chris,Thompson Jr.,MLB,SR,2,6-3,245,84,Duncanville,Texas
+24,Devin,Hightower,MLB,SR,2,6-1,230,71,Twinsburg,Ohio
+33,William,Alexander,MLB,SR,2,6-2,230,67,Magnolia,Texas
+53,Caleb,Bowers,MLB,SO,2,6-4,240,67,Dallas,Texas
+43,Raymir,Coney,MLB,FR,0,6-1,225,67,Cincinnati,Ohio
+25,Sam,Stone,ROLB,FR,2,6-1,225,75,Tulsa,Oklahoma
+4,Tyson,Williams,CB,SR,0,5-10,190,86,Bixby,Oklahoma
+3,JD,Drew,CB,SR,2,6-0,170,77,Tulsa,Oklahoma
+16,Caldra,Williford,CB,SR,2,5-9,190,77,St. Louis,Missouri
+13,NuNu,Campbell,CB,SR,2,5-11,180,71,Tulsa,Oklahoma
+23,Willie,Goodwyn,CB,SO,2,5-11,185,69,Montgomery,Alabama
+8,Micah,Tease,CB,JR,2,6-0,190,67,Tulsa,Oklahoma
+26,Julian,Byrd,CB,FR,0,6-1,190,67,Fairburn,Georgia
+19,Rylan,Leathers,FS,SO,2,6-0,190,83,Amarillo,Texas
+27,Zane,Woodham,FS,SR,2,6-0,195,77,Tulsa,Oklahoma
+1,Zach,Williams,FS,JR,0,6-2,195,74,Tyler,Texas
+22,Ty,Williams,FS,SR,2,6-1,200,71,Muskogee,Oklahoma
+5,Ashton,Williams,SS,JR,0,6-0,205,78,Trophy Club,Texas
+2,Devin,Robinson,SS,JR,2,6-0,210,75,Tulsa,Oklahoma
+12,Dedaunte,Scott,SS,SO,2,6-0,185,69,Kennedale,Texas
+10,Owen,Carey,K,FR,0,6-2,215,78,Jacksonville,Florida
+18,Marlon,Hauck,K,SR,2,6-2,200,68,Phoenix,Arizona
+29,Max,Tulen,P,JR,2,6-2,200,75,Melbourne Victoria,Australia

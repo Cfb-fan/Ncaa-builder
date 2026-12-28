@@ -1,0 +1,75 @@
+# San Diego State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Pac-12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jaylon Hawkins, Jordan Napier, Javion Kinnard, Max Garrison, Will Cianfrini
+# PR: Jaylon Hawkins, Jordan Napier, Javion Kinnard, Will Cianfrini, Bert Emanuel Jr.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,Jayden,Denegal,QB,SR,2,6-5,240,70,Apple Valley,California
+11,Stone,Saunders,QB,FR,2,6-1,222,69,Harrisburg,Pennsylvania
+13,Draiden,Trudeau,QB,FR,2,6-0,190,66,Mission Viejo,California
+21,Javion,Kinnard,HB,SO,0,5-8,175,84,Nashville,Tennessee
+7,Lucky,Sutton,HB,SR,2,6-1,225,77,San Diego,California
+23,Josiah,Lucas,HB,FR,0,5-9,190,68,Arlington,Texas
+29,Jordin,Thomas,HB,FR,2,5-8,205,66,Stockton,California
+12,Jaylon,Hawkins,WR,FR,2,6-0,180,84,Argyle,Texas
+3,Nathan,Acevedo,WR,SR,2,5-11,170,73,San Diego,California
+16,Will,Cianfrini,WR,SO,2,6-4,190,71,Galveston,Texas
+24,Jordan,Napier,WR,JR,2,6-2,205,68,Fontana,California
+5,Bert,Emanuel Jr.,WR,SR,2,6-4,225,68,Houston,Texas
+14,Donovan,Brown,WR,SR,0,6-2,190,67,Montgomery Village,Maryland
+82,Carson,Diehl,WR,FR,0,6-3,200,67,San Diego,California
+17,Jacob,Bostick,WR,SR,2,6-3,190,67,Palatine,Illinois
+85,Justius,Lowe,WR,SR,2,6-1,200,66,Lake Oswego,Oregon
+88,Ryan,Wolfer,TE,SO,2,6-5,235,72,Peoria,Arizona
+47,Kime,Fangupo,TE,SO,0,6-3,256,68,South Jordan,Utah
+99,Elijah,Muliufi,TE,FR,0,6-7,275,67,Spanaway,Washington
+87,Jack,Ellis,TE,FR,0,6-5,230,67,Novato,California
+98,Parker,Guiltinan,TE,FR,0,6-5,240,67,Salisbury,Connecticut
+78,Joseph,Borjon,LT,SR,2,6-9,340,77,Walnut Creek,California
+70,Mercer,Luniewski,LT,SO,2,6-6,320,70,Cincinnati,Ohio
+75,Delon,Craft Jr.,LT,FR,2,6-5,305,67,Richmond,California
+76,Kalan,Ellis,LG,SR,2,6-5,340,77,Waimanalo,Hawaii
+71,Evan,Lawrence,LG,SO,2,6-6,306,70,Danville,Indiana
+56,Isaac,Lucas,C,JR,2,6-3,290,76,Youngstown,Ohio
+66,Justice,Turner,C,SO,2,6-3,290,70,Staten Island,New York
+67,Charlton,Luniewski,RG,SO,2,6-5,300,76,Cincinnati,Ohio
+55,Michael,Watkins,RG,SO,2,6-2,300,70,Glendale,Arizona
+77,Cam,May,RG,SR,2,6-7,310,70,Detroit,Michigan
+72,Dennis,Jones,RT,SR,2,6-6,350,77,Dallas,Texas
+69,Delphyn,Ngaleu,RT,JR,0,6-6,325,69,Mono Ontario,Canada
+74,Ashdon,Wnetrzak,RT,FR,2,6-9,335,68,Los Angeles,California
+33,Brady,Nassar,LE,SR,0,6-5,265,75,Pleasanton,California
+41,Alijah,Lash,LE,FR,0,6-2,235,68,Haslet,Texas
+44,Nate,Henrich,LE,JR,0,6-6,250,67,Hamburg,New York
+45,Djibril,Rahman,RE,JR,2,6-4,253,84,Montreal Quebec,Canada
+18,Kai,Wallin,RE,SR,2,6-5,255,77,Sacramento,California
+10,Lucan,Amituanai,RE,FR,2,6-4,240,66,Sacramento,California
+95,Gavriel,Lightfoot,DT,SR,2,6-2,295,81,Moreno Valley,California
+11,Krishna,Clay,DT,SR,0,6-2,280,76,Vacaville,California
+6,Malachi,Finau,DT,SR,2,6-1,315,73,Los Angeles,California
+91,Amari,Comier,DT,SR,0,6-2,295,70,East Oakland,California
+94,Tuaoa,Tauili'ili,DT,SR,2,6-3,330,67,Tacoma,Washington
+0,Sione,Hala,LOLB,SR,2,6-1,235,87,Los Angeles,California
+15,Oberhiri,Eyafe,LOLB,SO,2,6-3,220,66,Andover,Minnesota
+21,Tano,Letuli,MLB,SR,0,6-2,240,87,San Diego,California
+34,Dean,Harrington,MLB,SO,2,6-2,227,68,Thousand Oaks,California
+39,Javari,Nash,MLB,FR,0,6-2,220,66,Laguna Niguel,California
+47,Aaron,Tasin,MLB,FR,0,6-1,190,66,San Diego,California
+31,Jeramiah,Lewis,MLB,SO,0,6-3,230,65,San Jose,California
+42,Cameron,Cooper,ROLB,JR,0,6-3,245,74,Gilbert,Arizona
+27,Mike,Lindsay,CB,SO,0,6-1,185,87,Los Angeles,California
+24,Josiah,Cox,CB,SR,0,6-1,200,79,San Diego,California
+32,Caleb,Ricks,CB,SO,0,6-2,205,75,Rancho Cucamonga,California
+23,Carsten,Mamaril,CB,SR,2,5-9,180,70,Temecula,California
+37,Jason,Oliver,CB,SR,2,6-0,180,70,Bakersfield,California
+30,Jalen,Thomeson,CB,SR,0,5-11,193,70,Greenwood,Indiana
+16,Jelani,Whitmore,CB,SR,2,6-0,185,68,Rialto,California
+14,Isaiah,Green,FS,JR,2,6-1,195,77,Oxnard,California
+29,Josh,Hunter,FS,JR,2,5-10,180,75,Temecula,California
+22,Max,Garrison,FS,SR,2,5-10,200,70,Pasadena,California
+35,Tainoa,Lave,SS,FR,0,5-11,190,77,Kapolei,Hawaii
+20,Jelani,McLaughlin,SS,JR,2,6-0,205,74,San Jacinto,California
+26,Solomon,Davis,SS,JR,2,6-0,205,68,Inland Empire,California
+96,Cooper,DiLeva,K,JR,2,5-10,180,83,San Pedro,California
+38,Lane,Garner,K,JR,0,5-10,190,69,Chico,California
+89,Tashi,Dorje,P,JR,2,6-2,205,83,Brentwood,California

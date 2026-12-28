@@ -1,0 +1,70 @@
+# Norfolk State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Da'Jean,Golmond,QB,FR,0,6-2,210,68,Denham Springs,Louisiana
+2,Deljay,Bailey,QB,JR,0,6-2,205,65,Gautier,Mississippi
+10,Ty,Jackson,QB,FR,0,6-3,215,57,Burke,Virginia
+3,Jalyn,Daniels,HB,SR,0,5-9,180,73,Tallassee,Alabama
+7,Ravon,Moore,HB,FR,0,5-9,210,62,Chesapeake,Virginia
+22,Kiron,Benjamin,HB,SR,0,5-10,190,58,Laurel,Mississippi
+26,Zachary,Manning,HB,FR,0,6-0,190,57,Atlanta,Georgia
+28,Kameron,Casnave,HB,FR,0,6-1,220,57,Covington,Louisiana
+0,Elyjah,Mitchell,WR,SR,0,6-2,185,71,Capitol Heights,Maryland
+11,Brevin,Caldwell,WR,SR,0,5-10,160,67,Charlotte,North Carolina
+13,Kam'Ryn,Thomas,WR,SR,0,6-1,180,65,Bear,Delaware
+1,Paul,Billups II,WR,JR,0,6-2,195,62,Chesapeake,Virginia
+12,Jason,Wonodi,WR,SR,0,5-11,180,62,Brockton,Massachusetts
+5,Bam,Knox,WR,SO,0,5-9,170,59,Chesapeake,Virginia
+86,Khamren,Little,WR,JR,0,6-3,165,58,Forsyth,Georgia
+89,Dominic,Theibault,WR,JR,0,6-2,185,58,Virginia Beach,Virginia
+81,Pierce,Brown,WR,JR,0,6-0,175,58,Irvine,California
+80,Rocco,Ciocca,TE,SR,0,6-5,245,66,Fort Wayne,Indiana
+82,Jamison,Stevens,TE,SO,0,6-4,260,62,White Plains,New York
+84,Benjamin,Hayes,TE,JR,0,6-3,235,60,Louisville,Kentucky
+87,Jordan,Horm Jr.,TE,JR,0,6-3,231,60,Silver Spring,Maryland
+71,Jayden,Chappell,LT,JR,0,6-5,340,66,Chesapeake,Virginia
+74,Keyonte,Arrington,LT,SO,0,6-8,320,62,Norfolk,Virginia
+69,Tyler,Leinberger,LG,SR,0,6-5,325,68,Chester,Virginia
+54,Terry,Thomas Jr.,LG,JR,0,6-4,330,65,Arlington,Texas
+50,David,Olasimbo,C,SR,0,6-4,295,67,Huntersville,North Carolina
+59,Makye,Ramirez,C,SR,0,5-10,250,64,Woodbridge,Virginia
+55,Tyson,Miller,RG,SR,0,6-5,290,67,Lafayette,Indiana
+68,Jack,Smoot,RG,SO,0,6-4,315,62,Gainesville,Virginia
+56,Ryan,Nolan,RT,SR,0,6-5,325,68,Portsmouth,Virginia
+77,Darius,Mosley,RT,SO,0,6-6,340,62,Germantown,Maryland
+52,Eugene,Allen IV,LE,JR,0,6-3,260,66,Egg Harbor Township,New Jersey
+24,Jaylen,Williams,LE,SR,0,6-5,240,61,Ocala,Florida
+6,Kyree,Moyston,LE,SR,0,6-6,240,60,Norfolk,Virginia
+98,Quintin,Goins,RE,SO,0,6-3,265,71,Charles Town,West Virginia
+96,Jaco,Pegha,RE,FR,0,6-3,265,62,Nurnberg,-
+91,Aaron,McDaniel,RE,SO,0,6-2,240,60,Norfolk,Virginia
+12,Jeremiah,Henry,DT,SR,0,6-3,275,68,Oviedo,Florida
+8,Malik,Moses,DT,SO,0,6-4,270,68,Conyers,Georgia
+95,Dantey,Menard,DT,SR,0,6-0,300,64,Chesapeake,Virginia
+90,Jaidyn,Mattis,DT,FR,0,6-2,320,61,Springfield,Virginia
+65,Logan,Candis,DT,FR,0,6-3,345,60,Lynchburg,Virginia
+99,Nathaniel,Anthony,DT,FR,0,6-0,255,59,Hampton,Virginia
+15,Rontravious,Perry,LOLB,SR,0,6-1,215,72,Covington,Georgia
+18,Xavier,Graham,LOLB,JR,0,6-2,225,62,Lancaster,South Carolina
+13,Brendan,Thompson,MLB,FR,0,5-11,210,74,Hampton,Virginia
+0,BJ,Blake,MLB,SR,0,6-2,205,65,New Castle,Delaware
+19,Princeton,Toxey,MLB,JR,0,6-0,240,61,Suffolk,Virginia
+50,Damarion,Simmons,MLB,JR,0,5-11,230,61,X,-
+27,Miguel,Rijo,MLB,JR,0,6-1,230,61,Virginia Beach,Virginia
+45,Richard,Martin Jr.,MLB,JR,0,6-0,205,60,Phenix City,Alabama
+9,Javontay,Martin,ROLB,SR,0,6-3,230,66,Virginia Beach,Virginia
+20,I'Ziah,Emery,ROLB,FR,0,6-0,217,62,Newport News,Virginia
+2,Nasir,Bashir,CB,SR,0,6-0,185,70,Atlanta,Georgia
+3,Tormon,Laprade,CB,JR,0,5-11,178,64,Montgomery,Alabama
+10,Daizon,Allen,CB,SR,0,6-1,186,63,Fresno,California
+17,Aaron,Evans,CB,JR,0,5-11,180,62,Virginia Beach,Virginia
+23,Jihad,Brown,CB,JR,0,6-0,180,61,Bartow,Florida
+29,Javier,Waldron,CB,SO,0,6-2,190,61,Blacksburg,Virginia
+36,Peyton,Surtain,CB,FR,0,5-8,160,59,Lake Worth,Florida
+1,Jordan,Saunders,FS,JR,0,5-10,185,76,Montross,Virginia
+7,Kaleb,Broadbent,FS,SR,0,5-11,200,67,Chesapeake,Virginia
+11,Caleb,Turner,FS,FR,0,6-3,190,64,Virginia Beach,Virginia
+4,Josiah,Davis,SS,FR,0,6-0,199,69,Nashville,Georgia
+5,Stephon,Hall,SS,SR,0,6-2,193,66,Pittsburgh,Pennsylvania
+35,Kirk,Robinson,SS,FR,0,6-3,190,60,Olney,Maryland
+97,Marco,Peery,K,JR,0,5-10,165,69,Norfolk,Virginia
+92,Jake,Nichols,P,FR,0,6-1,198,68,Kansas City,Missouri

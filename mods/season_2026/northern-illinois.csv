@@ -1,0 +1,75 @@
+# Northern Illinois 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Mountain West teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: DeAree Rogers, Elijah Porter, George Dimopoulos, Kelan McInerney, Zaire McKinney
+# PR: DeAree Rogers, Liam Lindo, George Dimopoulos, Kelan McInerney, Zaire McKinney
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Taron,Dickens,QB,JR,2,5-11,180,70,Miami,Florida
+2,Brady,Davidson,QB,SO,0,6-5,230,67,Columbia,Missouri
+14,Jalen,Macon,QB,SR,2,6-5,230,65,Nashville,Tennessee
+45,Telly,Johnson Jr.,HB,JR,0,5-11,215,83,Augusta,Georgia
+24,Elijah,Porter,HB,SO,2,5-11,208,71,Ankeny,Iowa
+32,Reginald,Craig,HB,FR,2,5-11,210,65,Chicago,Illinois
+20,Jaiduan,Cranford,HB,FR,0,5-9,190,65,Metamora,Illinois
+30,Da'sean,Howard,HB,FR,0,6-1,220,65,Brunswick,Georgia
+11,Romelo,Ware,HB,SO,2,5-9,200,65,Orlando,Florida
+1,DeAree,Rogers,WR,SR,2,5-11,200,86,Lexington,South Carolina
+0,La'Don,Bryant,WR,SO,2,6-4,204,71,Savannah,Georgia
+9,George,Dimopoulos,WR,JR,0,6-2,200,69,Crystal Lake,Illinois
+19,Kelan,McInerney,WR,SO,0,6-2,170,65,Hinsdale,Illinois
+88,Zaire,McKinney,WR,FR,0,6-4,195,65,Michigan City,Indiana
+7,Cam,Thompson,WR,SR,2,6-0,200,65,Boardman,Ohio
+80,Braylon,Agee,WR,FR,0,6-4,200,65,Kansas City,Missouri
+12,Tavaris,Coles,WR,JR,0,6-3,190,65,Bessemer,Alabama
+81,Justin,Faulkner,WR,FR,0,6-1,170,65,Bremen,Georgia
+85,Joe,Stein,TE,SO,2,6-6,252,70,Grand Island,Nebraska
+84,Glen,Weber,TE,JR,0,6-6,260,65,Oakdale,California
+83,Jason,Fowler,TE,SO,2,6-5,255,65,Skokie,Illinois
+82,Caleb,Haack,TE,FR,2,6-9,250,65,Marengo,Iowa
+58,Ross,Liegel,LT,SO,2,6-6,278,73,Rock Springs,Wisconsin
+77,Daine,Hanson,LT,SR,2,6-8,315,69,Chicago,Illinois
+79,Kellen,Gamble,LT,FR,0,6-5,268,65,Flossmoor,Illinois
+76,Tyler,Chambers,LG,FR,2,6-5,300,72,Western Springs,Illinois
+66,Lane,Mahnesmith,LG,SO,2,6-8,320,67,Troy,Illinois
+63,Landon,Hron,C,JR,2,6-3,335,74,Hartford,Wisconsin
+67,Tyler,Rindels,C,FR,2,6-4,295,66,Iowa City,Iowa
+55,Ty,Mead,RG,SR,0,6-2,296,74,Avon,Indiana
+68,Samir,Senenat,RG,SO,2,6-4,285,67,Carol Stream,Illinois
+70,Chevy,Trask,RT,SR,2,6-5,290,74,Chicago,Illinois
+61,Ben,Gustafson,RT,SO,2,6-8,305,67,Elkhorn,Nebraska
+50,Brendan,Grabot,RT,FR,0,6-3,308,65,Pleasant Prairie,Wisconsin
+90,Kole,Sneed,LE,JR,2,6-2,255,73,Oak Park,Illinois
+87,Micah,Cook,LE,FR,2,6-6,251,65,Johnston,Iowa
+19,James,Bradley,LE,JR,2,6-5,250,65,New Orleans,Louisiana
+93,Fawzy,Omotoso,RE,FR,2,6-3,251,71,Avon,Indiana
+56,Joseph,Nnamuchi,RE,JR,0,6-7,258,66,Louisville,Kentucky
+97,JT,King,RE,FR,0,6-4,250,65,Summerville,South Carolina
+0,Montrel,Canion,DT,FR,2,6-2,295,71,Fort Lauderdale,Florida
+11,Amari,Washington,DT,FR,2,6-3,295,71,Bettendorf,Iowa
+50,Matthew,Scarlett,DT,JR,2,6-3,285,69,Washington,District of Columbia
+92,Jacob,McGhee,DT,JR,0,6-2,316,67,Chicago,Illinois
+55,Jordan,Bellamy,DT,FR,2,6-2,314,66,St. Petersburg,Florida
+25,Brady,Kerperin,LOLB,SO,2,6-2,230,79,Jefferson City,Missouri
+15,Broderick,Windham,LOLB,SR,0,6-2,220,65,Norco,California
+44,Jack,Murray,MLB,FR,0,6-2,236,80,Brookfield,Wisconsin
+8,Cooper,Mau,MLB,JR,0,6-1,225,67,San Diego,California
+47,Eliot,Hummer,MLB,FR,2,6-2,230,65,O'Fallon,Missouri
+23,Deacon,King,MLB,FR,0,6-1,227,65,Westfield,Indiana
+33,Ross,Ogden,MLB,FR,0,6-3,215,65,Bloomington,Indiana
+6,Jashawn,Nelson,ROLB,FR,2,6-2,230,78,Fort Wayne,Indiana
+5,Yassine,Falke,CB,JR,0,6-3,190,83,Indianapolis,Indiana
+2,Avery,Jones,CB,SR,0,6-0,195,73,Columbia,Missouri
+3,Liam,Lindo,CB,SR,2,6-3,200,73,Wallkill,New York
+12,Aaron,Warren,CB,SR,2,6-3,208,68,Chicago,Illinois
+20,Marshall,Washington,CB,JR,0,6-2,180,67,Camden,New Jersey
+29,Romelo,Walker,CB,SO,2,6-1,184,66,Orlando,Florida
+7,Justin,Harris,CB,JR,2,6-4,202,65,Richmond,Virginia
+14,Malik,Armstrong,FS,SR,2,6-0,192,73,Joliet,Illinois
+30,Andruw,Ellis,FS,FR,2,6-0,196,72,Roxana,Illinois
+31,Champ,Smith III,FS,FR,0,6-2,190,66,Miami,Florida
+16,Kyon,Conyers,SS,JR,0,5-11,195,77,Millville,New Jersey
+4,James,Little IV,SS,SO,0,5-11,181,66,Fort Myers,Florida
+22,Keagan,Ruane-Martino,SS,FR,2,5-11,190,65,Frankfort,Illinois
+33,JJ,Schlenhardt,K,FR,2,5-11,185,68,Park Ridge,Illinois
+39,Ryan,Short,K,SR,2,6-0,185,68,Hinsdale,Illinois
+36,Jake,Ference,P,SO,0,6-0,195,72,St. Louis,Missouri

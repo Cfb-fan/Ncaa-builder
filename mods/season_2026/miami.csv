@@ -1,0 +1,75 @@
+# Miami 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Somourian Wingo, Daylyn Upshaw, Girard Pringle Jr., Vandrevius Jacobs, Ethan O'Connor
+# PR: Cooper Barkate, Malachi Toney, Somourian Wingo, Daylyn Upshaw, Vandrevius Jacobs
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Darian,Mensah,QB,JR,2,6-3,205,94,San Luis Obispo,California
+5,Luke,Nickel,QB,FR,2,6-2,220,75,Alpharetta,Georgia
+11,Dereon,Coleman,QB,FR,0,6-1,175,72,Orlando,Florida
+4,Mark,Fletcher Jr.,HB,SR,0,6-2,225,85,Fort Lauderdale,Florida
+21,Javian,Mallory,HB,FR,0,5-11,210,83,Boca Raton,Florida
+2,Jordan,Lyle,HB,JR,0,6-0,205,75,Fort Lauderdale,Florida
+0,Girard,Pringle Jr.,HB,SO,0,5-10,190,74,Seffner,Florida
+25,Chris,Humphrey,HB,SO,2,6-0,200,73,Dania Beach,Florida
+1,Malachi,Toney,WR,SO,0,5-11,193,90,Fort Lauderdale,Florida
+18,Cooper,Barkate,WR,SR,2,6-1,195,88,Newport Beach,California
+7,Daylyn,Upshaw,WR,FR,2,6-0,195,82,Phenix City,Alabama
+8,Vandrevius,Jacobs,WR,JR,2,6-0,182,79,Fort Pierce,Florida
+12,Somourian,Wingo,WR,FR,0,6-2,195,74,St. Augustine,Florida
+13,Vance,Spafford,WR,FR,0,5-10,175,73,Mission Viejo,California
+3,Joshua,Moore,WR,SO,0,6-4,220,73,Pembroke Pines,Florida
+19,Milan,Parris,WR,FR,0,6-5,215,71,Stow,Ohio
+33,Nick,Thomas,WR,SO,2,5-8,170,71,Missouri City,Texas
+9,Elija,Lofton,TE,JR,0,6-3,242,85,Las Vegas,Nevada
+87,Gavin,Mueller,TE,FR,0,6-5,255,74,South Elgin,Illinois
+14,Israel,Briggs,TE,FR,0,6-4,225,72,Clovis,California
+88,Luka,Gilbert,TE,SO,0,6-7,255,70,West Chester,Ohio
+63,Samson,Okunlola,LT,JR,2,6-6,330,83,Brockton,Massachusetts
+79,Jackson,Cantwell,LT,FR,0,6-8,330,74,Nixa,Missouri
+73,Jaden,Wilkerson,LT,FR,2,6-6,335,71,Orlando,Florida
+58,Ben,Congdon,LG,FR,0,6-8,330,80,Mineral City,Ohio
+53,Canon,Pickett,LG,FR,0,6-4,325,74,Tampa,Florida
+76,Ryan,Rodriguez,C,SR,2,6-2,300,90,Miami,Florida
+57,Rhys,Woodrow,C,FR,0,6-4,315,74,Orlando,Florida
+65,Seuseu,Alofaituli,RG,SO,0,6-2,298,82,Las Vegas,Nevada
+66,Max,Buchanan,RG,SO,0,6-4,310,76,Sanford,Florida
+78,Matthew,McCoy,RT,SR,2,6-6,325,88,Saint Augustine,Florida
+71,Jamal,Meriweather,RT,JR,2,6-7,305,77,Brunswick,Georgia
+75,Jacob,Hawks,RT,SO,0,6-9,330,72,Topeka,Kansas
+18,Armondo,Blount,LE,JR,0,6-4,275,84,Fort Lauderdale,Florida
+31,Herbert,Scroggins III,LE,SO,0,6-3,245,76,Savannah,Georgia
+40,Keshawn,Stancil,LE,FR,0,6-4,285,72,Clayton,North Carolina
+8,Marquise,Lightfoot,RE,JR,0,6-5,235,90,Chicago,Illinois
+10,Damon,Wilson II,RE,SR,0,6-4,250,82,Nokomis,Florida
+33,Booker,Pickett Jr.,RE,SO,2,6-4,235,73,Tampa,Florida
+99,Ahmad,Moten Sr.,DT,SR,2,6-3,300,90,Fort Lauderdale,Florida
+5,Justin,Scott,DT,JR,0,6-4,303,82,Chicago,Illinois
+97,Keona,Davis,DT,JR,0,6-5,280,76,Tucson,Arizona
+91,Jarquez,Carter,DT,SO,0,6-1,288,75,Newberry,Florida
+55,Mykah,Newton,DT,FR,2,6-3,275,71,Gainesville,Florida
+9,Chase,Smith,LOLB,SR,2,6-2,235,82,Palm Bay,Florida
+4,Cam,Pruitt,LOLB,JR,0,6-2,220,73,Theodore,Alabama
+1,Mohamed,Toure,MLB,SR,2,6-2,235,88,Pleasantville,New Jersey
+11,Kamal,Bonner,MLB,JR,2,6-2,225,77,Moultrie,Georgia
+30,Kellen,Wiley Jr.,MLB,FR,2,6-4,235,73,Seffner,Florida
+38,Karsten,Busch,MLB,FR,0,6-3,235,70,Louisville,Kentucky
+45,Braylon,Lamar,MLB,JR,2,6-0,215,70,Cary,North Carolina
+17,Ezekiel,Marcelin Jr.,ROLB,FR,2,5-11,230,76,Miami,Florida
+34,Jordan,Campbell,ROLB,FR,0,6-1,225,70,Miami,Florida
+3,Bryce,Fitzgerald,CB,SO,0,6-1,188,88,Miami,Florida
+6,Xavier,Lucas,CB,JR,0,6-2,203,82,Fort Lauderdale,Florida
+24,Ethan,O'Connor,CB,JR,2,6-1,195,82,West Covina,California
+0,Omar,Thornton,CB,JR,0,5-11,201,80,Fort Lauderdale,Florida
+2,Damari,Brown,CB,JR,2,6-2,200,76,Fort Lauderdale,Florida
+27,Ryan,Mack,CB,SO,2,5-11,185,75,Fort Lauderdale,Florida
+16,Ja'Boree,Antoine,CB,SO,0,6-1,180,73,New Iberia,Louisiana
+7,Zechariah,Poyser,FS,JR,2,6-2,200,82,Wildwood,Florida
+23,Dylan,Day,FS,JR,0,6-2,195,77,Baton Rouge,Louisiana
+37,Cortez,Redding,FS,FR,0,5-11,185,72,Jonesboro,Georgia
+25,JJ,Dunnigan,SS,FR,0,6-3,205,85,Manhattan,Kansas
+28,Isaiah,Taylor,SS,SR,2,5-11,200,76,Fort Lauderdale,Florida
+35,Monroe,Toney,SS,JR,2,5-9,195,72,Miami,Florida
+22,Jake,Weinberg,K,SO,2,5-10,189,86,Boynton Beach,Florida
+82,Jack,Olsen,K,SR,2,5-10,195,73,Wheaton,Illinois
+94,Dylan,Joyce,P,SR,0,6-2,205,80,Kyabram Victoria,Australia

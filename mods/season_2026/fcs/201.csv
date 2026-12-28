@@ -1,0 +1,70 @@
+# Incarnate Word 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Emmett,Brown,QB,SR,0,5-11,190,77,San Marcos,California
+8,David,Rasor,QB,JR,0,6-1,210,61,Newport Beach,California
+16,Jackson,Fields,QB,FR,0,6-2,207,60,New Orleans,Louisiana
+12,Jayden,Hibbler,HB,SO,0,5-8,180,76,Lubbock,Texas
+1,Lontrell,Turner,HB,SR,0,5-11,190,69,Dallas,Texas
+24,Damashja,Harris,HB,SR,0,6-2,230,65,Tallahassee,Florida
+25,Keyon,Butler,HB,JR,0,6-2,220,61,Fort Worth,Texas
+29,Traveon,Green,HB,FR,0,5-9,195,60,Tomball,Texas
+4,Roy,Alexander,WR,SR,0,5-10,205,78,Fort Myers,Florida
+2,Isaiah,Champagne,WR,FR,0,5-10,180,73,Cecilia,Louisiana
+6,Jacob,Emmers,WR,JR,0,6-0,190,71,Plano,Texas
+7,Price,Morgan,WR,SR,0,5-11,190,67,Round Rock,Texas
+5,Zach,Phipps,WR,JR,0,6-2,200,67,Diboll,Texas
+0,Jamir,Roberts,WR,SR,0,5-9,175,65,Owings Mills,Maryland
+17,Jameson,Garcia,WR,JR,0,6-1,200,64,Amarillo,Texas
+15,Tyrece,Fairly-Diyem,WR,SR,0,6-2,220,63,Fresno,California
+21,Jabre,Bevineau,WR,SR,0,6-3,185,62,Fullerton,California
+47,Dane,Farley,TE,JR,0,6-1,240,68,Wylie,Texas
+11,Cedric,Lott Jr.,TE,SO,0,6-6,220,64,Dallas,Texas
+45,Frank,Riggins,TE,SO,0,6-4,280,63,San Antonio,Texas
+89,Evan,Drake,TE,FR,0,6-5,250,63,San Antonio,Texas
+75,Ryan,Dirksen,LT,SR,0,6-6,322,72,Vancouver,Washington
+56,Mike,Stoker,LT,JR,0,6-6,310,68,Dallas,Texas
+65,Easton,Fulton,LG,SR,0,6-4,327,71,Rosebud,Texas
+77,Dylan,Kirby,LG,SO,0,6-6,300,65,Williamsburg,Virginia
+64,Ozzy,Garcia,C,SR,0,6-1,296,70,Donna,Texas
+71,Richard,Grigg,C,SO,0,6-5,297,65,Austin,Texas
+67,Chase,Burns,RG,JR,0,6-4,294,69,Olathe,Kansas
+79,Christian,Fitchett,RG,JR,0,6-5,312,68,Cibolo,Texas
+69,Andres,Barraza,RT,JR,0,6-4,342,70,Lubbock,Texas
+78,Adam,May,RT,JR,0,6-6,305,67,Azle,Texas
+14,Walt,Gray,LE,SR,0,6-2,235,72,Wichita,Kansas
+40,Ben,Bays,LE,FR,0,6-5,240,64,Boerne,Texas
+42,Caleb,Lewis,LE,SR,0,6-2,235,63,San Antonio,Texas
+6,Jeremiah,Young,RE,JR,0,6-0,255,83,Chandler,Arizona
+11,Chance,Symons,RE,SR,0,6-3,250,64,Mitchell,Nebraska
+41,Justice,Jordan,RE,JR,0,6-2,220,63,Cincinnati,Ohio
+5,Chase,Carter,DT,SR,0,6-5,295,78,Brooklyn Park,Minnesota
+9,Terrell,Elliott,DT,SR,0,6-2,305,74,Garden City,Kansas
+91,Lloyd,Johnson,DT,SR,0,6-2,295,68,Hollywood,Florida
+44,Xavier,Trotter,DT,SO,0,6-3,280,67,Argyle,Texas
+45,Logan,Granville,DT,JR,0,6-3,285,65,Missouri City,Texas
+99,Josh,Gonzalez,DT,SR,0,6-3,315,64,San Antonio,Texas
+4,Declan,Williams,LOLB,SR,0,6-2,245,76,Hamilton,Texas
+20,Braden,Hay,LOLB,SR,0,6-2,230,65,Katy,Texas
+0,Christian,Barney,MLB,JR,0,6-3,235,78,North Liberty,Iowa
+22,Jabrelle,Asberry,MLB,FR,0,6-0,225,68,Fort Worth,Texas
+15,Jerome,Baker Jr.,MLB,JR,0,6-2,215,63,Detroit,Michigan
+34,Leo,Bisesi,MLB,SO,0,6-0,235,63,San Antonio,Texas
+43,Connor,Corwin,MLB,FR,0,5-10,195,62,Frisco,Texas
+2,Jachai,Pulley,ROLB,SR,0,6-1,230,73,Pasadena,California
+30,Jordan,Norwood,ROLB,SR,0,6-1,230,64,Highlands Ranch,Colorado
+7,Patrick,Batiste,CB,JR,0,6-0,175,78,Houston,Texas
+18,D'Arius,Carmouche,CB,SR,0,6-0,170,76,Grand Prairie,Texas
+25,Monty,Hunt,CB,SR,0,6-0,170,67,Mcdonough,Georgia
+27,Tyree,Roberson,CB,FR,0,6-0,175,63,Coppell,Texas
+10,Chris,Pierce,CB,SR,0,6-0,170,63,Glenn Heights,Texas
+28,Tyrell,Roberson,CB,FR,0,6-0,185,62,Coppell,Texas
+17,Kaden,Jammer,CB,SO,0,5-9,180,62,Angleton,Texas
+1,Mekhi,Brown,FS,SR,0,6-3,220,75,Wauchula,Florida
+24,Jameer,Dudley,FS,JR,0,6-2,210,70,Schertz,Texas
+23,Lamont,Burrell,FS,SR,0,6-3,190,68,Sacramento,California
+12,Reece,Sylvester,FS,SR,0,6-1,200,64,Houston,Texas
+3,Buddha,Garrett,SS,JR,0,6-0,200,75,Longview,Texas
+13,Rome,Jeffers,SS,FR,0,6-0,195,69,Wylie,Texas
+8,A.J.,Tisdell,SS,JR,0,5-11,195,67,College Station,Texas
+95,Nick,Rigas,K,JR,0,6-0,190,70,Dallas,Texas
+48,Efren,Jasso,P,SR,0,6-2,245,73,Houston,Texas

@@ -1,0 +1,75 @@
+# Florida State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Devin Carter, Zay Parks, Micahi Danzy, Zae Thomas, Duce Robinson
+# PR: Jasen Lopez, Jayvan Boggs, Duce Robinson, Devin Carter, Ma'Khi Jones
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+14,Ashton,Daniels,QB,SR,2,6-2,225,80,Buford,Georgia
+9,Kevin,Sperry,QB,FR,2,6-1,210,73,Denton,Texas
+1,Malachi,Marshall,QB,JR,0,6-2,168,70,Charlotte,North Carolina
+21,Zay,Parks,HB,SO,2,5-11,204,79,Crestview,Florida
+32,Ousmane,Kromah,HB,SO,0,6-1,216,79,Leesburg,Georgia
+5,Quintrevion,Wisner,HB,SR,0,6-0,203,75,Mexia,Texas
+44,Gavin,Markey,HB,FR,2,6-1,234,72,Athens,Georgia
+24,Amari,Thomas,HB,FR,0,5-11,210,72,Marianna,Florida
+8,Micahi,Danzy,WR,SO,2,6-1,194,80,Tallahassee,Florida
+15,Jayvan,Boggs,WR,SO,0,6-1,209,78,Cocoa,Florida
+0,Duce,Robinson,WR,SR,0,6-6,230,76,Phoenix,Arizona
+7,Jasen,Lopez,WR,FR,0,6-0,182,75,Hollywood,Florida
+11,Devin,Carter,WR,FR,0,6-1,176,71,Atlanta,Georgia
+13,Tae'Shaun,Gelsey,WR,FR,2,6-4,227,71,Jacksonville,Florida
+82,Teriq,Mallory,WR,FR,2,6-5,215,71,New Haven,Connecticut
+84,Brandon,Bennett,WR,FR,0,6-0,180,68,Miramar,Florida
+86,Tony,Bland,WR,FR,0,6-0,193,68,Tampa,Florida
+18,Landen,Thomas,TE,JR,0,6-4,234,76,Moultrie,Georgia
+6,Desirrio,Riles,TE,SR,0,6-3,235,72,Jacksonville,Florida
+23,Chase,Loftin,TE,FR,2,6-6,235,71,Omaha,Nebraska
+89,Greyson,Labiad,TE,SR,2,6-3,249,69,Celebration,Florida
+77,Xavier,Chaplin,LT,SR,2,6-8,346,81,Beaufort,South Carolina
+74,Jonathan,Daniels,LT,SO,2,6-4,321,73,Pensacola,Florida
+59,Steven,Moore,LT,JR,0,6-5,327,68,Memphis,Tennessee
+65,Andre,Otto,LG,JR,2,6-5,318,80,Key West,Florida
+78,Jayden,Todd,LG,SO,2,6-6,303,73,Dublin,Georgia
+52,Chavez,Thompson,C,FR,2,6-1,318,79,Cocoa,Florida
+55,Bradyn,Welch-Joiner,C,JR,2,6-2,327,68,Anniston,Alabama
+51,Paul,Bowling,RG,SO,0,6-3,305,79,Marietta,Georgia
+75,Sean,Poret,RG,FR,2,6-5,296,72,Sandy Springs,Georgia
+71,Nate,Pabst,RT,SR,2,6-7,315,81,Springdale,Ohio
+79,Chimdia,Nwaiwu,RT,JR,2,6-5,307,74,Coppell,Texas
+54,Chastan,Brown,RT,FR,2,6-8,300,66,Warner Robins,Georgia
+15,Rylan,Kennedy,LE,SR,0,6-3,251,83,Mansfield,Texas
+1,Darryll,Desir,LE,SO,0,6-5,259,78,Miami,Florida
+91,Cam,Brooks,LE,FR,0,6-4,243,70,Thomasville,Georgia
+32,Jalen,Anderson,RE,JR,0,6-2,242,79,Slidell,Louisiana
+90,Jaemin,Pinckney,RE,FR,0,6-5,222,70,Ridgeville,South Carolina
+13,Deamontae,Diggs,DT,SR,2,6-5,272,80,McKeesport,Pennsylvania
+5,Daniel,Lyons,DT,SR,2,6-4,292,80,Miami,Florida
+3,Mandrell,Desir,DT,SO,0,6-4,270,80,Miami,Florida
+8,Deante,McCray,DT,SR,2,6-4,291,74,Jacksonville,Florida
+55,Kevin,Wynn,DT,FR,2,6-2,317,73,Greensboro,Georgia
+88,Jordan,Sanders,DT,SR,2,6-4,310,71,Inglewood,California
+9,Omar,Graham Jr.,LOLB,SR,2,6-1,234,80,Fort Lauderdale,Florida
+41,AJ,Cottrill,LOLB,SR,2,6-0,229,71,Tampa,Florida
+10,Chris,Jones,MLB,JR,0,6-1,231,85,Byram,Mississippi
+29,Caleb,LaVallee,MLB,JR,2,6-1,225,76,Marietta,Georgia
+20,Blake,Nichelson,MLB,SR,0,6-3,222,71,Ripon,California
+45,Noah,LaVallee,MLB,FR,0,6-2,227,69,Marietta,Georgia
+31,Karon,Maycock,MLB,FR,0,6-1,220,69,Miami,Florida
+28,Mikai,Gbayor,ROLB,SR,2,6-2,222,77,Irvington,New Jersey
+12,Nehemiah,Chandler,CB,SO,2,6-1,183,80,Jacksonville,Florida
+6,Ja'Bril,Rawls,CB,JR,2,6-1,178,79,Pensacola,Florida
+14,Ma'Khi,Jones,CB,SO,0,5-11,195,78,Newark,New Jersey
+4,Charles,Lester III,CB,SO,2,6-1,195,78,Sarasota,Florida
+0,Quindarrius,Jones,CB,SR,0,6-2,187,73,Meridian,Mississippi
+18,Jamari,Howard,CB,SO,2,6-2,190,72,Miami,Florida
+26,Ricky,Knight III,CB,SO,2,6-0,184,72,West Palm Beach,Florida
+22,Zae,Thomas,CB,FR,2,6-3,207,71,Fort Lauderdale,Florida
+7,Ashlynd,Barker,FS,SR,2,6-3,217,84,Columbus,Georgia
+24,K.J.,Kirkland,FS,JR,2,6-1,209,74,Jacksonville,Florida
+47,Donny,Hiebert,FS,SR,0,6-2,201,71,Gainesville,Florida
+11,CJ,Richard Jr.,SS,SO,2,6-1,200,81,Houston,Texas
+21,Max,Redmon,SS,FR,2,6-1,196,71,West Palm Beach,Florida
+33,Antonio,Cromartie Jr.,SS,FR,2,6-0,190,70,Atlanta,Georgia
+39,Gabe,Panikowski,K,SR,2,5-9,206,87,San Diego,California
+93,Conor,McAneney,K,SO,0,6-3,213,71,Plumbridge,Ireland
+36,Daniel,Hughes,P,JR,2,6-5,219,78,Melbourne Victoria,Australia

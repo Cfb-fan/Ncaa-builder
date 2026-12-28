@@ -1,0 +1,70 @@
+# Duquesne 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+18,Carson,Camp,QB,SR,0,6-2,220,69,Bloomington,Illinois
+7,Logan,Kushner,QB,JR,0,6-0,200,59,Pittsburgh,Pennsylvania
+5,Xavier,Rice,QB,SR,0,6-3,205,60,El Segundo,California
+32,Ness,Davis,HB,SR,0,5-11,200,71,Athens,Georgia
+4,Shawn,Solomon Jr,HB,SR,0,6-0,210,64,Pittsburgh,Pennsylvania
+0,Dazhaun,Hopkins,HB,SO,0,5-10,200,62,Norristown,Pennsylvania
+23,Cam,Oliver,HB,SO,0,6-0,205,60,Orlando,Florida
+22,Charbel,Latouf,HB,SO,0,5-9,200,58,Erie,Pennsylvania
+3,Khiryn,Boyd,WR,JR,0,5-11,185,68,Bakersfield,California
+14,Ryan,Petras,WR,SO,0,5-9,180,66,Bethel Park,Pennsylvania
+2,Myles,Walker,WR,SR,0,5-9,180,63,Monaca,Pennsylvania
+6,Zae-Mear,Correll,WR,SO,0,6-4,196,62,Clairton,Pennsylvania
+1,Antwon,Thomas,WR,FR,0,5-10,185,61,Pontiac,Michigan
+13,Dewey,Byrd,WR,SR,0,5-8,150,60,Erie,Pennsylvania
+17,Trey,Graham,WR,SO,0,5-9,170,60,Port Huron,Michigan
+84,Belal,Abdelrahman,WR,JR,0,6-2,190,59,Royersford,Pennsylvania
+24,Drew,Cook,WR,FR,0,6-0,165,59,Mckeesport,Pennsylvania
+8,Noah,Canty,TE,SR,0,6-2,230,68,Dover,Massachusetts
+21,Daniel,Tarabrella,TE,SR,0,6-3,240,62,Harrison City,Pennsylvania
+11,Garrett,Harrold,TE,SR,0,6-4,220,62,Ashville,Pennsylvania
+26,Tyler,Glover,TE,JR,0,6-3,225,61,Collier,Pennsylvania
+67,Abdallah,Daud,LT,SR,0,6-6,305,70,Pittsburgh,Pennsylvania
+77,Ethan,Thomas,LT,SO,0,6-5,315,64,Moreno Valley,California
+66,Cole,Canty,LG,JR,0,6-4,300,68,Dover,Massachusetts
+63,Jaydon,Harris,LG,JR,0,6-4,295,65,Naples,Florida
+53,Matt,Brooks,C,SR,0,6-2,285,69,Monroeville,Pennsylvania
+55,Izhior,Moon,C,JR,0,6-3,305,65,Harrisburg,Pennsylvania
+52,Kahini,Austin,RG,SR,0,6-3,290,68,Washington,District of Columbia
+71,Evan,Rordam,RG,JR,0,6-4,290,65,Tampa,Florida
+78,Michael,Fallah,RT,SR,0,6-4,310,69,Ramsey,New Jersey
+70,Aidan,Vroom,RT,SO,0,6-4,300,63,Arlington,Virginia
+88,Bernard,Blakey,LE,SO,0,6-5,250,70,Malvern,Pennsylvania
+44,Zion,Patillo,LE,SR,0,6-3,265,67,Atlanta,Georgia
+92,Jacob,Logan,LE,JR,0,6-4,240,63,Chesapeake,Virginia
+27,Nico,Pate,RE,SR,0,6-1,225,75,Peters Township,Pennsylvania
+3,Adrian,Ramirez,RE,SR,0,6-1,240,67,Pasadena,California
+0,Ravon,Johnson,RE,SR,0,6-4,240,65,Joliet,Illinois
+10,Jamari,Buddin,RE,SR,0,6-3,260,62,Detroit,Michigan
+6,Dashawn,Fields,DT,JR,0,6-4,275,77,Baltimore,Maryland
+52,Carter,Lance,DT,JR,0,6-3,290,71,Pittsburgh,Pennsylvania
+93,Jacob,Stephens,DT,SR,0,6-2,300,62,Bakersfield,California
+54,Jackson,Farrell,DT,SR,0,6-2,285,61,Pittsburgh,Pennsylvania
+90,Ryan,Gaea,DT,SO,0,6-4,295,60,Stockton,California
+11,Zach,Chambers,LOLB,SR,0,6-2,230,70,Glen Allen,Virginia
+13,Jalen,Harrell,LOLB,SR,0,6-2,220,62,Miami Gardens,Florida
+55,Luke,Miller,MLB,SR,0,6-1,220,78,Pittsburgh,Pennsylvania
+34,Michael,Wright,MLB,FR,0,5-11,200,62,Duquesne,Pennsylvania
+30,Kevin,O'Donnell,MLB,SR,0,5-10,215,61,Pittsburgh,Pennsylvania
+23,Sage,Thomas,MLB,JR,0,6-3,225,61,Mechanicsburg,Pennsylvania
+48,Aidan,Buggey,MLB,JR,0,6-0,220,61,Wexford,Pennsylvania
+38,Will,Martin,ROLB,FR,0,6-3,235,67,Pittsburgh,Pennsylvania
+16,Jay,Carter,ROLB,SR,0,6-0,230,61,Warner Robins,Georgia
+8,Jaylyn,Monds,CB,SO,0,5-10,171,63,Fort Pierce,Florida
+22,Cam,Frazier,CB,JR,0,5-11,180,63,Columbus,Ohio
+9,Jordan,Holmes,CB,JR,0,6-0,180,61,Titusville,Florida
+29,Dominic,Yanoshak,CB,SR,0,5-11,185,61,Bedford,Pennsylvania
+26,Kris,Chester,CB,FR,0,6-2,175,60,Wyndmoor,Pennsylvania
+25,Nick,Collins Jr,CB,FR,0,5-10,175,60,Orlando,Florida
+39,Jino,Mozzocio,CB,FR,0,5-10,180,60,Neshannock,Pennsylvania
+1,James,Monds III,FS,SR,0,5-11,191,73,Fort Pierce,Florida
+5,Dallas,Harper,FS,JR,0,6-1,200,70,Pittsburgh,Pennsylvania
+18,Jeff,Banks,FS,SO,0,5-11,190,68,Kissimmee,Florida
+19,Isaiah,Summerlin,FS,SR,0,6-2,195,62,Cincinnati,Ohio
+21,Caleb,Jones,SS,JR,0,5-9,205,72,Ravenna,Ohio
+2,DJ,Cerisier,SS,JR,0,6-0,190,70,Cheltenham,Pennsylvania
+14,Deven,Thomas,SS,SR,0,6-1,200,66,Orlando,Florida
+86,Matt,Marcinko,K,JR,0,6-0,185,77,Mckees Rocks,Pennsylvania
+81,Andrew,Graham,P,SR,0,6-0,200,71,Jefferson Hills,Pennsylvania

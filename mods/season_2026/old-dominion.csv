@@ -1,0 +1,75 @@
+# Old Dominion 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Zion Frink, Josh Rodriguez, Devin Roche, TJ Johnson, BJ Bedgood
+# PR: Devin Roche, Josh Rodriguez, TJ Johnson, BJ Bedgood, Zialis Blackmon
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Quinn,Henicle,QB,JR,0,6-2,215,72,Downingtown,Pennsylvania
+4,Ryan,Huff,QB,FR,2,6-3,221,70,Gulf Breeze,Florida
+2,Jaxon,Potter,QB,JR,2,6-5,215,67,Huntington Beach,California
+3,Devin,Roche,HB,JR,2,5-7,172,74,Baltimore,Maryland
+5,Maurki,James,HB,SO,2,6-1,210,68,Lincoln,Delaware
+6,Trey,Hall,HB,JR,2,5-11,190,66,Vicksburg,Mississippi
+28,Troy,Marquez,HB,SO,2,5-10,195,66,Ashburn,Virginia
+20,CJ,Jackson III,HB,FR,0,5-9,180,66,Norfolk,Virginia
+8,Josh,Rodriguez,WR,FR,2,6-0,193,73,Somerset,New Jersey
+7,Kendall,Harris,WR,JR,2,6-1,200,71,Concord,North Carolina
+11,TJ,Johnson,WR,SR,0,6-3,191,69,Alexandria,Louisiana
+12,BJ,Bedgood,WR,FR,0,6-0,177,65,Alexander City,Alabama
+14,Zialis,Blackmon,WR,FR,0,6-3,191,65,Biggersville,Mississippi
+1,JJ,Harrell,WR,SO,2,6-0,205,65,Sardis,Mississippi
+19,Brayden,Myovela,WR,FR,0,6-2,201,65,Wichita,Kansas
+0,Zion,Agnew,WR,JR,2,5-9,167,65,Columbia,South Carolina
+21,Steven,Bengu,WR,SO,2,5-8,151,65,Glen Allen,Virginia
+86,Leon,Haughton Jr.,TE,SR,2,6-4,240,81,Richmond,Virginia
+80,Chris,Warren,TE,FR,2,6-2,230,66,Birmingham,Alabama
+88,Karl,Peterson,TE,JR,2,6-3,235,66,Tallinn,Estonia
+84,TaySean,Jones,TE,FR,0,6-3,227,66,Stafford,Virginia
+72,Kendrick,Hall,LT,JR,0,6-5,295,74,West Memphis,Arkansas
+74,Carson,Bradley,LT,JR,2,6-6,315,69,Quincy,Florida
+56,Omar,Bender,LT,JR,0,6-3,322,65,Soso,Mississippi
+73,Connor,Drake,LG,JR,2,6-6,333,74,Charlotte,North Carolina
+60,Braden,Ellis,LG,FR,2,6-5,317,67,Greensboro,North Carolina
+50,Brayden,Walker,C,SO,2,6-2,295,74,Culpeper,Virginia
+70,Khi'Len,Gates,C,JR,2,6-1,316,69,Jonesboro,Arkansas
+69,Logan,Cox,RG,JR,2,6-4,325,74,Topeka,Kansas
+75,Demorrsion,Brown,RG,SO,0,6-3,320,67,Canton,Mississippi
+76,Bubba,Craig,RT,JR,0,6-6,295,74,Fort Wayne,Indiana
+79,Raykwon,Goldthwaite,RT,SR,2,6-8,309,69,Birmingham,Alabama
+64,Anderson,Bloomquist,RT,FR,0,6-3,290,65,Chesapeake,Virginia
+4,Javen,Gibson,LE,SR,0,6-2,245,81,Church Point,Louisiana
+88,Malachi,Harris,LE,FR,0,6-2,261,68,Roxboro,North Carolina
+31,BJ,Campbell,LE,SO,2,6-5,235,65,Sanford,Florida
+90,Chris,Forbes,RE,SO,2,6-1,295,73,Upper Marlboro,Maryland
+95,Ahmaad,Foster,RE,SO,2,6-4,290,70,Chester,Pennsylvania
+97,LeDarrion,Menter,RE,FR,2,6-2,280,65,Cornelius,North Carolina
+9,DeAndre,Lynch,DT,JR,2,6-3,300,83,Rocky Mount,North Carolina
+40,Hunter,Malecki,DT,FR,2,6-3,255,69,Lorton,Virginia
+94,Lorenzo,Pressley,DT,SO,2,6-0,299,67,Lake City,South Carolina
+44,Bucci,Farmer,DT,SO,2,6-1,316,65,Atlanta,Georgia
+92,Lucas,Banks,DT,FR,2,6-1,250,65,Brunswick,Maryland
+32,Ja'Mez,Drummer,LOLB,SR,2,6-1,242,77,Sanford,Florida
+24,Dirrick,Goodman,LOLB,JR,0,6-0,215,67,Florence,South Carolina
+18,Jackson,Forrest,MLB,SO,0,6-0,225,79,Concord,North Carolina
+10,Koa,Naotala,MLB,SR,2,5-11,230,76,Newport News,Virginia
+35,LaDarius,Adams II,MLB,FR,2,6-1,225,65,Newport News,Virginia
+22,AJ,Ashworth,MLB,SO,2,6-0,230,65,Galax,Virginia
+34,Jeremiah,Deese,MLB,FR,0,6-2,215,65,Greensboro,North Carolina
+0,Mario,Thompson,ROLB,SR,0,6-0,210,75,Richmond,Virginia
+42,Talan,Babin,ROLB,FR,0,6-1,217,66,Ponte Vedra,Florida
+5,Brandon,Crutchfield,CB,JR,0,5-10,175,81,Wake Forest,North Carolina
+1,Zion,Frink,CB,JR,2,6-0,190,74,Chesapeake,Virginia
+2,Daevon,Iles,CB,JR,0,5-11,190,73,Port Arthur,Texas
+33,Shaq,Leaks,CB,FR,0,5-11,175,69,Baytown,Texas
+23,Jorian,Haynes,CB,JR,0,5-9,180,67,Rockmart,Georgia
+26,Justin,Watts,CB,FR,2,6-0,176,66,Charlotte,North Carolina
+20,Jivan,Baly,CB,SO,2,5-11,170,65,Norcross,Georgia
+19,Lucas,Struck,FS,JR,2,6-0,200,80,Council Bluffs,Iowa
+29,Tavares,Murray Jr.,FS,FR,2,5-10,183,69,Bartow,Florida
+12,Asher,Horn,FS,JR,2,6-0,205,68,Evansville,Indiana
+3,Mario,Easterly,SS,SR,2,6-0,196,77,Harrisburg,Pennsylvania
+8,Greg,Johnson,SS,JR,2,5-10,188,68,Ovilla,Texas
+7,Ryan,Ramey,SS,JR,2,5-10,190,65,Missouri City,Texas
+93,Nathanial,Eichner,K,SR,2,5-9,160,70,Trinity,Florida
+99,Andrew,Nelms,K,JR,2,6-2,195,68,Marietta,Georgia
+96,Ian,Brandt,P,JR,2,6-2,201,72,State College,Pennsylvania

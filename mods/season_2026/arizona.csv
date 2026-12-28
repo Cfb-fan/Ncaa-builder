@@ -1,0 +1,75 @@
+# Arizona 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Caleb Smith, Quincy Craig, Giovanni Richardson, Kedrick Reescano, Chris Hunter III
+# PR: Caleb Smith, Rodney Gallagher III, Giovanni Richardson, Chris Hunter III, Brandon Phelps
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Noah,Fifita,QB,SR,2,5-10,190,88,Anaheim,California
+7,Sawyer,Anderson,QB,FR,2,5-11,180,75,Dallas,Texas
+16,Luke,Haugo,QB,FR,2,6-5,205,71,Scottsdale,Arizona
+3,Kedrick,Reescano,HB,SR,0,6-0,215,81,New Caney,Texas
+24,Quincy,Craig,HB,SR,2,5-10,200,76,Garden Grove,California
+44,Antwan,Roberts Jr.,HB,SR,2,6-0,200,75,Nashville,Tennessee
+21,Ismail,Mahdi,HB,SR,0,5-9,185,72,Murphy,Texas
+0,Wesley,Yarbrough,HB,SO,0,5-10,210,71,Houston,Texas
+17,Isaiah,Mizell,WR,SO,0,6-1,170,93,Orlando,Florida
+5,Giovanni,Richardson,WR,SO,0,5-10,180,83,Chandler,Arizona
+11,Chris,Hunter III,WR,SR,2,6-1,195,78,New Orleans,Louisiana
+18,Brandon,Phelps,WR,SO,2,6-3,207,77,Gilbert,Arizona
+12,Tre,Spivey,WR,JR,2,6-4,215,76,Chandler,Arizona
+2,R.J.,Mosley,WR,FR,0,6-3,197,73,Brentwood,California
+20,Caleb,Smith,WR,FR,0,5-8,170,73,Allen,Texas
+84,Rodney,Gallagher III,WR,SR,0,5-10,180,71,Uniontown,Pennsylvania
+4,DJ,Jordan,WR,SO,2,6-0,190,71,Watts,California
+14,Cole,Rusk,TE,SR,2,6-5,245,78,Rock Island,Illinois
+8,Shane,King,TE,FR,2,6-3,240,74,Gainesville,Georgia
+87,Tyler,Powell,TE,SR,2,6-7,245,73,Phoenix,Arizona
+88,Henry,Gabalis,TE,FR,0,6-6,240,72,Duvall,Washington
+73,Matthew,Lado,LT,SO,2,6-6,320,81,Glendale,Arizona
+55,Nathan,Hale,LT,JR,2,6-4,315,76,Orange,California
+66,Jaxon,Griffin,LT,FR,2,6-6,295,67,Mesa,Arizona
+59,Rhino,Tapa'atoutai,LG,JR,2,6-5,320,82,Mission Hills,California
+62,Javian,Goo,LG,FR,2,6-4,305,74,Kapolei,Hawaii
+58,Zach,Henning,C,JR,2,6-4,310,88,Centennial,Colorado
+78,Grayson,Stovall,C,SR,2,6-3,325,76,Chandler,Arizona
+63,Alexander,Doost,RG,JR,2,6-7,335,82,Phoenix,Arizona
+56,Sione,Tohi,RG,FR,2,6-3,330,74,San Francisco,California
+71,Tristan,Bounds,RT,SR,2,6-8,320,82,Wallingford,Connecticut
+77,Jake,Griffin,RT,JR,2,6-5,310,76,Mesa,Arizona
+72,Louis,Akpa,RT,FR,2,6-6,310,70,South San Francisco,California
+3,Tre,Smith,LE,SR,2,6-5,265,81,Mesa,Arizona
+44,Prince,Williams,LE,FR,0,6-3,275,74,Las Vegas,Nevada
+45,Victory,Johnson,LE,JR,2,6-3,255,72,San Diego,California
+42,Dominic,Lolesio,RE,JR,2,6-4,265,81,Long Beach,California
+41,Julian,Savaiinaea,RE,JR,2,6-3,290,75,Honolulu,Hawaii
+53,Christian,Madoski,RE,JR,2,6-3,263,69,Glendale,Arizona
+95,Leroy,Palu,DT,SR,0,6-3,295,81,Corona,California
+99,Mays,Pese,DT,SO,0,6-3,290,80,Santa Barbara,California
+38,Kevin,Moorer Jr.,DT,JR,0,6-3,280,78,Mobile,Alabama
+51,Kaisi,Lafitaga,DT,FR,0,6-2,300,74,Pago Pago American Samoa,-
+96,Zac,Siulepa,DT,JR,2,6-6,367,73,Gold Coast,Australia
+7,Chase,Kennedy,LOLB,SR,2,6-3,235,84,Dallas,Texas
+16,Everett,Roussaw Jr.,LOLB,SR,0,6-2,235,77,Atlanta,Georgia
+6,Taye,Brown,MLB,SR,0,6-2,230,86,Chandler,Arizona
+0,Dash,Fifita,MLB,FR,0,5-7,190,76,Huntington Beach,California
+10,Myron,Robinson,MLB,SO,0,6-1,225,73,San Antonio,Texas
+5,Max,Harris,MLB,SR,0,6-0,230,72,Montgomery,Alabama
+36,Dominic,Hanger,MLB,JR,2,6-1,223,71,Chandler,Arizona
+48,Cooper,Blomstrom,ROLB,SR,0,6-2,245,81,Dover,New Hampshire
+11,Jabari,Mann,ROLB,SO,2,6-0,220,75,San Mateo,California
+9,Tyrese,Boss,CB,SO,2,5-11,185,85,Rialto,California
+8,Jay'Vion,Cole,CB,SR,2,5-10,190,82,Oakland,California
+15,Malcolm,Hartzog Jr.,CB,SR,2,5-8,190,81,Silver Creek,Mississippi
+12,Dwight,Bootle II,CB,JR,2,5-9,175,78,Miami,Florida
+21,Johno,Price,CB,JR,2,6-2,183,75,East Palo Alto,California
+28,Swayde,Griffin,CB,FR,2,6-2,200,73,Lago Vista,Texas
+30,Xaier,Hiler,CB,FR,0,6-3,190,72,Denton,Texas
+13,Cam,Chapa,FS,JR,0,5-11,195,83,Aurora,Colorado
+35,Quinn,Olson,FS,SO,2,6-3,205,78,Sioux City,Iowa
+20,Dajon,Hinton,FS,FR,2,5-10,185,72,San Diego,California
+17,Lee,Molette III,SS,SR,2,6-1,195,81,Nashville,Tennessee
+23,Gavin,Hunter,SS,JR,2,6-2,208,80,Mililani,Hawaii
+14,Hannibal,Navies II,SS,FR,0,6-2,207,71,Buford,Georgia
+19,Michael,Medina,K,JR,0,6-3,203,83,Mission Viejo,California
+90,Sullivan,Moon,K,SR,2,6-3,210,72,Colorado Springs,Colorado
+37,Chase,Ridley,P,FR,0,6-3,240,80,Perth,Australia

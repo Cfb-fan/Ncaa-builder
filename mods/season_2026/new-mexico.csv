@@ -1,0 +1,75 @@
+# New Mexico 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Mountain West teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Marco Beltran Jr., Kiefer Sibley, Miles Williams, Kader Diop, Dorian Patterson
+# PR: Marco Beltran Jr., Miles Williams, Austin Brawley, Bailen George, Kader Diop
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Luke,Moga,QB,SO,2,6-1,208,76,Phoenix,Arizona
+13,Toa,Fa'avae,QB,FR,2,6-0,188,76,Concord,California
+3,Gabriel,Motschenbache,QB,SO,2,6-0,195,69,Lake Oswego,Oregon
+22,Scottre,Humphrey,HB,SR,0,5-10,215,86,Seattle,Washington
+21,Kiefer,Sibley,HB,JR,0,5-9,179,81,Waco,Texas
+8,Deshaun,Buchanan,HB,JR,2,5-9,188,70,Chandler,Arizona
+23,Cameron,Mathews,HB,FR,2,5-7,187,70,Houston,Texas
+20,Darrion,Bowers,HB,FR,2,5-8,200,68,Arlington,Texas
+24,Jerod,Terry Jr.,HB,FR,0,5-7,182,68,Los Alamitos,California
+81,Bailen,George,WR,FR,0,6-0,160,76,Missouri City,Texas
+14,DJ,Darling,WR,FR,0,5-11,175,73,Missouri City,Texas
+0,Miles,Williams,WR,SR,2,6-0,192,73,Happy Valley,Oregon
+9,Kader,Diop,WR,SR,2,5-10,178,69,Minneapolis,Minnesota
+25,Dorian,Patterson,WR,FR,0,6-3,192,69,Crete,Illinois
+6,Zhaiel,Smith,WR,SO,0,5-11,188,69,Portland,Oregon
+5,Troy,Omeire,WR,SR,2,6-5,226,69,Houston,Texas
+11,Massiah,Mingo,WR,FR,0,5-9,170,68,Las Vegas,Nevada
+83,Mikey,Beck,WR,FR,2,6-1,160,67,Farmington,New Mexico
+88,Cade,Keith,TE,SO,2,6-5,245,86,Las Vegas,Nevada
+7,Tripp,Walsh,TE,JR,2,6-5,245,70,Hartland,Wisconsin
+85,Simon,Mapa,TE,SR,0,6-3,255,68,San Mateo,California
+86,Aldin,Bilalbegovic,TE,FR,2,6-4,225,68,Red Deer Alberta,Canada
+80,Max,Leeper,TE,FR,0,6-7,228,68,Claremont,California
+71,Danzel,Newell,LT,FR,0,6-5,265,76,Chicago,Illinois
+79,Cole,Millward,LT,JR,2,6-5,297,73,West Haven,Utah
+66,Markus,Fetcho,LT,SO,0,6-5,308,69,Spokane,Washington
+51,Malik,Aliane,LG,SR,2,6-2,320,86,Rouen,France
+76,Braden,Chick,LG,FR,0,6-2,285,70,Queen Creek,Arizona
+54,JoJo,Matautia,C,FR,2,5-10,305,77,Sammamish,Washington
+62,Sebastian,Dawkins,C,FR,0,6-1,290,70,Spring,Texas
+58,Jaymar,Tasi,RG,SO,0,6-2,308,77,Seattle,Washington
+60,Jubilee,Siitia-Tasi,RG,FR,2,6-2,302,71,Spanaway,Washington
+68,Tyler,Lawrence,RT,JR,0,6-5,306,86,Puyallup,Washington
+75,Ty'aun,Gates,RT,FR,0,6-5,295,70,Peoria,Arizona
+77,Tevin,Shaw,RT,SR,2,6-5,320,68,Houston,Texas
+10,Darren,Agu,LE,SR,2,6-6,252,88,London,England
+22,Jalen,Charles,LE,SO,2,6-3,245,73,Manvel,Texas
+99,Jack,Burzynski,LE,FR,2,6-4,225,67,Barrington,Illinois
+45,Brett,Karhu,RE,SR,2,6-1,226,89,Frisco,Texas
+36,Albert,Tuakalau,RE,JR,0,6-4,245,71,Redwood City,California
+19,Elijah,Brody,RE,JR,0,6-1,240,68,Albuquerque,New Mexico
+92,Brian,Booker,DT,SR,2,6-3,330,83,Mansfield,Texas
+15,Xavier,Slayton,DT,SR,2,6-2,255,78,Chicago,Illinois
+94,Jalen,McIver,DT,JR,0,6-3,278,75,Tuscaloosa,Alabama
+46,Jake,DeVos,DT,FR,2,6-2,255,70,Vale,Oregon
+98,Nick,Barber,DT,FR,0,6-3,280,67,San Antonio,Texas
+2,Mercury,Swaim,LOLB,SR,2,5-11,216,86,Bedford,Pennsylvania
+38,Jayden,Flaker,MLB,SR,2,6-2,235,78,Scarborough,Maine
+18,Clay,Martineau,MLB,SO,2,6-3,228,73,Oregon City,Oregon
+6,Jaxton,Eck,MLB,SR,0,6-1,228,72,Brookings,South Dakota
+33,Hayes,Baum,MLB,FR,0,5-11,222,67,Albuquerque,New Mexico
+41,Eli,Cronin,MLB,FR,0,6-0,216,67,Chandler,Arizona
+26,Thomas,Pettus,ROLB,FR,2,6-1,212,70,Albuquerque,New Mexico
+1,Jahmir,Torres,CB,SO,0,5-10,182,80,Los Angeles,California
+8,Ormanie,Arnold,CB,SR,2,5-8,178,78,Long Beach,California
+12,Drew,Speech,CB,SR,2,6-2,204,78,Hollister,California
+5,Frankie,Edwards III,CB,JR,0,5-10,178,77,Moreno Valley,California
+20,Kevin,Longstreet,CB,JR,2,5-8,185,72,Inglewood,California
+9,Eric,McClain,CB,JR,0,5-11,183,71,Lombard,Illinois
+24,Joshua,Barnes,CB,SO,2,5-9,185,69,Los Angeles,California
+0,Austin,Brawley,FS,SR,0,5-10,180,86,Massillon,Ohio
+16,Marco,Beltran Jr.,FS,FR,0,5-10,190,69,The Woodlands,Texas
+23,Nick,Wheeler,FS,FR,2,6-0,208,68,Dallas,Texas
+7,Tavian,Combs,SS,SR,2,6-2,198,86,Amarillo,Texas
+3,CJ,McBean,SS,SO,0,6-1,195,79,Long Beach,California
+28,Deriece,Brown,SS,FR,2,6-1,200,67,Buckeye,Arizona
+41,Nick,Romero,K,SO,0,5-8,172,73,Pembroke Pines,Florida
+31,Grant,Glasgow,K,SR,2,6-1,192,72,Lawrence,Kansas
+19,Michael,Kern,P,JR,0,6-4,195,76,Fort Lauderdale,Florida

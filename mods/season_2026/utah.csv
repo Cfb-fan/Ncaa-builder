@@ -1,0 +1,75 @@
+# Utah 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Daniel Bray, Larry Simmons, Ricky Johnson, Mana Carvalho, Elijah Reed
+# PR: Creed Whittemore, Mana Carvalho, Larry Simmons, Ricky Johnson, Elijah Reed
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,Devon,Dampier,QB,SR,0,5-11,210,94,Phoenix,Arizona
+15,Byrd,Ficklin,QB,SO,0,6-1,200,75,Muskogee,Oklahoma
+14,Brandon,Rose,QB,SR,2,6-2,212,72,Temecula,California
+1,Wayshawn,Parker,HB,JR,0,5-10,205,86,Richmond,California
+5,Daniel,Bray,HB,SO,0,5-10,180,80,Fort Worth,Texas
+26,LaMarcus,Bell,HB,FR,0,6-0,200,73,Portland,Oregon
+25,Steve,Chavez-Soto,HB,SO,0,6-0,205,72,Chino,California
+20,Mateaki,Helu,HB,FR,2,6-1,224,72,Tooele,Utah
+7,Braden,Pegan,WR,SR,2,6-3,210,88,San Juan Capistrano,California
+2,Creed,Whittemore,WR,JR,2,5-11,182,80,Gainesville,Florida
+12,Larry,Simmons,WR,SR,2,6-1,190,77,Moss Point,Mississippi
+11,Ricky,Johnson,WR,SO,2,6-2,185,77,Warner Robins,Georgia
+8,Mana,Carvalho,WR,SO,0,5-9,175,73,Laie,Hawaii
+0,Kyri,Shoels,WR,SR,2,6-0,182,73,Las Vegas,Nevada
+3,Nate,Johnson,WR,SR,2,6-1,200,70,Clovis,California
+18,Tobias,Merriweather,WR,SR,2,6-5,200,70,West Camas,Washington
+37,Peyton,Rice,WR,JR,2,5-10,180,70,Salt Lake City,Utah
+89,Noah,Bennee,TE,SR,2,6-4,240,85,Holladay,Utah
+10,Hunter,Andrews,TE,SO,2,6-3,230,77,Magnolia,Texas
+86,Will,Monney,TE,JR,2,6-4,230,72,Springville,Utah
+99,Semi,Taulanga,TE,FR,2,5-11,317,71,Santa Ana,California
+76,Zereoue,Williams,LT,SR,2,6-8,305,93,Phoenix,Arizona
+64,Reece,Parmenter,LT,SO,2,6-5,319,76,St. George,Utah
+54,Milz,Asiata,LT,FR,0,6-5,331,67,Melbourne Victoria,Australia
+75,Roger,Alderman,LG,JR,2,6-4,302,82,Sonora,California
+62,Solatoa,Moea'i,LG,SR,0,6-4,325,77,Laie,Hawaii
+79,Alex,Harrison,C,SR,2,6-5,309,83,Bountiful,Utah
+56,Isaiah,Kema,C,FR,2,6-3,312,75,Lubbock,Texas
+74,Keith,Olson,RG,SR,2,6-6,307,83,Napavine,Washington
+77,Nick,Hallock,RG,FR,2,6-4,275,75,South Jordan,Utah
+73,Cedric,Jefferson,RT,JR,2,6-5,300,82,Temecula,California
+67,Soren,Shinofield,RT,FR,2,6-6,304,75,Greenwood Village,Colorado
+72,Isaiah,Garcia,RT,SO,2,6-5,310,72,Magna,Utah
+15,Lance,Holtzclaw,LE,SR,2,6-3,245,82,Boston,Massachusetts
+93,Kash,Dillon,LE,SO,2,6-5,252,80,Draper,Utah
+48,Alex,Cloward,LE,SO,2,6-3,247,72,Salem,Utah
+8,Ethan,Day,RE,SR,2,6-4,250,84,Ripon,California
+40,Paul,Fitzgerald,RE,SR,2,6-4,256,76,Idaho Falls,Idaho
+16,PJ,Takitaki,RE,SO,0,6-3,223,71,Lehi,Utah
+90,Jireh,Moe,DT,SO,0,6-0,280,85,Westminster,California
+51,Karson,Kaufusi,DT,SO,0,6-6,305,80,Holladay,Utah
+45,Pupu,Sepulona,DT,SO,0,6-2,298,77,Kalihi,Hawaii
+97,Lucas,Samsula,DT,JR,2,6-4,306,76,Plano,Texas
+94,Mike,Tauteoli,DT,SO,2,6-4,300,72,Midvale,Utah
+98,Jamal,Wallace,DT,SR,2,6-3,313,72,Kansas City,Missouri
+10,Trey,Reynolds,LOLB,SR,0,6-1,231,86,Queen Creek,Arizona
+7,Johnathan,Hall,MLB,SR,0,6-1,226,86,Katy,Texas
+0,Cyrus,Polu,MLB,SO,0,6-1,225,83,St. George,Utah
+53,Brock,Fonoimoana,MLB,SO,0,6-1,200,71,Laie,Hawaii
+54,Tayson,Reid,MLB,SO,0,6-0,230,71,Spanish Fork,Utah
+83,Elijah,Elliss,ROLB,SO,2,6-2,225,85,Farmington,Utah
+23,Jackson,Bennee,CB,SO,2,6-2,190,90,Holladay,Utah
+9,Elijah,Davis,CB,SR,2,6-0,185,85,Winter Haven,Florida
+11,Elijah,Reed,CB,SR,2,6-3,200,83,Louisville,Kentucky
+5,James,Chenault Jr.,CB,JR,0,6-0,180,82,Orlando,Florida
+2,Rock,Caldwell,CB,SR,2,6-3,190,76,Ypsilanti,Michigan
+4,JC,Hart,CB,JR,2,6-2,202,76,Auburn,Alabama
+13,Nick,Brown,CB,SO,2,6-0,170,72,Cypress,Texas
+18,Earl,Parker,CB,JR,0,6-2,186,71,Fairbanks,Alaska
+19,Dylan,Waters,CB,FR,0,6-0,185,71,Missouri City,Texas
+1,Rabbit,Evans,FS,SR,2,6-1,205,90,Jacksonville,Florida
+21,Nate,Tilmon,FS,SO,0,6-1,196,74,Arlington,Texas
+24,Marcus,Wimberly,FS,FR,2,6-1,185,71,Bauxite,Arkansas
+6,Nate,Ritchie,SS,SR,0,6-2,207,84,Cedar Hills,Utah
+25,Manny,Fuller,SS,FR,2,6-0,190,74,El Paso,Texas
+12,Davis,Andrews,SS,FR,0,6-3,200,71,Highland,Utah
+17,Dillon,Curtis,K,SO,0,6-2,190,81,Murray,Utah
+88,Tanner,Cragun,K,JR,2,6-2,205,73,Frisco,Texas
+92,Orion,Phillips,P,JR,2,6-3,180,80,Sandringham,Australia

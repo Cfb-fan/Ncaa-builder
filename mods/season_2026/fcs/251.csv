@@ -1,0 +1,70 @@
+# Columbia 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Chase,Goodwin,QB,SR,0,6-2,223,67,Houston,Texas
+18,Xander,Menapace,QB,SR,0,6-5,209,59,Hamburg,Pennsylvania
+8,Caleb,Sanchez,QB,JR,0,6-4,215,59,Carson,California
+32,Griffin,Johnson,HB,SR,0,5-11,200,70,Marysville,Ohio
+21,Brody,McLaughlin,HB,FR,0,5-10,201,60,Kennett Square,Pennsylvania
+24,Michael,Walters,HB,SO,0,6-2,221,59,Brookfield,Connecticut
+22,Jahmir,Pitcher,HB,SO,0,5-11,190,59,Albany,New York
+37,George,Thanopoulos,HB,SR,0,6-0,175,58,Brooklyn,New York
+4,Bryce,Coleman,WR,FR,0,6-4,190,72,Los Angeles,California
+0,Hutch,Crow,WR,JR,0,6-1,192,70,Dallas,Texas
+13,Beckett,Robinson,WR,SO,0,6-1,186,64,Tahlequah,Oklahoma
+10,Gavin,Barth,WR,FR,0,6-4,183,60,Hanover,Massachusetts
+3,Caden,Butler,WR,SO,0,6-0,190,59,Olathe,Kansas
+85,Titus,Evans,WR,SR,0,6-2,200,59,Mansfield,Texas
+80,Colin,Cook,WR,SR,0,6-2,195,59,Nashville,Tennessee
+11,Braylon,Gardoni,WR,SR,0,5-11,187,59,Missouri City,Texas
+17,Christian,Carti,WR,SR,0,6-0,187,59,Franklin Lakes,New Jersey
+86,Braden,Dougherty,TE,SR,0,6-5,246,69,Dublin,Ohio
+84,Santiago,Hernandez,TE,SR,0,6-3,230,61,Burbank,California
+99,Will,Carstens,TE,JR,0,6-5,274,61,Fayetteville,North Carolina
+88,Casey,O'Sullivan,TE,JR,0,6-4,260,61,Madison,New Jersey
+42,Blaize,Cameron,TE,JR,0,6-4,232,61,Storthoaks,Canada
+89,Braden,James,TE,SO,0,6-5,250,60,Kansas City,Missouri
+71,Charlie,Slavik,LT,JR,0,6-7,302,66,Seattle,Washington
+61,Jace,Eveland,LT,SO,0,6-6,306,63,Redmond,Oregon
+51,Sean,Kimani,LG,SR,0,6-5,301,68,Duluth,Georgia
+57,Emanuel,Nazy,LG,JR,0,6-4,297,64,Hackensack,New Jersey
+65,Jaden,Hinton,C,SR,0,6-3,335,68,Easton,Massachusetts
+58,Benny,Sasso,C,JR,0,6-2,287,64,Wall,New Jersey
+70,Ahmari,Owens,RG,SR,0,6-5,288,67,Springfield,Massachusetts
+62,Dylan,Clifton,RG,SO,0,6-3,295,64,Austin,Texas
+75,Nik,Winzer,RT,SR,0,6-5,305,69,Matawan,New Jersey
+68,Nick,Purdy,RT,SO,0,6-5,300,62,Cape Coral,Florida
+91,Julius,Patton,LE,SO,0,6-4,260,66,San Diego,California
+9,Austin,Coronado,LE,SO,0,6-3,240,61,Glendora,California
+49,Keelan,Douhadji,LE,SR,0,6-2,244,60,Newnan,Georgia
+48,Bailey,Douhadji,LE,SR,0,6-4,185,60,Newnan,Georgia
+56,Jonah,Walker,RE,SO,0,6-6,255,67,Marked Tree,Arkansas
+54,Quinn,Herlihy,RE,SR,0,6-3,243,62,Worcester,Massachusetts
+93,Luke,Walker,RE,JR,0,6-3,250,61,Naples,Florida
+90,Myles,Jackson,RE,FR,0,6-4,235,60,Woodstock,Georgia
+0,Keller,Patterson,DT,JR,0,6-1,290,73,Keller,Texas
+97,Owen,Thomas,DT,SR,0,6-3,275,67,Centreville,Virginia
+55,Will,Matthew,DT,JR,0,6-3,308,62,Perris,California
+92,Richard,Bell Jr,DT,JR,0,6-5,296,61,Birmingham,Alabama
+52,Jalen,Campbell,DT,SR,0,6-4,317,60,Washington,District of Columbia
+11,Charlie,Newton,LOLB,SR,0,6-3,228,67,Chicago,Illinois
+45,Malachi,Mercer,LOLB,SR,0,6-1,234,60,Westfield,New Jersey
+18,AJ,George,MLB,SR,0,6-1,220,73,Ottawa Hills,Ohio
+2,Terell,Battle,MLB,SR,0,6-3,210,61,Lawrenceville,Georgia
+33,Liam,Donagher,MLB,JR,0,6-2,235,60,Grafton,Massachusetts
+31,Christian,Gonzalez,MLB,JR,0,6-1,212,60,Ramsey,New Jersey
+35,James,Fealy,MLB,JR,0,6-4,210,60,New York,New York
+19,Drew,Burmeister,ROLB,SO,0,6-2,223,65,Woodstock,Georgia
+44,Caleb,Ihegihu,ROLB,JR,0,6-3,244,60,Chevy Chase,Maryland
+12,MD,Awe,CB,SO,0,6-0,180,72,Dallas,Texas
+3,Carter,McCray,CB,JR,0,6-0,178,69,San Antonio,Texas
+8,Ethan,Fullerton,CB,SR,0,5-11,177,65,Thousand Oaks,California
+10,Austin,Baird,CB,FR,0,5-11,185,63,Katy,Texas
+6,Mason,Robinson,CB,JR,0,6-3,165,61,Kingsland,Georgia
+21,Qwincy,Amos,CB,SR,0,5-11,187,61,San Antonio,Texas
+17,Miron,Magee,CB,JR,0,5-10,161,60,New Orleans,Louisiana
+1,Jeremiah,Douglas,FS,JR,0,6-2,192,71,Baltimore,Maryland
+7,Caleb,Solomon,FS,JR,0,6-1,202,64,Miramar,Florida
+23,Galvin,Goss,SS,SO,0,5-11,187,67,Valley,Alabama
+29,Levi,Robins,SS,SR,0,5-10,189,63,Scottsdale,Arizona
+1,Hugo,Merry,K,SR,0,6-3,186,77,Frederick,Maryland
+28,Tommy,Sleeman,P,JR,0,6-2,231,70,Henderson,Nevada

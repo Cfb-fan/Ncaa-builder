@@ -1,0 +1,75 @@
+# North Dakota State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Mountain West teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jackson Williams, Chris Kiel, Isiah St. Romain, Logan Conklin, DJ Voltz
+# PR: Jackson Williams, Jeremiah Patterson, Isiah St. Romain, Chris Kiel, Logan Conklin
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Nathan,Hayes,QB,SR,2,6-3,228,82,West Chicago,Illinois
+0,Preston,Brown,QB,SO,0,6-1,215,70,Festus,Missouri
+10,Trey,Drake,QB,JR,2,6-3,213,67,Jamestown,New York
+7,DJ,Scott,HB,JR,2,5-11,215,77,Oviedo,Florida
+5,Myles,Mitchell,HB,FR,2,5-9,205,73,Chicago,Illinois
+32,Barry,Kpeenu,HB,SO,2,5-10,205,69,West Fargo,North Dakota
+4,Nyeoti,Punni,HB,SR,2,6-1,225,69,Lebanon,New Hampshire
+26,Brady,Wavrunek,HB,JR,2,5-11,213,67,Sioux City,Iowa
+18,Jackson,Williams,WR,JR,0,5-11,185,86,Omaha,Nebraska
+15,Mekhi,Collins,WR,SR,2,6-4,215,74,North Mankato,Minnesota
+17,Isiah,St. Romain,WR,SO,2,6-0,200,72,Williston,North Dakota
+21,Chris,Kiel,WR,FR,2,5-11,205,69,Mount Horeb,Wisconsin
+84,Logan,Conklin,WR,SO,2,6-4,205,68,Minot,North Dakota
+3,Jeremiah,Patterson,WR,SR,2,5-9,175,68,San Francisco,California
+11,Jordan,McCants,WR,SR,2,5-11,190,67,Birmingham,Alabama
+12,Myles,Ellis,WR,FR,0,5-9,160,67,Chicago,Illinois
+82,SJ,Green,WR,FR,2,5-10,185,67,Tampa,Florida
+81,Reis,Kessel,TE,SO,2,6-5,245,82,Fargo,North Dakota
+40,Kaden,Zenzen,TE,SR,2,6-4,250,68,Barnesville,Minnesota
+85,Jett,Zabel,TE,SO,2,6-3,235,67,Pierre,South Dakota
+44,Luke,Kokat,TE,SR,2,6-3,250,67,Sturtevant,Wisconsin
+76,Ryan,Babatz,LT,SO,0,6-5,315,76,Montrose,Minnesota
+71,Nate,Tastad,LT,SO,2,6-5,303,70,Rolette,North Dakota
+77,Austin,Schultz,LT,JR,2,6-4,305,67,Moorhead,Minnesota
+62,Griffin,Empey,LG,JR,2,6-3,302,86,Stoughton,Wisconsin
+72,Nate,Schneckloth,LG,JR,2,6-5,300,71,Eldridge,Iowa
+61,Gage,Schmidt,C,SO,2,6-3,300,86,North Mankato,Minnesota
+66,Jack,Liwienski,C,JR,2,6-3,297,71,Chanhassen,Minnesota
+68,Coy,Okeson,RG,SO,2,6-5,310,76,Minot,North Dakota
+75,Josh,Magin,RG,SR,2,6-6,308,72,Shakopee,Minnesota
+55,Kene,Anene,RT,SO,2,6-5,310,76,Cottage Grove,Minnesota
+78,Noah,Stommes,RT,SO,2,6-6,300,70,Richmond,Minnesota
+67,Earl,Brown,RT,FR,0,6-5,310,65,Pillager,Minnesota
+9,Kelton,McCaslin,LE,SR,2,6-5,250,86,St. Charles,Illinois
+93,Anthony,Okes,LE,JR,2,6-3,260,70,Great Falls,Montana
+48,Blake,Schiltz,LE,FR,2,6-2,250,67,Pine Island,Minnesota
+11,Matthew,Stenbroten,RE,SO,2,6-4,250,83,Lake Mills,Wisconsin
+0,Victor,Isele,RE,JR,2,6-2,260,70,Grand Island,Nebraska
+56,Allante,Burley,RE,SR,2,6-3,240,68,Lawrenceville,Georgia
+94,Logan,Larson,DT,SR,2,6-3,290,81,Woodbury,Minnesota
+8,Keenan,Wilson,DT,JR,2,6-1,290,80,Eagan,Minnesota
+99,Obald,Niyonkuru,DT,JR,2,5-11,290,70,Altoona,Iowa
+95,Zach,Vanderpool,DT,SO,2,6-5,285,69,Byron,Minnesota
+98,Jack,Hansen,DT,SO,2,6-3,282,68,Eagan,Minnesota
+25,Ray,James Jr.,LOLB,SO,2,6-2,240,82,Eden Prairie,Minnesota
+42,Alex,Elliott,LOLB,JR,2,6-2,220,70,Hutchinson,Minnesota
+1,Donovan,Woolen,MLB,JR,0,6-4,230,86,Frisco,Texas
+52,Keith,Williams,MLB,JR,0,6-1,240,70,Milwaukee,Wisconsin
+55,Oliver,Lucht,MLB,JR,2,6-1,228,69,Fargo,North Dakota
+44,Carter,Appl,MLB,FR,2,6-2,215,67,Menasha,Wisconsin
+38,Ben,Schepp,MLB,FR,2,6-1,210,67,Velva,North Dakota
+3,Gavin,Sell,ROLB,FR,2,6-2,230,82,Woodville,Wisconsin
+41,Peder,Haugo,ROLB,SO,2,6-1,230,69,Fargo,North Dakota
+16,Marion,Moore,CB,FR,2,5-11,190,86,Madison,Wisconsin
+34,Deron,Russell,CB,FR,0,6-1,180,74,Waseca,Minnesota
+12,DJ,Voltz,CB,SR,2,6-1,180,71,Saginaw,Michigan
+4,Najee,Nelson,CB,JR,2,5-11,197,70,Lakeville,Minnesota
+7,Chance,Tucker,CB,SR,2,6-0,190,68,Encino,California
+28,Kendrick,Carter,CB,FR,2,5-10,179,67,Dallas,Texas
+31,Q,Barnslater,CB,FR,0,6-0,170,67,Apple Valley,Minnesota
+29,Darius,Givance,FS,SR,2,6-2,215,76,Champlin,Minnesota
+20,Will,Steil,FS,SO,2,6-2,205,72,Cold Spring,Minnesota
+22,Hudson,Artz,FS,SR,2,6-0,205,68,Fairmont,Minnesota
+14,Taylen,Eady,SS,SO,2,6-0,205,78,Toano,Virginia
+6,Jaylin,Crumby,SS,JR,2,5-11,200,72,Tampa,Florida
+30,Jaylen,Archibald,SS,FR,2,6-1,205,70,Frisco,Texas
+37,Drew,Klein,K,SR,2,5-9,185,79,Hortonville,Wisconsin
+38,Jayden,Onuonga,K,FR,0,6-4,205,68,Forest Lake,Minnesota
+39,Aaron,Bickerton,P,SR,2,6-3,225,82,Stoke-on-Trent,England

@@ -1,0 +1,70 @@
+# Presbyterian 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+0,Landon,Sharpe,QB,SO,0,6-0,180,70,Lexington,South Carolina
+3,Max,Holtzclaw,QB,JR,0,6-0,170,61,Brentwood,Tennessee
+10,Jayden,Torres,QB,FR,0,6-2,200,56,Pompano Beach,Florida
+20,Jackson,Burleson,HB,SR,0,5-7,180,66,Sacramento,California
+5,Damion,Moate,HB,JR,0,5-11,198,64,Tifton,Georgia
+7,CJ,Johnson,HB,SR,0,5-10,180,56,Greenville,South Carolina
+23,Mason,White,HB,JR,0,6-0,224,56,Charleston,South Carolina
+21,Tony,O'Banner,HB,FR,0,6-0,217,55,Ridgeland,South Carolina
+2,Caleb,Johnson,WR,SR,0,6-1,175,66,Dayton,Ohio
+18,Brice,Johnson,WR,SR,0,5-7,180,65,Kansas City,Missouri
+14,Anton,Smith,WR,FR,0,5-7,165,62,Miami,Florida
+9,Deverious,Abercrombie,WR,SR,0,6-4,195,61,Greenville,South Carolina
+1,Jalen,Patrick,WR,SR,0,6-0,175,60,Hephzibah,Georgia
+11,Damari,Heller,WR,SR,0,6-2,200,58,Fort Lauderdale,Florida
+26,Eric,Nelson,WR,FR,0,5-10,170,57,Melbourne,Florida
+80,Ricky,Guillory,WR,SR,0,6-0,180,57,Monterey,California
+4,Jackson,Thompson,WR,SO,0,5-9,175,57,Douglasville,Georgia
+86,Ethan,Medley,TE,FR,0,6-4,215,62,Richmond,Virginia
+87,Sean,McNamara,TE,FR,0,6-2,220,59,Naples,Florida
+81,Darion,Griffin,TE,SO,0,6-5,230,58,Wellford,South Carolina
+89,Lucas,Barz,TE,SO,0,6-1,215,58,Fort Mill,South Carolina
+85,Noah,Zuniga,TE,FR,0,6-4,235,58,Lakeville,Minnesota
+78,Toby,Wang,LT,SR,0,6-5,317,66,Los Altos Hills,California
+74,Kaleb,Ferschke,LT,JR,0,6-5,293,62,Stuart,Florida
+75,Marcello,Coleman,LG,SR,0,6-4,295,65,Jacksonville,Florida
+77,Sebastian,Coppola,LG,JR,0,6-4,290,62,Essex Junction,Vermont
+55,Dru,McClough,C,SR,0,6-2,295,65,Conover,North Carolina
+54,Mike,Brennan,C,JR,0,6-2,295,62,Hollywood,Florida
+71,Mark,Bothers,RG,SR,0,6-3,285,65,Chapin,South Carolina
+59,Stephen,Brooks,RG,JR,0,6-3,305,63,Waynesville,North Carolina
+69,Ellington,Brooks-Lytle,RT,JR,0,6-4,310,64,Decatur,Georgia
+65,Joshua,Waymack,RT,SO,0,6-4,300,60,Flowery Branch,Georgia
+47,Luke,Armstrong,LE,SR,0,6-0,195,64,Sacramento,California
+40,Levi,Hoss,LE,FR,0,6-5,240,61,Davie,Florida
+15,Dandrevius,Dorsey,LE,SR,0,5-9,265,58,Cocoa,Florida
+16,Bryce,Stringer,RE,JR,0,6-2,225,66,Hollywood,Florida
+9,Langston,Cook,RE,JR,0,6-3,240,63,Martinez,California
+98,Jeremiah,Johnson,RE,FR,0,6-1,237,60,Lincolnton,Georgia
+48,Elijah,Adolphe,RE,FR,0,6-5,235,58,West Palm Beach,Florida
+93,Carson,Freese,DT,SR,0,6-4,275,64,Palm Bay,Florida
+97,Gerald,Danner,DT,SO,0,6-2,285,62,Maiden,North Carolina
+90,Cornell,English,DT,FR,0,6-1,300,58,Orlando,Florida
+91,Langston,Weatherspoon,DT,FR,0,6-2,285,57,Boynton Beach,Florida
+99,Elijah,Bell,DT,SO,0,6-0,285,57,Greenville,South Carolina
+3,Jalyn,Turner,LOLB,SR,0,6-0,205,65,Clearwater,Florida
+18,Hugh,Wilkinson,LOLB,JR,0,5-11,230,59,Lakeview,New York
+5,Andrew,Ruppe,MLB,SO,0,6-1,230,67,Gaffney,South Carolina
+36,Chris,Glover,MLB,FR,0,5-11,225,59,Orangeburg,South Carolina
+6,Malek,Horlback,MLB,SR,0,6-2,210,58,Summerville,South Carolina
+44,Teva,Loft,MLB,JR,0,6-3,230,58,Lahaina,Hawaii
+20,Ameer,Elghazaly,MLB,FR,0,6-0,190,58,Tampa,Florida
+31,Brock,Feinberg,ROLB,FR,0,6-2,235,61,Andover,Massachusetts
+25,Martez,Jones,ROLB,JR,0,6-1,230,59,Milwaukee,Wisconsin
+0,Noah,Taylor,CB,SR,0,5-9,165,74,Fresno,California
+21,Ryan,Largin,CB,JR,0,6-1,182,72,Murrells Inlet,South Carolina
+24,Tymaries,Durant,CB,FR,0,6-0,175,71,Sumter,South Carolina
+10,Nick,McGill,CB,SR,0,6-0,175,69,North Charleston,South Carolina
+8,Shyne,Johnson,CB,SR,0,5-11,185,66,Las Vegas,Nevada
+1,RJ,Pooler,CB,SO,0,6-2,165,63,Jacksonville,Florida
+2,JT,Patton,CB,SR,0,6-0,180,59,Gastonia,North Carolina
+14,Malachi,Gordon,CB,SR,0,5-9,180,59,Augusta,Georgia
+4,Debo,Hall,FS,JR,0,5-11,194,71,York,South Carolina
+13,Caleb,Makovsky,FS,JR,0,6-3,195,62,Coral Springs,Florida
+23,Jaylen,Dash,FS,FR,0,6-0,189,57,Orangeburg,South Carolina
+7,Braylon,Carstarphen,SS,JR,0,6-0,200,65,Dacula,Georgia
+38,Dyson,Davis,SS,FR,0,5-10,205,57,Abbeville,South Carolina
+32,Kade,Bailey,K,FR,0,5-10,205,66,Plantation,Florida
+27,Thatcher,Hutton,P,JR,0,6-3,170,68,Bristol,Tennessee

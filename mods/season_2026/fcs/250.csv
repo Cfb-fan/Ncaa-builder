@@ -1,0 +1,70 @@
+# Chicago State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Ashton,Pannell,QB,FR,0,6-3,190,62,Long Beach,California
+10,Jacob,Tiberi,QB,JR,0,6-2,220,63,Smyrna,Delaware
+5,Darion,Lee,QB,SO,0,6-0,223,54,Chicago,Illinois
+0,Tre',Hartwell,HB,JR,0,6-0,215,59,Nashville,Tennessee
+33,Calvin,Lee,HB,JR,0,5-9,180,57,Chicago,Illinois
+21,Chris,Edmonds,HB,JR,0,5-10,215,57,Toledo,Ohio
+28,Michael,Dabney Jr.,HB,SO,0,5-6,158,56,Richmond,Virginia
+26,Chayce,Burton,HB,FR,0,5-10,216,52,Louisville,Kentucky
+2,Kymari,Gray,WR,SR,0,6-2,195,66,Hampton,Virginia
+3,Develle,Barksdale,WR,JR,0,6-1,185,61,Sacramento,California
+7,Arshawn,Powell,WR,FR,0,5-10,160,61,Chicago,Illinois
+80,Keyontae,Gray,WR,FR,0,6-0,180,58,X,-
+12,Kaymen,Coleman,WR,JR,0,6-2,195,58,Chicago,Illinois
+17,Seth,Myers,WR,SR,0,6-0,180,57,Cincinnati,Ohio
+4,DeArmond,Mathews,WR,JR,0,5-10,170,55,Chicago,Illinois
+6,Mark,Harris,WR,SO,0,5-11,170,54,Rockford,Illinois
+88,Brandon,Taylor,WR,SR,0,5-11,198,54,Chicago,Illinois
+87,Jack,Roland,TE,JR,0,6-3,235,58,Omaha,Nebraska
+82,Markice,Allen,TE,JR,0,6-5,245,56,Chicago,Illinois
+19,Nathan,Gardner,TE,SO,0,6-6,250,56,Atlanta,Georgia
+89,Julian,Murdic,TE,FR,0,6-6,245,55,Nashville,Tennessee
+52,Anthony,Crawford,LT,JR,0,6-6,330,61,Union City,New Jersey
+74,Jalen,Cole,LT,JR,0,6-5,325,60,Glenwood,Illinois
+71,Denzel,Holder,LG,JR,0,6-5,345,61,Birmingham,Alabama
+73,Jonah,Bossette,LG,JR,0,6-3,310,60,Chicago,Illinois
+55,Keon,Daceus,C,JR,0,6-2,330,61,Fort Pierce,Florida
+56,Oswaldo,Jimenez,C,JR,0,6-3,265,60,Los Angeles,California
+58,Jalen,Wiltz,RG,JR,0,6-5,340,61,Snellville,Georgia
+60,Jorden,Fields,RG,JR,0,6-3,290,59,Pine Bluff,Arkansas
+51,Jourden,Hale-Frater,RT,SR,0,6-5,345,63,Cincinnati,Ohio
+78,Jaylen,Eberhardt,RT,JR,0,6-4,310,60,Cincinnati,Ohio
+44,Mark,Pullman,LE,JR,0,6-2,255,61,Santa Maria,California
+45,Kingston,Watson,LE,FR,0,6-3,238,56,Chicago,Illinois
+8,Levi,Walker,LE,JR,0,6-4,225,55,Junction City,Oregon
+91,Khalib,Robinson,RE,JR,0,6-5,265,64,Chicago,Illinois
+15,Gio,Divers,RE,SO,0,6-4,249,58,Mcdonough,Georgia
+94,Myles,Saulsberry,RE,SR,0,6-2,262,56,Memphis,Tennessee
+99,Caleb,Estrada,DT,FR,0,6-1,290,60,D'Iberville,Mississippi
+92,Anthony,Spivey,DT,SO,0,5-11,280,60,Chicago,Illinois
+97,Gabriel,Valeros,DT,JR,0,6-0,320,58,Stockton,California
+98,Samuel,Ikott-Tommey,DT,FR,0,6-5,350,57,Columbia,Maryland
+93,Demetris,Bolton,DT,JR,0,6-4,319,55,Stockton,California
+0,Armani,Itote,LOLB,SR,0,6-3,230,66,Mesquite,Texas
+9,Dejuan,Harris,LOLB,JR,0,6-4,215,58,Cincinnati,Ohio
+17,Adrian,Bowers,MLB,SR,0,6-2,215,67,Columbus,Ohio
+11,Michael,Johnson,MLB,SO,0,6-1,205,59,Windsor,Canada
+46,Oluwamayowa,Ibuoye,MLB,FR,0,6-1,215,55,X,-
+32,Daequan,Jeffes,MLB,FR,0,5-11,205,55,Boston,Massachusetts
+53,Noel,Estrada,MLB,SO,0,6-1,225,55,X,-
+22,Lesroy,Tittle,ROLB,FR,0,6-4,235,61,Aurora,Illinois
+36,Jalen,Arnold,ROLB,FR,0,6-0,225,55,Hammond,Indiana
+2,Tareq,Council,CB,SO,0,6-4,195,68,Camden,New Jersey
+34,Tehron,Spencer,CB,JR,0,6-1,187,68,Columbus,Ohio
+26,Marlon,Ayers Jr.,CB,SR,0,6-0,190,56,Atlanta,Georgia
+25,Jyran,Evans,CB,FR,0,6-4,200,56,Norfolk,Virginia
+29,Ethan,Ridley,CB,FR,0,6-3,185,55,Trussville,Alabama
+31,Menyelek,Pilgrim,CB,FR,0,6-1,183,55,Washington,District of Columbia
+39,Nicky,Holloway,CB,FR,0,6-1,170,54,Rockville,Maryland
+14,Jayden,Earley,FS,JR,0,6-2,200,66,Hampton,Virginia
+5,Breylon,Wyatt,FS,JR,0,5-10,190,64,Houston,Texas
+13,Aquarius,Winston,FS,SR,0,6-1,197,59,Southaven,Mississippi
+24,Brooks,Dupree,FS,FR,0,5-11,190,58,Folsom,California
+20,DeShaun,Malone,SS,JR,0,5-11,190,66,Lancaster,California
+27,Ty,Murrell,SS,JR,0,5-10,185,60,Toledo,Ohio
+23,Jah'Quii,Roberts,SS,JR,0,5-9,185,58,Douglasville,Georgia
+1,Antone,Monroe,SS,SR,0,6-4,195,56,Oakland,California
+43,Donovan,Blair,K,FR,0,5-10,160,66,O'Fallon,Illinois
+48,Jordan,Zimmerman,P,JR,0,5-10,185,62,Acworth,Georgia

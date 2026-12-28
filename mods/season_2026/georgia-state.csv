@@ -1,0 +1,75 @@
+# Georgia State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Qwantavius Wiggins, Kyle Washington, Derrick Avery Jr., Jamari Miller, Tre Mittman
+# PR: DJ Riles, Kyle Washington, Derrick Avery Jr., Jamari Miller, Tre Mittman
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Cameran,Brown,QB,SR,2,6-2,230,78,Byron,Georgia
+2,Ayden,Pereira,QB,SR,2,5-11,205,76,Auburn,New Hampshire
+15,Gavin,Nuckolls,QB,FR,0,5-11,170,65,Tunnel Hill,Georgia
+24,Qwantavius,Wiggins,HB,FR,0,5-11,200,81,Fairburn,Georgia
+5,Lanear,McCrary Jr.,HB,JR,2,5-10,200,76,Rockmart,Georgia
+0,Dennis,Murray Jr.,HB,SO,2,5-9,170,73,Daytona Beach,Florida
+28,Savion,Hart,HB,SO,2,5-9,190,66,Minneapolis,Minnesota
+25,Tayo,Ashadele,HB,FR,2,5-10,210,66,Sugar Hill,Georgia
+83,Rodshaun,Dorsey,WR,JR,2,6-5,210,83,Andrews,South Carolina
+10,DJ,Riles,WR,SR,2,5-11,200,72,Columbus,Georgia
+4,Kyle,Washington,WR,SO,0,5-8,175,70,Hollywood,Florida
+13,Derrick,Avery Jr.,WR,SO,0,6-0,195,69,Alpharetta,Georgia
+19,Jamari,Miller,WR,FR,2,5-9,155,66,Opelika,Alabama
+86,Keron,Milton,WR,SO,2,5-11,165,66,Warner Robins,Georgia
+89,Amari,Powell,WR,SO,2,6-4,200,66,Cairo,Georgia
+80,Ahmed,Souare,WR,FR,2,6-3,205,66,Loganville,Georgia
+38,Khalil,Quinn,WR,FR,2,5-9,180,66,Warner Robins,Georgia
+85,Grant,Hollier,TE,SO,0,6-3,225,74,Woodstock,Georgia
+81,Avion,McBride,TE,SR,2,6-5,245,71,Florence,South Carolina
+11,Matt,Buron,TE,SR,2,6-5,260,67,Bridgewater,Massachusetts
+6,Wesley,Campbell VI,TE,SR,2,6-4,230,65,Fairburn,Georgia
+71,Aidan,Andrews,LT,FR,2,6-3,295,74,Griffin,Georgia
+77,James,Wilson,LT,JR,0,6-6,300,69,Oklahoma City,Oklahoma
+76,Jordan,Brown,LT,SR,2,6-4,330,69,Long Beach,California
+56,Deandre,Duffus,LG,JR,2,6-4,330,76,Hollywood,Florida
+73,Deylin,Hasert,LG,SR,2,6-4,305,70,Marshall,Minnesota
+54,Tyhler,Williams,C,SR,2,6-2,315,76,Alpharetta,Georgia
+53,Malik,Jackson,C,SO,2,6-2,300,69,Atlanta,Georgia
+55,Gage,Stanaland,RG,JR,2,6-3,310,81,Tuscola,Texas
+68,Peter,Diaz,RG,JR,0,6-3,320,69,Easton,Pennsylvania
+74,Pherleski,Martin,RT,FR,2,6-4,320,74,Snellville,Georgia
+75,Marcus,Mascoll,RT,SO,2,6-5,310,69,Snellville,Georgia
+70,Matthew,Grow,RT,FR,0,6-6,305,66,Buford,Georgia
+1,Jabriel,Rhodes-Nelson,LE,SR,0,6-4,270,86,Philadelphia,Pennsylvania
+95,Richard,Kramer,LE,JR,0,6-3,250,70,Port St. Lucie,Florida
+58,Kelze,Howard,LE,JR,2,6-3,260,69,Las Vegas,Nevada
+4,Xavier,Esqillion,RE,SR,0,6-1,250,85,Charlotte,North Carolina
+45,Kelan,Butler,RE,SO,0,6-3,240,74,Jefferson,Georgia
+43,Zion,Lawson,RE,FR,2,6-2,240,66,Atlanta,Georgia
+52,Alex,Mullings,DT,SO,0,6-1,285,75,Demopolis,Alabama
+92,AJ,Vaughns,DT,SR,2,6-5,315,75,Memphis,Tennessee
+99,Mandjou,Berte,DT,SR,0,6-2,310,75,Snellville,Georgia
+0,Jonah,Reeder,DT,JR,2,6-2,310,70,Moreno Valley,California
+90,Zamar,McGee,DT,FR,0,6-2,305,66,Columbus,Georgia
+34,Jaydon,Hood,LOLB,SR,2,6-0,220,77,Fort Lauderdale,Florida
+46,Sean,Ademokun,LOLB,FR,2,6-1,225,66,Lawrenceville,Georgia
+20,Coby,Owens,MLB,JR,0,6-0,215,79,Saltillo,Mississippi
+28,Jaden,Kelly,MLB,SR,2,6-0,215,70,Dallas,Texas
+30,Ryan,Green,MLB,SR,2,5-10,225,66,Athens,Georgia
+33,Zachary,Davis,MLB,FR,2,6-0,230,66,Homestead,Florida
+27,Tyler,Moore,MLB,FR,2,6-0,230,66,Opelika,Alabama
+9,Eric,Butler Jr.,ROLB,JR,0,6-1,230,68,Olathe,Kansas
+47,Chandler,Covington,ROLB,SO,0,6-3,210,65,Loganville,Georgia
+32,Tyson,McCrary,CB,SO,0,6-0,180,85,Marietta,Georgia
+11,Toby,Bolton,CB,SR,0,5-10,185,74,Athens,Georgia
+15,Tre,Mittman,CB,JR,0,6-1,205,74,Durham,North Carolina
+3,Demonte,Gaston,CB,SR,2,6-2,210,69,Pensacola,Florida
+7,Deuce,Walker,CB,JR,0,5-10,190,68,Salisbury,North Carolina
+12,Darius,Johnson Jr.,CB,SR,2,5-10,180,68,Watkinsville,Georgia
+24,Malique,Harrell,CB,FR,0,5-11,170,67,St. Petersburg,Florida
+13,Donovan,Faria,FS,SO,0,6-0,190,77,Land O' Lakes,Florida
+16,Keenan,Nelson,FS,SR,2,6-0,200,69,Philadelphia,Pennsylvania
+38,Christon,Jones,FS,FR,2,5-10,185,66,Lawrenceville,Georgia
+8,Deuce,Lee,SS,SR,0,5-11,195,75,Silver Spring,Maryland
+17,Joseph,Holt,SS,FR,2,6-2,190,67,Birmingham,Alabama
+26,Jacorey,Walker,SS,JR,2,5-9,165,66,Riverdale,Georgia
+39,Samer,Layous,K,SO,0,5-7,155,76,Alpharetta,Georgia
+26,Balint,Vorosmarty,K,FR,0,5-8,185,68,Roswell,Georgia
+14,Christian,Teeter,P,SR,2,6-7,220,73,Columbia,South Carolina

@@ -1,0 +1,75 @@
+# Georgia Southern 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Kam Mikell, Jamarian Samuel, Taeo Todd, Andre Greene Jr., Jeremiah Ware
+# PR: Josh Dallas, Andre Greene Jr., Jeremiah Ware, Ashton Hollins, Jayden Jackson
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Max,Johnson,QB,SR,2,6-5,220,88,Athens,Georgia
+14,Turner,Helton,QB,SR,2,6-2,175,71,Palos Verdes Estates,California
+9,Weston,Bryan,QB,SO,0,6-3,245,68,Leesburg,Georgia
+6,David,Mbadinga,HB,SR,0,5-7,190,77,Atlanta,Georgia
+27,Tyrese,Woodgett,HB,SO,0,5-10,190,73,Douglas,Georgia
+35,Taeo,Todd,HB,SO,2,5-8,195,72,West Point,Georgia
+16,Jamarian,Samuel,HB,SR,2,5-9,205,69,Ocala,Florida
+1,Terrance,Gibbs,HB,SR,2,6-0,210,69,Winter Park,Florida
+20,Ty,Cummings,HB,FR,0,5-8,185,68,Dublin,Georgia
+5,Alex,Taylor,WR,SO,2,6-2,200,86,Greensboro,North Carolina
+19,Josh,Dallas,WR,SR,2,6-1,210,81,Sharpsburg,Georgia
+4,Andre,Greene Jr.,WR,SR,2,6-2,205,74,North Chesterfield,Virginia
+18,Jeremiah,Ware,WR,FR,2,5-10,190,74,Gainesville,Georgia
+2,Ashton,Hollins,WR,SR,2,6-5,200,70,Mobile,Alabama
+15,Taylor,Bradshaw,WR,JR,2,6-0,185,69,Jacksonville,Florida
+21,Zay,Hilliard,WR,FR,0,6-3,210,69,Jacksonville,Florida
+12,Cam,King,WR,SO,2,6-0,200,69,Ocala,Florida
+23,Kam,Mikell,WR,SO,2,6-2,195,67,Statesboro,Georgia
+87,River,Helms,TE,SR,2,6-4,230,84,Lester,Alabama
+84,JP,Mikhael,TE,JR,2,6-3,235,69,Niceville,Florida
+82,Jackson,Long,TE,SR,2,6-4,230,68,Hendersonville,Tennessee
+83,Jack,Berquist,TE,FR,0,6-3,220,68,Ponte Vedra Beach,Florida
+64,Caelan,Williams,LT,SR,2,6-7,305,78,Dublin,Georgia
+51,Matthew,Williams,LT,JR,2,6-3,315,72,Appling,Georgia
+63,Colin,Alexander,LT,SO,2,6-4,305,66,Stockbridge,Georgia
+76,Brandon,Stoner,LG,FR,2,6-3,325,83,Louisville,Kentucky
+75,Kingtriton,Samuela,LG,SO,2,6-2,300,71,Mableton,Georgia
+53,Ty,Furnish,C,SR,2,6-3,295,86,Woodstock,Georgia
+65,Cole,Norred,C,SO,0,6-3,290,66,Bremen,Georgia
+55,Ethan,Williams,RG,JR,2,6-2,295,78,Palatka,Florida
+56,Mo,Clipper Jr.,RG,SR,2,6-4,320,73,Alpharetta,Georgia
+50,Jaylen,Slaughter,RT,SO,2,6-3,260,77,Atlanta,Georgia
+72,Josh,Raymond,RT,SO,2,6-4,295,71,Orlando,Florida
+70,Jalen,Burgess,RT,SO,2,6-1,290,66,Valdosta,Georgia
+4,Anthony,Bynum,LE,JR,2,6-3,255,89,Covington,Georgia
+11,Kebba,Secka,LE,JR,2,6-3,260,71,Lithia Springs,Georgia
+44,Nigel,Eldridge Jr.,LE,FR,2,6-2,260,69,Jacksonville,Florida
+9,Festus,Davies,RE,SR,2,6-2,235,86,Lawrenceville,Georgia
+18,MJ,Stroud,RE,SR,2,6-2,245,84,Covington,Georgia
+98,Uche,Iloh,RE,SO,2,6-5,265,74,Fayetteville,Georgia
+34,JaMari,Whitehead,RE,JR,2,6-2,235,71,Jacksonville,Florida
+97,Eli,Anders,DT,SO,2,6-3,260,80,Cornelius,North Carolina
+90,O'Marion,Brown,DT,JR,0,6-2,290,77,Woodbury,Georgia
+94,Elijah,Fears,DT,SO,0,6-2,305,76,Atlantic City,New Jersey
+57,Latrell,Bullard,DT,SR,2,6-1,350,72,Smyrna,Georgia
+93,Caleb,Moore,DT,JR,0,6-2,300,68,Hattiesburg,Mississippi
+1,Brandon,Tyson,LOLB,SR,2,6-1,220,84,Whiteville,North Carolina
+43,Ethan,Johnson,LOLB,FR,2,6-3,220,72,Decatur,Georgia
+5,Diego,Aviles,MLB,JR,2,6-1,230,77,Manassas,Virginia
+14,Rashon,Myles Jr.,MLB,SR,2,6-1,225,72,Brownsburg,Indiana
+30,CJ,Allen Jr.,MLB,SO,2,5-10,220,70,Jacksonville,Florida
+19,Holden,Trice,MLB,JR,2,5-10,210,68,Kennesaw,Georgia
+41,Brandon,Alford,MLB,JR,2,5-11,205,67,Forsyth,Georgia
+10,Jacob,Hammonds,ROLB,SR,2,6-2,195,72,Griffin,Georgia
+31,Chance,Gamble,CB,SR,2,6-2,185,85,Fitzgerald,Georgia
+22,Chace,Calicut,CB,FR,0,6-3,195,81,Houston,Texas
+17,Jayden,Jackson,CB,FR,0,6-0,180,75,Fort White,Florida
+7,Noah,Mangham,CB,SR,2,5-11,195,72,Frisco,Texas
+21,Carlo,Thompson,CB,SR,2,6-0,180,72,Richmond,Virginia
+13,Aidan,McCowan,CB,SR,2,5-11,170,69,Frisco,Texas
+26,Dariyon,Gordon,CB,FR,0,6-1,170,68,Apopka,Florida
+2,Aaron,Sears,FS,SR,2,5-10,180,78,Tyler,Texas
+32,Jaylen,Bentley,FS,SO,2,6-0,175,70,Valdosta,Georgia
+6,Jakyri,Jones,SS,SR,0,5-10,195,80,Monroe,Georgia
+12,Tracy,Hill Jr.,SS,SR,2,6-2,195,74,Athens,Georgia
+29,Devin,Collier,SS,SO,2,5-10,180,67,Albany,Georgia
+95,Tripp,Bryant,K,SO,0,5-9,180,82,Lexington,South Carolina
+99,Donal,Dempsey,K,FR,2,6-0,195,70,Dunboyne,Ireland
+25,Alex,Smith,P,SR,0,6-6,230,76,Melbourne Victoria,Australia

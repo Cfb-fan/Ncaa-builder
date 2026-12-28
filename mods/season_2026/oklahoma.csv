@@ -1,0 +1,75 @@
+# Oklahoma 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Isaiah Sategna III, Lloyd Avant, Parker Livingstone, Mackenzie Alleyne, Jacob Jordan
+# PR: Isaiah Sategna III, Jacob Jordan, Parker Livingstone, Mackenzie Alleyne, Jeremiah Newcombe
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,John,Mateer,QB,SR,2,6-1,224,83,Little Elm,Texas
+16,Whitt,Newbauer,QB,JR,0,6-6,240,75,Raleigh,North Carolina
+8,Bowe,Bentley,QB,FR,0,6-1,203,72,Celina,Texas
+9,Lloyd,Avant,HB,JR,0,5-10,215,82,Humble,Texas
+6,Tory,Blaylock,HB,SO,0,5-11,212,75,Humble,Texas
+20,Jonathan,Hatton Jr.,HB,FR,0,6-1,235,74,Cibolo,Texas
+21,Xavier,Robinson,HB,JR,0,6-0,232,72,Yukon,Oklahoma
+25,Andy,Bass,HB,SO,2,5-11,211,71,Oklahoma City,Oklahoma
+1,Isaiah,Sategna III,WR,SR,2,5-10,185,93,Fayetteville,Arkansas
+0,Manny,Choice,WR,SO,0,6-4,211,77,Lancaster,Texas
+3,Parker,Livingstone,WR,SO,2,6-3,202,77,Lucas,Texas
+17,Mackenzie,Alleyne,WR,SO,2,5-11,184,73,Tustin,California
+7,Jacob,Jordan,WR,JR,0,5-9,186,73,Southlake,Texas
+14,Elijah,Thomas,WR,SO,0,6-1,198,73,Checotah,Oklahoma
+82,Ivan,Carreon,WR,JR,0,6-6,238,72,Odessa,Texas
+11,Trell,Harris,WR,SR,2,6-0,203,72,La Grange,Illinois
+5,Jer'Michael,Carter,WR,JR,2,6-2,209,70,Kentwood,Louisiana
+81,Rocky,Beers,TE,SR,2,6-5,240,93,Littleton,Colorado
+89,Hayden,Hansen,TE,SR,2,6-8,266,73,Weatherford,Texas
+88,Jack,Van Dorselaer,TE,SO,0,6-4,253,72,Southlake,Texas
+44,John,Locke Jr.,TE,SR,2,6-4,250,70,San Antonio,Texas
+56,Michael,Fasusi,LT,SO,0,6-5,319,85,Omuo-Ekiti,Nigeria
+76,E'Marion,Harris,LT,SR,2,6-6,318,70,Little Rock,Arkansas
+72,Fred,Hinton,LT,JR,0,6-4,313,70,Miami,Florida
+52,Noah,Best,LG,FR,0,6-4,319,88,Midlothian,Texas
+55,Eddy,Pierre-Louis,LG,SO,2,6-3,318,75,Tampa,Florida
+69,Jake,Maikkula,C,SR,2,6-6,309,82,Sedalia,Colorado
+60,Caleb,Nitta,C,JR,2,6-2,302,76,Leesburg,Virginia
+77,Heath,Ozaeta,RG,JR,2,6-5,315,82,Snoqualmie,Washington
+71,Peyton,Joseph,RG,SO,0,6-4,331,75,Fort Valley,Georgia
+70,Ryan,Fodje,RT,SO,0,6-5,321,81,Cypress,Texas
+73,Deacon,Schmitt,RT,FR,0,6-5,320,73,Windsor,Colorado
+61,Kenneth,Wermy,RT,JR,2,6-4,312,69,Cache,Oklahoma
+44,Taylor,Wein,LE,JR,2,6-4,265,81,Brentwood,Tennessee
+98,Jake,Kreul,LE,FR,0,6-3,246,76,Bradenton,Florida
+42,Wyatt,Gilmore,LE,SO,2,6-4,259,72,Rogers,Minnesota
+16,Danny,Okoye,RE,SO,2,6-3,257,80,Tulsa,Oklahoma
+34,Adepoju,Adebawore,RE,SR,0,6-4,265,80,Kansas City,Missouri
+94,Kenny,Ozowalu,RE,SO,2,6-3,277,71,San Antonio,Texas
+0,David,Stone,DT,JR,0,6-3,315,90,Del City,Oklahoma
+65,Jayden,Jackson,DT,JR,0,6-2,306,81,Indianapolis,Indiana
+55,Danny,Saili,DT,SR,2,6-1,280,76,Topeka,Kansas
+8,Bishop,Thomas,DT,SR,2,6-1,297,76,New Orleans,Louisiana
+90,Trent,Wilson,DT,FR,2,6-3,305,73,Washington,District of Columbia
+10,Kip,Lewis,LOLB,SR,2,6-1,230,86,Carthage,Texas
+15,Beau,Jandreau,LOLB,FR,0,6-0,220,70,Chandler,Arizona
+38,Owen,Heinecke,MLB,SR,2,6-1,230,89,Tulsa,Oklahoma
+47,James,Nesta,MLB,SO,2,6-3,230,74,Huntersville,North Carolina
+30,Dane,Bathurst,MLB,FR,0,6-4,231,72,Carmel,Indiana
+51,Jaydon,Southard,MLB,SR,2,6-0,220,70,Wichita Falls,Texas
+28,Marcus,James,MLB,FR,2,6-3,234,69,Oklahoma City,Oklahoma
+18,Cole,Sullivan,ROLB,SO,2,6-4,231,74,Pittsburgh,Pennsylvania
+4,Courtland,Guillory,CB,SO,0,6-0,190,85,Houston,Texas
+23,Eli,Bowen,CB,JR,0,5-9,189,81,Corinth,Texas
+21,Jeremiah,Newcombe,CB,SO,2,5-9,203,79,Gilbert,Arizona
+14,Trystan,Haynes,CB,FR,2,6-2,188,76,Midwest City,Oklahoma
+24,Jacobe,Johnson,CB,SR,0,6-2,205,75,Mustang,Oklahoma
+35,D'Yoni,Hill,CB,SR,2,5-11,168,72,Gainesville,Florida
+9,Dakoda,Fields,CB,SO,2,6-1,203,71,Gardena,California
+25,Michael,Boganowski,FS,JR,0,6-2,214,81,Junction City,Kansas
+3,Reggie,Powers III,FS,JR,0,6-0,214,80,Centerville,Ohio
+2,Omarion,Robinson,FS,SO,0,5-11,212,79,Little Rock,Arkansas
+5,Markel,Ford,FS,FR,0,6-1,204,72,Mesquite,Texas
+22,Peyton,Bowen,SS,SR,0,6-0,204,87,Corinth,Texas
+13,Niko,Jandreau,SS,FR,0,6-0,199,72,Chandler,Arizona
+33,Lebron,Bauer,SS,FR,0,6-0,184,71,Allen,Texas
+29,Tate,Sandell,K,SR,2,5-9,180,80,Port Neches,Texas
+35,Liam,Evans,K,SO,2,5-7,177,73,Moore,Oklahoma
+87,Jacob,Ulrich,P,JR,2,6-5,208,80,Dacula,Georgia

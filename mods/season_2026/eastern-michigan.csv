@@ -1,0 +1,75 @@
+# Eastern Michigan 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-MAC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Nick Devereaux, Juan Salas, Antonio Floyd, Kozy Isaac, Caleb Dobbs
+# PR: Harold Mack, Nick Devereaux, Antonio Floyd, Kozy Isaac, Caleb Dobbs
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Noah,Kim,QB,SR,2,6-2,186,70,Centreville,Virginia
+10,Brogan,McCaughey,QB,SR,2,6-1,212,67,Cincinnati,Ohio
+19,Bryce,Button,QB,FR,2,6-2,207,67,Bowling Green,Kentucky
+15,Amareon,Blue,HB,FR,2,5-6,195,80,Dallas,North Carolina
+28,Braydon,Bennett,HB,SR,2,6-2,215,69,Greenville,South Carolina
+24,Joey,Mattord,HB,JR,2,6-0,192,69,Hartland,Michigan
+22,Decorie,Johnson,HB,FR,0,6-1,218,65,Orlando,Florida
+21,Malachi,James,HB,SO,2,5-11,202,65,Willingboro,New Jersey
+26,Nazir,Jones-Davis,HB,FR,0,6-0,214,65,Philadelphia,Pennsylvania
+27,XaVior,Tyus,HB,JR,2,5-9,195,65,Portage,Michigan
+5,Harold,Mack,WR,SO,0,5-10,175,80,Fort Wayne,Indiana
+3,Benson,Prosper,WR,SR,2,5-10,186,70,Hollywood,Florida
+2,Nick,Devereaux,WR,SR,2,6-1,190,69,Troy,Michigan
+11,Antonio,Floyd,WR,SO,2,6-2,182,65,Atlanta,Georgia
+85,Kozy,Isaac,WR,FR,2,5-11,178,65,Tampa,Florida
+89,Carl,Jean-Bart,WR,FR,0,5-11,180,65,Lake Alfred,Florida
+84,JT,Beasley,WR,JR,0,6-3,198,65,Saltillo,Mississippi
+80,Shawn,Fishwick,WR,FR,0,6-1,190,65,Cedarville,Ohio
+18,Mekhi,Fox,WR,SR,2,6-1,194,65,Pasadena,California
+9,Joshua,Long,TE,JR,0,6-5,242,86,Los Angeles,California
+88,Tanner,Lemaster,TE,JR,2,6-6,245,66,Washington Court House,Ohio
+14,Armaad,Sharp,TE,FR,0,6-2,235,65,East St. Louis,Illinois
+16,Jackson,Holt,TE,SR,2,6-5,248,65,Oakdale,California
+71,Tyler,Brumfield,LT,SR,2,6-6,305,74,Salem,Utah
+70,Samuel,Adjin,LT,FR,0,6-3,292,65,La Pocatiere Quebec,Canada
+79,Jackson,Higgins,LT,FR,0,6-2,283,65,Port Huron,Michigan
+55,Guzzy,Kayed,LG,JR,2,6-3,316,74,Novi,Michigan
+50,Kevin,Wojciechowski,LG,SO,2,6-4,307,67,Oak Creek,Wisconsin
+65,Nicholas,Gallegos,C,SR,2,6-3,294,74,Naperville,Illinois
+52,Richardo,Wourman,C,SO,2,6-2,300,67,Livonia,Michigan
+78,Dennis,Strey Jr.,RG,SR,2,6-7,312,74,Paw Paw,Michigan
+72,Cole,Dellinger,RG,JR,2,6-2,295,68,Clarkston,Michigan
+68,Tyler,McMillan,RT,SR,2,6-5,325,74,Detroit,Michigan
+74,Carter,Miculka,RT,FR,0,6-5,280,65,Corunna,Michigan
+75,Elijha,Payne,RT,JR,2,6-6,315,65,Las Vegas,Nevada
+33,Carter,Evans,LE,SR,2,6-4,264,73,Crystal Lake,Illinois
+90,Hector,Gonzalez,LE,SO,0,6-5,245,66,Monterrey,Mexico
+43,Marvell,Eggleston,LE,SO,2,6-5,225,65,Detroit,Michigan
+54,Quincy,Byas,RE,SO,0,6-1,230,80,St. Louis,Missouri
+88,Ronn,Hardin,RE,SR,0,6-3,220,73,Cleveland,Ohio
+85,Jefferson,Adam,RE,SR,2,6-2,260,65,Ypsilanti,Michigan
+58,Peyton,Christian,DT,SR,0,5-11,300,73,Kilgore,Texas
+5,Makhi,Gilbert,DT,SR,2,6-3,282,73,Phenix City,Alabama
+98,Joseph,Oluwayemi,DT,SR,0,6-1,310,68,Dallas,Texas
+99,Warren,Tayou,DT,SR,2,6-1,290,68,Inglewood,California
+56,RJ,Alphonse,DT,FR,0,6-2,237,65,Lake Worth,Florida
+11,Zach,Mowchan,LOLB,SR,2,6-2,224,76,Dillsburg,Pennsylvania
+51,Elgin,McDuffey,MLB,JR,0,6-0,232,74,Jackson,Mississippi
+57,Aaron,Kearse,MLB,FR,0,5-11,213,65,Americus,Georgia
+42,Jonah,Flowers,MLB,JR,0,5-11,213,65,Surprise,Arizona
+45,Kadin,Bailey,MLB,SR,2,6-2,230,65,Jefferson,Georgia
+26,Solomon,Bell,MLB,SR,2,5-9,200,65,Pontiac,Michigan
+40,Bryce,Eliuk,ROLB,JR,2,6-1,222,70,Linden,Michigan
+6,Bryce,Llewellyn,CB,SR,2,5-11,207,86,Indianapolis,Indiana
+25,Rayquan,Adkins,CB,JR,2,5-11,178,73,Miami,Florida
+17,Caleb,Dobbs,CB,JR,2,6-0,162,73,Cocoa,Florida
+29,Donmiel,Rogers,CB,SO,0,5-10,175,72,Cincinnati,Ohio
+7,Jordan,Toney,CB,JR,2,6-4,195,67,Decatur,Georgia
+20,Ray,Hester,CB,SO,2,5-11,190,66,Detroit,Michigan
+18,Dior,Boyd,CB,SR,2,5-10,167,65,Wilmington,Delaware
+4,Juan,Salas,FS,SR,2,5-8,181,74,Eastvale,California
+10,Tylan,Boykin,FS,FR,2,6-1,176,71,Akron,Ohio
+13,Jason,Marshall,FS,SR,2,6-3,201,71,Trenton,Michigan
+9,Davion,Williams,SS,SR,2,5-11,183,73,Frostproof,Florida
+30,Horace,Glenn III,SS,FR,0,5-11,165,65,Boynton Beach,Florida
+23,Eli,Lovett,SS,SO,2,6-0,198,65,Huber Heights,Ohio
+46,Rudy,Kessinger,K,SO,2,6-2,185,74,Columbus,Ohio
+37,Nathan,Dibert,K,SR,2,5-10,216,68,Hartland,Michigan
+39,Daniel,Hull,P,JR,2,5-9,193,78,Columbia,Missouri

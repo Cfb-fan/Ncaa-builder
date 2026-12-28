@@ -1,0 +1,70 @@
+# Southern 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Christian,Johnson,QB,JR,0,6-0,206,77,Montgomery,Alabama
+9,Wyatt,McCauley,QB,SO,0,6-2,190,60,Compton,California
+15,Ashton,Strother,QB,SR,0,6-3,225,61,Memphis,Tennessee
+6,Trey,Holly,HB,JR,0,5-7,192,79,Farmerville,Louisiana
+7,Mike,Franklin,HB,SR,0,6-2,225,68,Daphne,Alabama
+31,Macario,Dade Jr.,HB,FR,0,5-6,165,62,Monroe,Louisiana
+0,Champ,Davis,HB,FR,0,5-10,195,60,Omaha,Nebraska
+27,Princeton,Cahee,HB,JR,0,5-10,205,60,Lafayette,Louisiana
+2,Daejawn,Smith,WR,FR,0,6-0,180,68,New Orleans,Louisiana
+16,Damien,Henderson Jr.,WR,FR,0,5-9,160,66,Fairburn,Georgia
+89,Miles,Dixon,WR,JR,0,6-0,192,64,Oakland,California
+17,Cam,Jefferson,WR,JR,0,5-10,190,62,Bossier City,Louisiana
+13,Jason,Harris Jr.,WR,SO,0,5-10,180,61,Corona,California
+14,Kobe,Brown,WR,JR,0,5-10,170,61,St. James,Louisiana
+18,Malachi,Jackson,WR,JR,0,6-3,205,61,Atlanta,Georgia
+85,Floyd,Jones,WR,FR,0,5-11,172,61,New Orleans,Louisiana
+81,Jordan,Dupre,WR,SR,0,5-10,164,61,Baton Rouge,Louisiana
+88,Isaiah,Pina,TE,FR,0,6-6,225,66,St. Thomas,-
+12,Emeka,Iloh,TE,JR,0,6-9,265,64,Peachtree City,Georgia
+11,Aiden,Valdez,TE,JR,0,6-5,250,63,Los Angeles,California
+84,Jermaine,Minor Jr.,TE,JR,0,6-5,225,63,Alexandria,Louisiana
+68,Jeron,Lewis,LT,SR,0,6-4,325,70,Baton Rouge,Louisiana
+78,James,Wright,LT,SO,0,6-6,310,64,Centerville,Texas
+71,Ramirez,Young,LG,JR,0,6-4,315,68,Knoxville,Tennessee
+60,Raul,Aguilar,LG,SO,0,6-5,330,64,Scottsdale,Arizona
+72,Mikyal,Trotter,C,SR,0,6-2,295,69,Laurel,Mississippi
+66,Ismael,Bah,C,SO,0,6-2,315,64,Richardson,Texas
+74,Tyrone,Portis,RG,JR,0,6-3,315,68,Irvine,California
+75,Sean,Mitchell,RG,SO,0,6-5,330,64,Chicago,Illinois
+55,Timothy,Artis Jr.,RT,SR,0,6-4,315,71,Charlotte,North Carolina
+52,Trinidad,Wilson,RT,SO,0,6-5,350,64,Pomona,California
+19,Bryson,Jennings,LE,SR,0,6-3,260,70,Richmond,Virginia
+5,Jordyn,Dickerson,LE,JR,0,6-4,240,65,Salisbury,Maryland
+49,Justin,Lawton,LE,JR,0,6-3,250,62,Crete,Illinois
+1,Ckelby,Givens,RE,SR,0,6-2,250,77,Shreveport,Louisiana
+59,Lance,Joseph,RE,JR,0,6-2,235,66,New Orleans,Louisiana
+45,Kayden,Wilson,RE,FR,0,6-2,240,64,Jackson,Louisiana
+48,Kai,Brown,RE,JR,0,6-3,250,62,New Orleans,Louisiana
+97,De'Myrion,Johnson,DT,SO,0,6-2,290,71,New Iberia,Louisiana
+95,Habib,Bello,DT,JR,0,6-3,315,67,Bensenville,Illinois
+93,Darren,Scott,DT,SR,0,6-2,313,65,Folsom,California
+70,Jayden,Rogers,DT,JR,0,6-2,375,63,Plaquemine,Louisiana
+57,Jaden,Wiggins,DT,JR,0,6-0,280,63,Boston,Massachusetts
+17,Hunter,Schnakenberg,LOLB,FR,0,6-3,200,65,Riverside,California
+36,Kylon,Jones,LOLB,FR,0,6-1,230,61,New Orleans,Louisiana
+9,Christian,Doyle,MLB,FR,0,6-2,220,66,New Orleans,Louisiana
+46,Markeis,Batiste,MLB,JR,0,6-2,220,62,Baton Rouge,Louisiana
+58,Kohen,Clues,MLB,FR,0,6-1,205,61,Parks,Louisiana
+33,Jayden,Cook,MLB,SO,0,6-0,205,61,Baton Rouge,Louisiana
+42,Javonte,Williams,MLB,FR,0,6-2,240,60,Jarreau,Louisiana
+32,Jeremiah,Coleman,ROLB,FR,0,6-0,200,63,Baton Rouge,Louisiana
+50,Justin,Hillard,ROLB,SO,0,6-3,254,61,Baton Rouge,Louisiana
+24,Michael,Williams II,CB,JR,0,5-11,190,72,Brownsburg,Indiana
+23,Landon,Carter,CB,SO,0,6-2,199,69,Maringouin,Louisiana
+11,Jeffrey,Holden,CB,JR,0,5-10,175,63,Vallejo,California
+28,Cayden,Jones,CB,FR,0,6-0,190,62,Baton Rouge,Louisiana
+40,Christopher,Hall,CB,JR,0,6-0,190,62,College Park,Georgia
+29,Khamani,Hickman,CB,SR,0,5-10,180,62,Winston-Salem,North Carolina
+13,Eric,Reed Jr.,CB,SR,0,6-1,190,62,Shreveport,Louisiana
+0,Tay,James,FS,JR,0,6-3,205,78,Mendenhall,Mississippi
+3,Herman,Brister III,FS,JR,0,6-2,205,73,Baton Rouge,Louisiana
+20,Cody,Morris,FS,FR,0,6-0,175,65,New Orleans,Louisiana
+2,Jairus,Thurman,FS,JR,0,6-2,200,62,Los Angeles,California
+7,Ty,Lee,SS,SO,0,6-0,190,78,Lafayette,Louisiana
+4,Donald,Johnson Jr.,SS,SR,0,6-0,190,69,New Orleans,Louisiana
+8,Denzel,Williams,SS,SR,0,6-2,195,63,West Palm Beach,Florida
+34,Christopher,McKenna,K,FR,0,6-4,210,71,Clermont,Florida
+18,Trey,Johnson,P,FR,0,6-0,180,70,Monroe,Louisiana

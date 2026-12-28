@@ -1,0 +1,70 @@
+# Yale 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+2,Dante,Reno,QB,JR,0,6-2,205,73,Sturbridge,Massachusetts
+7,Charles,Hewitt,QB,SO,0,6-5,235,66,Cohasset,Massachusetts
+3,Callum,Schweitzer,QB,FR,0,6-1,205,62,Los Gatos,California
+6,Hugo,Kemeni,HB,FR,0,6-0,215,79,Ottawa,Canada
+5,Cuttler,Adams,HB,JR,0,6-0,210,64,Robbinsville,North Carolina
+28,Vann,Hopping,HB,FR,0,5-10,215,62,Austin,Texas
+31,Adam,Pandolfi,HB,JR,0,6-0,220,61,North Haven,Connecticut
+24,Brennan,Wack,HB,FR,0,6-0,200,61,Wheeling,West Virginia
+18,Jaxton,Santiago,WR,JR,0,6-3,211,76,Bakersfield,California
+1,Lucius,Anderson,WR,SO,0,6-3,205,74,Saratoga Springs,New York
+4,Reid,Jones,WR,SO,0,6-3,197,67,Brooklyn,New York
+16,Garon,Kemp,WR,SR,0,6-1,193,64,Dripping Springs,Texas
+8,Chase,Collyer,WR,SR,0,5-10,180,63,Windsor,Connecticut
+17,Robby,Tattersall,WR,SR,0,6-6,230,63,Wilmington,Delaware
+11,Donovan,McKoy,WR,SR,0,6-5,220,63,Englewood Cliffs,New Jersey
+21,Brice,June,WR,SR,0,6-3,195,63,Potomac,Maryland
+81,Thomas,Bacon Jr,WR,JR,0,6-4,215,62,Westbury,New York
+9,Graham,Smith,TE,SR,0,6-5,245,71,Western Springs,Illinois
+22,Brady,Wagner,TE,JR,0,6-4,240,66,Grapevine,Texas
+85,Colton,Sanders,TE,JR,0,6-3,240,64,Katy,Texas
+88,Hutch,Chipman,TE,SO,0,6-4,245,64,Dallas,Texas
+87,Cooke,Riney,TE,FR,0,6-7,255,64,Cornwall,Vermont
+71,Kevin,Cassidy,LT,JR,0,6-6,305,70,Beaverton,Oregon
+73,Gray,McGown,LT,SO,0,6-6,310,67,Oxford,Mississippi
+54,Jackson,Aubyn,LG,SR,0,6-5,295,71,Colorado Springs,Colorado
+79,Tru,Kendrick,LG,SO,0,6-5,300,66,Fairfield,California
+55,Dylan,Garrity,C,SR,0,6-4,295,71,Old Tappan,New Jersey
+72,Bennett,Anderson,C,JR,0,6-5,290,68,Morgan Hill,California
+69,Quinton,Lewis,RG,SR,0,6-4,310,72,Warner Robins,Georgia
+60,Jackson,St. Aubyn,RG,JR,0,6-5,290,68,Colorado Springs,Colorado
+59,Zavier,Avera,RT,SR,0,6-5,300,71,Orlando,Florida
+77,Aderian,Adelabu,RT,SO,0,6-5,320,67,Chattanooga,Tennessee
+33,James,Cave,LE,JR,0,6-5,250,69,Dallas,Texas
+45,Jevidi,Hutton,LE,SO,0,6-2,230,67,Fishers,Indiana
+56,Xavier,Rivers,LE,JR,0,6-1,250,64,Darnestown,Maryland
+1,Zairion,Jackson-Bass,RE,SR,0,6-3,265,73,Charlotte,North Carolina
+23,Xavier,Coleman,RE,SO,0,6-2,244,67,Fort Worth,Texas
+97,Lota,Ugokwe,RE,JR,0,6-2,250,66,Marietta,Georgia
+22,Jackson,Boone,RE,JR,0,6-4,250,63,Lawrence Township,New Jersey
+96,Jaylin,Tate,DT,SR,0,6-4,295,75,Atlanta,Georgia
+93,Mack,Johnson,DT,JR,0,6-3,285,69,High Point,North Carolina
+99,Cooper,Austin,DT,SR,0,6-2,290,67,Pittsburgh,Pennsylvania
+54,Babawale,Fadeyibi,DT,SR,0,6-3,270,67,Lagos,-
+95,Erik,Ekens,DT,SO,0,6-3,295,63,Louisville,Kentucky
+50,Jesse,Schutzman,LOLB,JR,0,6-2,227,71,Norwalk,Connecticut
+10,Alex,Kraus,LOLB,SO,0,6-3,230,64,Coppell,Texas
+8,Phoenix,Grant,MLB,SR,0,6-2,225,77,Sherman,Texas
+13,Lucas,Price,MLB,SO,0,6-2,225,65,Commerce Township,Michigan
+44,Eddie,Palumbo,MLB,JR,0,6-3,230,63,Yorktown Heights,New York
+42,Joe,McCord,MLB,JR,0,6-1,230,63,Knoxville,Tennessee
+57,Cooper,Gentle,MLB,FR,0,5-11,230,63,Chattanooga,Tennessee
+12,Steven,Partin,ROLB,JR,0,6-1,230,67,Flat Lick,Kentucky
+34,Joseph,Barry,ROLB,JR,0,6-3,240,64,Saddle River,New Jersey
+14,Charles,Barkley-Smith,CB,JR,0,5-11,185,70,Loganville,Georgia
+9,Brandon,Banks,CB,JR,0,5-11,185,69,Aliquippa,Pennsylvania
+3,Chenna,Onwuasoanya,CB,SO,0,6-0,187,63,North Haven,Connecticut
+16,PJ,Hartsfield,CB,SO,0,6-2,185,63,Raleigh,North Carolina
+39,Jalaal,Abdullah,CB,FR,0,6-1,186,63,Frisco,Texas
+4,Abu,Kamara,FS,SR,0,6-0,208,81,Prospect Park,Pennsylvania
+7,Brandon,Webster,FS,SR,0,6-0,190,77,Cleveland,Ohio
+15,JP,Schmidt,FS,JR,0,6-0,200,67,Elmhurst,Illinois
+6,Dillon,Rickenbacker,FS,JR,0,6-1,205,65,Los Angeles,California
+0,Osize,Daniyan,SS,SR,0,6-0,205,81,Mount Juliet,Tennessee
+5,Billy,Eastep,SS,JR,0,6-2,210,74,Phoenix,Arizona
+2,Chris,White,SS,JR,0,6-1,195,66,San Diego,California
+29,John,Kemp,SS,SR,0,5-11,190,64,Chicago,Illinois
+27,Reese,Keeney,K,JR,0,5-11,190,68,Knoxville,Tennessee
+36,Noah,Piper,P,SO,0,6-2,180,66,Flower Mound,Texas

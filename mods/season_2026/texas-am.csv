@@ -1,0 +1,75 @@
+# Texas A&M 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jamarion Morrow, Rueben Owens II, Aaron Gregory, TK Norman, Mike Brown
+# PR: Mario Craver, Isaiah Horton, Bravion Rogers, Aaron Gregory, TK Norman
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Marcel,Reed,QB,JR,2,6-1,185,75,Nashville,Tennessee
+13,Brady,Hart,QB,FR,2,6-4,200,75,Cocoa,Florida
+16,Helaman,Casuga,QB,FR,0,6-0,213,71,Draper,Utah
+0,KJ,Edwards,HB,FR,0,5-10,197,79,Carthage,Texas
+4,Rueben,Owens II,HB,JR,2,5-11,215,78,El Campo,Texas
+2,Jamarion,Morrow,HB,SO,0,5-9,200,73,Memphis,Tennessee
+5,Carsyn,Baker,HB,FR,0,6-0,210,73,Fairburn,Georgia
+23,DeDe,Murray,HB,FR,2,5-10,219,70,Bellville,Texas
+1,Mario,Craver,WR,JR,0,5-9,180,78,Birmingham,Alabama
+7,Isaiah,Horton,WR,SR,2,6-4,215,78,Murfreesboro,Tennessee
+3,Aaron,Gregory,WR,FR,0,6-2,191,76,Douglasville,Georgia
+18,TK,Norman,WR,FR,2,6-0,186,73,Montgomery,Alabama
+20,Mike,Brown,WR,FR,0,6-0,191,72,Spring,Texas
+11,Kelshaun,Johnson,WR,FR,2,5-11,173,72,Hitchcock,Texas
+81,Jayden,Warren,WR,FR,0,6-1,214,72,Iowa Colony,Texas
+6,Terry,Bussey,WR,JR,0,5-10,205,71,Timpson,Texas
+8,Ashton,Bethel-Roman,WR,SO,2,6-0,193,70,Missouri City,Texas
+88,Micah,Riley,TE,SR,2,6-5,263,77,Omaha,Nebraska
+9,Kiotti,Armstrong,TE,FR,2,6-5,285,74,Jasper,Texas
+87,Houston,Thomas,TE,SR,2,6-5,252,73,College Station,Texas
+84,Richie,Anderson III,TE,JR,2,6-4,265,71,Tualatin,Oregon
+71,Tyree,Adams,LT,JR,2,6-7,305,81,Marrero,Louisiana
+74,Zaden,Krempin,LT,FR,0,6-4,298,72,Prosper,Texas
+57,Jonas,Grimm,LT,JR,0,6-2,250,69,Houston,Texas
+64,Sam,Roseborough,LG,FR,0,6-3,303,79,Clearwater,Florida
+73,Ashton,Funk,LG,SO,2,6-6,319,74,Katy,Texas
+54,Mark,Nabou Jr.,C,SR,2,6-4,307,82,Lynwood,Washington
+78,Coen,Echols,C,SO,2,6-4,305,74,Katy,Texas
+75,Wilkin,Formby,RG,JR,2,6-7,320,81,Tuscaloosa,Alabama
+77,Tyler,Thomas,RG,FR,2,6-4,350,73,Dickinson,Texas
+79,Lamont,Rogers,RT,FR,2,6-6,340,80,Mesquite,Texas
+70,Robert,Bourdon,RT,SO,2,6-6,312,74,Collierville,Tennessee
+65,Avery,Morcho,RT,FR,0,6-6,298,69,Missouri City,Texas
+18,T.J.,Searcy,LE,SR,0,6-5,260,80,Thomaston,Georgia
+14,Anto,Saka,LE,SR,2,6-4,255,75,Phoenix,Maryland
+16,Bryce,Perry-Wright,LE,FR,0,6-2,269,74,Buford,Georgia
+10,Marco,Jones,RE,SO,0,6-5,261,82,Dublin,California
+15,Sam,M'Pemba,RE,JR,2,6-3,257,77,Olivette,Missouri
+17,Ryan,Henderson,RE,SR,2,6-3,256,73,Las Vegas,Nevada
+5,DJ,Hicks,DT,SR,0,6-3,293,80,Katy,Texas
+11,Brandon,Davis-Swain,DT,SO,2,6-4,307,79,Detroit,Michigan
+99,Landon,Rink,DT,SO,0,6-2,295,76,Cypress,Texas
+92,CJ,Mims,DT,SR,2,6-2,312,75,Vanceboro,North Carolina
+94,Angelo,McCullom,DT,JR,0,6-2,317,74,Pickerington,Ohio
+88,DJ,Sanders,DT,FR,2,6-3,316,73,Bellville,Texas
+0,Noah,Mikhail,LOLB,SO,0,6-2,230,80,La Verne,California
+25,Tamarion,Watkins,LOLB,FR,0,6-3,228,73,Rock Hill,South Carolina
+21,Ray,Coney,MLB,SR,0,6-2,240,85,Fairfield,Ohio
+27,Daymion,Sanford,MLB,SR,0,6-2,228,80,Katy,Texas
+32,Tank,King,MLB,FR,0,6-0,225,70,Port Arthur,Texas
+46,Qui,Beck,MLB,FR,0,6-0,228,69,Carthage,Texas
+45,Tommy,Colligan,MLB,JR,2,6-1,233,69,San Antonio,Texas
+54,Jordan,Lockhart,ROLB,JR,0,6-1,233,74,Redlands,California
+6,Julio,Humphrey,CB,SR,2,6-1,197,81,Webster,Texas
+2,Dezz,Ricks,CB,JR,2,6-1,193,80,Chesapeake,Virginia
+8,Jordan,Shaw,CB,JR,2,5-11,180,80,Downey,California
+19,Bravion,Rogers,CB,SR,0,5-11,186,75,La Grange,Texas
+9,Rickey,Gibson III,CB,JR,2,6-0,181,74,Trussville,Alabama
+20,Adonyss,Currie,CB,FR,2,6-0,181,72,Lancaster,California
+23,Brandon,Arrington,CB,FR,0,6-2,201,70,Spring Valley,California
+4,Tawfiq,Byard,FS,JR,2,6-1,198,81,Hyattsville,Maryland
+3,Marcus,Ratcliffe,FS,SR,0,6-3,211,79,Chula Vista,California
+28,Chance,Collins,FS,FR,0,6-1,201,72,Arlington,Texas
+7,Dalton,Brooks,SS,SR,0,6-0,202,83,Shiner,Texas
+13,Myles,Davis,SS,JR,0,6-1,203,74,Converse,Texas
+22,Tom Tom,Johnson Jr.,SS,FR,2,6-1,201,70,Bushnell,Florida
+24,David,Olano,K,SR,0,5-11,177,86,Naperville,Illinois
+90,Asher,Murray,K,FR,0,5-10,175,72,Shreveport,Louisiana
+37,Tyler,White,P,JR,2,6-3,225,89,Southlake,Texas

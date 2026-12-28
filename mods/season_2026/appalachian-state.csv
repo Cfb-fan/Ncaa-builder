@@ -1,0 +1,75 @@
+# Appalachian State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Ja'Quez Cross, Jackson Grier, Nate Branch, Alexander Sanchez, Ja'Den McBurrows
+# PR: Jackson Grier, Chris Lofton, Nate Branch, Alexander Sanchez, Ja'Den McBurrows
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Malachi,Singleton,QB,JR,2,6-1,225,77,Kennesaw,Georgia
+8,Henry,Hasselbeck,QB,SO,2,6-3,200,68,Westwood,Massachusetts
+17,Tommy,Ulatowski,QB,SR,2,6-1,195,65,Chicago,Illinois
+5,Jaquari,Lewis,HB,SO,0,5-10,205,81,Fort Lauderdale,Florida
+39,Treyaun,Webb,HB,JR,2,5-11,220,70,Jacksonville,Florida
+11,Ja'Quez,Cross,HB,SR,2,5-9,195,68,Hampton,Arkansas
+34,Micah,Williamson,HB,SO,0,6-0,200,66,Goldsboro,North Carolina
+48,J'Marion,Burnette,HB,JR,0,6-2,220,65,Andalusia,Alabama
+0,Sam,Pickett III,WR,SO,0,6-0,185,83,Jasper,Tennessee
+6,Chris,Lofton,WR,JR,2,6-0,185,76,Columbia,South Carolina
+1,Nate,Branch,WR,SO,2,5-9,180,73,Hopkins,South Carolina
+16,Alexander,Sanchez,WR,SO,0,6-2,200,67,Loganville,Georgia
+13,Jackson,Grier,WR,JR,2,5-11,195,66,Fort Lauderdale,Florida
+12,Sam,Mbake,WR,SR,2,6-3,205,66,Atlanta,Georgia
+80,Doopah,Coleman,WR,SO,0,5-11,195,66,Savannah,Georgia
+18,Kamauri,Austin,WR,FR,0,6-4,205,66,Bryant,Arkansas
+81,Derick,Brazil,WR,SO,2,6-0,175,66,Kannapolis,North Carolina
+7,Darrin,Fugitt,TE,SR,2,6-5,240,76,Bolivar,Missouri
+19,Jamel,Howse,TE,FR,0,6-4,250,72,Newberry,South Carolina
+85,Luke,Douglas,TE,SO,2,6-5,240,68,Jupiter,Florida
+87,Dillon,Galloway,TE,SO,0,6-4,245,67,Rosman,North Carolina
+70,Big Al,Oliver,LT,FR,2,6-5,315,74,Sarasota,Florida
+74,Kamron,Burris,LT,JR,2,6-5,305,70,Dunwoody,Georgia
+77,Daniel,Davis,LT,JR,2,6-6,300,66,Winston-Salem,North Carolina
+52,Cayden,Sweatt,LG,JR,2,6-4,300,76,Bremen,Georgia
+68,Lance,Williams,LG,JR,2,6-3,305,70,Alcoa,Tennessee
+55,Ben,Jones,C,FR,0,6-3,295,73,Orlando,Florida
+56,Jayden,Thomas,C,SO,2,6-4,305,69,Thomson,Georgia
+67,Trent,Ramsey,RG,SR,2,6-5,315,76,Palm Harbor,Florida
+66,Danny,Stevens,RG,JR,2,6-4,300,70,Charlotte,North Carolina
+57,Devon,Manuel,RT,SR,2,6-7,325,86,Sunset,Louisiana
+65,Mac,Walters,RT,SR,2,6-6,300,76,Myrtle Beach,South Carolina
+78,Tyriq,Poindexter,RT,SR,2,6-5,310,66,Roanoke,Virginia
+33,Aiden,Benton,LE,JR,2,6-2,250,75,Hampton,Georgia
+94,Caleb,Pitts,LE,SO,0,6-2,265,68,Auburn,Alabama
+84,Sawyer,Arnold,LE,FR,0,6-4,230,68,Charleston,South Carolina
+41,Caleb,Sandstrom,RE,JR,2,6-3,250,86,Andover,Minnesota
+93,Keaton,Braddock,RE,JR,0,6-5,230,68,Lamar,South Carolina
+97,Xavier,Joseph,RE,FR,0,6-2,255,67,Covington,Georgia
+99,Aaron,Clark,DT,SO,2,6-0,305,79,Charleston,West Virginia
+50,Jehchys,Brown,DT,JR,2,6-2,300,75,Centralia,Illinois
+96,Ricky,Lolohea,DT,JR,2,6-3,310,72,Euless,Texas
+95,Ki'Shawn,Harvey,DT,JR,2,6-1,320,69,Raleigh,North Carolina
+45,Nick,Campbell,DT,SR,2,6-4,290,66,Clermont,Florida
+44,Manny,Lewis,DT,FR,0,6-2,280,66,Waxhaw,North Carolina
+5,Carson,Sloan,LOLB,JR,0,6-2,230,76,Blackshear,Georgia
+10,Colton,Phares,MLB,JR,2,6-2,225,86,Beaufort,South Carolina
+15,Alex,Mitchell,MLB,SR,2,6-1,235,74,Murfreesboro,Tennessee
+13,Keshawn,Thomas,MLB,SR,0,6-1,230,69,Ocean Springs,Mississippi
+52,Michael,McClenton,MLB,FR,0,6-0,230,65,Orlando,Florida
+22,BJ,Junius,MLB,FR,0,6-0,205,65,Carver Ranches,Florida
+16,Kevin,Henderson,ROLB,JR,0,5-11,215,68,Cartersville,Georgia
+0,Juan,Berchal,CB,SO,0,5-10,185,76,Sanford,Florida
+6,Khalil,Conley,CB,SO,2,5-11,185,75,Asheville,North Carolina
+1,Ja'Den,McBurrows,CB,SR,2,5-11,195,75,Fort Lauderdale,Florida
+8,Dre,Walker,CB,JR,2,6-2,195,71,Denver,North Carolina
+20,Eric,Adams,CB,JR,2,6-1,205,69,Ronda,North Carolina
+3,Ja'Cari,Henderson,CB,SR,2,6-0,180,69,Sanford,Florida
+9,Ammo,Robinson,CB,SR,2,6-0,180,68,St. Louis,Missouri
+4,Jakob,Gude,CB,SO,2,5-11,190,67,Atlanta,Georgia
+7,Devin,Henderson,FS,SO,2,5-10,200,80,Cartersville,Georgia
+21,Joe,Reddish,FS,JR,2,5-11,190,69,Charlotte,North Carolina
+31,Jaysen,Angulo,FS,SR,2,6-0,205,66,Charlotte,North Carolina
+25,Kaleb,Purdy,SS,SR,2,5-11,185,79,St. Peters,Missouri
+18,Syncere,Berry,SS,FR,0,6-2,180,66,Ellenwood,Georgia
+27,Cam,Fleming,SS,JR,2,6-0,195,66,North Chesterfield,Virginia
+83,James,London,K,JR,2,6-0,195,73,Miami,Florida
+36,Andrew,Cummings,K,FR,0,5-8,195,68,Mooresville,North Carolina
+40,Jaxson,Dunn,P,SO,2,6-1,190,73,Bensalem,Pennsylvania

@@ -1,0 +1,70 @@
+# Northern Iowa 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Jaxon,Dailey,QB,SR,0,6-3,230,71,Pleasant Hill,Iowa
+7,Cale,McThenia,QB,JR,0,6-3,212,61,Wonder Lake,Illinois
+9,Kaz,Rebarcak,QB,SO,0,6-3,210,60,Davenport,Iowa
+5,Xavier,Terrell,HB,SR,0,5-8,180,67,Wilmington,North Carolina
+22,Christian,Collins,HB,SO,0,5-10,210,64,Green Bay,Wisconsin
+25,Taj,Hughes,HB,SR,0,5-9,185,64,Phoenix,Arizona
+43,Michael,Bormann,HB,SO,0,6-1,235,60,Dubuque,Iowa
+39,Kaden,Amigon-Suiter,HB,JR,0,6-0,210,60,Columbus Junction,Iowa
+6,Jaiden,Ellis-Lahey,WR,SR,0,6-3,210,66,Bethlehem,Pennsylvania
+2,Ayden,Price,WR,SR,0,6-0,198,64,West Des Moines,Iowa
+16,Cyrus,Courtney,WR,JR,0,6-2,195,64,Cedar Rapids,Iowa
+4,Tay,Norman,WR,SR,0,6-2,190,63,Waterloo,Iowa
+14,Ben,Gordon,WR,JR,0,6-1,200,62,Van Meter,Iowa
+0,JC,Roque Jr.,WR,SR,0,5-9,180,61,Lithia,Florida
+84,Ian,Collins,WR,SR,0,6-0,187,61,Charles City,Iowa
+19,Graham,Friedrichsen,WR,SR,0,6-2,207,61,Urbandale,Iowa
+11,Grant,Larkin,WR,SR,0,6-0,196,61,Naperville,Illinois
+18,Brady,McCullough,TE,SR,0,6-4,240,78,Ankeny,Iowa
+17,Kai,Black,TE,SR,0,6-3,245,69,Urbandale,Iowa
+81,Briggs,Hughston,TE,JR,0,6-6,250,66,West Plains,Missouri
+42,Zach,Mehmert,TE,SR,0,6-5,260,65,Cresco,Iowa
+83,Kaleb,Diers,TE,SO,0,6-6,250,63,Marion,Iowa
+76,Ben,Kuehnast,LT,SR,0,6-7,320,70,Humboldt,Iowa
+71,Dylan,Escalante,LT,JR,0,6-6,310,67,Surprise,Arizona
+73,Luke,Reth,LG,SR,0,6-4,305,70,Manchester,Iowa
+72,Lance,Berends,LG,SR,0,6-5,300,69,Hartley,Iowa
+61,Andrew,Monsivais,C,SR,0,6-1,305,70,Ankeny,Iowa
+75,Connor,Best,C,SO,0,6-3,295,64,Cedar Falls,Iowa
+62,Jack,Hearne,RG,SR,0,6-2,305,70,Urbandale,Iowa
+69,Parker,Thomas,RG,JR,0,6-4,310,67,Sheldon,Iowa
+77,Kyle,Kelly,RT,SR,0,6-5,305,70,Shawnee,Kansas
+67,Landen,Kuennen,RT,JR,0,6-5,305,67,Urbandale,Iowa
+45,CJ,Wade,LE,JR,0,6-3,242,67,Cedar Rapids,Iowa
+98,Kolby,Gibbons,LE,SO,0,6-5,235,63,Johnston,Iowa
+96,Jack,Vinyard,LE,SO,0,6-4,245,61,Waukee,Iowa
+40,Franz,Reisz,RE,JR,0,6-5,255,72,Woodbine,Iowa
+5,Jaylen,Pettus,RE,SR,0,6-3,260,66,Des Moines,Iowa
+44,Axel,Ramazani,RE,SO,0,6-3,250,63,Des Moines,Iowa
+92,Jackson,Stortz,DT,SR,0,6-4,295,69,Hubertus,Wisconsin
+56,Aidan,Salow,DT,JR,0,6-3,280,66,Delhi,Iowa
+9,Gene,Blalock,DT,SR,0,6-3,305,65,Grinnell,Iowa
+50,Hyson,Bey-Buie,DT,SR,0,6-4,275,64,Moline,Illinois
+90,Ryan,Kuennen,DT,SR,0,6-4,290,63,West Des Moines,Iowa
+93,Aidan,Miller,DT,JR,0,6-4,285,62,Omaha,Nebraska
+36,Braden,McShane,LOLB,JR,0,6-3,230,78,New Hampton,Iowa
+6,Andrew,Price,LOLB,SO,0,6-1,210,64,West Des Moines,Iowa
+33,John,Powers,MLB,SR,0,6-2,233,76,Bondurant,Iowa
+37,Tyson,Cooreman,MLB,SR,0,6-4,230,64,Randolph,Minnesota
+57,Aidan,Ducharme,MLB,SO,0,6-0,220,63,West Des Moines,Iowa
+31,Ethan,Schoville,MLB,SR,0,6-1,217,62,Denver,Iowa
+53,Jarrett,Kies,MLB,SO,0,6-3,235,62,Cedar Falls,Iowa
+10,Kolben,Miller,ROLB,SR,0,6-2,220,75,Dumont,Iowa
+30,Xhavion,Reese,ROLB,SR,0,6-0,205,63,Lafayette,Indiana
+8,Isaiah,Pinks,CB,JR,0,6-2,200,76,Des Moines,Iowa
+3,Mekhi,Toms,CB,JR,0,6-3,190,75,Phoenix,Arizona
+4,Josiah,Young,CB,SO,0,6-2,190,69,Minneapolis,Minnesota
+23,Jajuan,Jackson,CB,SR,0,5-10,170,63,Cleveland,Ohio
+7,Alonzo,Morgan III,CB,SR,0,5-10,185,62,Leawood,Kansas
+41,Avery,Buckner,CB,FR,0,6-0,170,61,Apple Valley,Minnesota
+29,Joquez,Beck,CB,FR,0,5-11,170,61,St. Louis,Missouri
+21,Calvin,Jaworski,FS,SR,0,6-2,205,81,Grinnell,Iowa
+35,Anthony,Isley,FS,SR,0,6-0,192,68,Mediapolis,Iowa
+24,AJ,Vaughn,FS,SO,0,6-1,192,63,Lawton,Oklahoma
+1,Jordan,McClom,SS,SR,0,6-2,203,74,Minneapolis,Minnesota
+12,Tate,Sander,SS,SR,0,6-0,210,67,Belmond,Iowa
+34,Brock,Carpenter,SS,JR,0,6-1,200,62,Dubuque,Iowa
+0,Max,Bartachek,K,SR,0,6-2,190,68,Waukee,Iowa
+2,Logan,Gregory,P,SR,0,5-11,195,72,Clearwater,Florida

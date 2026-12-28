@@ -1,0 +1,75 @@
+# Wake Forest 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Deuce Lawrence, Kam Shanks, Antonio Meeks, Drayden Dickmann, Deuce Blades II
+# PR: Carlos Hernandez, Kam Shanks, Drayden Dickmann, Antonio Meeks, Deuce Blades II
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Gio,Lopez,QB,JR,2,6-0,220,90,Madison,Alabama
+6,Steele,Pizzella,QB,FR,2,5-11,185,75,Simi Valley,California
+15,Gannon,Jones,QB,FR,0,5-10,190,72,Cary,North Carolina
+22,Deuce,Lawrence,HB,FR,0,5-7,195,82,Tallahassee,Florida
+4,Ty,Clark III,HB,JR,0,6-0,205,80,Nashville,Tennessee
+29,Jamar,Searcy,HB,FR,2,5-7,200,77,Pittsburg,California
+21,Kyndall,McCaleb,HB,FR,0,6-0,215,73,Painesville,Ohio
+1,KD,Daniels,HB,SO,2,5-11,205,72,West Point,Mississippi
+8,Carlos,Hernandez,WR,SR,0,6-0,190,90,Alhambra,California
+10,Jack,Foley,WR,FR,2,6-4,205,84,Bend,Oregon
+5,Kam,Shanks,WR,JR,2,5-8,170,78,Prattville,Alabama
+14,Antonio,Meeks,WR,SR,2,6-1,205,78,Lilburn,Georgia
+18,Drayden,Dickmann,WR,JR,2,5-11,185,75,Georgetown,Texas
+88,Bryce,Kania,WR,FR,2,6-4,205,73,Chatham,New Jersey
+82,Devin,Goldston,WR,FR,0,6-2,205,72,Raleigh,North Carolina
+38,Walker,Bryson,WR,FR,0,5-11,185,71,Waynesville,North Carolina
+23,Zeek,Jackson,WR,JR,2,5-7,160,71,Baltimore,Maryland
+84,Dominick,Barry,TE,FR,0,6-3,245,78,Greenwood,Indiana
+12,Kamrean,Johnson,TE,SR,0,6-5,230,75,Theodore,Alabama
+85,Will,Loerzel,TE,SO,2,6-5,250,74,New Orleans,Louisiana
+81,Landon,Morris,TE,SR,2,6-5,240,72,Indianapolis,Indiana
+55,Tolu,Olajide,LT,SR,2,6-4,305,83,Lawrenceville,New Jersey
+67,Elliot,Demaine,LT,FR,2,6-6,300,75,Ottawa Ontario,Canada
+68,Luke,Beemer,LT,SO,2,6-3,310,69,Nashville,Tennessee
+65,Clinton,Richard,LG,SO,2,6-3,320,82,Hiram,Georgia
+76,Fletcher,Turk,LG,FR,0,6-5,300,74,Cumming,Georgia
+75,Derrell,Johnson II,LG,SR,2,6-3,305,73,Jacksonville,Florida
+70,Will,Way,C,JR,2,6-2,315,88,Tucson,Arizona
+74,John,Ohnegian,C,SR,2,6-2,310,77,Ramsey,New Jersey
+64,Ryan,Berger,RG,JR,2,6-4,320,88,Portland,Oregon
+78,Jack,Hines,RG,SO,2,6-8,310,76,Avon,Connecticut
+72,Aidan,Martin,RT,FR,2,6-6,295,81,Denver,Colorado
+52,Uber,Ajongo,RT,JR,2,6-6,305,77,Ottawa Ontario,Canada
+73,George,Steih,RT,JR,2,6-5,290,73,Franklin,Tennessee
+10,Gabe,Kirschke,LE,SR,2,6-5,250,88,Lone Tree,Colorado
+14,Tyler,Walton,LE,JR,2,6-5,260,76,Suwanee,Georgia
+9,Camden,Hardy,LE,SO,2,6-3,235,74,Jacksonville,Florida
+11,Langston,Hardy,RE,SR,2,6-4,245,90,Jacksonville,Florida
+20,Kerrington,Lee,RE,JR,2,6-4,245,76,Palm Beach Gardens,Florida
+18,D.J.,Johnson,RE,SO,2,6-3,240,73,Wilbraham,Massachusetts
+94,Zach,Lohavichan,DT,SR,2,6-3,290,88,Charlotte,North Carolina
+52,Dallas,Afalava,DT,SR,0,6-2,295,82,Seattle,Washington
+97,Matt,Herron,DT,SR,2,6-3,290,78,Holladay,Utah
+55,Kadear,Dembele,DT,FR,2,6-2,295,77,West Haven,Connecticut
+99,Josiah,Pratt,DT,FR,2,6-0,315,72,Houston,Texas
+43,Frank,Cusano,LOLB,SO,2,6-2,230,83,Granite Bay,California
+40,Whittman,Whaley,LOLB,SO,2,6-2,220,73,Sevierville,Tennessee
+23,Vincent,Firenze,MLB,JR,2,6-4,230,88,Syracuse,New York
+21,Aiden,Hall,MLB,SR,0,6-1,220,84,Pleasant Grove,Alabama
+44,Monroe,Partin,MLB,FR,0,6-3,230,74,Daphne,Alabama
+7,Buom,Jock,MLB,JR,2,6-3,235,73,Mankato,Minnesota
+30,Jerron,Blackwell,MLB,FR,2,6-0,215,71,Greensboro,North Carolina
+46,Deuce,Dyce,ROLB,FR,0,5-11,220,75,Hamden,Connecticut
+8,Braylon,Johnson,CB,JR,2,6-1,190,90,Richmond,Virginia
+38,Somad,Eaddy,CB,FR,0,5-11,170,85,Greenville,South Carolina
+2,Deuce,Blades II,CB,SR,2,5-10,185,83,Fort Lauderdale,Florida
+27,Travon,West,CB,JR,2,6-0,185,76,Piedmont,South Carolina
+13,Ashaad,Williams,CB,SR,2,6-1,191,76,Russellville,Alabama
+24,Micah,Bright,CB,FR,0,6-0,190,74,Concord,North Carolina
+4,Sascha,Garcia,CB,JR,2,6-1,195,73,Clinton,Maryland
+22,Myles,Turpin,FS,JR,0,5-11,190,81,Ashburn,Virginia
+6,Rushaun,Tongue,FS,JR,2,6-1,200,81,Pasadena,Maryland
+39,Mahamadou,Siby,FS,FR,0,5-10,175,73,Justin,Texas
+5,Davaughn,Patterson,SS,JR,2,6-1,215,85,North Jacksonville,Florida
+25,Joshua,Patterson,SS,FR,2,6-0,195,74,Jacksonville,Florida
+29,Jake,Ryan,SS,SO,2,6-0,195,71,Minden,Nebraska
+90,Connor,Calvert,K,SO,2,6-3,215,87,Bend,Oregon
+97,Caleb,Carlson,K,SR,2,6-2,205,73,Coconut Grove,Florida
+45,Ethan,Hyams,P,FR,0,6-3,215,81,Castle Hill NSW,Australia

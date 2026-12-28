@@ -1,0 +1,75 @@
+# USF 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Cameron Seldon, Alvon Isaac, Joshua Porter, Arhmad Branch, Jabari Smith
+# PR: Joshua Porter, Cameron Seldon, Arhmad Branch, Jabari Smith, Amarion Fortenberry
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+17,Luke,Kromenhoek,QB,SO,2,6-4,220,77,Savannah,Georgia
+3,Michael,Van Buren Jr.,QB,JR,0,6-0,195,77,Bowie,Maryland
+10,KJ,Cooper,QB,SR,2,6-5,230,68,El Paso,Texas
+5,D.J.,Crowther,HB,SR,2,5-11,215,82,Sacramento,California
+2,Jason,Collins Jr.,HB,JR,2,5-9,190,74,Washington,District of Columbia
+22,Chase,Garnett,HB,FR,2,5-9,205,67,Fort Worth,Texas
+25,Jayson,Franklin,HB,FR,0,5-11,205,67,Fayetteville,North Carolina
+15,Alvon,Isaac,HB,SO,2,5-9,195,66,Hawthorne,Florida
+1,Bryson,Rodgers,WR,JR,2,6-2,187,73,Tampa,Florida
+6,Mudia,Reuben,WR,SR,2,6-2,215,72,Kansas City,Missouri
+80,Joshua,Porter,WR,JR,0,6-0,193,72,Sebring,Florida
+0,Cameron,Seldon,WR,SR,0,6-1,220,71,Browns Store,Virginia
+4,Arhmad,Branch,WR,JR,2,6-0,185,67,Festus,Missouri
+7,Jaron,Glover,WR,SR,2,6-1,208,67,Sarasota,Florida
+9,Armani,Winfield,WR,SR,2,6-2,200,66,Lewisville,Texas
+12,Jaden,Alexis,WR,SR,2,6-0,200,66,Pompano Beach,Florida
+27,Jayden,Davis,WR,JR,2,5-10,185,66,Baltimore,Maryland
+47,Evan,Dangler,TE,SR,2,6-3,250,72,Bradenton,Florida
+8,Wyatt,Sullivan,TE,SR,2,6-4,245,68,Atlanta,Georgia
+81,Tayte,Crable,TE,FR,2,6-5,235,67,Massillon,Ohio
+88,Brandon,Kubay,TE,FR,2,6-3,245,67,Winnipeg Manitoba,Canada
+77,Michael,Wooten,LT,SR,2,6-5,315,77,Duquesne,Pennsylvania
+71,Kahari,Finley,LT,SR,0,6-5,310,71,Clinton,Maryland
+55,James,Jenkins,LT,JR,2,6-5,300,66,Tampa,Florida
+61,Julius,Tate,LG,SO,2,6-3,310,76,Greenville,South Carolina
+59,Devin,Davis,LG,SR,2,6-3,310,71,Atlanta,Georgia
+67,Thomas,Shrader,C,SR,2,6-5,312,77,Venice,Florida
+60,Khalil,Collins,C,FR,2,6-1,305,69,Moultrie,Georgia
+78,Caleb,Cook,RG,SR,2,6-3,315,77,Brunswick,Georgia
+65,Jaylin,Acevedo,RG,SO,2,6-4,325,70,Orlando,Florida
+79,Ethan,Green,RT,SR,2,6-7,325,77,Fremont,Ohio
+54,Braden,Carter,RT,SO,2,6-6,305,70,Cummings,Georgia
+76,Colin,Bellomy,RT,FR,2,6-7,295,65,Powder Springs,Georgia
+4,Michael,Williams II,LE,SR,2,6-3,260,81,Farmington Hills,Michigan
+18,Levi,Smiley,LE,SO,2,6-4,260,69,Cincinnati,Ohio
+90,Terrell,Jones,LE,SR,2,6-5,270,67,Hoover,Alabama
+1,C.J.,Hicks,RE,SR,2,6-3,240,84,Dayton,Ohio
+33,Ashton,Mosley,RE,SO,2,6-3,245,69,Blountstown,Florida
+45,Marshon,Oxley,RE,SR,2,6-1,232,69,Los Angeles,California
+77,Major,Dillard,DT,SR,0,6-2,330,76,Upper Marlboro,Maryland
+11,Asani,Redwood,DT,SR,2,6-3,300,76,Suwanee,Georgia
+28,Ryan,Jenkins,DT,JR,0,6-4,290,70,Albany,Georgia
+56,Terry,Simmons Jr.,DT,JR,2,6-2,320,70,Savannah,Georgia
+93,Richard,Scott III,DT,FR,2,6-4,285,67,Fort Lauderdale,Florida
+0,Grayson,Howard,LOLB,JR,2,6-4,240,78,Jacksonville,Florida
+40,Gavin,Leach,LOLB,SO,0,6-2,225,66,Newburgh,Indiana
+25,Zavier,Hamilton,MLB,SO,2,6-2,230,79,Gulf Breeze,Florida
+6,Rodney,Hill,MLB,JR,0,5-10,225,69,Bunnell,Florida
+51,Michael,Harris,MLB,SR,0,6-0,223,67,Apopka,Florida
+30,Lorenzo,Barnes,MLB,FR,0,6-3,225,66,Marianne,Florida
+44,Dennis,King III,MLB,FR,0,6-2,225,66,Daytona Beach,Florida
+7,Sam,Robinson,ROLB,SO,2,6-3,220,73,Tallahassee,Florida
+16,Teddy,Foster,CB,SO,2,6-0,190,75,Sarasota,Florida
+31,Jair,Murphy,CB,JR,2,6-0,200,75,Ocoee,Florida
+12,Jabari,Smith,CB,SO,0,5-11,185,74,Orlando,Florida
+8,Amarion,Fortenberry,CB,JR,0,5-10,188,72,Columbia,Mississippi
+15,Tayvion,Beasley,CB,SR,2,5-10,185,71,Inglewood,California
+29,Deylen,Platt,CB,SO,2,6-3,190,69,Venice,Florida
+35,Herlin,Perry Jr.,CB,FR,2,5-11,180,68,East Providence,Rhode Island
+3,Za'Quan,Bryan,CB,JR,2,5-10,195,68,Savannah,Georgia
+5,Ayden,Jackson,FS,SR,0,5-11,195,82,Atlanta,Georgia
+9,Israel,Boyce,FS,JR,0,6-0,195,75,Douglasville,Georgia
+41,George,Brown IV,FS,SO,2,5-10,183,66,Orlando,Florida
+2,Tavin,Ward,SS,SR,2,6-1,197,77,Fort Myers,Florida
+23,Cedrick,Hawkins Jr.,SS,JR,2,6-0,192,70,Cocoa,Florida
+13,Malcolm,Ziglar,SS,JR,0,6-3,205,66,Fuquay-Varina,North Carolina
+7,Nico,Gramatica,K,JR,0,5-8,170,82,Tampa,Florida
+10,Gaston,Gramatica,K,FR,0,5-10,195,69,Tampa,Florida
+39,Luke,Goater,P,FR,2,6-2,210,74,Melbourne Victoria,Australia

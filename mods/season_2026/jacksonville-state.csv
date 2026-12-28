@@ -1,0 +1,75 @@
+# Jacksonville State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-24). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Conference USA teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jamill Williams, Lucas Farrington, Khristian Lando, Ronnel Johnson, Dylan Gentry
+# PR: Caleb Nix, Dylan Gentry, Jamill Williams, Ronnel Johnson, Tre'Quon Fegans
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Caden,Creel,QB,JR,2,6-0,200,82,Fairhope,Alabama
+15,Jack,Moran,QB,FR,2,6-5,230,73,Hillsborough,New Jersey
+2,Kadyn,Palmer,QB,FR,2,5-11,205,68,Dothan,Alabama
+7,Khristian,Lando,HB,SO,2,6-1,211,74,Cartersville,Georgia
+6,Jalen,Likely,HB,SO,2,5-8,190,70,Brewton,Alabama
+22,Lucas,Farrington,HB,FR,2,5-9,195,68,Atlanta,Georgia
+21,Justus,Savage,HB,SO,2,5-11,205,67,Atlanta,Georgia
+38,Jamarious,Acklin,HB,FR,0,6-1,200,66,Huntsville,Alabama
+11,Deondre,Johnson,WR,JR,2,6-8,215,82,Newburgh,New York
+3,Darius,Cannon,WR,JR,2,5-9,180,71,Gainesville,Georgia
+17,Jamill,Williams,WR,SR,2,6-0,185,71,Atlanta,Georgia
+9,Ronnel,Johnson,WR,SR,0,6-0,180,70,McDonough,Georgia
+5,Dylan,Gentry,WR,SO,2,5-9,165,66,Phenix City,Alabama
+10,AJ,Watkins,WR,SO,2,6-1,197,66,Lithonia,Georgia
+29,Rollie,Pinto,WR,FR,0,6-0,200,65,Piedmont,Alabama
+28,Landon,Watkins,WR,FR,0,5-8,175,65,Pisgah,Alabama
+80,Cianan,Williams,WR,SR,2,6-4,190,65,Salem,Alabama
+30,Luke,Gilbert,TE,SO,0,6-3,225,86,Pisgah,Alabama
+44,Jameson,Scissum,TE,FR,2,6-4,230,67,Attalla,Alabama
+88,Kam,Bell,TE,JR,2,6-4,230,66,Leesburg,Georgia
+41,Trace,Thompson,TE,SR,0,6-3,245,66,Attalla,Alabama
+70,Jeremiah,Orr,LT,SR,2,6-5,325,80,Pineland,South Carolina
+63,Ryland,Bragg,LT,SO,2,6-3,285,68,Pensacola,Florida
+72,Nate,Smith,LT,JR,2,6-5,280,68,Jacksonville,Alabama
+79,Lance,Johnson,LG,SO,0,6-4,310,86,Birmingham,Alabama
+62,Hadine,Diaby,LG,JR,2,6-3,300,69,Loganville,Georgia
+65,Britin,Witt,C,JR,0,6-3,300,75,Forest,Virginia
+51,Bo,Burkes,C,SR,2,6-2,300,69,Centreville,Alabama
+55,Ryan,Walker,RG,JR,2,6-3,295,80,Alabaster,Alabama
+75,Caleb,Holmes,RG,FR,2,6-3,300,67,Fairburn,Georgia
+74,Amarii,Atchison,RT,JR,2,6-8,300,75,Douglasville,Georgia
+73,J.R.,Jernigan,RT,SO,0,6-4,280,68,Brewton,Alabama
+58,Kendarius,Blair,RT,FR,0,6-3,80,65,Birmingham,Alabama
+15,Tae,Floyd,LE,JR,2,6-3,250,86,Ocala,Florida
+92,Marquis,Hood,LE,SR,0,6-2,275,70,Decatur,Georgia
+14,Angel,Toombs,LE,JR,2,6-5,260,65,Milwaukee,Wisconsin
+13,Jacob,Cruz,RE,SR,0,6-4,230,78,Kennesaw,Georgia
+45,Mikey,Rosa,RE,JR,2,6-3,240,70,Charleston,South Carolina
+31,Tristan,Lyles,RE,FR,0,6-1,240,68,Phenix City,Alabama
+44,Khurtiss,Perry,DT,SR,2,6-3,288,82,Pike Road,Alabama
+93,Jawaun,Campbell,DT,JR,0,5-11,282,80,DeFuniak Springs,Florida
+16,Quay,Hood,DT,SO,0,6-2,275,74,Decatur,Georgia
+28,Christopher,Johnson,DT,FR,2,6-3,290,69,Montgomery,Alabama
+96,Nii,Addy,DT,SO,2,6-2,310,69,Montgomery,Alabama
+2,Morven,Joseph,LOLB,SR,2,6-3,215,74,Lakeland,Florida
+35,Aidan,Thompson,LOLB,JR,2,6-2,230,66,Winder,Georgia
+34,Jameson,McCollough,MLB,FR,0,6-1,220,72,Austell,Georgia
+0,Myles,Butler,MLB,SR,0,6-1,220,72,Carrollton,Georgia
+40,Walker,O'Steen,MLB,SR,2,6-3,220,69,White Plains,Alabama
+36,Brayden,Matthews,MLB,FR,0,6-1,210,65,Atlanta,Georgia
+37,Cai,Mayowa,MLB,SR,2,6-2,220,65,Hoover,Alabama
+59,Mac,Sanders,ROLB,SO,0,6-2,225,67,McDonough,Georgia
+42,Devin,Pettway,ROLB,FR,0,6-1,215,65,Mobile,Alabama
+9,Jonavan,Carr,CB,JR,2,6-0,190,80,Lakeland,Florida
+8,JQ,Brooks,CB,FR,2,6-3,180,75,Hueytown,Alabama
+3,Tre'Quon,Fegans,CB,SR,2,6-1,190,74,Alabaster,Alabama
+29,Javan,Allison,CB,FR,0,6-0,180,71,Miami,Florida
+18,Keiyon,Turner,CB,SR,2,6-1,185,68,Mesa,Arizona
+24,Ty,Sims,CB,FR,0,5-8,185,66,Gadsden,Alabama
+22,Jaheim,Jenkins,CB,SR,2,6-2,190,66,Bainbridge,Georgia
+1,Caleb,Nix,FS,SR,2,6-0,202,86,Phenix City,Alabama
+5,Rob,Billings IV,FS,JR,2,6-2,205,70,Marietta,Georgia
+20,Tre'Von,Pringle,FS,FR,0,6-0,195,65,Thomasville,Georgia
+12,Brennan,Core,SS,FR,0,6-1,185,72,Phenix City,Alabama
+7,Marc,Woods,SS,SO,2,6-4,205,68,Madison,Alabama
+6,Kaden,Cook,SS,FR,2,6-0,195,67,Round Rock,Texas
+37,Garrison,Rippa,K,JR,2,5-10,205,78,Locust Grove,Georgia
+91,Greg,Casimir,K,SR,0,6-0,220,68,Hamilton,New Jersey
+87,Conor,Donaghy,P,SO,0,6-2,205,76,Tyrone,Ireland

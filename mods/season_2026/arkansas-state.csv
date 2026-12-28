@@ -1,0 +1,75 @@
+# Arkansas State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Chauncy Cobb, Hunter Summers, Nana Burris, Dallas Boozer, Dontrae Henderson
+# PR: Jaylen Bonelli, Nana Burris, Hunter Summers, Dallas Boozer, Dontrae Henderson
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Trey,Owens,QB,SO,2,6-5,220,75,Houston,Texas
+7,Drew,Dickey,QB,SR,2,6-1,211,68,Austin,Texas
+6,Ethan,Crawford,QB,SR,0,6-0,201,67,Tuscaloosa,Alabama
+5,Kenyon,Clay,HB,SR,2,6-1,223,74,Union,Mississippi
+23,Solomon,Baggett,HB,FR,0,5-10,196,70,Ocean Springs,Mississippi
+22,Ezell,Jolly,HB,JR,2,6-0,194,66,Houston,Texas
+27,James,Lee,HB,SR,0,5-10,190,66,Kenner,Louisiana
+24,Nasir,Allen,HB,FR,2,5-11,174,66,Ocala,Florida
+8,Corey,Reddick,HB,SR,2,5-10,175,66,West Palm Beach,Florida
+4,Devin,Spencer,HB,JR,0,5-10,183,66,Riverview,Florida
+28,Chavel,Williams,HB,FR,0,5-9,180,66,Hattiesburg,Mississippi
+10,Jaylen,Bonelli,WR,SR,0,5-11,175,75,Miami,Florida
+2,Chauncy,Cobb,WR,JR,2,5-6,161,72,Clewiston,Florida
+3,Hunter,Summers,WR,JR,2,6-3,165,72,Prosper,Texas
+0,Nana,Burris,WR,SR,2,5-11,195,70,Union,South Carolina
+81,Dallas,Boozer,WR,FR,0,6-2,175,66,Prosper,Texas
+14,Andre,Feast,WR,FR,2,5-10,186,66,Missouri City,Texas
+21,Deshaun,Fedd,WR,FR,0,6-1,175,65,Cordele,Georgia
+85,Brandon,Goliday,WR,FR,0,6-0,183,65,Antioch,Tennessee
+15,Andrew,Jones,WR,FR,2,6-1,160,65,Jonesboro,Arkansas
+11,Tyler,Little,TE,JR,2,6-4,245,71,Galena,Kansas
+17,Jabari,Bush,TE,SO,2,6-4,230,70,Katy,Texas
+82,Ezra,Burgess,TE,JR,0,6-4,243,66,Rabun Gap,Georgia
+16,Josh,Burrell,TE,SR,2,6-2,233,66,Blythewood,South Carolina
+19,Jaden,Hamm,TE,JR,2,6-6,252,66,Eudora,Kansas
+70,Manasse,Itete,LT,SO,2,6-5,308,74,Kinshasa Democratic Republic of the Congo,-
+71,Tanner,Welch,LT,JR,2,6-8,326,69,Flowood,Mississippi
+58,Cameron,Ambrose,LT,SR,2,6-4,275,65,Pinson,Alabama
+68,Tristian,Smith,LG,SR,2,6-3,319,86,Crossett,Arkansas
+77,Gabe,Fortson,LG,JR,2,6-3,317,69,Kennesaw,Georgia
+52,Mason,Myers,C,JR,2,6-4,289,75,Moody,Alabama
+53,Talan,Chandler,C,SO,2,6-2,299,68,Nevada,Missouri
+50,Wil,Saxton,RG,SR,2,6-3,314,75,Benton,Mississippi
+74,Landry,Cannon,RG,JR,2,6-4,310,69,Destrehan,Louisiana
+72,Sterling,Wiggins,RT,JR,2,6-6,317,75,Woodbridge,Virginia
+55,Aleric,Watson,RT,SR,2,6-4,333,70,Murfreesboro,Tennessee
+78,Josh,Austin,RT,FR,0,6-4,336,65,Pflugerville,Texas
+20,TJ,Grant,LE,JR,0,6-3,238,74,Tuscaloosa,Alabama
+34,Mckinley,McShan,LE,FR,0,6-3,241,68,Loganville,Georgia
+42,Shaun,Williams,LE,FR,2,6-3,266,66,Columbus,Mississippi
+10,Tony,Carter,RE,SO,0,6-2,259,73,Nashville,Tennessee
+30,Gavin,Taylor,RE,SR,2,6-2,247,69,Yonkers,New York
+11,Sultan,Badmus,RE,JR,0,6-1,275,65,Bowie,Maryland
+92,Elias,Sherman,DT,JR,2,6-1,291,77,Tulsa,Oklahoma
+54,Ryan,Reese,DT,SO,0,6-2,272,73,Birmingham,Alabama
+98,Shakai,Woods,DT,JR,2,6-0,305,72,Douglasville,Georgia
+94,Jakohri,Johnson,DT,FR,0,6-2,294,65,Duncanville,Texas
+97,Tavon,Bell,DT,FR,0,6-3,275,65,Winnsboro,Louisiana
+23,Tre,Stevens,LOLB,JR,2,6-1,216,78,Washington,District of Columbia
+16,Joe,Drew,MLB,SO,0,6-3,215,84,Blackshear,Georgia
+24,Joshua,Ofor,MLB,SO,2,6-1,224,67,Jonesboro,Georgia
+28,Daniel,Demery,MLB,JR,2,5-11,225,65,Flower Mound,Texas
+9,Kam,Moore,ROLB,SR,2,6-1,223,69,Sanford,Florida
+3,Noah,Flores,CB,JR,2,5-9,181,74,Sandy,Utah
+5,Five,Hamilton,CB,JR,2,5-10,178,74,Stockbridge,Georgia
+0,Dontrae,Henderson,CB,SO,2,5-11,184,74,Charlotte,North Carolina
+15,Brandon,Greil,CB,SR,0,5-11,182,72,Little Rock,Arkansas
+1,Braden,Jackson,CB,JR,0,6-0,177,68,Gulf Shores,Alabama
+13,Kyle,Williams,CB,SO,2,6-0,189,67,Slidell,Louisiana
+33,KeAndre,Ford,CB,FR,0,5-9,187,65,Nashville,Tennessee
+4,Makai,Shahid,FS,JR,2,6-0,197,75,Gahanna,Ohio
+8,Brandon,Barnes,FS,JR,0,6-1,189,68,Dallas,Texas
+26,Rukevwe,Eruwetaghware,FS,FR,0,6-0,192,65,Wylie,Texas
+6,AG,McGhee,SS,SR,0,5-10,187,81,Chipley,Florida
+19,James,Reed III,SS,SR,2,5-10,187,69,Nashville,Tennessee
+32,Paul,Risper,SS,FR,0,6-1,173,65,Macon,Georgia
+34,Clune,Van Andel,K,SR,0,6-0,210,71,Grand Rapids,Michigan
+30,Clayton,Amaya,K,JR,0,5-10,199,68,Spring Branch,Texas
+90,Daniel,Vuckovic,P,JR,2,6-1,214,73,Kildeer,Illinois

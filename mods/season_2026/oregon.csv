@@ -1,0 +1,75 @@
+# Oregon 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big Ten teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Dierre Hill Jr., Brandon Smith, Simeon Price, Jeremiah McClellan, Messiah Hampton
+# PR: Dakorien Moore, Evan Stewart, Jeremiah McClellan, Messiah Hampton, Jalen Lott
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Dylan,Raiola,QB,JR,0,6-3,232,87,Buford,Georgia
+5,Dante,Moore,QB,JR,2,6-3,220,87,Detroit,Michigan
+12,Brock,Thomas,QB,JR,2,5-11,182,75,Eugene,Oregon
+6,Dierre,Hill Jr.,HB,SO,0,5-11,205,82,Belleville,Illinois
+26,Brandon,Smith,HB,FR,0,6-0,203,79,Fresno,California
+0,Jordon,Davison,HB,SO,0,6-0,225,78,Santa Ana,California
+21,Da'Jaun,Riggs,HB,SO,2,6-0,205,73,Washington,District of Columbia
+22,Simeon,Price,HB,SR,2,6-0,225,72,Pensacola,Florida
+4,Tradarian,Ball,HB,FR,0,5-10,192,72,Texarkana,Texas
+1,Dakorien,Moore,WR,SO,0,5-11,195,88,Duncanville,Texas
+7,Evan,Stewart,WR,SR,2,6-0,178,80,Frisco,Texas
+3,Jeremiah,McClellan,WR,SO,2,6-0,190,77,St. Louis,Missouri
+15,Messiah,Hampton,WR,FR,0,6-1,190,74,Rochester,New York
+10,Jalen,Lott,WR,FR,0,6-0,180,74,Frisco,Texas
+83,Hudson,Lewis,WR,FR,0,5-10,175,73,Boise,Idaho
+13,Gatlin,Bair,WR,FR,0,6-2,204,72,Burley,Idaho
+89,Brady,Bidwell,WR,SO,2,6-3,214,71,Eugene,Oregon
+82,Nathan,McCoy II,WR,FR,2,5-10,185,71,Dallas,Texas
+9,Jamari,Johnson,TE,JR,2,6-5,255,90,Inglewood,California
+18,Kendre,Harrison,TE,FR,0,6-7,250,74,Reidsville,North Carolina
+19,Andrew,Olesh,TE,FR,2,6-5,235,72,Center Valley,Pennsylvania
+17,Markus,Dixon,TE,JR,2,6-4,255,70,Philadelphia,Pennsylvania
+59,Fox,Crader,LT,SO,2,6-6,311,82,Vancouver,Washington
+58,Ziyare,Addison,LT,FR,2,6-5,311,75,Tampa,Florida
+79,Immanuel,Iheanacho,LT,FR,0,6-6,365,70,North Bethesda,Maryland
+77,Tommy,Tofi,LG,FR,0,6-6,360,80,San Francisco,California
+73,Kawika,Rogers,LG,SR,2,6-5,325,77,Kapa'a,Hawaii
+72,Iapani,Laloulu,C,SR,0,6-2,325,88,Honolulu,Hawaii
+70,Koloi,Keli,C,FR,0,6-3,310,74,Honolulu,Hawaii
+53,Devin,Brooks,C,SO,2,6-4,285,72,Clackamas,Oregon
+55,Douglas,Utu,RG,FR,2,6-4,335,85,Las Vegas,Nevada
+50,Demetri,Manning,RG,FR,2,6-6,345,75,Bellevue,Washington
+78,Gernorris,Wilson,RT,JR,2,6-5,318,82,Lakeland,Florida
+75,Michael,Bennett III,RT,SR,2,6-5,320,77,Atlanta,Georgia
+57,Zac,Stascausky,RT,FR,2,6-6,310,71,Portland,Oregon
+10,Matayo,Uiagalelei,LE,SR,0,6-5,265,93,Bellflower,California
+44,Teitum,Tuioti,LE,SR,0,6-3,263,87,Laie,Hawaii
+47,Elijah,Rushing,LE,SO,2,6-6,290,75,Tucson,Arizona
+31,Nasir,Wyatt,RE,SO,0,6-2,245,81,Santa Ana,California
+41,Dutch,Horisk,RE,FR,0,6-2,250,73,Bellflower,California
+45,Hudson,Coe,RE,FR,0,6-3,244,70,Portland,Oregon
+1,Bear,Alexander,DT,SR,2,6-3,316,93,Denton,Texas
+52,A'Mauri,Washington,DT,SR,0,6-3,325,85,Detroit,Michigan
+0,D'Antre,Robinson,DT,JR,0,6-4,307,78,Orlando,Florida
+42,Aydin,Breland,DT,SO,2,6-5,315,75,Santa Ana,California
+90,Anthony,Jones,DT,FR,0,6-4,323,72,Irvine,California
+55,Matthew,Johnson,DT,FR,2,6-5,319,72,Concord,California
+11,Dylan,Williams,LOLB,SO,2,6-2,229,81,Carson,California
+9,Devon,Jackson,MLB,SR,2,6-2,242,87,Omaha,Nebraska
+38,Will,Straton,MLB,JR,2,6-0,214,76,Honolulu,Hawaii
+13,Gavin,Nix,MLB,SO,0,6-0,232,75,Bradenton,Florida
+39,Cole,Thomas,MLB,FR,0,6-1,212,72,Portland,Oregon
+6,Jerry,Mixon,ROLB,SR,0,6-2,241,80,San Francisco,California
+7,Ify,Obidegwu,CB,SO,2,6-1,201,93,Baltimore,Maryland
+4,Brandon,Finney Jr.,CB,SO,0,6-2,205,85,Owings Mills,Maryland
+2,Na'eem,Offord,CB,SO,0,6-1,195,84,Birmingham,Alabama
+5,Davon,Benjamin,CB,FR,0,5-11,196,76,Westlake Village,California
+14,Aaron,Scott Jr.,CB,SO,2,6-0,196,75,Springfield,Ohio
+18,Dorian,Brew,CB,FR,2,6-0,190,74,Conroe,Texas
+15,Carl,Williams IV,CB,JR,2,6-1,191,73,Baton Rouge,Louisiana
+3,Koi,Perich,FS,JR,0,6-1,202,85,Esko,Minnesota
+24,Jett,Washington,FS,FR,0,6-5,217,76,Las Vegas,Nevada
+21,Aaron,Flowers,FS,SO,2,6-0,208,74,Forney,Texas
+12,Peyton,Woodyard,SS,JR,0,6-2,207,81,Fullerton,California
+22,Devin,Jackson,SS,FR,0,6-2,198,76,Orlando,Florida
+8,Trey,McNutt,SS,FR,2,6-0,193,72,Cleveland,Ohio
+97,Gage,Hurych,K,SO,2,6-1,191,82,West Linn,Oregon
+25,Rocco,Graziano,K,FR,2,6-2,211,73,Eugene,Oregon
+39,Bailey,Ettridge,P,SO,0,5-11,216,86,Geelong Victoria,Australia

@@ -1,0 +1,75 @@
+# New Mexico State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-24). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Conference USA teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Dijon Stanley, TJ Washington, Brodie Bradford, Terrione Graves, TK King
+# PR: TJ Pride, Myles Libman, Brodie Bradford, Terrione Graves, TK King
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Trey,Hedden,QB,JR,0,6-3,225,70,Tampa,Florida
+14,Adam,Damante,QB,JR,2,6-2,195,67,Gilbert,Arizona
+12,Kalani,McLeod,QB,SO,0,6-2,205,65,Vacaville,California
+2,James,Jones,HB,SR,2,6-1,205,86,Baltimore,Maryland
+0,TJ,Washington,HB,JR,2,5-11,205,70,Wylie,Texas
+8,Dijon,Stanley,HB,SR,0,6-0,185,65,Granada Hills,California
+34,David,Barela,HB,JR,2,5-10,200,65,Las Cruces,New Mexico
+28,Jalen,Brown,HB,JR,2,6-2,225,65,Chicago,Illinois
+22,Roscoe,Burton,HB,SR,2,5-9,180,65,Miami,Florida
+16,Xavier,Rucker,HB,FR,0,5-11,195,65,Acworth,Georgia
+11,AJ,Williams III,WR,JR,2,6-4,195,73,Spring,Texas
+5,Myles,Libman,WR,JR,2,6-0,185,68,Scottsdale,Arizona
+6,Brodie,Bradford,WR,SO,0,6-5,205,68,Houston,Texas
+9,Terrione,Graves,WR,JR,2,5-10,170,67,Jesup,Georgia
+1,TK,King,WR,SR,2,5-9,180,67,Houston,Texas
+7,TJ,Pride,WR,JR,0,5-9,170,65,Midlothian,Texas
+10,Lyndon,Ravare,WR,SR,0,6-0,180,65,Victorville,California
+25,Jayden,Bell,WR,JR,2,5-9,170,65,Muskogee,Oklahoma
+82,AJ,Carey,WR,FR,0,6-2,185,65,San Leandro,California
+15,Josiah,Thomas,TE,SO,0,6-2,215,70,Austin,Texas
+86,Jerry,Lydiatt,TE,JR,2,6-3,240,69,Colorado Springs,Colorado
+88,Carson,Su'esu'e,TE,FR,2,6-5,240,65,Oakley,California
+48,Duke,Frye,TE,SR,2,6-0,280,65,Scottsdale,Arizona
+55,Ma'Kyi,Lee,LT,SR,2,6-7,315,74,Metairie,Louisiana
+77,Gavin,Jones,LT,FR,2,6-6,315,66,Corona,California
+72,Merrick,Becerra,LT,SO,2,6-6,315,65,Chino Hills,California
+50,Luke,Moise,LG,JR,0,6-3,300,73,Miami,Florida
+70,Mateo,Rodriguez,LG,SO,2,6-5,305,67,Chandler,Arizona
+69,James,Williams,C,JR,0,6-3,320,73,Moore,Oklahoma
+56,Mark,Chapman,C,SR,2,6-3,300,68,Guilford,Connecticut
+54,Tyler,Keinath,RG,SR,2,6-2,318,74,Elk Grove,California
+71,Evan,Blaettler,RG,SO,2,6-5,300,67,Vacaville,California
+78,Armond,Owens,RT,JR,0,6-5,310,80,Missouri City,Texas
+66,Caleb,Pyfrom,RT,SO,2,6-5,325,67,Omaha,Nebraska
+64,Sam,Garcia,RT,FR,2,6-4,280,65,San Tan Valley,Arizona
+16,Gabe,Peterson,LE,SR,2,6-2,255,83,Overland Park,Kansas
+99,Reeves,Baller,LE,JR,2,6-6,230,68,Argyle,Texas
+21,Zhakius,Thomas,LE,JR,0,6-2,250,66,San Antonio,Texas
+8,Brad,Vislisel,RE,JR,2,6-3,240,73,Mount Vernon,Iowa
+15,Obinna,Okeke,RE,JR,2,6-3,246,68,Houston,Texas
+52,Joey,Banegas,RE,SR,2,6-3,230,65,Las Cruces,New Mexico
+97,Henry,Davis III,DT,SR,0,6-2,280,73,San Marcos,California
+98,Jason,Gwan,DT,JR,2,6-2,260,73,Buffalo,New York
+13,Kaian,Roberts-Day,DT,SR,2,6-3,295,67,Festus,Missouri
+44,Enzo-Pierre,Tayou,DT,SR,2,6-2,280,67,Lawndale,California
+17,Raylon,Carter,DT,FR,2,6-3,275,65,Fort Worth,Texas
+14,Sone,Aupiu,LOLB,SR,2,6-1,225,76,Long Beach,California
+6,Tory,Gethers,MLB,SR,0,6-1,215,82,Charleston,South Carolina
+42,Fa'apaia,Fualema,MLB,JR,0,6-0,225,67,Waipahu,Hawaii
+34,Zaiden,Davis,MLB,SO,0,6-2,200,66,Las Cruces,New Mexico
+53,Jason,Freeman Jr.,MLB,FR,0,6-1,175,65,Garland,Texas
+40,Jaylyn,Manning,MLB,FR,0,6-1,230,65,Duncanville,Texas
+10,Chance,Barron,ROLB,JR,2,6-0,215,68,D'Lo,Mississippi
+1,Josiah,Charles,CB,SR,0,6-0,175,73,Arlington,Texas
+4,De'Marcus,Peters,CB,SR,2,5-10,175,73,Humble,Texas
+26,Jakobe,Campbell,CB,SO,2,6-0,180,72,Zephyrhills,Florida
+2,Javon,Gillespie,CB,JR,2,6-1,185,67,Columbia,South Carolina
+12,Amaurey,Brooks,CB,SO,2,6-0,180,66,Rancho Cucamonga,California
+19,Garrett,Stennett,CB,FR,0,6-0,185,65,Pflugerville,Texas
+23,Izzy,Clark-White,CB,JR,2,6-0,170,65,Camden,New Jersey
+0,Lorenzo,Smith,FS,SR,0,6-0,190,73,Farmhaven,Mississippi
+22,RJ,Chapman,FS,SR,2,6-0,190,67,Accokeek,Maryland
+3,Tayden,Barnes,FS,JR,2,5-9,185,65,Amarillo,Texas
+5,Nick,Session,SS,SR,2,6-0,190,83,Salt Lake City,Utah
+20,DJ,Cloyd,SS,SR,0,6-1,200,67,Columbia,Mississippi
+18,Desmin,Rushton,SS,JR,2,6-3,190,65,Sacramento,California
+17,Ilya,Uvaydov,K,SR,2,5-8,175,73,Gilbert,Arizona
+40,Kyah,Francone,K,FR,2,6-0,165,68,Tucson,Arizona
+91,Brody,Richter,P,SR,2,6-3,210,71,Scottsdale,Arizona

@@ -1,0 +1,75 @@
+# TCU 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Ed Small, Major Everhart, Jeremy Scott, Jacobe Hayes, Gil Jackson Jr.
+# PR: Ed Small, Jeremy Scott, Jacobe Hayes, Major Everhart, Gil Jackson Jr.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Jaden,Craig,QB,SR,2,6-3,225,82,Montclair,New Jersey
+11,Adam,Schobel,QB,FR,2,6-5,210,74,Columbus,Texas
+9,Jack,Daulton,QB,FR,0,6-2,195,73,The Woodlands,Texas
+26,Jeremy,Payne,HB,JR,0,5-10,180,80,Missouri CIty,Texas
+2,Jon,Denman,HB,SO,0,5-10,215,74,Palestine,Texas
+23,Amante,Martin,HB,FR,0,5-11,205,71,Port Arthur,Texas
+27,Landon,Walker,HB,SR,2,6-2,225,71,Fort Worth,Texas
+24,Joe,Pitchford,HB,SO,2,6-2,210,70,Liberty Hill,Texas
+7,Jordan,Dwyer,WR,SR,2,6-0,190,85,Puyallup,Washington
+18,Ed,Small,WR,SO,0,6-0,205,81,Austin,Texas
+6,Jeremy,Scott,WR,SO,2,6-3,205,75,Jackson,Mississippi
+80,Jacobe,Hayes,WR,SO,0,5-10,175,74,Mansfield,Texas
+3,Major,Everhart,WR,SR,2,5-11,180,71,Amarillo,Texas
+15,Terry,Shelton,WR,FR,2,6-4,205,71,Carrollton,Texas
+17,Dane,Jones,WR,FR,2,6-0,190,69,Missouri City,Texas
+14,Khamill,Pruitt,WR,FR,0,6-1,180,69,Arlington,Texas
+13,James,Scott,WR,FR,0,6-5,230,69,Houston,Texas
+81,Kari,Ashley,TE,JR,2,6-4,225,90,Marietta,Georgia
+88,Ka'Morreun,Pimpton,TE,JR,2,6-6,250,75,Fort Worth,Texas
+12,Lafayette,Kaiuway,TE,JR,2,6-6,260,70,Arlington,Texas
+10,Mason,Peterson,TE,SO,0,6-4,245,70,Dickinson,Texas
+56,Ben,Whitfield,LT,SR,0,6-6,320,81,Duncanville,Texas
+66,Wesley,Harvey,LT,SO,2,6-8,305,74,Muskogee,Oklahoma
+64,Jacob,Ahumada,LT,JR,2,6-1,315,69,Gilroy,California
+77,Cooper,Powers,LG,JR,2,6-5,310,81,Concord,California
+60,Cade,Bennett,LG,SR,2,6-4,310,75,Scottsdale,Arizona
+59,Jaheim,Buchanon,C,JR,2,6-4,300,81,Lehigh Acres,Florida
+70,Ryan,Hughes,C,SO,2,6-6,320,74,The Woodlands,Texas
+69,Gannon,Gaubert,C,SR,2,6-1,315,72,Dallas,Texas
+58,Noah,McKinney,RG,SR,2,6-4,325,81,Frisco,Texas
+61,Dylan,Kinney,RG,SR,2,6-3,315,75,Richmond,Texas
+55,Samir,Camacho,RG,SO,2,6-4,295,71,Houston,Texas
+73,Kilian,Registe,RT,FR,2,6-6,300,79,Keller,Texas
+50,Witten,Van Hoy,RT,SO,0,6-6,320,74,Benton,Louisiana
+53,Tobias,Steppes,RT,SO,2,6-6,310,71,Lancaster,Texas
+97,Paul,Oyewale,LE,SR,2,6-4,265,80,Houston,Texas
+0,Zach,Chapman,LE,JR,2,6-5,265,74,Missouri City,Texas
+9,CJ,Woodfork,LE,FR,2,6-4,245,73,Humble,Texas
+16,Koron,Hayward,RE,JR,2,6-5,245,93,Jacksonville,Florida
+14,John,Schobel,RE,FR,2,6-5,245,76,Columbus,Texas
+36,Cheta,Ofili,RE,SO,2,6-4,245,70,Rowlett,Texas
+92,Ansel,Din-Mbuh,DT,SR,0,6-3,300,88,Aledo,Texas
+95,Markis,Deal,DT,JR,2,6-5,320,80,Garland,Texas
+90,Kelten,Mickell,DT,JR,2,6-2,295,74,Ellisville,Mississippi
+35,Tristan,Johnson,DT,SO,2,6-3,295,73,Hurst,Texas
+34,Perry,Cole Jr.,DT,JR,0,6-3,310,70,Palestine,Texas
+3,Max,Carroll,LOLB,JR,2,6-3,230,80,Memphis,Tennessee
+37,Hudson,Hooper,MLB,JR,2,6-2,235,88,Cypress,Texas
+11,Michael,Short,MLB,JR,2,6-3,235,74,Charlotte,North Carolina
+23,Keylan,Abrams,MLB,FR,2,6-2,215,69,DeSoto,Texas
+32,Dillon,Arkansas,MLB,FR,2,6-1,210,69,Denton,Texas
+41,Caleb,Cortez,MLB,JR,2,6-0,225,69,Celina,Texas
+27,Michael,Teason Jr.,ROLB,JR,2,6-2,220,74,St. Louis,Missouri
+1,Vernon,Glover Jr.,CB,JR,2,6-1,195,80,Dickinson,Texas
+6,Kylin,Jackson,CB,JR,2,6-3,200,80,Clinton,Louisiana
+4,Gil,Jackson Jr.,CB,SO,0,6-3,195,79,Missouri City,Texas
+7,Julius,Simms,CB,SO,0,6-2,205,79,Whitehouse,Texas
+12,Kalen,Carroll,CB,SR,2,6-1,185,74,Indianapolis,Indiana
+21,Teon,Parks,CB,SR,0,6-1,180,74,Detroit,Michigan
+17,Devondre,McGee,CB,JR,0,6-2,190,70,Conroe,Texas
+22,Jordan,Lester,FS,JR,2,6-2,190,80,Mesquite,Texas
+15,Devyn,Hidrogo,FS,SO,2,6-0,205,73,Franklin,Texas
+13,Ryan,Yaites,FS,SR,0,6-1,200,71,Denton,Texas
+2,Jamel,Johnson,SS,SR,0,6-1,205,82,Arlington,Texas
+18,Kaden,McFadden,SS,JR,0,5-11,200,77,Texarkana,Texas
+24,Joseph,Albright,SS,FR,2,5-11,180,69,Houston,Texas
+34,Kyle,Lemmermann,K,SO,2,6-2,190,80,Southlake,Texas
+99,Nate,McCashland,K,JR,2,5-10,175,79,Lincoln,Nebraska
+48,John,Hoyet Chance,P,SO,2,6-1,205,84,Shreveport,Louisiana

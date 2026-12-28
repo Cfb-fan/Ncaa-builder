@@ -1,0 +1,75 @@
+# Army 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-American Conference teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Samari Howard, Mark Andrzejewski, Adam Buffington, Aiden Burgy, Zane Tallman
+# PR: Jaydan Mayes, Mark Andrzejewski, Adam Buffington, Aiden Burgy, Zane Tallman
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Cale,Hellums,QB,SR,0,5-11,208,71,Tomball,Texas
+6,Bryson,Luter,QB,SO,0,5-11,203,70,Indianapolis,Indiana
+4,Ethan,Washington,QB,SO,0,6-2,200,67,Suwanee,Georgia
+7,Godspower,Nwawuihe,HB,SO,0,5-10,208,77,Garland,Texas
+25,Stroman,Bridges,HB,SO,0,5-11,209,76,Midland,Texas
+27,Samari,Howard,HB,SR,0,5-8,189,76,Temple,Texas
+1,Zach,Mundell,HB,SR,0,5-9,185,71,Arlington,Texas
+33,Jake,Rendina,HB,SR,0,5-11,240,71,Kalispell,Montana
+2,Aden,Self,HB,JR,0,5-11,205,71,Spring,Texas
+26,David,Clerk,HB,SR,0,5-9,175,68,Burleson,Texas
+84,Brady,Anderson,WR,JR,0,6-1,209,72,Edina,Minnesota
+11,Tobi,Olawole,WR,SR,0,6-1,206,68,Buford,Georgia
+45,Mark,Andrzejewski,WR,FR,0,6-2,189,66,Owens Cross Roads,Alabama
+19,Adam,Buffington,WR,SO,0,6-0,200,66,Friendswood,Texas
+18,Aiden,Burgy,WR,FR,0,6-3,203,66,Quakertown,Pennsylvania
+81,Kofi,Eduful,WR,SO,0,6-0,215,66,Forney,Texas
+14,Jakiel,Kendricks,WR,SO,0,6-1,195,66,Los Angeles,California
+13,Jackson,Kreutzer,WR,FR,0,6-2,190,66,Lexington,Kentucky
+10,Josh,Milhollin,WR,FR,0,5-10,171,66,Roswell,Georgia
+44,Parker,Poloskey,TE,SR,0,6-4,251,73,Boca Raton,Florida
+86,Tex,Brannan,TE,JR,0,6-5,240,68,Whitesboro,Texas
+80,Brian,Dyer,TE,SR,0,6-4,247,67,Plano,Texas
+47,Jackson,Blanchard,TE,FR,0,6-4,245,67,Castle Rock,Colorado
+58,Henry,Appleton,LT,SR,0,6-2,291,82,Denton,Texas
+78,Xavier,Archawski,LT,JR,0,6-5,305,71,Ardmore,Pennsylvania
+79,Jonah,Zimmerman,LT,SR,0,6-3,298,67,Oceanside,California
+60,Sam,Waters,LG,JR,0,6-4,286,77,Boerne,Texas
+63,Ben,Britton,LG,JR,0,6-3,305,71,Mount Pleasant,South Carolina
+51,Brady,Small,C,SR,0,6-0,318,86,Mt. Ephraim,New Jersey
+77,Chuck,Johnson,C,JR,0,6-3,289,71,Fort Worth,Texas
+71,Paolo,Gennarelli,RG,SR,0,6-2,301,86,Campton Hills,Illinois
+56,Tyler,Lee,RG,SR,0,6-2,312,71,Tomball,Texas
+74,Teddy,Williams,RT,SR,0,6-5,295,86,Grand Ledge,Michigan
+64,Brandon,Wraalstad,RT,JR,0,6-4,292,71,Oconomowoc,Wisconsin
+70,Braeden,Helmkamp,RT,JR,0,6-5,304,66,Washington,Pennsylvania
+99,Jack,Bousum,LE,JR,0,6-5,255,76,Annapolis,Maryland
+94,Javon,Smith,LE,JR,0,6-2,254,70,Kansas City,Missouri
+43,Samuel,Hayward,LE,FR,0,6-3,227,66,Jacksonvile,Florida
+47,Noah,Nixon,RE,SR,0,6-2,235,76,Orlando,Florida
+34,Victor,Afolabi,RE,SO,0,6-1,227,72,South Chesterfield,Virginia
+36,Isaiah,Birl,RE,SR,0,6-0,225,66,Cincinnati,Ohio
+96,Dillon,Stowers,DT,SR,0,6-3,265,79,Lynchburg,Virginia
+52,Kody,Harris-Miller,DT,SR,0,6-1,299,76,Middletown,Delaware
+56,Nick,Buchys,DT,JR,0,6-2,275,72,Langhorne,Pennsylvania
+97,Cael,Newton,DT,JR,0,6-5,265,70,Punta Gorda,Florida
+95,Matt,Gemma,DT,SO,0,6-1,290,67,Flemington,New Jersey
+42,Elijah,Walton,LOLB,JR,0,6-0,221,81,San Antonio,Texas
+1,Deion,Miller,MLB,FR,0,5-11,230,73,Flowery Branch,Georgia
+19,Jaquavious,Moss,MLB,SO,0,5-11,246,70,Eufaula,Alabama
+29,Kai,Woolfolk,MLB,SO,0,6-0,228,69,Mason,Ohio
+5,Phillip,Goodrich,MLB,FR,0,5-11,218,67,Sunrise,Florida
+51,Jared,Anthony,MLB,FR,0,5-10,232,66,Conyers,Georgia
+48,Bryson,Banks,ROLB,SO,0,5-8,229,69,Lawrenceville,Georgia
+7,Jaydan,Mayes,CB,SR,0,5-10,188,76,Fairfield,Ohio
+2,Julian,Porter,CB,SO,0,6-1,196,76,Saint Johns,Florida
+15,Zane,Tallman,CB,SO,0,6-2,215,75,Peoria,Arizona
+17,Jaxon,Hammond,CB,SR,0,5-10,172,70,Memphis,Tennessee
+9,Rob,Houston,CB,JR,0,5-10,177,70,Cincinnati,Ohio
+10,Cole,Searight,CB,JR,0,5-10,185,70,Waxhaw,North Carolina
+4,Nathan,Adejokun,CB,SO,0,5-10,199,66,Melissa,Texas
+3,Stephen,Nnadozie,FS,SR,0,6-0,187,76,Fort Worth,Texas
+11,David,Thom-Rogers,FS,SO,0,6-2,198,69,Montclair,New Jersey
+28,Brian,Barton,FS,SO,0,5-10,195,66,Mansfield,Texas
+13,Caleb,Williams,SS,JR,0,5-10,195,79,Canton,Michigan
+32,Christopher,Williams,SS,SR,0,5-9,197,70,San Diego,California
+30,Ethan,Bradshaw,SS,FR,0,5-10,182,66,Berlin,Maryland
+95,Dawson,Jones,K,JR,0,5-11,184,76,Waxhaw,North Carolina
+17,Cole,Bowers,K,FR,0,6-0,209,69,Steubenville,Ohio
+46,James,Wagenseller,P,SR,0,6-4,225,82,Poway,California

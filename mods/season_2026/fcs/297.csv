@@ -1,0 +1,70 @@
+# Stetson 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Thomas,Von Grote,QB,JR,0,6-3,205,65,Trophy Club,Texas
+16,Chris,Stephenson,QB,JR,0,5-10,189,63,Tampa,Florida
+15,Kael,Alexander,QB,SO,0,6-4,210,56,Coral Springs,Florida
+8,Troy,Flowers,HB,JR,0,5-10,191,61,Semmes,Alabama
+27,Marvin,Duffey Jr,HB,JR,0,5-9,187,52,Desoto,Texas
+0,Michael,Dempsey,HB,SO,0,6-1,215,52,Tampa,Florida
+28,Jhoel,Robinson,HB,SR,0,5-10,200,52,Orange Park,Florida
+26,DJ,Manns II,HB,SO,0,5-10,200,52,West Palm Beach,Florida
+5,Wyatt,Rogers,WR,SR,0,6-1,193,66,Ponte Vedra,Florida
+4,Shawne,Jones,WR,JR,0,6-2,197,65,Knoxville,Tennessee
+9,Landon,Farco,WR,JR,0,5-11,181,64,Trophy Club,Texas
+1,Malachi,Townsend,WR,SR,0,6-3,211,55,Atlanta,Georgia
+18,Kingston,McCullough,WR,FR,0,5-11,171,54,Zephyrhills,Florida
+13,Isaiah,Baker,WR,FR,0,6-0,185,53,Deltona,Florida
+2,Kai,Pruitt,WR,JR,0,6-0,184,53,Colleyville,Texas
+11,James,Penley,WR,SO,0,5-10,190,53,Aurora,Illinois
+3,Dylan,Redmon,WR,JR,0,6-3,218,52,Vero Beach,Florida
+10,Anthony,Benzija,TE,SR,0,6-4,240,65,Oviedo,Florida
+6,Gunner,Chenier,TE,SO,0,6-4,232,57,Sugar Land,Texas
+84,Jack,Stanton,TE,JR,0,6-3,212,54,Buford,Georgia
+81,Matis,Gibson,TE,SO,0,6-1,228,54,Wellington,Florida
+79,Gabe,Snyder,LT,SR,0,6-8,305,62,DeLand,Florida
+75,Colton,Lewis,LT,JR,0,6-6,271,57,Frisco,Texas
+72,Charles,Thorpe III,LG,SR,0,6-4,305,62,Suwanee,Georgia
+62,Luke,Cloer,LG,SO,0,6-4,333,58,Ormond Beach,Florida
+54,Jalen,Foster,C,JR,0,6-0,282,60,Auburn,Alabama
+64,Samuel,Ballentine,C,SO,0,6-3,282,55,Oviedo,Florida
+65,Richard,Dennis,RG,JR,0,6-3,325,60,Riverview,Florida
+70,Niko,Spilotro,RG,SO,0,6-3,346,57,Tampa,Florida
+71,Jon,Faletra,RT,JR,0,6-4,349,60,Woodstock,Georgia
+68,Jonathan,Stark,RT,JR,0,6-5,323,59,Riverview,Florida
+92,Alex,Yearwood,LE,FR,0,6-4,262,60,Miami,Florida
+87,Mikey,Allen,LE,SO,0,6-4,230,54,Windermere,Florida
+99,Jack,Talley,LE,FR,0,6-2,263,53,Thornton,Colorado
+6,Casey,Bending,RE,SR,0,6-4,233,68,Palatine,Illinois
+91,Colin,Douthit,RE,SR,0,6-2,253,54,Monroe,New York
+51,Kiernen,Sheehan,RE,FR,0,6-3,250,53,Lake City,Florida
+55,Cade,Davis,DT,SO,0,5-11,294,57,Baltimore,Maryland
+98,Noah,Raab,DT,JR,0,6-1,278,56,Hartland,Wisconsin
+90,Caleb,Larson,DT,FR,0,6-4,305,55,Mesa,Arizona
+53,Byron,White,DT,FR,0,6-3,285,54,Lake Worth,Florida
+97,Alexander,Schafer,DT,FR,0,6-2,281,53,Merritt Island,Florida
+10,Damontez,McDowell,LOLB,JR,0,6-1,218,65,Bradenton,Florida
+0,Nycere,Jacobs,LOLB,SO,0,6-1,213,60,Cocoa,Florida
+41,Shug,Bentley,MLB,JR,0,6-0,228,67,Atlanta,Georgia
+11,Kyle,Elphick,MLB,SR,0,6-3,235,61,Roswell,Georgia
+25,Cayden,Homan,MLB,JR,0,6-1,225,55,Windsor,California
+7,Marshall,Hefner,MLB,JR,0,6-2,220,54,Owasso,Oklahoma
+30,Joe,Doston,MLB,JR,0,6-2,224,53,Tampa,Florida
+58,Barrett,Kennedy,ROLB,JR,0,6-2,228,63,Frisco,Texas
+14,Eli,Durden,ROLB,JR,0,6-2,206,58,Jacksonville Beach,Florida
+16,Dylan,Kelly,CB,FR,0,6-0,184,70,X,-
+5,Jahyden,Clark,CB,SO,0,5-11,179,67,Buffalo,New York
+34,Jahlani,Clarke,CB,FR,0,6-1,185,63,Palm Bay,Florida
+17,Michael,Webb,CB,FR,0,6-0,165,57,St. Petersburg,Florida
+3,Kahmari,Hill,CB,JR,0,6-0,170,56,Tampa,Florida
+46,Lemuel,Bass,CB,FR,0,5-11,170,55,Winter Park,Florida
+20,Noah,Schwartz,CB,SR,0,6-1,187,55,New Braunfels,Texas
+18,Joshua,Banks,CB,SO,0,5-11,185,54,Mcdonough,Georgia
+2,Julian,Sampson,FS,SR,0,5-11,191,62,Naperville,Illinois
+31,Cooper,Aurilia,FS,SR,0,6-1,198,57,Coral Springs,Florida
+12,Justin,Rodriguez,FS,SR,0,5-10,190,57,Hialeah,Florida
+39,Caleb,Blunt,FS,FR,0,5-11,214,54,Conyers,Georgia
+1,Jaxon,Holloway,SS,JR,0,6-0,211,60,Chula Vista,California
+4,Johnny,DeLancy,SS,FR,0,6-1,202,57,Stuart,Florida
+23,Corrado,DeSantis,SS,JR,0,6-1,199,56,Jupiter,Florida
+33,Trey,Hess,K,FR,0,6-2,166,63,Lorton,Virginia
+20,Brett,Gonda,P,SO,0,6-2,238,63,Roswell,Georgia

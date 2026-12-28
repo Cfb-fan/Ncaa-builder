@@ -1,0 +1,70 @@
+# Jackson State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+1,Jared,Lockhart,QB,SO,0,6-4,187,79,Charlotte,North Carolina
+8,Caron,Tyler,QB,SR,0,5-10,187,61,Temecula,California
+19,Kishon,Hill,QB,SO,0,6-5,230,60,St. Louis,Missouri
+2,Nate,Blount IV,HB,JR,0,5-10,220,68,Brandon,Mississippi
+22,Li'Darius,Pryor,HB,FR,0,5-11,206,67,Orlando,Florida
+9,Emari,Matthews,HB,SR,0,5-7,210,63,Midlothian,Texas
+12,Tyler,Arrington,HB,JR,0,5-9,170,60,Jackson,Mississippi
+30,Elvis,Adomako,HB,SR,0,5-11,215,60,Worcester,Massachusetts
+3,Nate,Rembert,WR,SR,0,5-8,180,76,Eustis,Florida
+4,Jabari,Jones,WR,SO,0,5-8,170,70,Fairburn,Georgia
+6,Joanes,Fortilien,WR,SR,0,6-5,200,66,Orlando,Florida
+0,Jaden,Lockhart,WR,SR,0,6-0,182,64,Charlotte,North Carolina
+5,Kobe,Paul,WR,SR,0,6-1,180,63,Dallas,Texas
+11,Trevon,Kemmerlin,WR,SR,0,6-2,175,61,Enterprise,Alabama
+7,Pat,Delcour II,WR,SR,0,6-0,185,61,Pensacola,Florida
+88,Brendan,Brown,WR,SR,0,6-2,185,61,Flowood,Mississippi
+18,Keynan,Higgins,WR,SR,0,6-4,180,61,Oakland,California
+81,Jency,Riley Jr.,TE,SR,0,6-4,237,72,Greensburg,Louisiana
+83,Sebastien,Saint-Louis,TE,SR,0,6-5,235,64,Boca Raton,Florida
+41,CJ,Tolbert III,TE,SR,0,6-2,261,63,Katy,Texas
+85,Elijah,Flowers,TE,JR,0,6-4,200,62,Plainfield,Indiana
+79,Quaveon,Davis,LT,SR,0,6-8,330,71,Port Saint Lucie,Florida
+58,Ace,Meadows,LT,JR,0,6-7,310,67,Trenton,Tennessee
+77,Melvin,Collins Jr.,LG,SR,0,6-5,315,70,Terry,Mississippi
+55,Aiden,Martinez,LG,JR,0,6-4,292,66,Miami,Florida
+62,Alex,Valbuena,C,SR,0,6-0,275,69,Antioch,Tennessee
+61,Cyson,Burk,C,JR,0,6-3,270,65,Ridgeland,Mississippi
+69,Dequarious,White,RG,SR,0,6-4,333,70,Lexington,Mississippi
+60,Jamal,Gowans,RG,SO,0,6-3,300,64,Fairburn,Georgia
+73,Jaekwon,Bouldin,RT,SR,0,6-6,340,70,Canton,Mississippi
+75,Xavion,Davis,RT,JR,0,6-5,360,67,Port Saint Lucie,Florida
+11,Duke,Clayton,LE,SR,0,6-6,242,69,Lawrenceville,Georgia
+45,Jeremiah,Kirk,LE,SR,0,6-3,240,63,Louisville,Mississippi
+36,Justin,Foster,RE,SO,0,6-0,250,71,Hattiesburg,Mississippi
+47,Za'Bauri,Chandler,RE,JR,0,6-3,230,63,Crystal Springs,Mississippi
+48,Davon,Merchant,RE,FR,0,6-4,230,60,Clinton,Mississippi
+50,Tymon,Wells,DT,SR,0,6-1,311,74,Hollandale,Mississippi
+95,Kazarius,Bowie,DT,SR,0,6-0,271,71,Jackson,Mississippi
+33,Wayne,Patterson,DT,SO,0,6-2,280,65,Atlanta,Georgia
+94,Stanley,Cooks II,DT,SR,0,6-2,314,64,Gainesville,Florida
+91,Amarion,Ware,DT,SR,0,6-3,300,64,Gulfport,Mississippi
+99,Keshaun,Hudson,DT,SR,0,6-1,325,63,Fort Lauderdale,Florida
+0,Terrance,Hibbler Jr.,DT,SR,0,6-2,302,62,Lexington,Mississippi
+2,Carmello,Jones,LOLB,SR,0,6-2,240,71,Mobile,Alabama
+42,Michael,Johnson Jr.,LOLB,FR,0,6-1,240,66,Atlanta,Georgia
+10,Keith,Bass Jr.,MLB,SO,0,6-0,215,70,Fairburn,Georgia
+3,Micah,Gay,MLB,SR,0,6-0,220,69,Atlanta,Georgia
+29,Kam,Evans,MLB,SO,0,6-2,215,62,Crawford,Mississippi
+32,Peyton,Trigg,MLB,FR,0,6-4,225,62,Flowood,Mississippi
+57,Bryce,Owens,MLB,SR,0,6-0,225,62,Raymond,Mississippi
+9,J'Cori,Hargon,ROLB,SR,0,6-1,215,70,Frisco,Texas
+17,Reid,Pulliam,ROLB,SR,0,6-3,229,65,Richmond,Virginia
+1,Khamauri,Rogers,CB,SR,0,6-0,180,71,Madison,Mississippi
+5,KJ,Chisholm Jr.,CB,JR,0,6-0,180,70,Beaufort,South Carolina
+8,Swipe,Marshall,CB,SR,0,5-11,185,67,Cocoa,Florida
+4,Mike,Smith III,CB,JR,0,5-10,170,65,Dayton,Ohio
+7,DJ,Hill-Smith,CB,SR,0,6-2,185,63,Mabelvale,Arkansas
+13,Vernorrius,Chaney,CB,SR,0,6-1,180,63,Macon,Mississippi
+21,Samson,Israel,CB,SR,0,6-0,185,62,Lithia Springs,Georgia
+15,Kam,Sallis,FS,SR,0,6-1,222,72,Pickens,Mississippi
+12,Jalen,Foster,FS,SR,0,6-2,190,69,Lakeland,Florida
+23,Tyrese,Buffkin,FS,SR,0,6-3,190,62,Bloomingdale,Illinois
+35,Trevon,Evans,FS,SO,0,6-0,215,62,Lakeland,Florida
+19,B.J.,Washington,SS,SR,0,6-0,203,71,Flora,Mississippi
+26,Wildrekus,Johnson,SS,SR,0,6-3,205,63,Jayess,Mississippi
+24,Mikey,Johnson,SS,FR,0,6-1,190,62,Vicksburg,Mississippi
+40,Andrew,Ivaniciuc,K,FR,0,6-2,190,72,Lawrenceville,Georgia
+39,Kye,Collins,P,SR,0,6-0,192,72,Canberra,-

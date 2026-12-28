@@ -1,0 +1,75 @@
+# Louisiana 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Sun Belt teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Trenton Chaney, Ke'Rynn Smith, Shelton Sampson Jr., Russell Babineaux, Kristion Brooks
+# PR: Russell Babineaux, Landon Strother, Shelton Sampson Jr., Kristion Brooks, Maurion Eleam
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Lunch,Winfield,QB,JR,2,6-2,225,81,Lutcher,Louisiana
+11,Daniel,Beale,QB,SO,2,6-2,206,69,Baton Rouge,Louisiana
+3,Coleman,Carter,QB,FR,2,6-1,205,68,Natchez,Mississippi
+20,JJ,Garner,HB,FR,2,5-10,210,83,Timpson,Texas
+24,Steven,Blanco,HB,SO,2,5-9,215,76,St. Martinville,Louisiana
+22,Anthony,Reagan Jr.,HB,JR,0,5-9,185,70,Woodbury,New Jersey
+21,Ke'Rynn,Smith,HB,FR,0,5-7,173,68,Metairie,Louisiana
+0,Darrell,Smith,HB,FR,2,5-8,200,68,Picayune,Mississippi
+9,KeDarius,Wade,WR,JR,2,6-4,200,72,Jackson,Mississippi
+4,Trenton,Chaney,WR,FR,2,5-9,178,71,Lutcher,Louisiana
+6,Shelton,Sampson Jr.,WR,JR,2,6-4,206,71,Baton Rouge,Louisiana
+10,Russell,Babineaux,WR,FR,2,5-9,178,68,Lafayette,Louisiana
+87,Kristion,Brooks,WR,FR,0,6-2,176,67,Zachary,Louisiana
+2,Rahji,Dennis,WR,SO,2,5-10,175,67,New Orleans,Louisiana
+17,Landon,Strother,WR,SO,2,6-1,197,67,Lafayette,Louisiana
+85,Landon,Baptiste,WR,JR,2,6-4,180,66,Lafayette,Louisiana
+80,Jayden,Lewis,WR,FR,0,6-4,185,66,Cecilia,Louisiana
+88,Caden,Jensen,TE,JR,2,6-6,265,74,Flower Mound,Texas
+83,Brock,Chappell,TE,SR,0,6-5,252,72,Holly Springs,North Carolina
+44,Teddy,Gawlik,TE,SO,2,6-2,230,68,Houma,Louisiana
+46,Emiliano,Soldevilla,TE,JR,2,6-3,246,67,Houston,Texas
+57,Zay,Alexander,LT,JR,2,6-7,322,76,Tupelo,Mississippi
+78,Michael,Bowens Jr.,LT,FR,0,6-5,318,68,Brewton,Alabama
+72,J'Marion,Gooch,LT,JR,2,6-7,308,66,Gallatin,Tennessee
+75,Kaden,Moreau,LG,SR,2,6-4,305,81,Pineville,Louisiana
+67,Jayden,Michael,LG,FR,0,6-4,327,68,Lutcher,Louisiana
+50,Cooper,Fordham,C,JR,2,6-2,295,83,Jacksonville,Florida
+59,Andrew,Martinez,C,JR,2,6-3,306,71,Metairie,Louisiana
+76,Matthew,Broussard,RG,JR,2,6-4,313,76,Thibodaux,Louisiana
+77,Jakoby,Isom,RG,SO,0,6-1,318,69,Houston,Texas
+71,George,Jackson,RT,SR,2,6-5,315,81,Stone Mountain,Georgia
+61,Jayce,Mitchell,RT,SO,2,6-3,322,70,Destrehan,Louisiana
+79,David,Baker,RT,FR,0,6-4,379,65,New Orleans,Louisiana
+0,Priest,Ashe,LE,SO,2,6-4,235,75,Crowley,Texas
+9,Lance,Williams,LE,JR,2,6-3,233,73,New Orleans,Louisiana
+91,Jordan,Pinnock,LE,FR,0,6-3,236,66,Baton Rouge,Louisiana
+2,Ashley,Williams,RE,JR,2,6-5,260,75,Zachary,Louisiana
+80,Lester,Jones,RE,JR,2,6-3,235,72,Baton Rouge,Louisiana
+15,Na'Tori,Brown,RE,SO,2,6-5,248,69,Southaven,Mississippi
+95,Maxie,Baudoin IV,DT,SR,2,6-5,300,76,Abbeville,Louisiana
+68,Fitzgerald,West Jr.,DT,SR,2,6-2,300,76,Lafayette,Louisiana
+41,Chase,Edwards,DT,JR,2,6-7,295,70,Houston,Texas
+93,Brodrick,Stewart,DT,JR,2,6-1,305,70,Arlington,Texas
+99,Ashton,Wright,DT,SO,2,6-4,298,67,Mobile,Alabama
+44,Jake,St. Andre,LOLB,SR,2,6-0,220,83,Haughton,Louisiana
+4,Princeton,Malbrue,LOLB,SR,2,6-1,225,70,Lafayette,Louisiana
+3,Micah,Johnson,MLB,JR,2,6-0,232,80,Baton Rouge,Louisiana
+16,Kailep,Edwards,MLB,SR,2,6-0,220,70,Wallace,Louisiana
+6,Conor,McPherson,MLB,SO,2,6-2,219,70,Montgomery,Alabama
+36,Devin,Franklin,MLB,FR,0,6-5,210,66,Oak Grove,Louisiana
+45,Patrick,Gosslee,MLB,FR,0,6-1,210,66,Shreveport,Louisiana
+37,Harrison,Kidder,ROLB,FR,0,6-0,198,73,Baton Rouge,Louisiana
+7,Ethan,Veal,ROLB,SO,2,6-0,215,69,Zachary,Louisiana
+11,Brent,Gordon Jr.,CB,SO,0,5-11,200,86,Cecilia,Louisiana
+10,Avery,Demery,CB,SO,2,6-2,195,80,Manvel,Texas
+21,Maurion,Eleam,CB,SR,2,5-10,180,79,Monroe,Louisiana
+18,Cam,Riley,CB,FR,2,5-11,170,73,Monroe,Louisiana
+23,Jeremiah,Moses,CB,JR,2,6-0,186,70,Shreveport,Louisiana
+25,Jayden,Gloston,CB,FR,2,5-11,190,68,Prairieville,Louisiana
+22,Kevin,Malone,CB,FR,2,5-9,172,68,Prichard,Alabama
+8,Kody,Jackson,FS,JR,2,6-1,200,76,Shreveport,Louisiana
+26,Kerry,Wilson,FS,SR,2,6-0,200,70,Destrehan,Louisiana
+19,Luke,Green,FS,FR,0,6-1,172,66,Lafayette,Louisiana
+35,Collin,Jacob,SS,SR,2,6-0,180,77,Loreauville,Louisiana
+24,Lake,Bates,SS,SO,2,5-11,190,71,Stonewall,Louisiana
+46,Roderick,Bingham,SS,FR,0,5-11,161,66,Plaquemine,Louisiana
+95,Tony,Sterner,K,SR,2,6-0,197,79,Kingwood,Texas
+40,Logan,Klotz,K,SR,2,6-1,200,68,Slidell,Louisiana
+49,Mason,Golding,P,FR,0,6-2,180,74,Perth,Australia

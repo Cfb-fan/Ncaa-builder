@@ -1,0 +1,75 @@
+# North Carolina 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Jaden Jefferson, Trech Kekahuna, Nyqir Helton, Kenton Dopson III, Jalon Thompson
+# PR: Trech Kekahuna, Jordan Shipp, Nyqir Helton, Jaden Jefferson, Kenton Dopson III
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Billy,Edwards Jr.,QB,SR,2,6-3,220,84,Springfield,Virginia
+3,Travis,Burgess,QB,FR,0,6-4,210,81,Grayson,Georgia
+8,Miles,O'Neill,QB,SO,2,6-5,220,74,Marblehead,Massachusetts
+7,Benjamin,Hall,HB,JR,2,5-11,230,81,Kennesaw,Georgia
+0,Demon,June,HB,SO,0,5-11,225,77,Jacksonville,North Carolina
+27,Jaylen,McGill,HB,SO,0,5-10,220,75,Spartanburg,South Carolina
+5,Kaleb,Jackson,HB,JR,2,6-0,240,71,Baton Rouge,Louisiana
+20,Crew,Davis,HB,FR,0,5-11,200,70,Fairfield,Connecticut
+1,Jordan,Shipp,WR,JR,0,6-2,200,88,Charlotte,North Carolina
+4,Mason,Humphrey,WR,SR,0,6-4,210,76,Loganville,Georgia
+2,Trech,Kekahuna,WR,JR,2,5-10,185,76,Honolulu,Hawaii
+17,Nyqir,Helton,WR,FR,0,5-11,185,72,Sicklerville,New Jersey
+24,Jaden,Jefferson,WR,FR,0,5-9,165,72,Oakland,California
+14,C.J.,Sadler,WR,FR,0,5-9,190,72,Detroit,Michigan
+11,Nathan,Leacock,WR,JR,2,6-3,220,69,Rolesville,North Carolina
+16,Zamaurious,Robertson,WR,FR,0,6-0,180,69,Dillon,South Carolina
+82,Keeyun,Chapman,WR,FR,0,6-3,215,69,Jackson,Alabama
+45,Jelani,Thurman,TE,JR,2,6-6,245,88,Fairburn,Georgia
+84,Shamar,Easter,TE,JR,2,6-5,230,75,Ashdown,Arkansas
+87,Carson,Sneed,TE,FR,0,6-6,240,72,Nashville,Tennessee
+80,Jordan,Washington,TE,SO,2,6-4,265,70,Houston,Texas
+66,Jordan,Hall,LT,JR,2,6-8,310,81,Columbus,Ohio
+77,Trey,Blue,LT,FR,2,6-6,310,73,Cary,North Carolina
+54,Jonah,Rodriguez,LT,JR,2,6-4,300,69,San Diego,California
+75,Andrew,Threatt,LG,SR,0,6-3,320,81,Chesterfield,South Carolina
+52,Rowan,Byrne,LG,FR,2,6-5,300,73,Bronxville,New York
+56,Christo,Kelly,C,SR,2,6-4,310,81,Wilmette,Illinois
+57,Will,Conroy,C,FR,0,6-2,300,72,Valley View,Ohio
+60,Cristian,Alvarez,RG,FR,0,6-4,300,78,Woodcliff Lake,New Jersey
+55,Brandon,Homady,RG,FR,2,6-3,300,73,Cleveland,Ohio
+71,Jacqawn,McRoy,RT,SO,2,6-8,330,80,Bessemer,Alabama
+72,Eidan,Buchanan,RT,SO,0,6-9,330,74,Montgomery Village,Maryland
+67,Dujuan,Davis,RT,FR,0,6-9,380,66,Clearwater,Florida
+90,Xavier,Lewis,LE,SO,0,6-0,260,90,Raleigh,North Carolina
+94,David,Jackson III,LE,FR,0,6-2,260,71,Washington,District of Columbia
+89,Emmanuel,Nwaiwu,LE,FR,2,6-5,270,70,Chateauguay Quebec,Canada
+9,Melkart,Abou Jaoude,RE,SR,2,6-5,260,76,Newton,New Jersey
+14,Tarvorise,Brown,RE,JR,2,6-7,260,69,Miami,Florida
+29,Zavion,Haynes,RE,FR,0,6-5,250,69,Rolesville,North Carolina
+91,Leroy,Jackson,DT,SO,2,6-1,300,87,Leesburg,Georgia
+0,Isaiah,Johnson,DT,SR,2,6-2,320,80,Camden,New Jersey
+96,Nicco,Maggio,DT,FR,2,6-1,295,74,Buford,Georgia
+97,Trey,Giddens,DT,FR,2,6-3,295,72,Virginia Beach,Virginia
+92,Jimmy,Alo-Suliafu,DT,FR,0,6-3,310,70,Hau'ula,Hawaii
+10,Peyton,Seelmann,LOLB,JR,0,6-1,230,88,Mechanicsville,Virginia
+5,Donovan,Hoilette Jr.,LOLB,SR,2,6-4,245,79,West Palm Beach,Florida
+15,Derek,McDonald,MLB,SR,2,6-4,240,90,Atlanta,Georgia
+54,Timir,Collins,MLB,SO,2,6-2,235,75,Fort Mill,South Carolina
+8,Jonathan,Agumadu,MLB,SO,2,6-2,220,75,Dallas,Texas
+44,Jake,Bauer,MLB,FR,2,6-1,235,70,West Chester,Pennsylvania
+39,DQ,Forkpa,MLB,FR,0,6-1,240,70,Plymouth,Minnesota
+11,Jaylen,Harvey,ROLB,SO,2,6-2,245,79,Gaithersburg,Maryland
+12,Calvin,Thomas,ROLB,FR,0,6-3,235,71,Houston,Texas
+18,Jaiden,Patterson,CB,JR,0,6-1,195,83,Dacula,Georgia
+2,Kaleb,Cost,CB,SR,0,5-11,195,80,Atlanta,Georgia
+21,Kenton,Dopson III,CB,FR,0,6-0,200,77,Miami,Florida
+4,Jalon,Thompson,CB,JR,0,5-11,195,74,Orlando,Florida
+23,Khristian,Hawkins,CB,SO,2,5-11,200,73,Inland Empire,California
+30,Jaziel,Hart,CB,FR,0,5-11,185,73,Roanoke,Virginia
+6,Tre,Miller,CB,JR,2,5-10,180,73,Birmingham,Alabama
+7,Peyton,Waters,FS,SO,2,6-1,190,79,Northridge,California
+24,Javion,Butts,FS,FR,2,6-1,195,74,Gray,Georgia
+32,Jermaine,Anderson,FS,FR,2,6-2,210,69,Fredricksburg,Virginia
+1,Greg,Smith III,SS,SO,2,6-4,215,87,Riverview,Florida
+16,Coleman,Bryson,SS,SR,2,6-2,215,77,Waynesville,North Carolina
+17,Jakob,Weatherspoon,SS,FR,0,5-11,180,70,Avon,Ohio
+90,Rece,Verhoff,K,SR,2,5-11,215,75,Columbus Grove,Ohio
+97,David,Green,K,FR,0,5-10,180,71,High Point,North Carolina
+92,Aeron,Burrell,P,JR,0,6-2,190,79,Bossier City,Louisiana

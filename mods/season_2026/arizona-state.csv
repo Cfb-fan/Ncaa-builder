@@ -1,0 +1,75 @@
+# Arizona State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Cory Butler Jr., Raiden Vines-Bright, Derek Eusebio, Daquwan Dunn, Rodney Bimage Jr.
+# PR: Cory Butler Jr., Raiden Vines-Bright, Derek Eusebio, Daquwan Dunn, Rodney Bimage Jr.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Cutter,Boley,QB,SO,2,6-5,220,82,Hodgenville,Kentucky
+2,Jake,Fette,QB,FR,0,6-1,190,79,El Paso,Texas
+12,Mikey,Keene,QB,SR,2,5-11,200,77,Chandler,Arizona
+25,Cardae,Mack,HB,FR,0,5-10,215,83,Houston,Texas
+1,Kyson,Brown,HB,SR,0,6-1,210,75,Lancaster,Texas
+6,Marquis,Gillis,HB,SR,2,6-0,220,72,Milford,Delaware
+21,Grayson,Rigdon,HB,FR,2,5-11,200,71,Columbus,Texas
+22,Jason,Brown Jr.,HB,SO,2,5-9,185,70,Seattle,Washington
+3,Reed,Harris,WR,JR,2,6-5,220,93,Great Falls,Montana
+4,Omarion,Miller,WR,SR,0,6-2,215,78,Vivian,Louisiana
+9,Cory,Butler Jr.,WR,FR,2,5-9,180,75,Corona,California
+5,Derek,Eusebio,WR,JR,2,5-9,190,75,Plano,Texas
+7,Raiden,Vines-Bright,WR,SO,0,6-0,200,75,Tempe,Arizona
+84,Jeremiah,Johnson,WR,FR,0,6-1,205,71,Rancho Mirage,California
+81,Uriah,Neloms,WR,FR,2,6-4,215,71,Gilbert,Arizona
+17,Michael,Tollefson,WR,FR,2,6-1,205,71,Las Vegas,Nevada
+18,Jalen,Moss,WR,SR,2,6-1,180,69,Menlo Park,California
+85,Anthony,Miller,TE,JR,2,6-5,265,76,Duluth,Georgia
+87,James,Giggey,TE,SO,2,6-4,265,71,Prescott Valley,Arizona
+0,AJ,Ia,TE,SO,0,6-6,265,70,Santa Ana,California
+19,Landen,Miree,TE,FR,0,6-3,255,69,Cincinnati,Ohio
+76,Champ,Westbrooks,LT,SO,2,6-5,300,79,Los Angeles,California
+74,Siosaia,Lapuaho,LT,JR,0,6-6,325,74,Sandy,Utah
+70,Jalen,Klemm,LT,SR,2,6-6,300,69,Mars,Pennsylvania
+59,Maki,Stewart,LG,SO,0,6-5,340,79,Long Beach,California
+53,Rob,Lapuaho,LG,FR,2,6-6,350,72,West Valley City,Utah
+71,Makua,Pule,C,JR,2,6-3,320,80,Gilbert,Arizona
+50,Marques,Uini,C,FR,0,6-4,310,71,Copperas Cove,Texas
+58,Tana,Alo-Tupuola,RG,JR,0,6-1,335,80,Brownsburg,Indiana
+78,Luke,Baklenko,RG,SR,0,6-7,305,74,Thousand Oaks,California
+57,Filiva'a,Lokotui,RT,FR,0,6-5,275,78,Kahuku,Hawaii
+56,Cortavius,Tisaby,RT,FR,0,6-6,285,71,Dallas,Texas
+79,Xander,Ruggeroli,RT,JR,2,6-6,310,68,Las Vegas,Nevada
+5,Roman,Pitre,LE,SR,2,6-5,265,79,Baton Rouge,Louisiana
+3,Albert,Smith III,LE,SO,2,6-1,232,76,Terrytown,Louisiana
+4,Emar'rion,Winston,LE,SR,2,6-3,265,74,Portland,Oregon
+9,Jalen,Thompson,RE,SR,0,6-3,265,88,Detroit,Michigan
+98,Julian,Hugo,RE,FR,0,6-4,275,78,Cibolo,Texas
+55,Ramar,Williams,RE,SO,2,6-3,260,72,Mesa,Arizona
+99,C.J.,Fite,DT,SR,0,6-2,310,80,Tatum,Texas
+97,Blazen,Lono-Wong,DT,SR,2,6-4,305,79,Waimanalo,Hawaii
+92,Zac,Swanson,DT,SR,2,6-5,295,74,Phoenix,Arizona
+90,Hyrum,Vaeono,DT,SO,0,6-2,305,72,Lawrence,Kansas
+95,Jeffrey,Manns,DT,JR,0,6-2,310,70,Lancaster,Texas
+8,Martell,Hughes,LOLB,JR,0,6-2,230,89,San Diego,California
+18,Ramere,Davis,LOLB,SO,2,6-1,220,69,Norco,California
+22,Owen,Long,MLB,JR,0,6-1,225,93,Whittier,California
+13,Prayer,Blackgoat,MLB,SO,2,6-3,235,72,Flagstaff,Arizona
+43,Mason,Marden,MLB,FR,0,6-3,230,68,St. Louis,Missouri
+34,Oscar,Aguilar Jr.,MLB,FR,0,6-1,225,68,Downey,California
+30,Zyrus,Fiaseu,MLB,SR,2,6-0,235,68,Henderson,Nevada
+45,Tristan,Bacon,ROLB,FR,2,6-1,235,71,Glendale,Arizona
+54,Isaiah,Iosefa,ROLB,SO,0,6-0,230,68,Waipahu,Hawaii
+1,Ashton,Stamps,CB,JR,2,6-0,190,85,Harvey,Louisiana
+23,Jessiah,McGrew,CB,SO,0,6-2,200,79,Tallahassee,Florida
+19,Daquwan,Dunn,CB,FR,2,6-0,180,77,Richardson,Texas
+0,Rodney,Bimage Jr.,CB,SO,2,6-0,185,76,Houston,Texas
+35,Antoine,Shorter,CB,SO,2,6-0,200,72,Jacksonville,Florida
+15,Joseph,Smith,CB,SO,0,6-1,180,72,Houston,Texas
+25,Caleb,Chester,CB,FR,2,6-1,180,71,Missouri City,Texas
+21,Kyan,McDonald,FS,JR,0,5-11,185,79,Seattle,Washington
+6,Adrian,Wilson,FS,JR,2,6-0,215,79,Dallas,Texas
+12,Ben,Alefaio-Lilii,FS,SO,0,6-0,205,72,Sacramento,California
+7,Montana,Warren,SS,JR,2,6-0,205,87,Marshall,Texas
+31,Zeth,Thues,SS,FR,0,5-11,200,71,Phoenix,Arizona
+20,Maurice,Williams,SS,JR,0,6-1,210,70,Alief,Texas
+32,Carson,Smith,K,SR,2,5-11,180,86,Belmont,North Carolina
+26,Carston,Kieffer,K,JR,2,5-9,185,71,Tempe,Arizona
+35,Nick,McLarty,P,SO,2,6-7,245,78,Melbourne Victoria,Australia

@@ -1,0 +1,75 @@
+# Nevada 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Mountain West teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Ky Woods, Damien Morgan, Jaceon Doss, Don Henry, Joshua Scott
+# PR: Gerick Robinson, Damien Morgan, Jaceon Doss, Don Henry, Joshua Scott
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Carter,Jones,QB,SO,0,6-3,197,73,Lancaster,Texas
+10,AJ,Bianco,QB,SR,2,6-3,217,69,Honolulu,Hawaii
+5,Reeve,Slone,QB,FR,0,6-0,200,68,Rocklin,California
+1,Herschel,Turner Jr.,HB,JR,0,5-9,196,83,Richmond,California
+0,Dominic,Kelley,HB,SO,0,5-11,215,76,Concord,California
+25,Ky,Woods,HB,SR,2,5-9,173,67,League City,Texas
+24,Bronwyn,Rios,HB,FR,0,5-9,205,66,Sparks,Nevada
+26,Mekai,Smith,HB,FR,0,6-0,220,66,San Francisco,California
+7,Gary,Givens III,WR,JR,0,6-2,194,83,Tampa,Florida
+9,Marshaun,Brown,WR,JR,2,6-4,198,71,Reno,Nevada
+11,Damien,Morgan,WR,SR,2,5-11,178,70,Modesto,California
+3,Jaceon,Doss,WR,SR,2,5-11,178,66,Compton,California
+18,Don,Henry,WR,JR,0,6-3,190,66,Houma,Louisiana
+8,Daijon,Calimon,WR,SO,2,6-2,190,66,Lawndale,California
+30,Alex,Grush,WR,FR,0,6-1,175,66,Reno,Nevada
+87,Amari,Nash,WR,FR,0,6-0,175,66,Reno,Nevada
+14,Gerick,Robinson,WR,SR,2,5-7,178,66,Las Vegas,Nevada
+86,Joe,Stimpson,WR,FR,0,5-10,180,66,Portland,Oregon
+84,Deven,Vigue,WR,FR,0,6-0,170,66,Vancouver,Washington
+83,Carter,Eck,TE,SO,2,6-2,245,71,Reno,Nevada
+81,Trace,Estes,TE,SO,2,6-4,220,70,Minden,Nevada
+19,Kolawole,Babalola,TE,SR,2,6-2,215,66,Modesto,California
+82,Jayden,O'Rourke,TE,SR,0,6-9,262,66,Tweed Heads,Australia
+55,Jack,Foster,LT,SR,2,6-6,305,83,Boise,Idaho
+75,Jose,Mendoza,LT,SO,2,6-5,300,69,Athens,Georgia
+68,Mataio,Aiono,LT,FR,2,6-1,285,65,Sparks,Nevada
+76,Zach,Cochnauer,LG,SR,2,6-5,315,76,Farmington,Minnesota
+52,Elias,Justice,LG,JR,0,6-3,303,69,Sparks,Nevada
+59,Jacob,Norcross,C,JR,0,6-3,302,75,Las Vegas,Nevada
+58,Ethan,Lowell,C,SO,2,6-3,295,69,Modesto,California
+72,Ethan,Newman,RG,JR,2,6-3,305,76,Navarre,Florida
+73,Tyler,Miller,RG,SO,2,6-2,310,69,Reno,Nevada
+66,Henry,Sellards,RT,SO,2,6-4,305,75,Kalispell,Montana
+70,Snoop,Leota-Amaama,RT,SR,2,6-4,318,70,Kearns,Utah
+71,Colin,Banning,RT,FR,2,6-2,300,65,Spring Creek,Nevada
+92,Myles,Williams,LE,SR,2,6-3,242,75,Woodland Hills,California
+4,Brandon,Amaniampong,LE,JR,2,6-6,250,69,Woodridge,Illinois
+94,Sam,Davidson IV,LE,FR,0,6-5,260,66,Seattle,Washington
+32,Dylan,LaBarbera,RE,SR,0,6-1,248,86,Redding,California
+3,Kameron,Brown,RE,FR,2,6-3,249,67,Norco,California
+9,Jack,MacKinnon,RE,JR,2,6-4,239,66,Sarasota,Florida
+98,David,Paine Jr.,DT,SO,2,6-1,273,78,Forney,Texas
+10,Logologo,Va'a,DT,SR,2,6-3,329,75,Santa Barbara,California
+96,Tanner,Vaughan,DT,SR,2,6-3,270,71,Las Vegas,Nevada
+91,James,Gillespie,DT,SR,2,6-3,315,69,Woodbridge,Virginia
+99,Jakobus,Seth,DT,SR,2,6-3,291,66,Lakewood,Washington
+97,Jeremiah,Foni,DT,JR,0,6-1,290,66,San Leandro,California
+2,EJ,Smith,LOLB,SR,0,6-0,243,86,Downey,California
+1,Jeremy,Naborne-Owens,MLB,SR,0,6-1,235,80,Corona,California
+44,Alosio,Maluia,MLB,SO,0,6-1,220,68,Las Vegas,Nevada
+14,Jaxon,Cannida,MLB,FR,0,6-3,219,66,McKinney,Texas
+42,Colson,Kermode,MLB,FR,2,6-1,212,66,Reno,Nevada
+19,CJ,Mooring,MLB,FR,0,6-0,215,66,Houston,Texas
+11,Poasa,Utu,ROLB,JR,2,6-0,235,69,Arlington,Texas
+18,Aiden,Walker,CB,SO,0,5-10,180,79,Round Rock,Texas
+5,Zion,Jones,CB,JR,2,6-3,179,75,Spanaway Lake,Washington
+0,Joshua,Scott,CB,SR,2,5-11,185,75,Antioch,California
+12,Bryson,Snelling,CB,JR,0,6-2,190,71,Oroville,California
+17,Zavien,Abercrombie,CB,SO,2,5-9,166,68,Arlington,Texas
+7,Selman,Bridges,CB,SO,2,6-4,184,68,Temple,Texas
+13,Tajean,Stallworth,CB,FR,2,6-0,164,67,Stockton,California
+26,Isaiah,Jordan,FS,FR,2,6-1,200,77,Sacramento,California
+22,Jaylen,Webb,FS,JR,2,6-2,196,69,Fort Worth,Texas
+24,Justin,Wyatt Jr.,FS,FR,2,6-2,190,65,Bakersfield,California
+8,Larry,Turner-Gooden,SS,SR,2,5-10,187,83,South Central Los Angeles,California
+15,Bishop,Turner,SS,JR,2,5-10,188,69,Altadena,California
+84,Joe,McFadden,K,SR,2,5-9,180,76,Grapevine,Texas
+99,Jacob,Fernandez,K,FR,0,6-6,215,71,Sydney,Australia
+95,Ewan,Baulch,P,FR,0,6-3,215,73,Victoria,Australia

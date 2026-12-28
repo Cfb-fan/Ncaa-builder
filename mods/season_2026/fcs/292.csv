@@ -1,0 +1,70 @@
+# Robert Morris 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Carson,Haggard,QB,SO,0,6-0,193,69,Miami,Florida
+16,Cooper,Panteck,QB,SO,0,6-5,200,56,Cleveland,Ohio
+18,Dylan,Hassid,QB,JR,0,6-2,205,57,Valley Glen,California
+0,Xavier,Goulbourne,HB,SO,0,6-1,220,60,Land O Lakes,Florida
+20,J'Kharri,Thomas,HB,JR,0,5-7,165,58,Tulsa,Oklahoma
+5,Donta,Whack,HB,SR,0,5-11,210,58,Sanford,Florida
+6,Kendric,Thomas,HB,SR,0,5-9,210,57,Las Vegas,Nevada
+21,Muwaffaq,Parkman,HB,SR,0,5-11,180,56,Newark,New Jersey
+8,Jaqai,Carter,WR,SO,0,6-0,170,69,Charlotte,North Carolina
+81,Noah,Schaerli,WR,FR,0,6-2,195,67,Lotzwil,-
+9,Galen,Combs,WR,SO,0,6-2,190,67,Cincinnati,Ohio
+11,Tyler,Evans,WR,JR,0,5-8,185,60,Youngstown,Ohio
+12,Antwaan,Mays,WR,JR,0,6-0,180,59,X,-
+14,Kymone,Brown,WR,SO,0,6-0,165,57,Jeannette,Pennsylvania
+87,Ashton,Hampton,WR,SO,0,6-2,195,57,Columbus,Ohio
+82,Aiden,Henry,WR,SO,0,5-10,175,57,Hinckley,Ohio
+17,Darien,Maragh,WR,JR,0,6-2,180,57,Seattle,Washington
+15,Tyreke,Jinks,TE,SR,0,6-5,235,65,San Jose,California
+84,Eyasu,Palmore,TE,JR,0,6-6,220,61,Olney,Maryland
+88,Max,Lopacienski,TE,SO,0,6-3,237,60,Frederick,Maryland
+83,Kurt,Heerdegen,TE,SR,0,6-3,245,59,Grayslake,Illinois
+13,Dominic,Pesci,TE,JR,0,6-7,240,59,Farmington Hills,Michigan
+80,Mac,Bresnahan,TE,SO,0,6-5,235,58,Murrysville,Pennsylvania
+70,Kollin,Mosley,LT,SR,0,6-6,300,66,Dallas,Texas
+56,Antonio,Nash,LT,JR,0,6-6,296,62,Pittsburgh,Pennsylvania
+74,Riley,Piper,LG,SR,0,6-5,298,66,Burien,Washington
+66,Elijah,Williams,LG,JR,0,6-3,290,62,Toledo,Ohio
+78,Grant,Murin,C,SR,0,6-4,285,67,Greensboro,Pennsylvania
+50,Josh,Graeper,C,JR,0,6-2,305,63,Linden,New Jersey
+72,Jaime,Rosario,RG,SR,0,6-5,285,65,Chantilly,Virginia
+69,Marc,Koumoundouros,RG,SR,0,6-3,285,64,Lombard,Illinois
+73,Kemonte,Myles,RT,SR,0,6-5,305,66,Freeport,Illinois
+77,Vincent,Boila,RT,SO,0,6-4,300,62,Struthers,Ohio
+9,Asher,Wilson,LE,SO,0,6-4,240,67,Cleveland,Ohio
+34,Jayace,Williams,LE,JR,0,6-1,250,58,Aliquippa,Pennsylvania
+91,Michael,Odeyemi,LE,JR,0,6-2,260,58,Reading,Pennsylvania
+97,John,Gayer,RE,SR,0,6-4,245,69,Sherman Oaks,California
+94,Brandon,Martin,RE,SO,0,6-0,241,60,Cincinnati,Ohio
+99,Max,Lantzsch,RE,SR,0,6-6,265,58,Saxony-Anhalt,-
+0,David,Johnson,DT,JR,0,6-0,275,69,Philadelphia,Pennsylvania
+98,Osman,Kamara,DT,JR,0,6-1,270,66,Philadelphia,Pennsylvania
+58,Gavin,Linkous,DT,SR,0,6-1,285,61,Rossford,Ohio
+95,Bryan,Robertson,DT,SO,0,6-2,275,59,Indianapolis,Indiana
+59,Ziare,Sullivan,DT,JR,0,6-2,238,58,Fort Wayne,Indiana
+44,Jake,Lopinto,LOLB,SO,0,6-1,235,73,Columbus,Ohio
+48,Alex,Long,LOLB,SR,0,5-11,230,60,Annville,Pennsylvania
+11,Amanuel,Dickson,MLB,JR,0,5-11,215,78,Greeneville,Tennessee
+23,Khalil,Daniels,MLB,SO,0,6-3,215,61,Columbus,Ohio
+8,Jyree,Roberts,MLB,JR,0,6-0,225,59,Erie,Pennsylvania
+36,Kyree,Wimberly,MLB,JR,0,6-1,225,59,White Plains,Maryland
+53,Josiah,Harris,MLB,JR,0,6-1,214,58,Denver,Colorado
+13,Khalil,Hunter,ROLB,SR,0,6-1,225,68,Miami,Florida
+32,Ethen,Tebbetts,ROLB,JR,0,6-0,225,59,Hilliard,Ohio
+1,Tahseen,Howard,CB,SR,0,5-10,170,71,Baltimore,Maryland
+26,Ronnie,Woods,CB,SR,0,6-0,190,70,Fairfax,Virginia
+4,Mekhi,Kilburn,CB,SR,0,5-9,180,67,Columbus,Ohio
+7,Quedrion,Miles,CB,SR,0,6-0,185,61,Virginia Beach,Virginia
+6,Antonio,Martin,CB,SO,0,5-10,180,61,Green,Ohio
+2,Tay'Shawn,Wilson,CB,SR,0,5-9,180,59,Cypress,Texas
+41,Michael,Weaver Jr.,CB,SR,0,6-0,185,58,Somers Point,New Jersey
+10,Noel,Roach,FS,SR,0,6-1,200,72,Pittsburgh,Pennsylvania
+27,Jaylen,Williams,FS,SO,0,6-0,200,62,Columbus,Ohio
+19,Blake,Allen,FS,SO,0,6-0,190,61,Macedonia,Ohio
+12,Chyco,Williams,SS,JR,0,6-0,186,66,Ypsilanti,Michigan
+5,Elijah,Davis,SS,JR,0,6-1,195,61,Indianapolis,Indiana
+49,Logan,King,SS,SO,0,5-11,205,59,Pittsburgh,Pennsylvania
+43,Lucca,Valens,K,JR,0,5-11,185,64,Somerville,Massachusetts
+47,Finley,Keller,P,FR,0,6-3,210,67,North Ridgeville,Ohio

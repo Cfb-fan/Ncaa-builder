@@ -1,0 +1,70 @@
+# Nicholls State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+11,Ean,Rodrigue,QB,SR,0,6-1,200,63,Thibodaux,Louisiana
+18,Chase,Richardson,QB,JR,0,5-11,190,61,Winona,Mississippi
+15,Preston,Welch,QB,SO,0,6-2,190,60,Lafayette,Louisiana
+6,Tamaj,Hoffman,HB,SR,0,5-9,210,62,Slidell,Louisiana
+4,Shane,Lee,HB,JR,0,5-9,225,60,Saint Rose,Louisiana
+27,Damondrick,Blackburn,HB,JR,0,6-0,225,57,Morgan City,Louisiana
+32,Jayden,Milton,HB,SR,0,5-10,205,57,Berwick,Louisiana
+35,Keven,Williams,HB,JR,0,5-10,200,56,Broussard,Louisiana
+12,Jordan,Smith,WR,SR,0,6-0,195,64,Slidell,Louisiana
+86,Greg,Donaldson,WR,JR,0,5-11,190,64,New Orleans,Louisiana
+13,Jackson,Dufrene,WR,SR,0,6-4,200,61,Lafayette,Louisiana
+8,Ellis,Stewart,WR,SO,0,6-0,185,59,Breaux Bridge,Louisiana
+3,Karaaz,Johnson,WR,SR,0,5-9,175,58,New Orleans,Louisiana
+14,Christian,White,WR,SR,0,6-5,190,58,Ocean Springs,Mississippi
+83,Chantz,Babineaux,WR,FR,0,6-0,185,58,Carencro,Louisiana
+84,Paxton,Lafont,WR,JR,0,6-4,200,58,Thibodaux,Louisiana
+2,Jake,Godfrey,WR,SR,0,5-8,175,57,Spanish Fort,Alabama
+45,Devin,Scura,TE,SR,0,6-6,260,62,Manor,Texas
+47,Pax,Hughes,TE,SR,0,6-1,235,60,Madison,Mississippi
+9,Treylin,Whaley,TE,SR,0,6-5,245,60,Glynn,Louisiana
+82,Jason,Malbrue,TE,SR,0,6-5,225,60,New Orleans,Louisiana
+48,Scott,White,TE,SR,0,6-1,225,59,Hammond,Louisiana
+71,Jacob,Hood,LT,SR,0,6-10,340,66,Nashville,Tennessee
+75,Enzo,Marino,LT,JR,0,6-6,305,63,New Orleans,Louisiana
+64,Kyron,Barnes,LG,SR,0,6-4,325,66,Fayette,Mississippi
+51,Malik,Ellis,LG,SR,0,6-4,285,64,Laurel,Mississippi
+70,Jacob,Johnson,C,SR,0,6-1,310,66,New Orleans,Louisiana
+56,Justin,Howard,C,SR,0,6-2,285,64,New Orleans,Louisiana
+76,Ryan,Bernard,RG,SR,0,6-3,290,67,Mandeville,Louisiana
+78,Trace,Wegmann,RG,JR,0,6-3,300,63,Kossuth,Mississippi
+66,Kamron,Barnes,RT,SR,0,6-5,330,66,Fayette,Mississippi
+63,Hamza,Rahman,RT,SR,0,6-5,265,63,Baton Rouge,Louisiana
+11,Antoine,Okelo-Johnson,LE,JR,0,6-4,220,65,New Orleans,Louisiana
+15,Romeo,Brown,LE,FR,0,6-3,245,60,New Orleans,Louisiana
+40,Kyree,Fuller,LE,JR,0,6-2,235,60,Adel,Georgia
+45,Alex,Villavaso,RE,SR,0,6-1,245,70,Houma,Louisiana
+25,Alec,Haynes,RE,SO,0,6-2,240,62,Baton Rouge,Louisiana
+19,Klabron,Pollard,RE,SR,0,6-3,275,60,Hattiesburg,Mississippi
+51,Logan,Jackson,RE,FR,0,6-1,205,59,Belle Chasse,Louisiana
+99,Joey,Lightfoot,DT,SR,0,6-4,305,65,College Station,Texas
+93,Talan,Bingham,DT,JR,0,6-3,295,65,Houma,Louisiana
+92,Fred,Dampeer,DT,JR,0,6-3,300,60,Mendenhall,Mississippi
+91,Chase,Chesser,DT,SO,0,6-5,280,59,New Orleans,Louisiana
+94,Griffin,Ellis,DT,SO,0,6-2,275,59,New Orleans,Louisiana
+90,Johnathan,Flowers,DT,JR,0,6-3,285,59,Clinton,Mississippi
+1,Kennon,Loftin,LOLB,SR,0,6-2,225,70,Laurel,Mississippi
+44,EJ,Segrest,LOLB,JR,0,6-0,225,59,Terry,Mississippi
+20,Kevin,Martin,MLB,FR,0,5-10,205,70,New Orleans,Louisiana
+0,Dominic,Logiudice,MLB,SR,0,6-3,230,60,New Orleans,Louisiana
+52,Andrew,Cavalier,MLB,SR,0,5-10,215,58,Morgan City,Louisiana
+58,Arrington,Adams,MLB,JR,0,5-11,220,58,Destrehan,Louisiana
+43,Trent,Santos,MLB,JR,0,5-11,205,58,New Orleans,Louisiana
+41,Charlie,Diedrich,ROLB,FR,0,6-1,225,65,Thibodaux,Louisiana
+30,Ghee,Evans,ROLB,SR,0,6-2,220,59,Waynesboro,Mississippi
+17,Skylar,Husband,CB,JR,0,6-2,185,73,Richton,Mississippi
+10,Lynard,Harris,CB,SR,0,5-11,185,68,Destrehan,Louisiana
+12,Gary,Bailey Jr.,CB,JR,0,5-11,185,66,Natchez,Mississippi
+13,Zavian,Dilworth,CB,SR,0,5-10,180,65,Nettleton,Mississippi
+35,Erin,Moore,CB,FR,0,5-11,175,63,Erwinville,Louisiana
+33,Shermar,Carter,CB,SR,0,6-0,180,60,Plaquemine,Louisiana
+29,Greg,Jackson Jr.,CB,SR,0,5-10,180,58,New Orleans,Louisiana
+21,Kasai,Jones,FS,JR,0,5-9,190,75,Thomson,Georgia
+23,Gavin,Duplechin,FS,SO,0,6-1,195,65,Lafayette,Louisiana
+46,Ian,Locklar,FS,FR,0,6-0,190,57,Baton Rouge,Louisiana
+7,Jhamal,Shelby Jr.,SS,SR,0,6-3,195,66,New Orleans,Louisiana
+14,Kristian,Dillard,SS,JR,0,6-0,190,61,Ocean Springs,Mississippi
+47,Kingston,Phan,K,FR,0,6-0,205,71,Mobile,Alabama
+16,Pharrell,Harewood,P,SO,0,6-3,215,67,Congerstone,-

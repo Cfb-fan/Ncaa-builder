@@ -1,0 +1,70 @@
+# Delaware State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Ui,Ale,QB,SR,0,6-0,210,65,Carson,California
+19,Noah,Brannock,QB,SR,0,6-0,205,63,Forest Hill,Maryland
+5,Marqui,Adams,QB,SR,0,6-1,190,68,Philadelphia,Pennsylvania
+4,Jayden,Jenkins,HB,SR,0,5-10,185,62,Bronx,New York
+22,Sean,Weston Jr.,HB,SO,0,5-10,185,59,Inglewood,California
+2,Kobe,Boykin,HB,SO,0,5-8,165,58,Los Angeles,California
+34,Paul,Kamdem,HB,SO,0,6-1,230,57,St. Marie,Canada
+30,Trey,Engram,HB,JR,0,5-7,185,57,Columbia,Maryland
+0,Jaylin,Terzado,WR,SR,0,6-0,180,67,Miami,Florida
+6,Terrence,Rone,WR,SR,0,5-8,172,65,Houston,Texas
+11,Nathan,Stewart,WR,JR,0,6-5,205,64,Laurel,Maryland
+3,Kyree,Benton,WR,SR,0,6-1,175,61,Baltimore,Maryland
+12,Bronseman,Davis Jr.,WR,JR,0,6-1,200,60,Tulsa,Oklahoma
+8,Deontae,Williams,WR,JR,0,6-0,183,59,Pittsburgh,Pennsylvania
+9,Shaun,Boykins Jr.,WR,JR,0,6-1,215,58,Radcliff,Kentucky
+16,Ryan,Pellum Taylor,WR,SO,0,5-10,162,58,Long Beach,California
+10,Julius,Dominguez,WR,SO,0,5-11,170,58,Camden,New Jersey
+7,Jaron,Kelley,TE,SR,0,6-7,255,69,Cincinnati,Ohio
+85,Daniel,Smith,TE,JR,0,6-2,235,61,Dinwiddie,Virginia
+86,Tahmir,Ellis,TE,SR,0,6-4,245,60,Plainfield,New Jersey
+84,Damar,Jackson,TE,SO,0,6-3,235,59,Willingboro,New Jersey
+83,Hayden,Thompson,TE,FR,0,6-4,235,59,Herndon,Virginia
+77,Mikah,Lewis,LT,SR,0,6-7,275,65,Houston,Texas
+76,Jeremy,Edwards,LT,SO,0,6-8,347,62,Florida,New York
+71,Takai,Wallace,LG,JR,0,6-5,315,65,PG County,Maryland
+72,Daniel,Olalekan,LG,JR,0,6-5,295,63,Brooklyn,New York
+75,Diu,Dau,C,SR,0,6-4,295,66,Rockville,Maryland
+50,Amori,Francis,C,JR,0,6-3,280,62,Maywood,New Jersey
+74,CJ,Abell,RG,SR,0,6-5,310,67,Douglasville,Georgia
+51,Blake,Rhodes-Brown,RG,SO,0,6-4,330,63,St. Louis,Missouri
+60,Jaheem,Reddick,RT,JR,0,6-5,400,66,Camden,New Jersey
+65,Keith,Forbes,RT,SO,0,6-6,307,62,Jacksonville,Florida
+11,Malcolm,Jefferies,LE,SR,0,6-3,240,65,Baltimore,Maryland
+55,Casey,Fua'au,LE,SR,0,6-5,315,59,Clarksville,Tennessee
+99,Aaron,Armitage,LE,SO,0,6-5,270,59,Ajax,Canada
+54,Moungue,Nyame,RE,SR,0,6-3,260,66,East Orange,New Jersey
+2,Jeremiah,Faustin,RE,JR,0,6-3,225,61,Naples,Florida
+93,Jaydon,Mifflin,RE,SR,0,6-2,275,59,Lincoln,Delaware
+98,Quoy,Rainey,DT,JR,0,6-6,325,69,Lindenwold,New Jersey
+94,Gensley,Auguste,DT,JR,0,6-5,300,68,West Orange,New Jersey
+95,Alexander,Cossignani,DT,SR,0,6-4,285,61,Lund,-
+90,Emerson,Martin,DT,JR,0,6-5,300,60,Raleigh,North Carolina
+40,Carlos,Velasquez,DT,SO,0,6-3,275,59,Hyattsville,Maryland
+97,Marquise,Brunson,DT,SR,0,6-2,295,59,Virginia Beach,Virginia
+4,Carl,Nesmith,LOLB,SR,0,6-4,240,74,Jacksonville,Florida
+33,Leshawn,Stuckey,LOLB,SO,0,6-2,227,60,Atlanta,Georgia
+6,Jordan,Banks,MLB,SR,0,6-3,230,73,Los Angeles,California
+44,Lucas,Campizta,MLB,SO,0,6-2,225,62,Corona,California
+53,Earl,Pough III,MLB,JR,0,5-11,215,59,Lumberton,New Jersey
+42,Ryan,Brown,MLB,SO,0,6-2,225,59,Fresno,California
+43,Jared,Tynes,MLB,JR,0,6-1,240,59,North Brunswick,New Jersey
+10,Andrew,Harris,ROLB,SR,0,6-3,220,67,Altamonte,Florida
+0,Quinten,Johnson,ROLB,SR,0,6-1,240,59,Detroit,Michigan
+5,Geovanny,Fabian,CB,SR,0,6-1,175,68,Philadelphia,Pennsylvania
+1,Wayne,Favors III,CB,SR,0,5-11,181,67,Miami,Florida
+29,Deidric,Gibson,CB,SR,0,5-9,170,61,Rockmart,Georgia
+35,Mason,Williams,CB,SO,0,5-10,185,60,Dallas,Texas
+20,Torrion,White,CB,SR,0,6-1,184,60,Long Beach,California
+3,Jordan,Johnson,CB,FR,0,6-1,186,59,X,-
+23,Derrick,Thomasn Jr.,CB,SO,0,6-3,186,59,Fort Walton Beach,Florida
+17,Kemari,Nix,FS,SO,0,6-1,200,75,Atlanta,Georgia
+8,Phillip,Dunnam,FS,SR,0,6-1,190,66,Miami Beach,Florida
+28,E'Sean,Arnold,FS,JR,0,6-1,205,60,Atlanta,Georgia
+7,Lamont,Payne,SS,JR,0,6-1,205,72,Pittsburgh,Pennsylvania
+12,Makhi,Connor,SS,SR,0,6-1,188,65,Rochester,New York
+38,Jason,Cole Jr.,SS,SR,0,6-1,210,59,Suffolk,Virginia
+47,Matteo,Bracalenti,K,FR,0,5-10,200,63,West Grove,Pennsylvania
+45,Armaan,Nagra,P,JR,0,6-0,165,69,Baytown,Texas

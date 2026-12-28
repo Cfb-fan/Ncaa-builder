@@ -1,0 +1,75 @@
+# Louisville 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Isaac Brown, Braxton Jennings, Tre Richardson, Keyjuan Brown, TreyShun Hurry
+# PR: Jackson Voth, Tre Richardson, Lawayne McCoy, TreyShun Hurry, Elizjah Lewis
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+3,Lincoln,Kienholz,QB,JR,2,6-2,215,90,Pierre,South Dakota
+11,Davin,Wydner,QB,SR,2,6-5,225,75,Cocoa,Florida
+10,Briggs,Cherry,QB,FR,0,6-4,215,72,Chattanooga,Tennessee
+1,Isaac,Brown,HB,JR,0,5-9,190,88,Homestead,Florida
+5,Keyjuan,Brown,HB,JR,2,5-10,215,82,Atlanta,Georgia
+24,Marquise,Davis,HB,FR,2,6-0,215,73,Cleveland,Ohio
+32,Braxton,Jennings,HB,FR,2,5-11,195,72,Ashland,Kentucky
+22,Lekhy,Thompkins,HB,FR,0,6-2,235,71,Jackson,Tennessee
+0,Tre,Richardson,WR,SR,0,5-10,175,86,Topeka,Kansas
+7,Lawayne,McCoy,WR,JR,0,6-1,180,82,Miami,Florida
+2,TreyShun,Hurry,WR,SR,2,6-2,200,81,Palmdale,California
+86,Elizjah,Lewis,WR,SR,2,6-2,195,73,Smyrna,Delaware
+18,Terrence,McWilliams,WR,JR,2,6-0,190,73,Indianapolis,Indiana
+14,Jackson,Voth,WR,SO,2,5-11,190,73,Cheney,Kansas
+45,Marlon,Harbin,WR,FR,0,5-11,190,71,Louisville,Kentucky
+42,Rhys,Dorsey,WR,FR,0,5-11,195,70,Madison,Alabama
+83,DJ,Williams,WR,FR,0,6-1,180,70,Tampa,Florida
+88,Jaleel,Skinner,TE,SR,2,6-5,230,82,Greer,South Carolina
+80,Brody,Foley,TE,SR,2,6-6,260,73,Cincinnati,Ohio
+85,Justyn,Reid,TE,SR,0,6-5,260,73,Newnan,Georgia
+87,Dylan,Mesman,TE,SO,2,6-5,240,70,Saline,Michigan
+53,Lance,Robinson,LT,SR,2,6-4,295,82,Camilla,Georgia
+74,Jarvis,Strickland,LT,FR,0,6-6,295,73,Paducah,Kentucky
+70,Anwar,O'neal,LT,JR,2,6-5,310,70,Philadelphia,Pennsylvania
+56,Eryx,Daugherty,LG,JR,2,6-4,310,82,Bloomfield Hills,Michigan
+55,Jimmy,Williams III,LG,SO,2,6-4,300,75,Fort Lauderdale,Florida
+58,Evan,Wibberley,C,SR,2,6-5,305,82,Fort Mitchell,Kentucky
+72,Sam,Secrest,C,SR,2,6-5,300,77,Indianapolis,Indiana
+65,Ellis,McAdoo,C,SO,2,6-6,295,72,Elmhurst,Illinois
+66,Johnnie,Brown III,RG,SR,2,6-3,310,85,Lilburn,Georgia
+57,Naeer,Jackson,RG,SR,2,6-6,310,77,Philadelphia,Pennsylvania
+71,Cason,Henry,RT,SR,2,6-6,300,82,Marietta,Georgia
+75,Cameron,Gorin,RT,FR,2,6-5,295,74,Fishers,Indiana
+78,Charlie,Edgeworth,RT,FR,0,6-7,320,70,Chattanooga,Tennessee
+3,Tyler,Thompson,LE,JR,2,6-5,245,88,Cary,North Carolina
+99,Jerod,Smith II,LE,JR,0,6-4,270,81,Corbin,Kentucky
+19,Micah,Carter,LE,JR,2,6-6,265,75,Louisville,Kentucky
+50,Clev,Lubin,RE,SR,2,6-3,260,90,Suffern,New York
+17,AJ,Green,RE,JR,2,6-6,250,77,Ellenwood,Georgia
+97,Maurice,Davis,RE,SO,2,6-4,250,71,Albany,Georgia
+95,Joshua,Donald,DT,SR,2,6-2,310,81,Durham,North Carolina
+2,Demeco,Kennedy,DT,JR,0,6-3,305,81,Lexington,Kentucky
+96,Tommy,Ziesmer,DT,JR,2,6-2,300,76,Danville,Kentucky
+90,Daylen,Russell,DT,SO,2,6-3,300,74,Miami,Florida
+93,Bailey,Abercrombie,DT,FR,2,6-3,285,73,Moody,Alabama
+11,T.J.,Capers,LOLB,JR,2,6-2,225,86,Miami,Florida
+43,Trent,Carter,LOLB,SO,2,6-3,225,72,Jacksonville,Florida
+6,Stanquan,Clark,MLB,JR,2,6-3,240,87,Miami,Florida
+23,Benjamin,Perry,MLB,SR,2,6-3,215,85,Chicago,Illinois
+38,Cam,White,MLB,FR,2,6-1,235,74,Seffner,Florida
+36,Jacob,Smith,MLB,SO,2,6-4,235,71,Corbin,Kentucky
+34,Brady,Ballart,MLB,FR,0,6-2,225,70,Aurora,Indiana
+52,Kalib,Perry,ROLB,SR,2,6-3,230,76,Georgetown,Kentucky
+1,Jabari,Mack,CB,SR,2,6-1,185,82,Jacksonville,Florida
+25,Brycen,Scott,CB,JR,0,5-11,195,81,Florence,South Carolina
+13,Tayon,Holloway,CB,SR,2,6-1,190,81,Virginia Beach,Virginia
+12,DJ,Waller Jr.,CB,JR,2,6-3,210,75,Youngstown,Ohio
+27,Myles,Norwood,CB,SR,2,6-2,190,73,St. Louis,Missouri
+20,Antonio,Harris,CB,FR,2,6-0,180,72,Louisville,Kentucky
+21,Jaydin,Broadnax,CB,FR,0,6-3,190,70,Boca Raton,Florida
+5,Koen,Entringer,FS,SR,2,6-2,215,82,Walled Lake,Michigan
+31,Micah,Rice,FS,FR,2,6-2,200,73,Goshen,Kentucky
+9,Antonio,Watts,FS,SR,2,6-2,225,72,Columbus,Georgia
+10,Kaleb,Beasley,SS,JR,0,6-1,200,90,Nashville,Tennessee
+4,TJ,Banks,SS,JR,0,6-2,205,78,Tuscaloosa,Alabama
+29,Blake,Ruffin,SS,SR,2,6-3,205,76,Louisville,Kentucky
+35,Carson,Hilbert,K,FR,2,6-3,215,80,Louisville,Kentucky
+92,Garth,White,K,SR,2,6-3,205,73,Westlake,California
+91,Niall,Hayes,P,FR,0,6-1,200,80,Melbourne Victoria,Australia

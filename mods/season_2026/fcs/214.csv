@@ -1,0 +1,70 @@
+# Sacred Heart 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+14,Poochie,Snyder,QB,JR,0,6-0,177,73,Canton,Ohio
+11,John,Michalski,QB,SR,0,6-2,203,60,Staten Island,New York
+7,Dameon,Crosby,QB,SO,0,6-0,200,59,West Valley,Utah
+2,Chuck,Webb,HB,JR,0,6-0,204,73,Roanoke,Virginia
+30,Darius,Chukwuemeka,HB,FR,0,5-9,190,64,High Point,North Carolina
+15,Nicholas,Yanchuk,HB,SR,0,6-0,212,60,North Attleboro,Massachusetts
+48,Tom,Ligi,HB,SR,0,5-9,192,59,Wolcott,Connecticut
+42,DJ,Williams,HB,JR,0,5-10,193,59,Youngstown,Ohio
+8,Jason,Palmieri,WR,SR,0,5-10,182,71,Beacon Falls,Connecticut
+9,Nick,Gentilella,WR,JR,0,6-2,190,67,Huntington Beach,California
+10,Dean,Hangey,WR,JR,0,6-0,173,67,Downingtown,Pennsylvania
+0,Ben,Evee,WR,SR,0,6-2,171,60,Randolph,Massachusetts
+5,Steven,Dowdy Jr.,WR,SO,0,6-0,171,60,Bronx,New York
+4,Justin,Bloise,WR,SR,0,5-11,163,60,Nantucket,Massachusetts
+83,Ethan,Tracy,WR,SR,0,6-2,194,60,Rowley,Massachusetts
+88,Jackson,Prince,WR,SR,0,6-0,178,60,South Dartmouth,Massachusetts
+89,Brady,Karmelek,WR,SR,0,5-10,170,60,Mendon,Massachusetts
+81,Jimmy,Casey,TE,SR,0,6-7,243,64,Quakertown,Pennsylvania
+6,Logan,Lyson,TE,SR,0,6-3,242,63,Oceanside,New York
+85,Brendan,Errity,TE,SR,0,6-1,246,62,Woodcliff Lake,New Jersey
+86,Chris,Leggett,TE,SO,0,6-2,240,62,New Windsor,New York
+87,Charlie,Chisholm,TE,SR,0,6-4,224,62,New Canaan,Connecticut
+67,Tim,Suk,LT,SR,0,6-8,311,69,Flemington,New Jersey
+58,Gregory,Celestin Jr.,LT,JR,0,6-4,305,65,Brockton,Massachusetts
+55,Josh,Fitzgerald,LG,SR,0,6-4,290,68,Youngstown,Ohio
+73,Ben,Mercado,LG,JR,0,6-2,288,64,Macungie,Pennsylvania
+61,Isaiah,Ohuabunwa,C,SR,0,6-3,327,69,Boston,Massachusetts
+68,Justin,Sokol,C,SR,0,6-0,264,65,Hopkinton,Massachusetts
+60,Jaylin,Johnson,RG,SR,0,6-4,265,68,Dunnellon,Florida
+50,Christian,Blackwell,RG,JR,0,6-1,269,64,Springdale,Maryland
+70,Tyler,Nordmann,RT,SR,0,6-6,332,69,Ozwitt,Michigan
+75,Jake,Beam,RT,SR,0,6-4,280,66,Gibsonia,Pennsylvania
+97,Mitchell,Donkor,LE,JR,0,6-3,227,61,Worcester,Massachusetts
+95,Zach,Proctor,LE,SO,0,6-4,265,60,Palm Desert,California
+91,Logan,Panthier,LE,FR,0,6-4,245,59,Westlake Village,California
+54,Janier,Armstead,RE,SR,0,6-2,267,70,Carneys Point,New Jersey
+56,Ben,Hughes,RE,SO,0,6-0,235,60,Arlington,Virginia
+52,Frank,Sirufo,RE,SO,0,6-3,240,60,Lynbrook,New York
+98,Anthony,Pinal,DT,SR,0,6-4,268,67,Nutley,New Jersey
+90,Jared,Hirschfeld,DT,SR,0,6-4,280,66,Medfield,Massachusetts
+94,Kevin,Bright,DT,SO,0,6-0,280,63,Baltimore,Maryland
+99,Khamari,Brown,DT,SO,0,6-1,285,61,Providence,Rhode Island
+96,Jordan,Spencer,DT,SO,0,6-1,299,60,Birmingham,Alabama
+7,Chris,Williams,LOLB,SO,0,6-2,195,71,Windsor,Connecticut
+35,Mike,Deitelbaum,LOLB,SR,0,5-11,203,64,Naugatuck,Connecticut
+11,Myles,Hamilton,MLB,JR,0,6-2,225,75,Linden,New Jersey
+6,Kyle,Hall,MLB,SR,0,6-0,192,66,Rahway,New Jersey
+32,Jack,Leuthe,MLB,SO,0,6-0,210,61,Sellersville,Pennsylvania
+33,Eli,Jordan,MLB,SR,0,6-1,202,61,Mason,Ohio
+5,Gio,Boone,MLB,SR,0,6-1,193,61,Severn,Maryland
+8,Luke,Hackett,ROLB,SR,0,5-10,196,68,Gaithersburg,Maryland
+46,Tristan,Counter,ROLB,SR,0,6-1,230,62,Redding,Connecticut
+16,Matthias,Lighten,CB,JR,0,6-4,174,67,Linden,New Jersey
+24,George,Inge,CB,JR,0,6-0,185,64,Pemberton,New Jersey
+20,Tristen,Pena,CB,SR,0,5-9,180,62,Stratford,Connecticut
+18,Zac,Fearon,CB,JR,0,6-0,187,62,Shamong,New Jersey
+13,Jayden,Miller,CB,SO,0,6-2,175,61,Amityville,New York
+3,Jaylon,Hebert,CB,SO,0,5-10,175,61,East Hartford,Connecticut
+14,Shakeel,Johnson,CB,SR,0,5-10,173,61,Little Egg Harbor Township,New Jersey
+9,Kymari,Latney,FS,JR,0,6-0,193,73,Springfield,Massachusetts
+23,Jeremiah,Lewis,FS,SR,0,5-11,210,72,Baltimore,Maryland
+47,Ryan,Palmieri,FS,SR,0,5-10,190,65,Gibsonia,Pennsylvania
+28,Logan,Booker,FS,SR,0,6-0,211,61,Corning,New York
+0,Kenny,Selby,SS,SR,0,5-11,193,73,Vineland,New Jersey
+4,Daimon,Jacobs,SS,SR,0,6-0,184,67,West Chester,Pennsylvania
+2,Curtis,Whiting,SS,SR,0,5-10,202,64,Hackensack,New Jersey
+39,Ryan,Bocklet,K,SO,0,6-1,215,77,Souderton,Pennsylvania
+46,Jack,O'Sullivan,P,JR,0,6-4,219,70,Pearl River,New York

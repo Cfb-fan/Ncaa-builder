@@ -1,0 +1,70 @@
+# Samford 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Gabarri,Johnson,QB,JR,0,6-0,185,68,Tacoma,Washington
+9,Will,Shields,QB,FR,0,6-2,175,67,Centreville,Virginia
+12,Charlie,Gilliam,QB,JR,0,6-3,205,61,Mcdonough,Georgia
+22,Ken,Cherry,HB,JR,0,5-11,210,68,Huntsville,Alabama
+7,Domonique,Thomas,HB,SR,0,5-9,211,64,Ohatchee,Alabama
+38,Emerson,Russell,HB,SO,0,5-6,175,62,Chelsea,Alabama
+2,Keion,Dunlap,HB,JR,0,6-1,232,60,Enterprise,Alabama
+29,Cam,Bland,HB,SO,0,5-11,185,60,Suwanee,Georgia
+3,Marquise,Henderson,WR,SO,0,5-10,170,72,Honea Path,South Carolina
+4,Preston,Bird,WR,JR,0,5-10,180,70,Bonaire,Georgia
+13,Cayden,Aukerman,WR,FR,0,6-3,205,67,Franklin,Tennessee
+0,Kevonte,Corbin,WR,FR,0,5-10,170,65,Wildwood,Florida
+83,Mac,Owen,WR,SR,0,6-0,200,62,Tunica,Mississippi
+85,Nicholas,Bookman,WR,SO,0,5-9,170,61,Suwanee,Georgia
+25,Jadon,Loving,WR,SO,0,5-10,165,61,Trussville,Alabama
+42,Quinten,Hall,WR,JR,0,6-4,190,61,Gallatin,Tennessee
+6,Ben,Levine,WR,JR,0,5-8,170,61,Houston,Texas
+11,Maddox,McKim,TE,SO,0,6-4,225,68,Brentwood,Tennessee
+45,Cannon,Pigg,TE,SO,0,6-4,250,63,Florence,Alabama
+23,David,Theado,TE,SO,0,6-3,235,63,Tampa,Florida
+89,Landon,Beck,TE,SO,0,6-5,235,62,Guntersville,Alabama
+77,Kaleb,Pearley,LT,JR,0,6-5,325,68,New Orleans,Louisiana
+57,Web,Davidson,LT,SO,0,6-6,325,65,Macon,Georgia
+65,Kaleb,May,LG,JR,0,6-4,280,68,Mccalla,Alabama
+68,Asher,Harrelson,LG,SO,0,6-5,295,64,LaGrange,Georgia
+64,Noah,Watts,C,SR,0,6-1,305,70,Alabaster,Alabama
+74,Tyler,Douthit,C,JR,0,6-4,290,66,Woodstock,Georgia
+52,Owen,Sacks,RG,SR,0,6-2,285,69,Franklin,Tennessee
+54,Ben,Darnell,RG,SO,0,6-4,320,65,Chattanooga,Tennessee
+78,Duncan,Johnson III,RT,JR,0,6-5,290,67,Augusta,Georgia
+76,Michael,Snow,RT,SO,0,6-5,305,65,Pell City,Alabama
+97,Jackson,Bussey,LE,SO,0,6-3,245,69,Norcross,Georgia
+40,Jordan,Whitley,LE,SO,0,6-2,230,62,Spring,Texas
+49,Grayson,Ford,LE,SO,0,6-2,240,61,Leeds,Alabama
+46,Andrew,Jordan,RE,SR,0,6-3,240,71,Concord,North Carolina
+41,John,Scott III,RE,SR,0,6-2,250,67,State College,Pennsylvania
+91,Romello,Cooper,RE,SO,0,6-3,230,62,Chelsea,Alabama
+95,Maxton,Woodward,DT,SR,0,6-2,315,71,Philadelphia,Mississippi
+94,Joseph,Shannon,DT,SR,0,6-2,255,68,Kankakee,Illinois
+92,Aiden,Jeter,DT,SR,0,6-4,275,66,Buford,Georgia
+98,Dezmon,Thomas,DT,SO,0,6-1,310,65,Enterprise,Alabama
+60,Hank,Weber,DT,JR,0,6-3,280,65,Franklin,Tennessee
+44,Julian,Campos,DT,JR,0,6-0,245,63,Little Rock,Arkansas
+93,J.D.,Methvin,DT,SR,0,6-5,275,62,Starkville,Mississippi
+35,Brandon,Franklin,LOLB,SR,0,6-1,240,68,Alabaster,Alabama
+10,Greg,Williams,LOLB,FR,0,5-11,220,62,Tuskegee,Alabama
+34,Spencer,Conn,MLB,SO,0,5-11,230,79,Clemson,South Carolina
+42,Caulen,Dunn,MLB,SR,0,6-0,230,63,Olive Branch,Mississippi
+55,Isaac,Chapa,MLB,SO,0,6-1,235,61,Shelbyville,Tennessee
+43,Micah,Burton,MLB,FR,0,5-9,210,61,Nashville,Tennessee
+47,EJ,Kerley Jr.,MLB,FR,0,5-10,235,61,Hoover,Alabama
+48,Jacob,Johnson,ROLB,JR,0,6-2,235,65,Covington,Louisiana
+24,Walker,Turner,ROLB,FR,0,6-1,220,62,Enterprise,Alabama
+4,Dylon,Henderson,CB,SO,0,5-10,175,73,Atlanta,Georgia
+28,Elijah,McDowell,CB,JR,0,6-3,190,67,Decatur,Georgia
+21,Jayden,Lewis,CB,JR,0,6-0,185,66,Anniston,Alabama
+2,David,Yancey III,CB,FR,0,5-9,175,65,Chattanooga,Tennessee
+8,Kyree,Lewis,CB,FR,0,6-0,175,65,Anniston,Alabama
+20,Vaughn,Mitchom,CB,SO,0,5-9,165,62,Loganville,Georgia
+32,Corrion,Tyson,CB,FR,0,5-11,180,62,Ensley,Alabama
+14,Max,Steve,FS,FR,0,5-9,190,78,Dacula,Georgia
+6,Jalen,Nelson,FS,SR,0,6-1,195,76,Flowood,Mississippi
+1,Termaine,Turner Jr.,FS,JR,0,5-9,190,64,Lakeland,Florida
+9,LaShon,Young,SS,JR,0,5-11,175,78,Sweet Water,Alabama
+30,Noah,Holton,SS,SR,0,6-3,210,75,Snellville,Georgia
+19,Trey,Lenhardt,SS,SO,0,6-1,205,64,Bogart,Georgia
+36,Ty,Ippolito,K,JR,0,5-10,170,74,Windermere,Florida
+59,Will,Thorley,P,SR,0,6-3,220,72,Torquay,-

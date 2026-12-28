@@ -1,0 +1,70 @@
+# Penn 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+12,Miles,Teodecki,QB,FR,0,6-3,215,65,Austin,Texas
+7,Karson,Lasky,QB,JR,0,6-1,190,70,Lake Mary,Florida
+13,Michael,Malone,QB,JR,0,6-0,190,61,Pittsburgh,Pennsylvania
+5,Sean,Williams Jr.,HB,SR,0,5-10,195,66,Baltimore,Maryland
+2,Donte,West,HB,JR,0,5-11,200,62,Forestville,Maryland
+32,Tommy,Lafayette,HB,SO,0,5-11,190,62,Suwanee,Georgia
+3,EJ,Carter Jr,HB,SO,0,5-10,175,60,Chattanooga,Tennessee
+21,DJ,Lee,HB,FR,0,5-10,195,60,Blakely,Georgia
+10,Isaac,Lee,WR,SO,0,6-0,175,71,Byron Center,Michigan
+87,Mason,Page,WR,FR,0,6-2,190,69,Paola,Kansas
+18,Ronan,Johannson,WR,JR,0,6-2,195,68,West St. Paul,Canada
+82,Simon,Cofrancesco,WR,FR,0,6-1,195,62,Milton,Georgia
+11,Luke,Johnson,WR,SO,0,6-3,185,62,Los Angeles,California
+8,Connor,Johns,WR,JR,0,6-2,195,61,Orefield,Pennsylvania
+9,Cole,Shannon,WR,JR,0,6-0,190,61,Somerset,New Jersey
+15,Jack,Grusser,WR,JR,0,6-0,180,61,Wyckoff,New Jersey
+84,Justin,Alpert,WR,JR,0,5-7,155,61,New Albany,Ohio
+22,Jack,Donnelly,TE,JR,0,6-2,235,70,Doylestown,Pennsylvania
+4,Cadin,Olsen,TE,SR,0,6-5,230,63,Ford City,Pennsylvania
+89,Michael,Hegarty,TE,SO,0,6-5,230,63,Needham,Massachusetts
+83,Remo,Marcaccio,TE,JR,0,6-4,270,63,New York,New York
+81,Markus,Brown,TE,JR,0,6-7,215,63,Rumson,New Jersey
+94,Luke,Castelli,TE,SO,0,6-3,200,62,Park City,Utah
+54,Michael,Zack,LT,SR,0,6-4,305,70,Minesing,Canada
+56,Michael,Gidaro,LT,SO,0,6-5,305,65,Woodbridge,Canada
+75,Luke,Sacchetti,LG,SR,0,6-3,315,70,Ball Ground,Georgia
+78,Marco,Carone,LG,JR,0,6-3,295,66,Pittsburgh,Pennsylvania
+58,Mike,Fernicola,C,SR,0,6-3,280,69,Wayne,New Jersey
+71,Nathan,Sayle,C,JR,0,6-3,290,66,Huntsville,Alabama
+65,David,Rolands,RG,SR,0,6-3,290,69,Huntington Woods,Michigan
+52,Ryan,Mitchell,RG,JR,0,6-3,295,66,Midlothian,Virginia
+51,Aaron,Kruse,RT,SR,0,6-4,300,70,Johns Creek,Georgia
+73,Austin,Zimm,RT,JR,0,6-4,275,67,Naples,Florida
+93,Raashed,Hall,LE,SR,0,6-3,240,67,Crofton,Maryland
+67,Jack,Sacchetti,LE,FR,0,6-4,265,65,Ball Ground,Georgia
+59,Alex,Jordan,LE,SO,0,6-4,220,61,Castle Pines,Colorado
+81,Connor,Martin,RE,JR,0,6-4,255,74,Towaco,New Jersey
+25,Cole,Erickson,RE,SO,0,6-4,250,66,Lincoln,Nebraska
+41,Hunter,Lay,RE,SR,0,6-2,255,62,Denver,Colorado
+97,Duncan,McPherson,DT,SO,0,6-4,285,71,Calgary,Canada
+99,Liam,Forster,DT,JR,0,6-4,295,68,Patterson,New York
+88,Luca,Lopez,DT,SO,0,6-2,280,66,Randolph,New Jersey
+55,Cosmo,Fusco,DT,JR,0,6-4,270,63,Boonton,New Jersey
+95,Alexandro,Armour Jr,DT,JR,0,6-0,275,62,Lorton,Virginia
+8,Cole,Olsztyn,LOLB,SR,0,6-1,225,76,Rochester Hills,Michigan
+35,Trevor,Pajak,LOLB,JR,0,6-4,235,64,Huntington Beach,California
+15,Zach,Darche,MLB,SR,0,6-1,220,78,Overland Park,Kansas
+14,Derek,McCrum,MLB,JR,0,6-2,205,69,Avon Lake,Ohio
+31,Mack,Long,MLB,SO,0,6-1,180,62,La Grange Park,Illinois
+46,Brayden,Phinney,MLB,JR,0,6-1,230,62,Marshfield,Massachusetts
+28,Aiden,Bergin,MLB,JR,0,6-1,215,62,Bloomfield Hills,Michigan
+2,Joey,Holliday,ROLB,SR,0,6-3,210,71,Atlanta,Georgia
+42,Luke,McIlhon,ROLB,SO,0,6-1,205,63,Palatine,Illinois
+0,Jayden,Drayton,CB,SR,0,5-10,175,74,Brunswick,Georgia
+1,Josh,Narcisse,CB,SR,0,6-0,185,73,Peekskill,New York
+22,Brock,Cornell,CB,SO,0,5-10,180,70,Mcdonald,Pennsylvania
+9,Kayleb,Ervin,CB,SR,0,5-11,180,62,Las Vegas,Nevada
+20,Jahir,Dawud,CB,SO,0,5-10,165,61,North Brunswick,New Jersey
+37,Jorel,Sahay,CB,FR,0,5-11,165,61,Kelowna,Canada
+29,Jaydon,Avery,CB,FR,0,6-3,185,61,Atlanta,Georgia
+5,Ty,Cortes,FS,JR,0,6-0,200,71,San Diego,California
+10,Ezra,Fearon,FS,SO,0,6-2,190,68,Orange,Connecticut
+21,Luke,Flowers,FS,FR,0,6-2,205,65,Simsbury,Connecticut
+4,Devin,Malloy,SS,SR,0,5-11,190,71,Fort Washington,Maryland
+7,Ethan,Cohall,SS,SO,0,5-10,195,67,Westfield,New Jersey
+6,Christian,Carter,SS,SR,0,5-11,190,62,Tampa,Florida
+93,Josh,Barnavon,K,SO,0,5-11,170,66,Los Angeles,California
+97,Christian,de Villiers,P,JR,0,6-4,205,72,Doral,Florida

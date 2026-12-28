@@ -1,0 +1,75 @@
+# LSU 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Harlem Berry, Eugene Wilson III, Winston Watkins Jr., Malik Elzy, Corey Barber Jr.
+# PR: Eugene Wilson III, Winston Watkins Jr., Malik Elzy, Corey Barber Jr., PJ Woodland
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,Sam,Leavitt,QB,JR,2,6-2,207,85,West Linn,Oregon
+11,Landen,Clark,QB,SO,2,6-0,198,75,Radford,Virginia
+8,Husan,Longstreet,QB,FR,2,6-1,200,72,Corona,California
+13,Dilin,Jones,HB,SO,2,5-11,206,90,Laurel,Maryland
+29,Caden,Durham,HB,JR,0,5-9,204,76,Dallas,Texas
+22,Harlem,Berry,HB,SO,0,5-10,193,74,New Orleans,Louisiana
+23,Stacy,Gage,HB,SO,2,5-10,204,74,Tampa,Florida
+25,Rod,Gainey Jr.,HB,SO,2,5-9,187,71,Tampa,Florida
+4,Jackson,Harris,WR,JR,2,6-2,205,88,Berkeley,California
+3,Eugene,Wilson III,WR,JR,2,5-11,184,80,Tampa,Florida
+6,Winston,Watkins Jr.,WR,SO,0,5-10,183,80,Fort Myers,Florida
+88,Malik,Elzy,WR,JR,2,6-2,217,77,Chicago,Illinois
+83,Corey,Barber Jr.,WR,FR,0,5-11,183,74,Pinson,Alabama
+80,Brayden,Allen,WR,FR,0,6-2,198,73,Lafayette,Louisiana
+2,Tre',Brown,WR,JR,2,6-2,191,73,Savannah,Georgia
+1,Jayce,Brown,WR,SR,0,5-11,176,72,Fort Walton Beach,Florida
+15,Phillip,Wright III,WR,FR,2,6-0,174,72,Shrewsbury,Louisiana
+7,Trey'Dez,Green,TE,JR,0,6-7,242,88,Jackson,Louisiana
+44,Zach,Grace,TE,JR,2,6-2,234,74,Kearney,Missouri
+14,Roman,Mothershed,TE,JR,2,6-5,212,74,Montgomery,Alabama
+46,James,Larson,TE,SO,2,6-4,237,71,St. Charles,Illinois
+77,Jordan,Seaton,LT,JR,0,6-5,311,88,Washington,District of Columbia
+65,Sean,Thompkins Jr.,LT,JR,2,6-5,302,77,Covington,Georgia
+71,Brysten,Martinez,LT,FR,0,6-5,304,70,Gonzales,Louisiana
+50,William,Satterwhite,LG,SO,2,6-3,298,82,Barberton,Ohio
+67,Bo,Bordelon,LG,SR,2,6-6,315,77,Raceland,Louisiana
+61,Braelin,Moore,C,SR,2,6-2,300,83,Bethlehem,Pennsylvania
+51,Ryan,Miret,C,FR,0,6-4,309,74,Miami,Florida
+55,Aliou,Bah,RG,SR,2,6-5,320,83,Memphis,Tennessee
+70,Devin,Harper,RG,SO,0,6-4,309,75,Shreveport,Louisiana
+75,Weston,Davis,RT,SO,2,6-6,310,82,Beaumont,Texas
+69,Darrin,Strey,RT,FR,2,6-7,313,75,Paw Paw,Michigan
+53,Hayes,Fuqua,RT,FR,2,6-6,291,71,West Monroe,Louisiana
+1,Princewill,Umanmielen,LE,SR,0,6-4,256,90,Austin,Texas
+97,Dylan,Carpenter,LE,JR,2,6-3,248,76,St. Amant,Louisiana
+48,Kolaj,Cobbins,LE,SO,2,6-3,243,73,St. Rose,Louisiana
+29,Jordan,Ross,RE,JR,0,6-5,254,89,Vestavia Hills,Alabama
+3,Lamar,Brown,RE,FR,0,6-5,282,73,Erwinville,Louisiana
+41,Junior,Tuihalamaka,RE,SR,0,6-2,255,73,Granada Hills,California
+99,Deuce,Geralds,DT,FR,0,6-1,285,88,Suwanee,Georgia
+90,Stephiylan,Green,DT,JR,2,6-3,298,82,Rome,Georgia
+96,Dominick,McKinley,DT,JR,0,6-6,298,80,Lafayette,Louisiana
+47,Malik,Blocton,DT,JR,0,6-3,291,79,Pike Road,Alabama
+95,Shone,Washington,DT,SR,2,6-4,297,73,Terrytown,Louisiana
+42,Davhon,Keys,LOLB,JR,0,6-0,229,90,Aledo,Texas
+56,Jake,Ibieta,LOLB,JR,2,6-0,227,72,Metairie,Louisiana
+6,TJ,Dottery,MLB,SR,2,6-2,232,88,Montgomery,Alabama
+7,Whit,Weeks,MLB,SR,0,6-3,226,75,Watkinsville,Georgia
+35,Zach,Weeks,MLB,FR,2,6-3,228,74,Oconee County,Georgia
+15,Jaiden,Braker,MLB,FR,2,6-3,227,72,Snellville,Georgia
+26,Charles,Ross II,MLB,SO,0,6-1,217,71,Houston,Texas
+24,Tylen,Singleton,ROLB,SO,2,6-1,228,75,Many,Louisiana
+32,Keylan,Moses,ROLB,FR,2,6-2,217,70,Baton Rouge,Louisiana
+2,Ty,Benefield,CB,SR,0,6-3,216,90,Irvine,California
+5,DJ,Pickett,CB,SO,0,6-4,196,90,Zephyrhills,Florida
+11,PJ,Woodland,CB,JR,0,5-11,172,87,Hattiesburg,Mississippi
+8,Ja'Keem,Jackson,CB,JR,2,6-0,197,76,Kissimmee,Florida
+21,Michael,Turner Jr.,CB,SO,2,6-1,170,75,Kenner,Louisiana
+31,CJ,Jimcoily,CB,SO,0,6-3,220,74,Nashville,Tennessee
+23,Aidan,Anding,CB,SO,0,5-11,174,72,Grambling,Louisiana
+28,Jhase,Thomas,FS,FR,2,6-1,186,80,Destrehan,Louisiana
+33,Isaiah,Washington,FS,FR,0,6-1,191,73,Haynesville,Louisiana
+10,Dashawn,Spears,FS,JR,0,6-3,208,73,Denham Springs,Louisiana
+0,Tamarcus,Cooley,SS,JR,2,6-0,209,82,Knightdale,North Carolina
+13,Faheem,Delane,SS,SO,0,6-2,216,74,Olney,Maryland
+30,Treylan,James,SS,JR,2,6-1,188,73,Baton Rouge,Louisiana
+80,Scott,Starzyk,K,SO,0,5-9,175,82,The Woodlands,Texas
+32,Gavin,Higgins,K,FR,0,5-11,189,73,Baton Rouge,Louisiana
+90,Grant,Chadwick,P,JR,0,6-5,208,80,Tullahoma,Tennessee

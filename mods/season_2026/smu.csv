@@ -1,0 +1,75 @@
+# SMU 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Derrick McFall, Christian Rhodes, Yannick Smith, Jalen Hale, Aljour Miles II
+# PR: Yamir Knight, Jordyn Adams, Yannick Smith, Jalen Hale, Aljour Miles II
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Kevin,Jennings,QB,SR,2,6-0,195,88,Dallas,Texas
+1,Ty,Hawkins,QB,FR,2,6-0,205,73,San Antonio,Texas
+14,Charlie,Fiser,QB,SR,2,6-1,184,70,Little Rock,Arkansas
+6,Kendrick,Raphael,HB,SR,0,5-11,201,88,Naples,Florida
+4,Dramekco,Green,HB,FR,2,6-0,210,74,Conroe,Texas
+21,Christian,Rhodes,HB,FR,0,6-1,210,72,Dallas,Texas
+0,Derrick,McFall,HB,SO,2,5-11,182,72,Tyler,Texas
+25,William,Fierro,HB,JR,2,5-10,184,70,La Jolla,California
+8,Yamir,Knight,WR,SR,0,5-8,185,85,Smyrna,Delaware
+10,Jalen,Cooper,WR,SO,0,6-2,182,79,Cibolo,Texas
+3,Yannick,Smith,WR,JR,0,6-2,208,79,Summerville,South Carolina
+2,Jalen,Hale,WR,JR,2,6-1,192,74,Longview,Texas
+15,Aljour,Miles II,WR,FR,0,6-3,205,71,Sacramento,California
+9,Zack,Turner,WR,FR,0,6-3,230,71,Dallas,Texas
+22,Jordyn,Adams,WR,FR,0,6-1,196,69,Gulfport,Mississippi
+16,Jakai,Anderson,WR,FR,0,6-0,179,69,New Orleans,Louisiana
+81,Tyrone,Crethers,WR,FR,0,5-11,200,69,Richardson,Texas
+5,Randy,Pittman Jr.,TE,SR,0,6-2,240,81,Panama City,Florida
+18,Theo,Ohrstrom,TE,SR,2,6-6,250,77,Stockholm,Sweden
+84,Tripp,Riordan,TE,JR,2,6-5,250,70,Frisco,Texas
+88,Trey,Jackson,TE,SO,2,6-5,240,69,Dallas,Texas
+78,Drew,Evers,LT,FR,0,6-4,306,78,Flower Mound,Texas
+74,Andrew,Chamblee,LT,SR,2,6-6,311,75,Maumelle,Arkansas
+71,Max,Wright,LT,FR,0,6-7,312,69,Melissa,Texas
+55,Sam,Utu,LG,FR,0,6-5,325,78,Orange,California
+77,Alex,Woods,LG,JR,2,6-3,310,75,Port St. Lucie,Florida
+57,Henry,Douglass,LG,JR,2,6-3,307,72,Atlanta,Georgia
+64,Joshua,Bates,C,JR,2,6-3,310,81,Durango,Colorado
+50,Graham,Uter,C,SO,2,6-5,305,74,Daphne,Alabama
+63,Addison,Nichols,RG,SR,2,6-5,320,90,Atlanta,Georgia
+52,Toa,Katoa,RG,FR,0,6-4,335,72,Euless,Texas
+59,PJ,Williams,RT,SR,2,6-5,306,88,Dickinson,Texas
+75,Dramodd,Odoms,RT,FR,2,6-6,310,73,Houston,Texas
+65,Bennett,Johnson V,RT,FR,0,6-7,280,69,San Antonio,Texas
+58,Aakil,Washington,LE,SR,2,6-2,250,80,Atlanta,Georgia
+6,Tavion,Atkinson,LE,JR,0,6-4,272,75,Houston,Texas
+52,Jahkai,Lang,LE,JR,2,6-4,255,75,Troy,Missouri
+16,Marques,White,RE,SR,2,6-2,250,88,Glendale,Arizona
+92,Hudson,Woods,RE,FR,0,6-3,238,71,Bulverde,Texas
+33,Amontre,Harris,RE,FR,0,6-4,235,71,Humble,Texas
+5,Malcolm,Crowder,DT,SR,2,6-6,300,80,Brockton,Massachusetts
+97,Christian,Davis,DT,JR,2,6-3,315,80,Ruston,Louisiana
+94,Jonathan,Jefferson,DT,SR,2,6-4,330,74,Douglasville,Georgia
+55,Woo,Spencer,DT,JR,2,6-4,315,74,New Albany,Indiana
+93,Kevin,Allen,DT,JR,2,6-2,298,73,Fort Worth,Texas
+23,Alexander,Kilgore,LOLB,SR,0,6-2,231,81,Katy,Texas
+50,Marcus,Brouse,LOLB,FR,0,5-11,218,69,Southlake,Texas
+28,Brandon,Booker,MLB,JR,0,6-1,231,82,DeSoto,Texas
+29,Brandon,Miyazono,MLB,SR,0,6-2,235,74,Frisco,Texas
+46,Xavier,Wright,MLB,SO,2,6-0,225,70,Garland,Texas
+30,Kenneth,Goodwin III,MLB,FR,0,6-2,225,69,Miami,Florida
+53,Zachary,Hibner,MLB,FR,0,6-1,223,69,Burke,Virginia
+32,Jamal,Anderson,ROLB,JR,2,6-3,231,78,Buford,Georgia
+4,Jayvon,Thomas,CB,SR,0,5-11,200,81,Dallas,Texas
+1,Jarvis,Lee,CB,SR,0,5-10,190,80,Jacksonville,Florida
+8,Marcellus,Barnes Jr.,CB,SO,2,6-1,175,79,Chattanooga,Tennessee
+0,William,Nettles,CB,SO,2,6-0,200,74,Mesquite,Texas
+15,La'Modrick,Spencer,CB,SR,0,6-0,192,74,Duncanville,Texas
+3,Javion,Holiday,CB,SO,0,6-1,193,73,Duncanville,Texas
+2,Zadian,Gentry,CB,FR,2,6-1,178,69,Denison,Texas
+7,Ahmaad,Moses,FS,SR,2,5-10,205,80,Arlington,Texas
+21,Jimmy,Wyrick,FS,SR,2,5-10,195,78,Dallas,Texas
+10,Tyren,Polley Jr.,FS,SO,0,6-0,200,76,Duncanville,Texas
+22,Sael,Reyes,SS,SO,0,6-1,195,79,East Saint Louis,Illinois
+11,Jaden,Jones,SS,JR,2,6-0,202,74,DeSoto,Texas
+27,Abdul,Muhammad,SS,JR,2,5-8,184,71,Dallas,Texas
+97,Brendan,Baird,K,SR,2,6-1,200,84,Albuquerque,New Mexico
+99,Nick,Reed,K,JR,2,5-8,178,73,Harrison,New York
+43,Wade,McSparron,P,SO,2,6-4,225,78,Geelong Victoria,Australia

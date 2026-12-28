@@ -1,0 +1,75 @@
+# Georgia 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-SEC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Sacovie White-Helton, London Humphreys, Tyriq Green, Bo Walker, Isiah Canion
+# PR: Sacovie White-Helton, Tyriq Green, Craig Dandridge, Isiah Canion, London Humphreys
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+14,Gunner,Stockton,QB,SR,2,6-1,215,94,Tiger,Georgia
+12,Ryan,Puglisi,QB,SO,2,6-3,210,76,Paxton,Massachusetts
+15,Ryan,Montgomery,QB,FR,2,6-3,215,72,Findlay,Ohio
+3,Nate,Frazier,HB,JR,0,5-10,205,85,Compton,California
+20,Dwight,Phillips Jr.,HB,JR,0,5-10,185,83,Mableton,Georgia
+24,Bo,Walker,HB,FR,2,5-9,210,77,Ellenwood,Georgia
+5,Chauncey,Bowens,HB,SO,2,5-11,225,75,Port St. Lucie,Florida
+30,Nick,Peal,HB,FR,0,5-10,199,73,Roswell,Georgia
+27,Jae,Lamar,HB,FR,0,5-11,205,73,Moultrie,Georgia
+1,Talyn,Taylor,WR,FR,2,6-0,190,83,Geneva,Illinois
+81,Craig,Dandridge,WR,FR,0,6-1,185,81,Memphis,Tennessee
+6,Isiah,Canion,WR,JR,0,6-4,205,78,Warner Robins,Georgia
+16,London,Humphreys,WR,SR,0,6-2,200,75,Nashville,Tennessee
+0,Sacovie,White-Helton,WR,SO,2,5-9,180,75,Cartersville,Georgia
+2,Thomas,Blackshear,WR,FR,2,6-1,200,74,Savannah,Georgia
+8,Landon,Roldan,WR,SO,0,6-0,185,73,Bogart,Georgia
+11,Jeremy,Bell,WR,SO,2,6-0,175,72,Homerville,Georgia
+13,Tyler J.,Williams,WR,FR,2,6-2,205,72,Tampa,Florida
+23,Jaden,Reddell,TE,SO,2,6-4,240,81,Raymore,Missouri
+7,Lawson,Luckie,TE,SR,0,6-4,240,80,Norcross,Georgia
+9,Ethan,Barbour,TE,FR,2,6-3,235,75,Alpharetta,Georgia
+10,Elyiss,Williams,TE,SO,0,6-7,255,74,Kingsland,Georgia
+71,Earnest,Greene III,LT,SR,2,6-4,320,93,Los Angeles,California
+64,Jahzare,Jackson,LT,JR,0,6-10,350,77,San Diego,California
+66,Tyreek,Jemison,LT,FR,0,6-4,325,70,Dallas,Georgia
+63,Dontrell,Glover,LG,SO,0,6-3,320,88,Fairburn,Georgia
+52,Michael,Uini,LG,SO,2,6-7,325,76,Kempner,Texas
+74,Drew,Bobo,C,SR,2,6-5,305,93,Auburn,Alabama
+50,Cortez,Smith,C,FR,2,6-3,320,75,Lilburn,Georgia
+60,Henry,Peagler,C,JR,2,6-3,290,73,Blackshear,Georgia
+55,Zykie,Helton,RG,FR,0,6-3,300,90,Carrollton,Georgia
+70,Daniel,Calhoun,RG,SO,2,6-6,325,76,Marietta,Georgia
+51,Malachi,Toliver,RG,SO,2,6-5,320,72,Cartersville,Georgia
+73,Juan,Gaston,RT,SO,0,6-7,360,88,Atlanta,Georgia
+72,Ekene,Ogboko,RT,FR,0,6-6,320,74,Durham,North Carolina
+79,TyQuez,Richardson,RT,SO,2,6-5,325,72,Atlanta,Georgia
+0,Gabe,Harris Jr.,LE,SR,0,6-4,260,82,Thomasville,Georgia
+99,Joseph,Jonah-Ajonye,LE,SO,2,6-4,275,77,Shenandoah,Texas
+38,Anthony,Lonon Jr.,LE,FR,0,6-2,275,75,Athens,Georgia
+3,Quintavius,Johnson,RE,JR,0,6-4,255,81,Atlanta,Georgia
+15,Khamari,Brooks,RE,FR,0,6-3,245,77,Bogart,Georgia
+33,PJ,Dean,RE,FR,0,6-4,255,74,Winston-Salem,North Carolina
+44,Jordan,Hall,DT,JR,2,6-4,320,82,Jacksonville,Florida
+90,Elijah,Griffin,DT,SO,0,6-4,310,81,Pooler,Georgia
+81,Josh,Horton,DT,JR,2,6-4,305,76,Fairburn,Georgia
+95,Nnamdi,Ogboko,DT,SO,2,6-4,340,75,Durham,North Carolina
+52,Valdin,Sone,DT,FR,0,6-4,305,75,Malmo,Sweden
+96,JJ,Hanne,DT,SO,0,6-4,290,73,Berlin,Germany
+5,Raylen,Wilson,LOLB,SR,0,6-1,235,88,Tallahassee,Florida
+9,Chris,Cole,MLB,JR,0,6-3,235,93,Salem,Virginia
+30,Terrell,Foster,MLB,SR,2,6-1,220,76,Kennesaw,Georgia
+13,AJ,Kruah,MLB,FR,2,6-1,225,73,Marietta,Georgia
+19,Justin,Williams,ROLB,JR,0,6-2,225,83,Conroe,Texas
+1,Ellis,Robinson IV,CB,SO,2,6-0,180,93,New Haven,Connecticut
+8,Demello,Jones,CB,SO,2,6-1,185,84,Swainsboro,Georgia
+7,Khalil,Barnes,CB,SR,0,6-0,200,83,Athens,Georgia
+24,Braylon,Conley,CB,SO,2,6-1,195,75,Humble,Texas
+27,Blake,Stewart,CB,FR,0,6-0,190,75,Atlanta,Georgia
+25,Jontae,Gilbert,CB,FR,2,6-1,190,74,Atlanta,Georgia
+28,Jordan,Smith,CB,FR,0,6-2,200,73,Warner Robins,Georgia
+14,Rasean,Dinkins,FS,SO,0,5-11,190,85,Warner Robins,Georgia
+12,Ja'Marley,Riddle,FS,JR,0,6-0,185,76,Kingsland,Georgia
+31,Kyron,Jones,FS,JR,2,6-0,205,73,Charlotte,North Carolina
+4,KJ,Bolden,SS,JR,0,6-0,195,93,Buford,Georgia
+2,Zion,Branch,SS,SR,2,6-2,210,76,Las Vegas,Nevada
+23,Tyriq,Green,SS,FR,0,5-11,200,72,Atlanta,Georgia
+91,Peyton,Woodring,K,SR,0,5-10,190,82,Lafayette,Louisiana
+99,Harran,Zureikat,K,FR,0,6-1,190,74,Pittsburgh,Pennsylvania
+90,Drew,Miller,P,SO,2,6-2,210,80,Mediapolis,Iowa

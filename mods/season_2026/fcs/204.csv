@@ -1,0 +1,70 @@
+# McNeese 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+4,Jake,Strong,QB,JR,0,6-2,210,65,Justin,Texas
+19,Devin,Lippold,QB,SO,0,6-3,235,67,Houston,Texas
+12,Brady,Barrier,QB,FR,0,6-2,200,67,Barbers Hill,Texas
+0,Omiri,Wiggins,HB,SR,0,5-10,210,74,Lafayette,Louisiana
+5,Hutch,Swilley,HB,SO,0,5-11,205,63,Lafayette,Louisiana
+7,Tre'Vonte,Citizen,HB,SR,0,6-2,220,60,Lake Charles,Louisiana
+22,Marquez,Davis,HB,FR,0,5-11,200,60,Humble,Texas
+29,Collin,Fabacher,HB,FR,0,5-11,190,58,Lafayette,Louisiana
+2,Elisha,Edwards,WR,SR,0,6-2,210,69,Fort Lauderdale,Florida
+6,Curtis,Deville,WR,JR,0,6-2,204,67,Kinder,Louisiana
+1,Kameran,Senegal,WR,SR,0,5-9,160,65,Zachary,Louisiana
+9,Jamaal,Levi,WR,JR,0,5-7,155,62,Lake Charles,Louisiana
+3,Solo,Lewis,WR,SR,0,5-10,180,61,Lake Charles,Louisiana
+10,Kevin,Rideau,WR,FR,0,6-2,180,61,Westlake,Louisiana
+8,Makhi,Paris,WR,JR,0,6-2,190,60,New Orleans,Louisiana
+11,Jaelen,Smith,WR,JR,0,6-2,190,60,Houston,Texas
+85,Jalen,Wright,WR,JR,0,5-10,163,59,Zachary,Louisiana
+83,Reed,Boyd,TE,SR,0,6-1,245,66,Lake Charles,Louisiana
+13,Ze'Land,Young,TE,FR,0,6-3,210,62,Monroe,Louisiana
+14,Ikenna,Nwobu,TE,FR,0,6-4,233,61,Houston,Texas
+81,Parker,Ireson,TE,SO,0,6-5,240,61,Keller,Texas
+63,Tyler,Carlson,LT,SR,0,6-6,335,69,Key Largo,Florida
+62,Aaron,Session,LT,SR,0,6-8,303,68,Katy,Texas
+69,Blake,Perry,LG,SR,0,6-4,325,69,Morehead,Kentucky
+56,Reagan,Gill,LG,JR,0,6-4,325,66,Houston,Texas
+70,Arthur,Avila,C,SR,0,6-2,300,70,Upland,California
+52,Sam,Liu,C,SO,0,6-3,318,64,Dallas,Texas
+50,Eric,Aschenbeck,RG,SR,0,6-4,310,69,Brenham,Texas
+72,Zach,Session,RG,JR,0,6-4,300,65,Katy,Texas
+71,Elijah,Melendez,RT,SR,0,6-5,320,69,Navarre,Florida
+53,Chris,Edwards,RT,SO,0,6-5,305,63,Arlington,Texas
+8,Royce,Maloles,LE,SR,0,6-2,250,74,Cypress,Texas
+18,Iyioluwa,Adekoya,LE,JR,0,6-4,265,68,Round Rock,Texas
+95,Roman,Jenkins,LE,FR,0,6-6,251,60,Baton Rouge,Louisiana
+23,RJ,Staten,RE,SO,0,6-3,236,74,Missouri City,Texas
+14,Sean,Dubose,RE,SR,0,6-2,240,68,Katy,Texas
+33,Sandy,Lewis,RE,FR,0,6-1,250,60,Lafayette,Louisiana
+98,Mark,Fielder,DT,JR,0,6-2,285,70,Denham Springs,Louisiana
+99,Isaiah,Fowler,DT,JR,0,6-0,285,69,Gary,Indiana
+55,Alijah,Alexander,DT,JR,0,6-4,280,65,Savannah,Georgia
+92,Carlos,Sanders,DT,JR,0,6-2,275,64,Baton Rouge,Louisiana
+90,James,Kate,DT,SR,0,6-2,285,63,Mccomb,Mississippi
+6,Emauri,Sibley,LOLB,SR,0,6-0,225,69,Zachary,Louisiana
+21,Jackson,Anders,LOLB,JR,0,6-2,220,61,Round Rock,Texas
+1,Landon,Barrett,MLB,SR,0,6-0,215,77,Tallahassee,Florida
+2,Lee,Holmes,MLB,SO,0,6-2,227,61,Tylertown,Mississippi
+88,Wyatt,Fontenot,MLB,FR,0,6-3,235,60,Lake Charles,Louisiana
+42,Kesean,Hines,MLB,FR,0,6-2,230,60,Monroe,Louisiana
+47,Andrew,Fruge,MLB,FR,0,6-0,210,60,Carencro,Louisiana
+9,Trace,Meadows,ROLB,SO,0,6-0,220,63,College Station,Texas
+40,Hayden,Hernandez,ROLB,SO,0,6-1,225,60,Youngsville,Louisiana
+4,Mason,Edwards,CB,SR,0,6-2,184,74,Denham Springs,Louisiana
+3,Safir,Stills-Bey,CB,SO,0,6-2,197,70,Oakland,California
+24,Lorenzell,Dubose,CB,SR,0,6-0,180,65,Monroe,Louisiana
+12,Kenyatta,Fleet,CB,FR,0,6-2,195,64,Hammond,Louisiana
+25,Paityn,Collins,CB,FR,0,6-0,175,60,Ferriday,Louisiana
+35,Zakarri,Hogan,CB,FR,0,5-7,166,60,Baton Rouge,Louisiana
+26,Denrie,Hamilton,CB,FR,0,6-0,160,60,Houston,Texas
+11,Sentario,Willis,FS,SO,0,6-2,200,74,Hazlehurst,Mississippi
+15,Morris,Taylor,FS,FR,0,6-1,185,71,Houston,Texas
+13,Amyrion,Mingo,FS,JR,0,6-0,180,67,Alexandria,Louisiana
+17,Erick,Franklin,FS,SO,0,5-10,190,65,Lake Charles,Louisiana
+0,Jermaine,Hargraves,SS,SR,0,6-2,203,73,Richmond,California
+7,Cohen,Charles,SS,SO,0,6-0,175,70,Iowa,Louisiana
+5,Javon,Davis,SS,SR,0,6-0,183,66,River Ridge,Louisiana
+10,Jared,Quenga,SS,SR,0,5-10,187,62,Elk Grove,California
+30,Deaglan,Camron,K,JR,0,5-8,151,73,Fort Myers,Florida
+38,George,Dixon,P,SO,0,6-2,210,70,Melbourne,-

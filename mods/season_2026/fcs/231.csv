@@ -1,0 +1,70 @@
+# Western Illinois 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+17,Kennedy,McGill,QB,SR,0,6-1,225,79,Bothell,Washington
+5,Cason,Carswell,QB,SO,0,6-3,195,61,Mason,Michigan
+9,Tanner,Zolnosky,QB,JR,0,5-11,200,62,Woodbury,Minnesota
+1,Ihson,Anderson,HB,SR,0,5-10,205,73,Flint,Michigan
+6,Josh,Robinson,HB,SR,0,6-1,205,64,Bolingbrook,Illinois
+2,Avery,Knight,HB,JR,0,6-0,200,63,Chandler,Arizona
+28,Ethan,Bryce,HB,JR,0,5-10,205,62,Mishawaka,Indiana
+39,Calen,Taylor,HB,SO,0,5-9,190,60,Normal,Illinois
+13,Christian,Anaya,WR,SR,0,6-1,195,73,Chandler,Arizona
+3,Israel,Hiraldo,WR,SO,0,6-0,205,69,Providence,Rhode Island
+14,Xavier,Coleman,WR,FR,0,6-1,195,67,New Lenox,Illinois
+8,Jacob,Kania,WR,JR,0,6-1,200,65,Minneola,Florida
+23,Aric,Johnson,WR,JR,0,6-1,210,64,Aurora,Illinois
+0,Petey,Tucker,WR,SR,0,6-2,190,63,Hyattsville,Maryland
+7,Joel,Salien,WR,SO,0,6-0,185,63,Miami,Florida
+11,Cam,Edwards,WR,JR,0,6-4,200,63,Louisville,Kentucky
+4,Quenton,Rogers,WR,SR,0,6-2,190,62,Mahomet,Illinois
+15,David,Hargro,TE,SR,0,6-4,240,73,Forest City,North Carolina
+18,Sage,Yazzie,TE,SO,0,6-5,240,64,Waukee,Iowa
+84,Dylan,Drake,TE,SR,0,6-6,255,64,McKinney,Texas
+85,Carter,Campbell,TE,SR,0,6-2,235,64,Portsmouth,Ohio
+47,Adrian,Wynn,TE,JR,0,6-5,235,64,Jonesborough,Tennessee
+75,Dylan,Leiggi,LT,SR,0,6-6,325,71,Allentown,New Jersey
+76,Tommy,Lamberti,LT,SO,0,6-8,320,67,Vernon Hills,Illinois
+67,Dorian,Arguelles,LG,SR,0,6-4,340,71,Edwardsville,Illinois
+78,Ethan,Bunton,LG,JR,0,6-5,310,68,Great Falls,Montana
+50,Michael,Forney,C,SR,0,6-4,300,71,Santa Clara,California
+62,Davarein,Stevenson,C,JR,0,6-3,275,66,Chicago,Illinois
+63,James,Durand,RG,SR,0,6-4,315,71,Gilbert,Arizona
+74,Tre,Webster,RG,JR,0,6-4,310,68,Gaithersburg,Maryland
+72,Deagan,Hodgson,RT,JR,0,6-5,325,69,Gresham,Oregon
+73,Oscar,Poyser,RT,JR,0,6-5,315,68,Loughborough,-
+3,Malik,McKinzie,LE,SR,0,6-2,225,72,Sumter,South Carolina
+21,Jalen,Nicolas,LE,SO,0,6-3,230,67,Jersey City,New Jersey
+86,Elijah,Kongolo,LE,JR,0,6-4,235,64,Long Island,New York
+17,Cidney,Johnson,RE,SR,0,6-4,255,74,Baltimore,Maryland
+90,Jamesly,Jean Louis,RE,SO,0,6-5,255,67,Immokalee,Florida
+32,David,Dunston,RE,SR,0,6-3,250,66,New Castle,Delaware
+53,Cody,Moss,DT,FR,0,6-4,290,66,Rochester,Illinois
+92,Keshawn,McKinney,DT,SR,0,6-1,300,65,Rockford,Illinois
+98,Steven,Oberst,DT,JR,0,6-4,305,64,Jupiter,Florida
+95,Tanner,Phelps,DT,SR,0,6-3,270,63,Greenfield,Wisconsin
+96,John,Toledo,DT,SR,0,5-11,290,63,Chicago,Illinois
+11,Justin,Buckner,LOLB,SO,0,5-11,205,80,Chicago,Illinois
+1,Devon,Anderson,LOLB,SR,0,6-2,235,65,Germantown,Maryland
+10,Nick,Reinicke,MLB,SR,0,6-3,225,81,Dike,Iowa
+5,Anthony,Stribling,MLB,JR,0,6-0,225,66,Pittsburgh,Pennsylvania
+31,Manny,Howard,MLB,JR,0,6-1,225,63,Oswego,Illinois
+59,Troy,Mills,MLB,SR,0,5-11,240,63,Anaheim,California
+43,Jalen,Camp,MLB,SR,0,5-10,215,63,San Francisco,California
+4,Antonio,Dobbins,ROLB,SR,0,5-11,220,70,Bethlehem,Pennsylvania
+40,Joe,Edwards,ROLB,SO,0,6-2,235,64,Downers Grove,Illinois
+12,DonPaul,Keith,CB,SO,0,6-1,185,75,River Rouge,Michigan
+20,Brayden,Hapner,CB,SR,0,6-0,185,69,Palm Springs,California
+9,Rodney,McNeil Jr.,CB,JR,0,5-11,185,67,Columbia,Missouri
+13,Tysean,Griffin,CB,SR,0,5-10,175,64,Chicago,Illinois
+16,Chance,Harrison Jr.,CB,JR,0,6-0,175,64,Oxnard,California
+24,Wilfred,Coicou,CB,FR,0,6-0,175,62,West Palm Beach,Florida
+33,Troy,Garner,CB,FR,0,6-2,180,62,Chicago Heights,Illinois
+6,LeBron,Morgan,FS,SR,0,6-1,200,80,Atlanta,Georgia
+7,Jouvenson,Romulus,FS,SR,0,6-2,190,73,Hyde Park,Massachusetts
+2,Aa'zoriyon,Bonner,FS,SO,0,6-3,200,71,Sandusky,Ohio
+15,KJ,Sleets,FS,SR,0,6-1,190,64,Oak Park,Illinois
+18,Christian,Garrett,SS,SR,0,6-3,205,78,Washington,District of Columbia
+35,Jake,Kruger,SS,JR,0,6-1,190,73,Ankeny,Iowa
+0,Alexie,Sangster,SS,SR,0,6-0,200,65,Bethlehem,Pennsylvania
+41,Ronan,Culkin,K,JR,0,6-2,185,75,Oak Lawn,Illinois
+19,Luke,Droegemueller,P,SR,0,6-1,180,73,Cumming,Georgia

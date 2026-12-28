@@ -1,0 +1,70 @@
+# VMI 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Ian,Reynolds,QB,FR,0,6-3,225,59,Atlanta,Georgia
+8,JoJo,Crump,QB,JR,0,6-1,200,59,Nashville,Tennessee
+11,Chandler,Wilson,QB,JR,0,6-0,220,55,Knoxville,Tennessee
+9,Leo,Boehling,HB,JR,0,6-0,235,64,Richmond,Virginia
+25,Aslin,Shipe,HB,JR,0,5-10,187,55,Ashburn,Virginia
+27,Trevin,Simon,HB,FR,0,5-10,200,55,Donaldsonville,Louisiana
+22,Kam,Johnson,HB,SO,0,5-9,210,54,Roanoke,Virginia
+23,Zion,Woody,HB,SO,0,5-6,146,54,Daleville,Virginia
+1,Traveion,Slaughter,WR,SO,0,5-11,171,59,Chesapeake,Virginia
+4,Cole,Varner,WR,JR,0,5-10,181,58,Mechanicsville,Virginia
+5,Halim,Hardnett,WR,SO,0,5-10,155,58,Virginia Beach,Virginia
+88,Hayden,Morris,WR,FR,0,6-1,190,55,Fort Mill,South Carolina
+2,Zion,Trump,WR,FR,0,6-2,188,55,Leesburg,Virginia
+7,Zach,Pirtle,WR,JR,0,6-1,187,55,Charlottesville,Virginia
+82,Ryan,Beckman,WR,JR,0,5-11,172,55,Nokesville,Virginia
+84,Brooks,Martin,WR,FR,0,6-2,207,55,Washington,District of Columbia
+81,Brody,Patterson,WR,SO,0,6-1,205,55,Tazewell,Virginia
+3,Cade,Cox,TE,JR,0,6-4,213,62,Chesapeake,Virginia
+44,Dylan,Poley,TE,JR,0,6-0,220,57,Grahamsville,New York
+89,Liden,Krush,TE,SO,0,6-2,250,57,Vienna,Virginia
+74,Tristan,Woodley,LT,JR,0,6-4,325,62,Virginia Beach,Virginia
+63,Ayanle,Farah,LT,SO,0,6-4,273,58,Sterling,Virginia
+50,Chase,Aslett,LG,JR,0,6-4,291,62,Chester,Virginia
+57,Raul,Cruz-Palma,LG,FR,0,6-2,319,57,Leesburg,Virginia
+52,Bryce,Burnett,C,JR,0,6-2,300,62,Peachtree City,Georgia
+64,Dequan,Bradley,C,FR,0,6-0,300,57,Boca Raton,Florida
+53,Robbie,Dunn,RG,JR,0,6-3,293,62,Midlothian,Virginia
+58,Isiah,Anthony,RG,FR,0,6-2,298,57,Nashville,Tennessee
+56,Richard,Mulhern,RT,SO,0,6-4,300,60,Manassas,Virginia
+76,Christian,Holland,RT,FR,0,6-3,316,57,Ridgeway,Virginia
+91,David,Czapp,LE,FR,0,6-2,257,61,Spring Grove,Pennsylvania
+38,Nathan,Jackson,LE,FR,0,6-1,250,57,Fort Pierce,Florida
+40,Phoenix,Ward,LE,SO,0,6-4,267,56,Chester,Virginia
+32,Matthias,Corbin,RE,FR,0,6-3,264,62,Richmond,Virginia
+7,Carson,Gue,RE,SO,0,6-3,240,59,Ona,West Virginia
+97,Ryan,McCarthy,RE,JR,0,6-3,254,56,Ashburn,Virginia
+92,Jacob,Moore,DT,SR,0,6-3,303,72,Richmond,Virginia
+90,Elijah,Brooks,DT,JR,0,6-3,317,64,Louisa,Virginia
+96,Ellis,Daniels,DT,FR,0,6-3,293,58,Warren,Ohio
+93,Nathaniel,Mitchell,DT,FR,0,6-2,300,56,Cornelius,North Carolina
+59,Jabrahlyn,Jones,DT,FR,0,6-3,330,55,Garrison,Texas
+46,Quinn,Kennedy,LOLB,FR,0,6-3,222,63,Cleveland,Ohio
+4,Rod,Tasco,LOLB,SO,0,6-4,215,60,Roanoke,Virginia
+1,Isaiah,Grevious,MLB,JR,0,6-1,225,65,Charlottesville,Virginia
+51,Erick,Roman,MLB,FR,0,6-0,230,62,Belvidere,Illinois
+43,Henry,Berling,MLB,JR,0,6-3,230,59,Richmond,Virginia
+24,Jakari,Nicely,MLB,SO,0,6-0,240,57,Daleville,Virginia
+39,Camron,Watkins,MLB,SO,0,6-2,227,57,Wingate,Pennsylvania
+34,John,Garbett,MLB,SR,0,6-1,210,57,Richmond,Virginia
+8,Steven,Riveros,ROLB,JR,0,5-11,230,63,Sterling,Virginia
+21,Camden,Clinton,ROLB,SR,0,6-2,218,59,Evington,Virginia
+11,Robert,Powell,CB,JR,0,5-9,165,70,Morgantown,West Virginia
+5,Ethan,Haston,CB,SO,0,6-0,180,68,Roanoke,Virginia
+6,Ashton,Dixon,CB,FR,0,5-11,177,61,Rustburg,Virginia
+3,Omar,Miller,CB,SO,0,5-10,180,57,Charlottesville,Virginia
+23,Amari,Harmon,CB,FR,0,6-1,183,56,Virginia Beach,Virginia
+17,Corey,Williams,CB,FR,0,5-11,174,56,Virginia Beach,Virginia
+18,Michael,Roman,CB,FR,0,5-11,188,55,Ottawa,Canada
+14,EJ,Wilborne,FS,JR,0,6-1,200,72,Fredericksburg,Virginia
+25,Ayden,Babich,FS,JR,0,6-1,205,67,Roanoke,Virginia
+16,Keegan,Guyton,FS,FR,0,6-2,200,59,Thomasville,Georgia
+12,Malik,Holmes,FS,JR,0,5-10,200,57,Newton,Virginia
+0,Nic,Land,SS,JR,0,6-4,196,69,Richmond,Virginia
+29,Terry,Dorsey,SS,FR,0,6-0,200,63,Hyattsville,Maryland
+2,Anthony,Allen,SS,SO,0,6-2,191,57,Richmond,Virginia
+35,Louis,Parker,SS,FR,0,6-1,194,56,Hampton,Virginia
+99,Ben,Shrewsbury,K,SR,0,6-2,196,62,Jonesborough,Tennessee
+35,Jack,Joyce,P,JR,0,6-5,226,62,Metuchen,New Jersey

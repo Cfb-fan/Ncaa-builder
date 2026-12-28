@@ -1,0 +1,70 @@
+# Cal Poly 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Anthony,Grigsby Jr.,QB,SR,0,5-11,195,69,Stockton,California
+3,Bo,Kelly,QB,SR,0,6-0,195,64,Dana Point,California
+6,Demaricus,Davis,QB,JR,0,6-4,200,58,Altadena,California
+1,Jaden,Green,HB,JR,0,5-9,185,75,San Francisco,California
+0,Misa,Paiau,HB,JR,0,6-0,225,63,Pava'ia'i,-
+20,Trey,Wilson,HB,JR,0,5-7,170,58,San Bernardino,California
+23,Tyrei,Washington,HB,SR,0,5-10,215,58,Stockton,California
+34,Kendric,Sanders,HB,SR,0,5-9,190,57,San Francisco,California
+2,Tayvion,McCoy,WR,JR,0,6-0,175,77,Grove Heights,Minnesota
+88,Ray,Hall,WR,SR,0,6-0,173,68,Lancaster,California
+4,Fidel,Pitts,WR,SR,0,6-0,190,67,Stockton,California
+9,Brooks,Wheatley,WR,SR,0,5-11,175,62,Stockton,California
+5,Jordan,Garrison,WR,SR,0,6-2,190,58,Santa Clarita,California
+8,Kian,Salehi,WR,SR,0,6-0,185,58,Tarzana,California
+80,Cal,Zimmerman,WR,JR,0,6-2,180,58,Bellevue,Washington
+83,Jadon,Anderson,WR,JR,0,6-1,170,58,El Dorado Hills,California
+27,Hudson,Giarritta,WR,SO,0,6-2,190,58,Sonoma,California
+85,Alek,Marshall,TE,JR,0,6-7,240,64,Menlo Park,California
+15,Luke,Leighton,TE,SR,0,6-5,230,62,Eugene,Oregon
+87,Gavin,Nelson,TE,SR,0,6-4,232,60,Clovis,California
+89,Tyler,Hoffman,TE,SR,0,6-4,240,60,Diablo,California
+92,Jake,Vorhees,TE,JR,0,6-3,225,60,Carlsbad,California
+77,Keanon,McNally,LT,SR,0,6-9,330,68,Kearney,Missouri
+73,Nick,Brown,LT,SO,0,6-6,315,62,Lake Forest,California
+72,Matthew,Mena,LG,SR,0,6-4,290,68,Huntington Beach,California
+71,Anthony,Patt,LG,SR,0,6-4,285,65,San Marcos,California
+54,Hayden,Jones,C,SR,0,6-2,275,67,Stockton,California
+55,Tristan,Fui,C,JR,0,6-2,295,64,Utumea West,-
+65,Leif,Magnuson,RG,SR,0,6-4,285,68,Saskatoon,Canada
+66,Kamani,Fifita,RG,JR,0,6-3,310,64,San Leandro,California
+75,Davit,Boyajyan,RT,JR,0,6-5,310,67,Clovis,California
+53,Parker,Valderrama,RT,JR,0,6-4,310,64,Bakersfield,California
+32,Jalonn,Booth,LE,JR,0,6-3,230,69,Merced,California
+11,J.T.,Houston,LE,JR,0,6-2,230,63,Long Beach,California
+14,Kade,Millard,LE,JR,0,6-3,250,60,Pleasanton,California
+94,Julian,Njelita,LE,FR,0,6-4,260,60,Brentwood,California
+87,Kaleb,Pleis,RE,SO,0,6-5,210,70,Danville,California
+58,Luke,Westfall,RE,SO,0,6-2,250,63,San Diego,California
+9,Manaalii,Danielson,RE,SO,0,6-2,255,62,Stockton,California
+97,Gavin,Molloy,RE,JR,0,6-3,240,60,El Dorado Hills,California
+90,Bobby,Piland Jr.,DT,SR,0,6-1,285,69,Rocklin,California
+99,Nicholas,Fernandez,DT,SR,0,6-4,306,62,San Pedro,California
+50,Jacob,Bobic,DT,JR,0,6-1,270,60,Wilmington,California
+91,Chase,Brackney,DT,SR,0,6-4,285,60,Greenwood Village,Colorado
+22,Chase,Martin,LOLB,SR,0,6-1,225,70,Thousand Oaks,California
+12,Gage,Burnett,LOLB,JR,0,6-1,220,63,Ladera Ranch,California
+20,Kenny,Olson,MLB,SR,0,6-1,225,77,Pleasanton,California
+44,Mikey,D'Amato,MLB,SR,0,6-0,230,68,Mission Viejo,California
+42,Jake,Javorsky,MLB,JR,0,5-11,220,59,Laguna Hills,California
+52,Tytus,Dimmer,MLB,FR,0,6-0,225,59,Fresno,California
+18,Corbin,Frutos,MLB,SO,0,6-1,205,59,Temecula,California
+2,Troy,Bean,ROLB,SR,0,6-4,215,70,Temecula,California
+19,Shane,Ramstad,ROLB,SO,0,6-3,205,62,Vista,California
+3,Jadyn,Marshall,CB,SR,0,6-1,200,70,Stockton,California
+28,Brayden,Breedlove,CB,JR,0,6-1,185,69,Danville,California
+21,SJ,Gentle,CB,SO,0,5-11,170,63,Palmdale,California
+27,Demetrius,Simon,CB,FR,0,6-0,160,63,Fresno,California
+30,Boston,Wilson,CB,SR,0,6-2,190,63,Pomona,California
+16,Ethan,Torres,CB,SR,0,5-11,160,61,Lafayette,California
+23,Savaughn,Gentle,CB,FR,0,6-1,195,60,Palmdale,California
+4,RL,Miller,FS,SR,0,6-3,195,76,San Francisco,California
+7,Jake,East,FS,SR,0,5-11,195,66,Agoura Hills,California
+13,Logan,Carpenter,FS,SO,0,6-0,195,59,West Hills,California
+8,DeMel,Turner,SS,SR,0,6-1,185,70,Lemoore,California
+1,Jared,Douglas,SS,SR,0,6-1,200,61,San Pedro,California
+31,Kane,Cooks,SS,SO,0,6-1,205,59,Atascadero,California
+36,Josue,Lopez,K,JR,0,6-1,180,75,Arroyo Grande,California
+41,Dean,Scrivner,P,JR,0,6-2,215,69,Fresno,California

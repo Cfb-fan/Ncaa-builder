@@ -1,0 +1,70 @@
+# New Haven 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+10,AJ,Duffy,QB,SR,0,6-1,225,62,Saint Augustine,Florida
+16,Jake,Tripptree,QB,JR,0,6-0,198,63,Sayville,New York
+14,Niko,Boyce,QB,SO,0,5-10,190,61,Naples,Florida
+2,Zaon,Laney,HB,SR,0,5-8,186,66,Hoboken,New Jersey
+28,Shaun,Jackson,HB,FR,0,5-10,180,57,Parlin,New Jersey
+6,Caleb,Williams,HB,SR,0,5-9,207,56,Pittsburgh,Pennsylvania
+26,Jason,Champagne,HB,JR,0,5-10,197,56,Monroe,Connecticut
+4,Brian,Thomas,HB,SR,0,5-7,168,56,Apopka,Florida
+3,Nate,Burleson II,WR,SR,0,6-2,171,64,Franklin Lakes,New Jersey
+1,Matt,Chandler,WR,SR,0,6-2,213,63,Oviedo,Florida
+19,Dominic,Grguric,WR,SR,0,5-10,171,62,Akron,Ohio
+15,Tommy,Troy,WR,SO,0,6-3,206,61,Essex,Connecticut
+12,LaSalle,Rose Jr.,WR,SR,0,5-10,184,60,Waldorf,Maryland
+81,Issac,Glaudin,WR,JR,0,5-8,170,60,Queens,New York
+85,D'Arious,Reed,WR,JR,0,5-11,178,60,Nashville,Tennessee
+7,Jonathan,Lawson,WR,JR,0,5-7,170,58,Miami Gardens,Florida
+86,Kellen,Taylor,WR,SR,0,6-1,209,57,Cincinnati,Ohio
+87,Jeremy,Caspe,TE,SR,0,6-6,264,60,Nantucket,Massachusetts
+80,Gavin,Moehring,TE,SR,0,6-3,245,59,Santa Clarita,California
+83,Preston,Dziubina,TE,JR,0,6-2,245,58,Ansonia,Connecticut
+82,Jake,Toye,TE,JR,0,6-3,237,58,Brick,New Jersey
+84,Nathan,Farber,TE,JR,0,6-1,217,58,Roselle,Illinois
+77,Sean,Pozniak,LT,SR,0,6-6,341,66,Ashburn,Virginia
+78,Jack,Brennan,LT,SR,0,6-9,285,64,Rockaway,New Jersey
+64,Douglas,Traynor,LG,SR,0,6-4,319,66,New Fairfield,Connecticut
+66,Caleb,Beetle,LG,SR,0,6-3,285,64,Norwich,Connecticut
+68,Mason,Kerrigan,C,SR,0,6-2,288,66,Parsippany,New Jersey
+53,Benjamin,Pittman,C,SR,0,6-1,279,63,Wilmington,Delaware
+62,Eliseo,Polanco,RG,SR,0,6-3,301,65,Belleville,New Jersey
+67,Success,Chikezie,RG,SR,0,6-1,294,64,Ottawa,Canada
+55,Noah,Eldridge,RT,SR,0,6-5,296,65,Norwell,Massachusetts
+57,Tyler,Kohler,RT,SR,0,6-3,290,64,Freehold,New Jersey
+97,Tyler,Hammel,LE,SR,0,6-3,259,66,Coram,New York
+18,Pete,Melle,LE,SR,0,5-10,252,61,Dallas,Texas
+34,Chris,Martin,LE,JR,0,5-11,224,59,Columbia,Maryland
+41,Irv,Briggs,RE,SR,0,6-4,240,76,Queens Village,New York
+40,Kenny,Seymour,RE,SR,0,6-1,249,62,League City,Texas
+54,Israel,Bey,RE,SR,0,6-0,229,59,Manville,New Jersey
+56,Gabe,Perez,RE,JR,0,6-1,238,59,Bergenfield,New Jersey
+72,Immanuel,Williams,DT,JR,0,5-10,279,62,Milwaukee,Wisconsin
+98,John,Sualla Jr.,DT,SR,0,6-2,317,62,Lexington,Kentucky
+96,Tyler,Owens,DT,FR,0,5-11,294,60,Waldorf,Maryland
+90,RaCardo,Salguedo,DT,SR,0,5-9,287,58,Providence,Rhode Island
+92,Emile,Ayache,DT,FR,0,6-3,315,57,Bethlehem,Pennsylvania
+5,Frederick,Borkey,LOLB,JR,0,6-0,218,73,Cleveland,Ohio
+35,Panos,Burlos,LOLB,SR,0,5-11,212,59,Charlotte,North Carolina
+13,Ricky,Encarnacion,MLB,SR,0,6-1,224,75,Leominster,Massachusetts
+9,Sir,Ragland,MLB,JR,0,6-1,210,60,Carteret,New Jersey
+2,Christopher,Lora,MLB,JR,0,5-5,202,57,Rutherford,New Jersey
+43,Kam,Allen,MLB,FR,0,6-0,225,57,Jacksonville,Florida
+3,Xaviare,Ager,MLB,FR,0,6-0,197,57,Hamden,Connecticut
+22,JT,Krivinskas,ROLB,SR,0,6-0,224,62,Port Chester,New York
+52,Jayden,Morello,ROLB,SR,0,6-0,201,58,Elmwood Park,New Jersey
+32,Abdoul,Bah,CB,JR,0,5-10,185,71,Bronx,New York
+4,Brodie,Williams,CB,SR,0,5-8,187,68,West Memphis,Arkansas
+6,Dre,Kirton,CB,SR,0,5-7,167,66,Uniondale,New York
+25,Nehemiah,Johnson,CB,SR,0,5-10,165,59,Hartford,Connecticut
+29,Tyler,Thibodeau,CB,JR,0,5-10,166,58,Bennington,Vermont
+38,Garrison,Heslop,CB,FR,0,6-2,170,58,West Haven,Connecticut
+33,Jett,Hall,CB,JR,0,5-9,185,58,Naugatuck,Connecticut
+1,Myles,Hansford,FS,JR,0,6-0,191,72,Bordentown,New Jersey
+0,Mason,Taylor,FS,SR,0,6-1,190,64,San Pedro,California
+15,Liam,Godwin,FS,SR,0,6-3,194,58,Cranford,New Jersey
+16,Lucas,Theriaque,SS,JR,0,6-1,190,66,Woodstock,Connecticut
+27,Nicholas,Souffrin,SS,JR,0,6-0,209,58,Staten Island,New York
+23,Trew,Kitson,SS,FR,0,6-0,188,57,East Haven,Connecticut
+39,Liam,Quigley,K,SR,0,5-8,194,71,Berkeley Heights,New Jersey
+37,Joe,Fragale,P,SR,0,6-1,194,68,Succasunna,New Jersey

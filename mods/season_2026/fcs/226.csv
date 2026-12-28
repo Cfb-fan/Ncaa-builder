@@ -1,0 +1,70 @@
+# Villanova 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Pat,McQuaide,QB,SR,0,6-0,205,76,Solon,Ohio
+17,Nolan,DiLucia,QB,FR,0,6-2,195,60,Venetia,Pennsylvania
+14,Robert,Russo,QB,SR,0,6-3,225,61,Millsboro,Delaware
+4,Ja'briel,Mace,HB,JR,0,5-9,175,74,Somers Point,New Jersey
+20,Isaiah,Ragland,HB,JR,0,5-9,205,71,Alexandria,Virginia
+18,Julian,Glantz,HB,SR,0,6-1,220,60,Scarsdale,New York
+36,Brandon,Way Jr.,HB,FR,0,5-9,190,59,Lancaster,Pennsylvania
+34,Tyler,Womack,HB,FR,0,5-10,190,59,Pasadena,Maryland
+81,Brandon,Binkowski,WR,SO,0,6-3,205,73,Haymarket,Virginia
+83,Braden,Reed,WR,SO,0,5-9,180,72,Pottstown,Pennsylvania
+5,Jake,Hilton,WR,JR,0,6-5,205,69,Prescott,Arizona
+13,Chris,Colby,WR,JR,0,6-3,205,63,Rowley,Massachusetts
+84,Ralee,Stephens,WR,SO,0,5-9,165,62,Asbury,New Jersey
+80,Andrew,Esposito,WR,FR,0,6-3,185,61,New Canaan,Connecticut
+87,Ryan,Sorge,WR,SR,0,6-3,205,61,Warrington,Pennsylvania
+85,Jullian,Williams,WR,SR,0,5-9,195,61,Conshohocken,Pennsylvania
+2,Kenyon,Miles,WR,SR,0,6-2,195,61,Huntington Station,New York
+19,Nolan,Clayton,TE,JR,0,6-5,245,69,King Of Prussia,Pennsylvania
+89,Sean,Welde,TE,SO,0,6-6,260,63,Cherry Hill,New Jersey
+88,Brody,Eaton,TE,SO,0,6-4,260,62,Malvern,Pennsylvania
+86,Sean,Brodnik,TE,SO,0,6-3,245,62,Ardmore,Pennsylvania
+47,Dylan,Laganelli,TE,FR,0,6-4,215,62,West Grove,Pennsylvania
+79,Ryan,Cregan,LT,JR,0,6-6,315,68,Morristown,New Jersey
+70,Dhamir,Wesley,LT,SO,0,6-5,300,64,Millersville,Pennsylvania
+78,Tommy,Broderick,LG,JR,0,6-5,310,68,Alpharetta,Georgia
+72,Matthias,Ogrinc,LG,SO,0,6-4,270,63,Hingham,Massachusetts
+76,Chris,McCullers,C,JR,0,6-3,310,68,Round Hill,Virginia
+66,Joey,Tenaglia,C,SO,0,6-2,280,63,Linwood,New Jersey
+63,Quin,Whalen,RG,SR,0,6-4,290,69,Chalfont,Pennsylvania
+58,Thomas,Brown,RG,FR,0,6-3,315,63,Chelmsford,Massachusetts
+67,Kyle,Fay,RT,JR,0,6-6,310,69,Cranford,New Jersey
+62,RJ,Reyes,RT,JR,0,6-5,295,66,Weston,Florida
+96,Ugo,Nwotite,LE,SO,0,6-5,230,68,Linwood,New Jersey
+92,Nigel,McSween,LE,JR,0,6-4,250,63,Newark,New Jersey
+90,Drake,Dawson,LE,FR,0,6-2,250,61,Mechanicsburg,Pennsylvania
+0,Capri,Martin,RE,SR,0,6-2,255,69,Harlem,New York
+93,Nate,Sullivan,RE,FR,0,6-4,245,65,Bethesda,Maryland
+95,Tyler,Langin,RE,SR,0,6-3,265,62,Houston,Texas
+9,Ivan,Murray Jr.,DT,JR,0,6-3,275,68,Paulsboro,New Jersey
+50,AJ,Koukou,DT,SO,0,6-1,285,67,Havertown,Pennsylvania
+99,Ratu,Delano Navoti,DT,SO,0,6-3,290,64,Brooklyn,New York
+55,Jackson,Kraemer,DT,FR,0,6-2,295,61,Pittsburgh,Pennsylvania
+91,Thomas,Coates,DT,FR,0,6-0,295,61,Frederick,Maryland
+15,Christian,Caballero,LOLB,JR,0,6-2,225,74,Niceville,Florida
+51,Dale,Law,LOLB,SR,0,6-1,230,63,West Chester,Pennsylvania
+8,Omari,Bursey,MLB,SO,0,6-0,230,81,Broomfield,Colorado
+11,Tyler,Cain,MLB,JR,0,6-2,220,63,Beaver Falls,Pennsylvania
+10,JR,Strauss,MLB,SR,0,6-3,230,62,Reading,Pennsylvania
+5,Turner,Inge,MLB,SR,0,6-1,225,62,Williamstown,New Jersey
+35,Langston,White,MLB,SO,0,6-2,215,61,Bristow,Virginia
+44,Walker,Murray,ROLB,FR,0,6-1,225,69,Yardley,Pennsylvania
+45,Colin,Gurley,ROLB,FR,0,6-2,230,62,York,Pennsylvania
+1,Newton,Essiem,CB,JR,0,5-11,185,78,Frederick,Maryland
+22,Jordan,Taylor,CB,FR,0,6-0,175,71,Waldorf,Maryland
+6,Mikey,Allen,CB,JR,0,6-0,185,65,Cumberland,Maryland
+25,Amari,Jackson,CB,FR,0,6-0,185,63,Midland,Pennsylvania
+38,Jack,DeMenna,CB,FR,0,5-9,185,61,Waldwick,New Jersey
+31,Isaiah,Selby,CB,FR,0,6-0,175,61,Teaneck,New Jersey
+29,Samir,Wilkins,CB,FR,0,5-11,170,61,Newark,New Jersey
+41,Garrett,Rogan,FS,SR,0,6-3,210,75,Mercer Island,Washington
+21,Jayvont,Williams,FS,JR,0,6-1,205,72,Fort Worth,Texas
+28,Brenden,Toppin,FS,FR,0,5-11,195,67,Glastonbury,Connecticut
+33,Ian,Files,FS,SO,0,6-0,190,61,Newtown Square,Pennsylvania
+23,Jamie,Tyson,SS,SO,0,6-2,200,74,Somers Point,New Jersey
+3,Josh,Oluremi,SS,SR,0,6-3,200,69,Avenel,New Jersey
+24,Luis,Martinez,SS,FR,0,5-10,190,62,Allentown,Pennsylvania
+46,Dominic,LeBlanc,K,SO,0,6-0,170,77,Dawsonville,Georgia
+49,Michael,Venezia,P,FR,0,6-0,175,71,Phoenixville,Pennsylvania

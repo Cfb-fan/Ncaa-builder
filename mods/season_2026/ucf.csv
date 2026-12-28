@@ -1,0 +1,75 @@
+# UCF 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Big 12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Taevion Swint, Josh Derry, Agyeman Addae, Duane Thomas Jr., Waden Charles
+# PR: Antione Jackson, Chase Hinshaw, Josh Derry, Duane Thomas Jr., Waden Charles
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+14,Alonza,Barnett III,QB,SR,2,5-11,210,81,Whitsett,North Carolina
+12,Keyone,Jenkins,QB,SR,0,6-0,200,79,Opa-Locka,Florida
+10,Kaleb,Annett,QB,SO,2,6-3,200,70,Newport Beach,California
+26,Duke,Watson,HB,JR,0,5-11,185,79,Forsyth,Georgia
+11,Landen,Chambers,HB,JR,2,5-11,215,74,Fort Worth,Texas
+4,Taevion,Swint,HB,FR,2,5-10,185,72,Kissimmee,Florida
+35,Agyeman,Addae,HB,FR,2,5-10,190,70,Miami Fla.,-
+20,Kaj,Baker,HB,FR,0,5-8,160,69,Miami,Florida
+5,Josh,Derry,WR,SR,0,5-9,182,85,Baltimore,Maryland
+2,Tyren,Hornes,WR,FR,0,6-0,175,77,Bradenton,Florida
+7,Duane,Thomas Jr.,WR,SR,0,5-8,175,75,Hollywood,Florida
+9,Waden,Charles,WR,SO,0,6-2,195,73,Boynton Beach,Florida
+6,Ric'Darious,Farmer,WR,SO,2,6-0,160,71,Melbourne,Florida
+86,Chase,Hinshaw,WR,FR,2,6-2,181,71,Lake Mary,Florida
+13,Caleb,Rollerson,WR,SO,2,6-2,210,71,Ocala,Florida
+82,Jordyn,Bridgewater,WR,SO,2,6-0,165,68,Winter Garden,Florida
+80,Elijah,Hardy,WR,FR,0,6-0,180,68,Miami,Florida
+18,Caden,Piening,TE,FR,2,6-5,245,76,Cincinnati,Ohio
+0,Dylan,Wade,TE,SR,0,6-2,240,72,Ocoee,Florida
+88,Grayson,Brousseau,TE,SO,2,6-5,245,69,Lehi,Utah
+83,Dylan,Burk,TE,SO,0,6-7,255,69,Melbourne,Florida
+73,Henry,Tabansi,LT,JR,2,6-5,306,80,Staten Island,New York
+53,LaParka,Langston,LT,JR,2,6-7,285,74,Jonesboro,Georgia
+77,Kasiyah,Charlton,LT,FR,0,6-7,315,68,Brunswick,Georgia
+66,Brady,Wayburn,LG,SR,2,6-5,305,80,Gastonia,North Carolina
+76,Justin,Royes,LG,JR,2,6-5,300,74,Suffolk,Virginia
+58,Connor,Meadows,C,SR,2,6-4,300,80,Trenton,Tennessee
+55,Jacob,Maiava,C,FR,2,6-2,280,72,Kahuku,Hawaii
+61,Owen,Spell,RG,SR,0,6-8,305,80,Jesup,Georgia
+54,Cooper,Terpstra,RG,JR,2,6-4,305,74,Holland,Michigan
+78,Preston,Cushman,RT,SR,2,6-5,305,80,St. Petersburg,Florida
+75,Tyler,Gibson,RT,SR,2,6-5,308,74,Atlanta,Georgia
+72,Dominick,Campbell,RT,SR,2,6-9,310,69,Scarborough,Maine
+11,Ken,Talley,LE,SR,2,6-3,260,79,Philadelphia,Pennsylvania
+10,Sincere,Edwards,LE,JR,0,6-3,250,75,Orlando,Florida
+41,Bruno,Dall,LE,JR,2,6-7,260,70,Hamburg,Germany
+6,Isaiah,Nixon,RE,JR,2,6-4,245,80,St. Petersburg,Florida
+12,Aymeric,Koumba,RE,JR,2,6-5,245,74,Bordeaux,France
+97,Josh,Schell,RE,SR,2,6-4,300,70,Mt. Pleasant,Michigan
+92,Jeffson,Lafontant,DT,JR,2,6-3,295,81,North Miami Beach,Florida
+0,Horace,Lockett,DT,SR,2,6-6,355,80,Atlanta,Georgia
+99,Thomas,Collins,DT,JR,2,6-1,295,74,Gothenburg,Sweden
+93,Brad,Gurley Jr.,DT,SR,2,6-2,300,73,Bowling Green,Kentucky
+54,Trenton,Turner,DT,FR,2,6-2,320,71,Lakeland,Florida
+20,Lewis,Carter,LOLB,SR,0,6-0,225,79,Tampa,Florida
+19,Rashad,Henry,LOLB,JR,2,6-2,220,70,Miami,Florida
+24,Tackett,Curtis,MLB,SR,0,6-2,230,84,Many,Louisiana
+43,Cole,Kozlowski,MLB,SR,0,6-2,230,79,Spring Lake,New Jersey
+38,Jayden,Jennings,MLB,SR,2,6-4,235,73,Salem,Virginia
+33,Phil,Picciotti,MLB,JR,2,6-3,230,70,Perkasie,Pennsylvania
+45,Quentin,Hatch,MLB,SR,2,6-1,225,69,Orlando,Florida
+34,Jahleel,Culbreath,ROLB,SR,2,6-4,222,77,Virginia Beach,Virginia
+7,Antione,Jackson,CB,SR,0,6-1,185,90,Fort Lauderdale,Florida
+1,Jayden,Bellamy,CB,SR,2,6-1,190,79,North Haledon,New Jersey
+4,Braeden,Marshall,CB,SR,0,5-10,200,79,Lake Mary,Florida
+5,DJ,Bell,CB,SR,2,6-2,185,73,Pensacola,Florida
+14,Kahmel,Johnson,CB,SO,2,6-2,200,73,Jacksonville,Florida
+25,Rukeem,Stroud,CB,FR,2,5-11,165,71,Plant City,Florida
+17,Jailen,Duffie,CB,JR,2,5-11,175,71,Waukegan,Illinois
+49,Donnell,Johnson III,CB,SR,2,5-10,180,71,Tallahassee,Florida
+8,Demari,Henderson,FS,SR,2,6-0,185,80,Sanford,Florida
+18,Caleb,Flagg,FS,SR,2,5-10,200,79,Houston,Texas
+28,Matt,Irwin,FS,JR,0,5-11,180,73,Meridian,Idaho
+2,Jayden,Williams,SS,SR,2,5-11,190,80,Valrico,Florida
+21,Ty,Bartrum,SS,SR,2,6-1,205,74,Pomeroy,Ohio
+16,Antonio,Branch Jr.,SS,FR,2,6-3,175,68,Miami,Florida
+15,Will,Stone,K,SR,2,6-2,195,77,Austin,Texas
+31,Noah,McGough,K,FR,2,5-11,175,71,Dallas,Texas
+49,Atticus,Bertrams,P,SR,0,6-4,235,78,Sydney NSW,Australia

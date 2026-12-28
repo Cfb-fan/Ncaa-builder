@@ -1,0 +1,70 @@
+# North Alabama 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+5,Destin,Wade,QB,JR,0,6-3,225,76,Spring Hill,Tennessee
+12,Banks,Bowen,QB,FR,0,6-3,215,60,Lawrence,Kansas
+3,Ty,Watkins,QB,JR,0,6-3,235,61,Cumming,Georgia
+9,Roderick,Taylor Jr.,HB,SO,0,5-10,205,67,Mobile,Alabama
+1,Chris,McMillian,HB,SR,0,5-10,200,65,Fort Valley,Georgia
+28,Jalen,Fletcher,HB,SO,0,5-7,175,64,Trinity,Alabama
+7,Jaylon,Calhoun,HB,JR,0,6-0,200,60,Lakeland,Georgia
+38,Nic,Strong,HB,JR,0,5-10,195,60,Huntsville,Alabama
+0,Xavier,Johnson,WR,FR,0,6-0,190,79,Fort Worth,Texas
+2,Snap,Reed,WR,SO,0,6-2,205,72,Memphis,Tennessee
+10,KJ,Fields,WR,SR,0,6-0,200,65,Huntsville,Alabama
+80,TJ,Holmes,WR,JR,0,6-0,200,62,Mableton,Georgia
+4,Noah,Gregg,WR,SO,0,6-3,190,62,Killen,Alabama
+84,Ethan,Abberger,WR,JR,0,5-9,170,62,Hudsonville,Michigan
+23,Kaden,Cooper,WR,SR,0,6-0,200,61,Opelika,Alabama
+13,Azariah,Fletcher,WR,SO,0,5-9,165,60,Hartselle,Alabama
+17,Brannon,Oliver,WR,FR,0,6-2,185,60,Fort Payne,Alabama
+19,Eli,Sisson,TE,SO,0,6-4,250,66,Collierville,Tennessee
+18,Connor,Ruth,TE,SO,0,6-3,230,63,Knoxville,Tennessee
+81,CJ,Bowman,TE,JR,0,6-3,245,63,Jefferson,Texas
+43,Micah,Christensen,TE,SO,0,6-1,220,62,Rogersville,Alabama
+82,Samuel,Swinney,TE,FR,0,6-0,255,62,Florence,Alabama
+86,Cates,Blackmon,TE,FR,0,6-2,225,62,Enterprise,Alabama
+70,Isaac,Rue,LT,JR,0,6-6,310,68,Muscle Shoals,Alabama
+51,Jayden,Simmons,LT,SO,0,6-4,320,65,Rosharon,Texas
+71,Noah,Bolticoff,LG,SR,0,6-4,315,70,Rose Hill,Kansas
+54,Leavy,Johnson,LG,JR,0,6-4,290,66,Panama City,Florida
+66,Julian,Navarrete,C,SR,0,6-2,295,70,San Marino,California
+63,Noah,Smith,C,SO,0,5-11,295,64,Arab,Alabama
+65,Collin,Wright,RG,SR,0,6-3,305,70,Muscle Shoals,Alabama
+62,Carson,Wheeler,RG,SO,0,6-3,320,65,Killen,Alabama
+73,Larry,Smith,RT,JR,0,6-6,305,68,Raytown,Missouri
+52,Eli,Long,RT,SO,0,6-4,315,65,Moulton,Alabama
+7,Kamore,Harris,LE,SO,0,5-11,260,75,Sylacauga,Alabama
+55,Donovan,Nevils,LE,JR,0,6-3,260,64,Franklin,Tennessee
+99,Jaheim,Johnson,LE,SO,0,6-5,260,61,Memphis,Tennessee
+15,Avery,Howard,RE,JR,0,6-3,245,83,Tallahassee,Florida
+5,Cayden,Adkins,RE,SO,0,6-2,240,74,Elba,Alabama
+9,Kavion,Benton,RE,SO,0,6-2,250,63,Memphis,Tennessee
+44,Jyheam,Ingram,DT,SR,0,6-1,285,77,Muscle Shoals,Alabama
+0,Joshua,White,DT,SR,0,6-4,305,70,Atlanta,Georgia
+98,Mond,Cole,DT,SR,0,6-1,325,68,Meridian,Mississippi
+41,Walter,Goggins,DT,JR,0,6-2,315,65,Tuscumbia,Alabama
+90,Taevion,Cox,DT,JR,0,6-2,285,63,New Bern,North Carolina
+32,Nolan,Forsha,LOLB,JR,0,6-2,210,70,Nashville,Tennessee
+16,Raelon,Sims,LOLB,SO,0,6-0,235,63,Sylacauga,Alabama
+57,Fred,Vili,MLB,JR,0,5-11,245,74,Vauloauta,-
+35,Charles,Chappelle,MLB,FR,0,6-1,220,65,Montgomery,Alabama
+10,Bishop,Burkhalter,MLB,SO,0,6-1,215,62,Mobile,Alabama
+30,Brady,Whitman,MLB,JR,0,6-3,230,62,Leawood,Kansas
+2,Brady,Hardin,MLB,FR,0,5-9,240,61,Red Bay,Alabama
+1,Tango,McCauley Jr.,ROLB,JR,0,6-1,240,66,Oklahoma City,Oklahoma
+25,LaFenis,Mays Jr.,ROLB,JR,0,6-4,235,63,Chester,Pennsylvania
+14,Tae,Martin,CB,SO,0,5-11,180,78,Tallassee,Alabama
+4,Kanijal,Thomas,CB,JR,0,5-11,185,77,Del City,Oklahoma
+3,Dallas,Johnson,CB,SR,0,5-11,185,72,Orlando,Florida
+20,Anthony,Young,CB,SO,0,6-1,175,71,Birmingham,Alabama
+27,Clint,Houser,CB,SO,0,5-10,175,63,Montgomery,Alabama
+6,Michael,Barksdale,CB,JR,0,6-0,175,62,Birmingham,Alabama
+36,John,Taylor,CB,JR,0,6-0,145,62,Fort Deposit,Alabama
+22,Leo,Glover,FS,SO,0,6-3,210,78,Florence,Alabama
+31,Treyvon,Avery,FS,SO,0,6-5,205,62,Guntersville,Alabama
+24,Donovan,Hudson,FS,FR,0,6-1,190,61,Mobile,Alabama
+11,Trevion,Butler,SS,JR,0,6-2,190,67,Lauderhill,Florida
+8,DJ,Dixon,SS,SO,0,6-1,190,65,East St. Louis,Illinois
+12,Keylan,Hughes,SS,SO,0,5-11,200,61,Fayette,Alabama
+29,Ian,Vachon,K,SR,0,5-11,185,69,Huntsville,Alabama
+97,Charles,Mulcahy,P,FR,0,6-4,195,71,South Fulton,Tennessee

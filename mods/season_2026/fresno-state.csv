@@ -1,0 +1,75 @@
+# Fresno State 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-Pac-12 teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Rayshon Luke, Jahlil McClain, Keynan Cotton, Harold Duvall, Loyall Mouzon
+# PR: Rayshon Luke, Jahlil McClain, Keynan Cotton, Harold Duvall, Loyall Mouzon
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+7,Jayden,Mandal,QB,JR,2,6-0,205,81,Clovis,California
+3,Khristian,Martin,QB,SO,2,6-4,230,70,Highland Springs,Virginia
+13,Jacob,Chambers,QB,FR,0,6-1,185,65,Fontana,California
+2,Rayshon,Luke,HB,SR,2,5-10,180,78,South Central,California
+6,Bryson,Donelson,HB,JR,0,5-11,205,78,Visalia,California
+24,Julius,Gillick,HB,FR,2,5-11,215,69,Seattle,Washington
+41,Andrew,Chavez,HB,JR,0,6-0,195,67,Fresno,California
+34,Jalen,Harris,HB,FR,2,6-0,180,67,Berkeley,California
+5,Josiah,Freeman,WR,SR,2,6-4,200,87,Soledad,California
+0,Ezekiel,Avit,WR,JR,2,6-2,200,74,Potomac,Maryland
+1,Jahlil,McClain,WR,JR,2,5-11,185,72,Bellflower,California
+25,Keynan,Cotton,WR,FR,2,5-9,195,68,La Vista,Nebraska
+19,Harold,Duvall,WR,SO,0,6-1,195,68,Fresno,California
+11,Jayon,Farrar,WR,SR,0,5-11,185,68,Long Branch,New Jersey
+39,Tyler,Becker,WR,JR,0,6-0,185,67,San Diego,California
+18,Isaiah,Dillon,WR,FR,2,5-10,185,67,Oxnard,California
+80,Jaylen,Garrison,WR,SR,2,5-10,190,67,Henderson,Nevada
+87,Jake,Appleget,TE,SR,2,6-4,245,75,Lincoln,Nebraska
+86,Gavin,Correia,TE,SO,2,6-5,235,71,Rocklin,California
+88,Dallas,Anyaegbu,TE,FR,0,6-5,235,68,Omaha,Nebraska
+89,Brock,Lium,TE,JR,2,6-5,245,68,Highland,California
+76,Brayden,Walton,LT,SO,0,6-8,325,77,Clovis,California
+79,Ethan,Dasmann,LT,SO,2,6-5,290,71,El Dorado Hills,California
+67,Bode,Stoddard,LT,SO,0,6-7,300,66,Carmel,California
+55,Marquise,Thorpe-Taylor,LG,SO,2,6-5,330,77,Tacoma,Washington
+66,Gino,Quinones,LG,SR,2,6-3,295,72,'Ewa Beach,Hawaii
+69,Oscar,Weigel,C,SO,2,6-4,290,77,Carmel,California
+56,Ben,Baker,C,SO,2,6-1,280,71,San Clemente,California
+65,Jonah,Leaupepetele,RG,FR,2,6-3,325,76,Apple Valley,California
+50,Pat,Barnett,RG,SR,2,6-6,315,72,Key West,Florida
+73,Marsel,Akins,RG,SO,2,6-3,285,69,Tulare,California
+71,Rolan,Fullwood,RT,SR,2,6-6,320,84,Long Beach,California
+75,Kyson,Van Vugt,RT,SR,2,6-7,290,72,Sioux Center,Iowa
+68,Ekene,Ebizie,RT,FR,2,6-7,285,65,Murrieta,California
+11,Dylan,Hampsten,LE,JR,2,6-4,250,88,Santa Clarita,California
+55,Brendan,Huddleston,LE,FR,0,6-2,245,68,St. Louis,Missouri
+9,Merhauti,Xepera,LE,SR,2,6-3,278,68,Maricopa,Arizona
+95,Maverick,Noonan,RE,JR,2,6-4,250,77,Omaha,Nebraska
+6,Jahzon,Jacks,RE,SR,2,6-4,260,76,East Palo Alto,California
+54,Sione,Noa,RE,SR,2,6-3,241,68,Sacramento,California
+96,Noah,Yeh,RE,JR,2,6-4,250,67,Orange,California
+0,Deijon,Laffitte,DT,JR,2,6-3,305,77,Ontario,California
+8,Martin,Owusu,DT,JR,2,6-3,310,77,Prior Lake,Minnesota
+89,Mordecai,Hines,DT,JR,2,6-4,290,73,Highland,California
+99,Logan,Goodspeed,DT,SO,2,6-3,290,72,Bakersfield,California
+56,Jairus,Satele,DT,SR,2,6-0,295,68,Carson,California
+1,K'vion,Thunderbird,LOLB,JR,2,6-0,235,84,Chicago,Illinois
+35,Tytus,Khajavi,MLB,SO,2,6-1,240,80,Fresno,California
+36,Tommy,Nix,MLB,SO,2,6-1,220,75,Hanford,California
+18,Logan,Studt,MLB,SO,2,6-1,220,73,Clovis,California
+25,Justin,Johnson,MLB,JR,2,6-1,225,70,Los Angeles,California
+44,Bo,Ausmus,MLB,FR,0,6-0,207,67,Redondo Beach,California
+43,Niko,Baumgartner,ROLB,FR,2,6-3,225,69,Concord,California
+5,Simeon,Harris,CB,SR,2,6-0,190,84,Vallejo,California
+31,Kiontre,Harris,CB,SO,2,5-11,165,78,Lemoore,California
+7,Loyall,Mouzon,CB,SO,2,5-11,182,77,Rochester,New York
+2,Andre,Cobb,CB,SR,2,6-1,185,71,Naperville,Illinois
+13,Cam,Cole,CB,SO,2,5-11,180,70,Arlington,Texas
+26,Truly,Bell III,CB,FR,0,6-1,188,68,Antioch,California
+23,Sammie,Hunter,CB,SO,2,5-10,185,68,Rock Hill,South Carolina
+4,Ethan,Tierney,FS,JR,2,6-0,187,77,DeKalb,Illinois
+33,Taylor,Powell,FS,SO,2,6-4,205,70,Belleville,Illinois
+3,Jaden,Carrillo,FS,JR,2,6-0,185,70,Clovis,California
+27,Gerayas,Grimes,SS,SO,2,5-11,190,82,Queen Creek,Arizona
+20,RJ,Regan,SS,SR,2,6-0,195,71,Lakewood,California
+24,Croix,Stewart,SS,SR,2,6-3,208,69,Vallejo,California
+38,Manaki,Watanabe,K,SO,0,6-1,175,77,Novi,Michigan
+45,Connor,Tripp,K,SO,2,5-10,175,69,San Jose,California
+41,Nick,Verdugo,P,SR,2,5-10,180,75,Rocklin,California

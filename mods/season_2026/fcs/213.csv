@@ -1,0 +1,70 @@
+# Richmond 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+18,Ashten,Snelsire,QB,SR,0,6-3,233,64,Berlin,Maryland
+6,Jack,Callaghan,QB,SO,0,6-2,222,62,Richmond,Virginia
+10,Calum,O'Shea,QB,FR,0,6-2,192,57,Haymarket,Virginia
+3,Aziz,Foster-Powell,HB,SR,0,5-9,218,73,Richmond,Virginia
+7,Jamaal,Brown,HB,SR,0,5-11,205,61,Pittsburgh,Pennsylvania
+36,Warrick,Stephenson,HB,SO,0,5-7,192,58,Richmond,Virginia
+9,Michael,Creamer,HB,SO,0,6-0,197,58,Falmouth,Virginia
+30,Andrew,McKenzie,HB,JR,0,6-0,207,57,Wilmington,Delaware
+1,Quanye,Veney,WR,SR,0,5-10,166,67,Highland Springs,Virginia
+8,Bryce,Allen,WR,FR,0,6-3,206,66,Frisco,Texas
+5,Andreas,Hill,WR,JR,0,6-4,214,64,Alexandria,Virginia
+2,Jaiden,Fair,WR,SR,0,5-10,170,60,Stafford,Virginia
+81,Joey,Duggan,WR,SR,0,5-11,184,59,Boston,Massachusetts
+14,Justin,Rice,WR,SO,0,6-0,196,58,Spartanburg,South Carolina
+4,Donovan,Higgins,WR,SO,0,6-0,176,58,Nashville,Tennessee
+15,Krystian,Williams,WR,JR,0,6-0,179,58,Richmond,Virginia
+80,Cassius,Harris,WR,JR,0,6-2,171,58,Tazewell,Virginia
+87,Sean,Clarke,TE,SR,0,6-4,247,69,Westport,Connecticut
+88,Carson,Derey,TE,SO,0,6-3,246,63,Roanoke,Virginia
+84,Alex,Smith,TE,SR,0,6-2,234,61,Brookfield,Connecticut
+86,Aidan,Steinfeldt,TE,JR,0,6-4,257,60,Bloomington,Indiana
+83,Ryan,Campbell,TE,JR,0,6-3,240,60,Downingtown,Pennsylvania
+72,Bo,Fowler,LT,JR,0,6-5,313,66,Severna Park,Maryland
+75,Brady,McIntyre,LT,SO,0,6-5,316,63,Mechanicsville,Virginia
+70,Ronald,Anderson,LG,SR,0,6-4,287,67,Baltimore,Maryland
+53,Kelsey,Hundley,LG,JR,0,6-4,288,64,Pittsburgh,Pennsylvania
+77,Kade,Capristo,C,SR,0,6-3,298,67,Pittsburgh,Pennsylvania
+74,Gabe,Hernandez,C,SO,0,6-3,309,62,Matthews,North Carolina
+67,Jason,Smith,RG,JR,0,6-3,301,65,Wilmington,North Carolina
+62,JT,Sowell,RG,JR,0,6-4,263,62,West Columbia,South Carolina
+68,Godwin,Burger,RT,SR,0,6-5,312,68,Brooklandville,Maryland
+78,Luke,Surrett,RT,JR,0,6-4,297,64,Cartersville,Georgia
+47,Daniel,Sellers,LE,JR,0,6-3,254,76,Pittsburgh,Pennsylvania
+44,Moses,Bailey,LE,SO,0,6-3,247,62,North Laurel,Maryland
+90,Marcus,Yeager,LE,FR,0,6-3,228,58,Mechanicsburg,Pennsylvania
+6,Camden,Byrd,RE,SR,0,6-3,247,77,Ashland,Virginia
+32,Jamar,Hodges,RE,SR,0,6-4,241,66,Petersburg,Virginia
+91,Jefferson,Serkfem,RE,FR,0,6-3,260,61,Brinklow,Maryland
+5,TJ,Baldwin,DT,SR,0,6-0,286,73,Chesterfield,Virginia
+8,Braxton,Lassiter,DT,JR,0,6-5,268,72,Raleigh,North Carolina
+95,Bryce,Lee,DT,SO,0,6-3,282,60,Charlotte,North Carolina
+92,Jack,Reece,DT,SO,0,6-3,277,60,Chatham,Virginia
+55,Tanner,Wheeler,DT,SO,0,6-5,275,59,Bethlehem,Pennsylvania
+21,Jackson,Thorne,LOLB,SO,0,6-3,229,68,Ashburn,Virginia
+49,Ryan,Hammoud,LOLB,SR,0,6-1,231,60,Greenwich,Connecticut
+11,Blake,Houser,MLB,JR,0,6-3,227,77,Mechanicsville,Maryland
+40,Jordan,Wilkes,MLB,SR,0,6-2,223,62,Harrisburg,North Carolina
+27,Christian,Soltis,MLB,SO,0,6-3,201,59,Princeton,New Jersey
+7,Quintin,McCray,MLB,FR,0,6-0,221,59,Charlotte,North Carolina
+24,Anton,Carter,MLB,FR,0,6-1,243,58,Crewe,Virginia
+10,Carter,Glassmyer,ROLB,SR,0,6-1,224,63,Central York,Pennsylvania
+25,Matthew,Martin,ROLB,SO,0,6-4,216,59,Mechanicsville,Virginia
+2,Caleb,Geronomi,CB,FR,0,6-0,172,73,Lexington,South Carolina
+22,Devin,Geronomi,CB,SO,0,6-2,177,71,Lexington,South Carolina
+4,Jeremiah,Washington,CB,SO,0,5-10,180,70,Hamilton,Canada
+12,Tramayne,Bullock,CB,SO,0,6-2,186,68,Alexandria,Virginia
+3,Tayshaun,Burney,CB,JR,0,5-9,181,67,Tampa,Florida
+13,Kyree,Richardson,CB,JR,0,5-10,182,63,Richmond,Virginia
+20,Matt,Holland,CB,FR,0,5-11,181,61,Springfield,Virginia
+42,Brendan,Laughlin,CB,SR,0,5-11,182,60,Shrewsbury,New Jersey
+34,Coleman,Calmus,CB,SO,0,5-10,183,60,Brentwood,Tennessee
+19,Lee,Bruner IV,CB,JR,0,6-1,182,60,Washington,District of Columbia
+9,Jordan,Allen,FS,SR,0,6-0,212,66,Rockville,Virginia
+33,Matthew,Jones,FS,FR,0,6-2,210,60,Malvern,Pennsylvania
+31,Harrison,Wood,SS,SR,0,6-0,192,61,Richmond,Virginia
+16,Ty,Harris,SS,FR,0,6-1,212,59,Centreville,Virginia
+45,Kyle,Bitsko,K,FR,0,6-0,177,64,Richmond,Virginia
+37,Ned,Gray,P,SO,0,6-2,198,69,Melbourne,-

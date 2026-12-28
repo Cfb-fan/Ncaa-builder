@@ -1,0 +1,70 @@
+# Morehead State 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+17,Bryce,Patterson,QB,SR,0,6-3,215,69,Versailles,Kentucky
+5,David,Parsons,QB,SO,0,6-3,225,65,Parkersburg,West Virginia
+6,Allen,Fernett,QB,JR,0,6-0,185,54,Austin,Texas
+28,Jackson,Lanier,HB,SR,0,5-6,185,60,Bluffton,South Carolina
+21,Blake,Fisher,HB,FR,0,5-9,185,58,Elkview,West Virginia
+1,Craig,Cunningham,HB,SR,0,5-10,200,56,Memphis,Tennessee
+35,Ervodd,Cassady,HB,SO,0,5-11,205,53,Ramseur,North Carolina
+23,Kris,Lloyd,HB,FR,0,6-0,225,53,Chattanooga,Tennessee
+2,Anthony,Ice,WR,JR,0,5-10,175,71,Parkersburg,West Virginia
+7,Cannon,Dinger,WR,SO,0,5-9,175,65,Fairmont,West Virginia
+0,Keegan,Zylstra,WR,FR,0,6-4,200,62,Fairfax,Virginia
+19,Cross,Watson,WR,FR,0,6-0,180,59,Campbellsville,Kentucky
+8,Riley,Purcell,WR,SR,0,6-1,200,59,Saint Michael,Minnesota
+9,Sam,Harkness,WR,FR,0,5-11,170,55,Buford,Georgia
+4,Jalen,Lueth,WR,JR,0,6-4,200,54,Ames,Iowa
+80,Mak,Hoover,WR,FR,0,6-2,195,54,Mayfield,Kentucky
+88,Gabe,Linkous,WR,FR,0,6-0,185,54,Knoxville,Tennessee
+89,Brody,Perkins,TE,JR,0,6-3,235,57,Burnside,Kentucky
+43,Will,Richardson,TE,FR,0,6-1,225,56,Morehead,Kentucky
+37,Hunter,Glasgow,TE,FR,0,6-4,215,56,Deerfield,Illinois
+45,Greyson,Goodman,TE,FR,0,6-4,250,56,Johnstown,Ohio
+47,Connor,Archer,TE,FR,0,6-3,245,56,Nicholasville,Kentucky
+76,Abe,Hilbert,LT,SO,0,6-6,300,59,Seneca,Kansas
+73,Madden,Daly,LT,FR,0,6-5,300,56,Mount Juliet,Tennessee
+55,Noah,Juliussen,LG,SO,0,6-5,300,59,Lebanon,Ohio
+61,Dom,Wise,LG,FR,0,6-3,305,56,Nitro,West Virginia
+62,Tevon,Bush,C,JR,0,6-1,280,60,Springfield,Missouri
+53,Bo,Wolford,C,FR,0,6-3,300,56,Belfry,Kentucky
+57,Drue,Duncan,RG,JR,0,6-2,285,60,Marysville,Ohio
+67,Brady,Baker,RG,FR,0,6-3,300,56,Peterstown,West Virginia
+77,Drew,Dickerson,RT,JR,0,6-5,310,62,Union,Kentucky
+63,Colin,Burke,RT,FR,0,6-4,315,57,Dundas,Virginia
+42,Damiano,Mastroianni,LE,SR,0,6-4,250,60,Wake Forest,North Carolina
+95,JR,Lyons,LE,FR,0,6-5,240,55,Wylie,Texas
+48,Kenny,Harris,LE,FR,0,6-2,265,55,Alcoa,Tennessee
+58,Luke,Popovich,RE,SR,0,6-4,245,61,Louisville,Kentucky
+56,James,Ludwig,RE,FR,0,6-3,240,59,Oak Hill,West Virginia
+5,Ricky,Spence Jr.,RE,JR,0,6-1,240,55,Moundville,Alabama
+54,KJ,Hardesty,DT,JR,0,6-2,270,70,Bowling Green,Kentucky
+60,Colton,Francis,DT,FR,0,6-2,300,60,Spring,Texas
+51,Antwan,Hogue Jr.,DT,FR,0,6-2,270,59,Louisville,Kentucky
+90,Jake,Rhodes,DT,JR,0,6-2,295,58,Cincinnati,Ohio
+98,Malik,Butler,DT,FR,0,6-2,270,58,Bowling Green,Kentucky
+34,Josh,Bowling,LOLB,JR,0,6-3,230,66,Independence,Kentucky
+11,Keegan,Krupp,LOLB,FR,0,6-2,225,59,Westfield,Indiana
+30,Blake,Surratt,MLB,FR,0,6-0,210,68,Nashville,Tennessee
+1,Chris,Johnson,MLB,SO,0,6-2,235,60,Richmond,Virginia
+7,JC,Wilson,MLB,FR,0,6-3,235,57,Louisville,Kentucky
+46,Max,Carver,MLB,FR,0,6-3,235,56,Loveland,Ohio
+40,Seth,Davis,MLB,FR,0,6-2,225,55,Paintsville,Kentucky
+8,Lane,Sumerel,ROLB,FR,0,6-1,230,64,Brentwood,Tennessee
+2,Alex,Valencia,ROLB,SR,0,6-0,230,58,Hollister,California
+3,Isaiah,Watts,CB,SO,0,5-11,170,67,Lexington,Kentucky
+24,Quinton,Griffin,CB,JR,0,5-10,185,63,Mcdonough,Georgia
+31,Zayden,Harvey,CB,FR,0,5-10,170,60,Cincinnati,Ohio
+13,Zarius,Harvey,CB,FR,0,5-10,170,59,Cincinnati,Ohio
+14,Chris,Edwards,CB,FR,0,6-0,185,58,Bluefield,Virginia
+4,Damarcus,Batiste,CB,SO,0,6-2,180,57,Houston,Texas
+6,Josh,James,CB,SR,0,6-0,180,56,Los Angeles,California
+15,Tazion,McQueen,FS,SR,0,5-11,190,72,Youngstown,Ohio
+32,Alex,Herrera Jr.,FS,SR,0,5-11,190,61,San Jacinto,California
+9,Keaton,Edwards,FS,SR,0,6-0,205,57,Louisville,Kentucky
+29,Bennett,Hobbs,FS,SO,0,6-1,190,56,Brandenburg,Kentucky
+10,Sidney,Webb,SS,SO,0,5-10,190,72,Roanoke,Virginia
+22,Luciano,Corpora-Ellis,SS,SR,0,6-2,190,61,Woodstock,Georgia
+25,Javon,Kinchen,SS,JR,0,5-11,190,56,Miami,Florida
+38,Jordan,Price,K,SO,0,6-2,200,71,Huntington,West Virginia
+28,James,Barnett,P,FR,0,6-2,175,62,Lexington,Kentucky

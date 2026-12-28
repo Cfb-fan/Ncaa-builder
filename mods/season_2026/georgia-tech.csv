@@ -1,0 +1,75 @@
+# Georgia Tech 2026. Names, numbers, sizes, classes, hometowns: Ourlads roster and depth chart (2026-12-23). Order inside a position = by rating.
+# Ratings are estimates worked out from the depth chart, the 2026 season's stats (ESPN), the All-ACC teams and the team's FPI; players hurt late in
+# the season are in as if healthy. rs: 2 = has redshirted.
+# KR: Rahkeem Smith, Dalen Penson, Tae Harris, Isaiah Fuhrmann, Debron Gatling
+# PR: Jordan Allen, Rahkeem Smith, Isaiah Fuhrmann, Debron Gatling, Coi Jean-Noel
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+15,Alberto,Mendoza,QB,SO,2,6-2,215,78,Miami,Florida
+9,Grady,Adamson,QB,FR,2,6-2,230,71,Edmond,Oklahoma
+14,Graham,Knowles,QB,SO,2,6-7,230,68,Southlake,Texas
+22,Justice,Haynes,HB,SR,0,5-11,210,81,Alpharetta,Georgia
+1,Trelain,Maddox,HB,SO,2,6-2,225,75,Stone Mountain,Georgia
+20,J.P.,Powell,HB,SO,0,5-10,200,68,Colquitt,Georgia
+24,Shane,Marshall,HB,SO,0,5-11,210,68,Ocilla,Georgia
+0,Malachi,Hosley,HB,SR,0,5-10,200,68,Columbus,Georgia
+4,Jordan,Allen,WR,SO,0,5-9,195,78,Lawrenceville,Georgia
+7,Dalen,Penson,WR,SO,0,5-11,182,76,Peachtree City,Georgia
+13,Isaiah,Fuhrmann,WR,JR,0,6-4,210,73,Norfolk,Virginia
+6,Debron,Gatling,WR,SO,2,5-11,195,69,Alpharetta,Georgia
+87,Coi,Jean-Noel,WR,FR,0,5-11,180,69,North Miami,Florida
+3,Rahkeem,Smith,WR,SR,2,5-9,185,69,Baltimore,Maryland
+16,Jaiven,Plummer,WR,SR,2,6-3,210,68,Dallas,Texas
+38,Wills,Campbell,WR,FR,0,6-3,205,67,Roswell,Georgia
+82,Kentrell,Davis,WR,FR,0,6-3,190,67,Birmingham,Alabama
+86,Kevin,Roche Jr.,TE,FR,2,6-9,270,77,Darien,Connecticut
+17,Chris,Corbo,TE,SR,2,6-5,250,74,North Caldwell,New Jersey
+42,Spencer,Mermans,TE,JR,2,6-6,265,69,Charlotte,North Carolina
+8,Gavin,Harris,TE,SR,0,6-3,245,69,San Antonio,Texas
+88,Nate,Agyemang,TE,FR,0,6-4,250,68,Marietta,Georgia
+79,Jordan,Floyd,LT,SO,2,6-6,340,77,Lilburn,Georgia
+77,Josh,Petty,LT,SO,0,6-6,300,71,Milton,Georgia
+71,Markell,Samuel,LT,SR,2,6-4,315,68,Fayetteville,North Carolina
+66,Will,Reed,LG,SR,2,6-5,305,78,Redmond,Washington
+65,Courtney,Heard,LG,FR,0,6-5,320,69,Newnan,Georgia
+70,Jameson,Riggs,C,SO,2,6-5,315,77,Douglasville,Georgia
+52,Kevin,Peay Jr.,C,FR,2,6-4,315,65,Lancaster,South Carolina
+69,Joseph,Ionata,RG,SO,2,6-5,305,77,Clearwater,Florida
+62,Courtlin,Heard,RG,FR,0,6-6,360,69,Newnan,Georgia
+72,Malachi,Carney,RT,SR,2,6-4,350,78,Pleasant Grove,Alabama
+55,Xavier,Canales,RT,FR,2,6-4,305,70,Marietta,Georgia
+56,Jacob,Benjamin,RT,JR,2,6-4,300,67,Flowery Branch,Georgia
+10,Jordan,Walker,LE,SR,2,6-5,285,77,Rochester,New York
+11,Brayden,Manley,LE,SR,0,6-2,255,71,Vanceboro,North Carolina
+9,Amontrae,Bradford,LE,JR,0,6-5,265,68,Statesboro,Georgia
+41,Taje,McCoy,RE,JR,2,6-1,250,84,Wichita,Kansas
+24,Noah,Carter,RE,SO,2,6-5,250,73,Peoria,Arizona
+91,Andre,Fuller Jr.,RE,SO,0,6-3,250,71,Grayson,Georgia
+95,Tawfiq,Thomas,DT,SR,2,6-4,315,84,Tampa,Florida
+99,Vincent,Jackson,DT,JR,2,6-5,315,77,Harrisburg,Pennsylvania
+96,Shymeik,Jones,DT,JR,2,6-5,310,71,Camden,South Carolina
+92,Christian,Speakman,DT,FR,0,6-4,325,71,Ellenwood,Georgia
+55,Christian,Garrett,DT,FR,2,6-4,305,71,Monroe,Georgia
+1,Cayman,Spaulding,LOLB,SR,0,6-0,225,82,Lithonia,Georgia
+34,C.J.,Gamble,LOLB,FR,0,6-1,230,69,Carrollton,Georgia
+2,E.J.,Lightsey,MLB,SR,2,6-2,230,77,Fitzgerald,Georgia
+0,Melvin,Jordan IV,MLB,SR,2,5-11,220,72,St. Petersburg,Florida
+44,Kyle,Efford,MLB,SR,2,6-2,225,72,Dacula,Georgia
+30,Lawson,Pritchett,MLB,SO,2,6-3,215,67,Rabun Gap,Georgia
+35,Braylon,Outlaw,ROLB,FR,0,6-1,225,72,Montgomery,Alabama
+14,Jonas,Duclona,CB,JR,2,5-11,190,77,Naples,Florida
+5,Zachary,Tobe,CB,SR,0,6-2,200,77,Ocoee,Florida
+4,Daiquan,White,CB,SR,0,5-10,185,77,Fairburn,Georgia
+6,Kelvin,Hill,CB,JR,0,5-10,200,72,Carrollton,Georgia
+12,Jon,Mitchell,CB,SO,2,5-11,190,70,Jacksonville,Florida
+21,Jaedyn,Terry,CB,FR,0,6-2,180,69,Warm Springs,Georgia
+3,Jaylen,Mbakwe,CB,JR,0,6-0,195,69,Clay,Alabama
+23,Trae,Stevenson Jr.,CB,FR,0,6-1,195,69,Quitman,Georgia
+18,Kealan,Jones,FS,FR,0,6-0,195,75,Marietta,Georgia
+26,Chris,Hewitt Jr.,FS,FR,0,5-11,205,72,Perry Hall,Maryland
+31,Fenix,Felton,FS,FR,2,6-1,205,67,McDonough,Georgia
+27,Tae,Harris,SS,SO,0,5-11,205,82,Cedartown,Georgia
+13,Savion,Riley,SS,SR,2,6-2,215,71,Acworth,Georgia
+37,Alex,Hunt,SS,FR,0,6-0,185,67,Ruston,Louisiana
+33,Aidan,Birr,K,SR,2,6-1,210,78,Kennedale,Texas
+41,Landon,Shaffer,K,FR,2,5-9,180,69,Dallas,Georgia
+47,Alex,Bacchetta,P,SR,2,6-2,235,76,Atlanta,Georgia

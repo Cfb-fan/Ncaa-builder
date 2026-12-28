@@ -1,0 +1,70 @@
+# Texas Southern 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+0,Cam'Ron,McCoy,QB,SR,0,6-2,205,66,St. Louis,Missouri
+2,Nelson,Peterson Jr.,QB,FR,0,6-2,190,56,Forney,Texas
+18,Jeremiah,Harrell,QB,JR,0,6-2,190,57,Tupelo,Mississippi
+28,Athean,Renfro Jr.,HB,SR,0,5-9,225,73,Beaumont,Texas
+23,Jacob,Washington,HB,JR,0,5-11,205,59,Pearland,Texas
+38,David,Kency,HB,JR,0,5-8,190,59,Harvey,Louisiana
+26,Ri'Jon,Hammond,HB,SO,0,5-10,200,56,Newport News,Virginia
+33,Dylland,McClendon,HB,SR,0,6-1,230,56,Houston,Texas
+1,Roriyon,Richardson,WR,JR,0,6-0,188,64,Humble,Texas
+3,Daveon,Walker,WR,JR,0,6-3,195,62,Warner Robins,Georgia
+5,Jaquan,McGee,WR,SR,0,6-5,200,61,Austin,Texas
+4,Fatu,Mukuba,WR,SO,0,5-10,175,60,Manor,Texas
+6,Zyion,Claville,WR,SR,0,6-4,200,59,Shreveport,Louisiana
+10,Trenton,Leary,WR,SR,0,5-9,155,57,Austin,Texas
+87,Markel,McNeal,WR,SO,0,6-0,160,56,Houston,Texas
+80,Keione,Bright,WR,SO,0,5-8,170,56,Cedar Hill,Texas
+25,Marcus,Willis,WR,SO,0,5-7,160,56,Shreveport,Louisiana
+8,Kordell,Rodgers,TE,JR,0,6-3,230,63,Houston,Texas
+13,Xavier,Phipps,TE,SO,0,6-4,230,61,Houston,Texas
+81,Josh,McCarter,TE,SR,0,6-7,230,59,Cedar Hill,Texas
+84,Stanley,Ngwaba,TE,FR,0,6-2,240,58,Richmond,Texas
+76,Ramier,Lewis,LT,SR,0,6-8,350,66,Ypsilanti,Michigan
+71,Khalil,Cox,LT,FR,0,6-7,360,59,Syracuse,New York
+79,Ebuka,Okafor,LG,SR,0,6-5,288,65,Houston,Texas
+70,Chibuzor,Okongwu,LG,FR,0,6-5,340,59,Plano,Texas
+54,LaDamion,Williams,C,SR,0,6-2,315,66,Centreville,Mississippi
+55,Jayden,Daniels,C,SO,0,6-3,350,61,Albany,Georgia
+74,Zachary,Marshall,RG,SO,0,6-4,290,62,St. Johns,Florida
+77,Malachi,Godfrey,RG,SO,0,6-4,340,61,Baytown,Texas
+78,Calvin,Balentine,RT,SR,0,6-6,340,66,Chicago,Illinois
+56,Brison,Brooks,RT,FR,0,6-5,340,59,Dallas,Texas
+6,Garfield,Lawrence,LE,SR,0,6-5,240,69,Tyler,Texas
+59,Knowledge,Davis,LE,SR,0,6-3,260,63,Humble,Texas
+44,Kalvin,Green,LE,JR,0,6-5,250,59,Los Angeles,California
+15,Jordan,Thompson,RE,JR,0,6-2,230,72,Leander,Texas
+18,Josh,Dorsainvil,RE,SR,0,6-3,230,66,Orange Park,Florida
+95,Nico,Guerra,RE,SR,0,6-5,245,62,Rancho Cucamonga,California
+0,Thurman,Rayborn,DT,SR,0,6-1,340,64,Memphis,Tennessee
+99,Jamaal,Cherry,DT,SR,0,6-2,295,61,Santa Clara,California
+52,Machi,Robinson,DT,JR,0,6-1,290,60,Hayward,California
+98,Charleston,Waugh,DT,FR,0,6-4,290,59,Oakland,California
+90,Creston,Hawkins,DT,FR,0,6-3,290,57,Baton Rouge,Louisiana
+5,Aaron,Kizzee,LOLB,JR,0,6-0,225,67,Houston,Texas
+2,Nathan,Morcom,LOLB,SR,0,6-2,235,59,North Richland Hills,Texas
+20,Donovan,Jones,MLB,SO,0,6-0,215,72,Waco,Texas
+14,Lajuan,Zaccaro,MLB,JR,0,6-4,215,60,Port Saint Joe,Florida
+31,Noddyn,Bailey,MLB,SO,0,6-5,200,58,Elgin,Texas
+53,Javar,Thomas,MLB,FR,0,6-2,190,57,Houston,Texas
+43,Bryce,Butler,MLB,FR,0,6-2,230,57,Houston,Texas
+11,Jacob,Williams,ROLB,SR,0,6-1,210,66,Fresno,Texas
+57,Joey,Sumlin,ROLB,SR,0,6-0,220,58,Tucson,Arizona
+13,Fabian,Wells,CB,SO,0,5-11,170,67,Virginia Beach,Virginia
+8,MJ,Hinson,CB,SR,0,6-0,185,64,College Station,Texas
+7,Quinton,Murray,CB,SO,0,6-2,185,63,Pearland,Texas
+24,Amare,Garrett,CB,FR,0,5-11,190,60,St. Petersburg,Florida
+12,Malachi,Philen,CB,SO,0,6-2,180,59,Leander,Texas
+32,Langston,Howell,CB,JR,0,5-10,185,59,Dallas,Texas
+17,Fabian,Ross,CB,SR,0,6-1,195,58,Las Vegas,Nevada
+39,Dwayne,Marshall III,CB,JR,0,5-11,165,58,Garland,Texas
+4,Keltrick,Britford,CB,SR,0,5-10,180,58,Mobile,Alabama
+3,Ryan,Robinson Jr.,FS,JR,0,5-11,185,68,New Orleans,Louisiana
+36,Jaquavus,Hallman,FS,FR,0,6-3,190,62,Leesburg,Georgia
+27,Jaheim,Miller,FS,FR,0,5-11,185,58,Miami Gardens,Florida
+29,Darius,Sims,SS,FR,0,6-0,185,66,Stafford,Texas
+1,Joel,Williams,SS,SR,0,6-2,210,62,Baton Rouge,Louisiana
+16,Kaison,Mangum,SS,FR,0,6-2,185,58,Dickinson,Texas
+10,Miguel,Arana III,K,FR,0,5-9,165,69,Rosharon,Texas
+48,Ernest,Goodwin,P,SO,0,6-0,200,62,Forest Lake,Minnesota

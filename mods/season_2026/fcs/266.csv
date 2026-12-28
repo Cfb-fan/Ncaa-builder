@@ -1,0 +1,70 @@
+# Howard 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+6,Ja'Shawn,Scroggins,QB,SR,0,6-3,205,64,Las Vegas,Nevada
+1,Isaiah,Freeman,QB,SR,0,6-2,222,63,Chester,Pennsylvania
+8,Ryan,Umphrey,QB,FR,0,6-2,193,57,Phoenix,Arizona
+24,Billy,Roberson II,HB,JR,0,5-10,210,66,Lake Orion,Michigan
+5,Eden,James,HB,SR,0,5-9,195,62,Indianapolis,Indiana
+4,Travis,Kerney,HB,JR,0,6-0,205,60,Sebring,Florida
+19,Rufus,Ferguson II,HB,JR,0,6-0,221,58,Tampa,Florida
+21,John,Washington,HB,SO,0,5-9,180,57,Richmond,Virginia
+2,Semaj,Pierre,WR,SO,0,5-8,177,64,Baton Rouge,Louisiana
+18,Se'Quan,Osborne,WR,SR,0,6-1,170,64,Charlotte,North Carolina
+3,Antonio,Hunter,WR,SO,0,6-0,180,63,Cincinnati,Ohio
+15,Zaden,Jackson,WR,SR,0,6-2,205,61,Mansfield,Texas
+0,CJ,Neely,WR,SO,0,6-1,196,59,Greensboro,North Carolina
+84,Myles,Miller,WR,SR,0,6-0,175,59,Burtonsville,Maryland
+89,Asa,Mayo,WR,SR,0,6-0,185,58,Germantown,Maryland
+13,Naseem,Pacheco,WR,SR,0,6-0,183,58,Frederick,Maryland
+16,Jadarian,Collins,WR,FR,0,5-10,170,58,Riverview,Florida
+86,Nathanial,Clark,TE,SR,0,6-5,250,68,Virginia Beach,Virginia
+87,Albert,Bailey III,TE,SR,0,6-1,260,60,Windsor,Connecticut
+80,Jorim,Bangue,TE,SR,0,6-4,250,60,Yaounde,-
+11,David,Parks,TE,SO,0,6-0,220,60,Sanford,Florida
+45,Kurtland,Moore,TE,SO,0,6-5,235,60,Indianapolis,Indiana
+73,De'Eric,Mister,LT,SR,0,6-7,315,68,Gary,Indiana
+50,Jaylen,Pitts,LT,SO,0,6-8,340,62,Detroit,Michigan
+64,Sir-Kanye,Venable,LG,JR,0,6-5,290,64,Harrisburg,Pennsylvania
+51,Zion,Rogers,LG,SO,0,6-7,280,61,Clinton,Maryland
+53,Tavaris,Ross,C,SR,0,6-4,290,67,Baltimore,Maryland
+52,Markus,Hopson,C,SO,0,6-2,270,62,Newport News,Virginia
+55,Guan,Price II,RG,JR,0,6-4,305,65,Fredericksburg,Virginia
+57,Christian,Arrington,RG,SO,0,6-4,300,63,Boston,Massachusetts
+54,Cameron,Stevenson Jr.,RT,JR,0,6-5,320,65,Chapel Hill,North Carolina
+77,James,Nelson III,RT,SO,0,6-7,305,62,Upper Marlboro,Maryland
+5,Ishaun,Abdul-Ali,LE,SR,0,6-2,245,66,Charlotte,North Carolina
+98,Ryan,Odita,LE,SR,0,6-5,265,62,London,-
+24,Demir,Johnson,LE,JR,0,6-5,230,60,Portland,Oregon
+10,Faisal,Mass,RE,SR,0,6-3,255,69,Taunton,Massachusetts
+44,Kyle,Dillon,RE,SO,0,6-4,250,65,Houston,Texas
+99,Dorsett,Edwards,RE,SO,0,6-3,240,60,Rialto,California
+95,Israel,Lucas,DT,JR,0,6-3,280,69,Jacksonville,Florida
+15,Reggie,Reed Jr.,DT,SR,0,6-3,280,66,Nashville,Tennessee
+9,Jason,Seraphin,DT,SR,0,6-3,285,64,North Miami Beach,Florida
+36,Aidan,Foster,LOLB,SO,0,6-3,230,69,Washington,District of Columbia
+37,Cameron,Demma,LOLB,SO,0,6-0,218,63,Columbia,Maryland
+4,Rodney,Roane,MLB,SR,0,6-2,235,73,Richmond,Virginia
+26,Glen,Vinson III,MLB,SO,0,6-1,210,64,Upper Marlboro,Maryland
+56,Jaylen,Daniels,MLB,SO,0,6-1,225,59,Greenville,North Carolina
+25,Dominic,Williams,MLB,JR,0,6-4,220,59,Woodbridge,Virginia
+35,Brandon,Williams,MLB,SO,0,6-1,230,59,Wake Forest,North Carolina
+7,Gabe,Stephens,ROLB,SR,0,6-4,240,69,Charlotte,North Carolina
+13,Mason,Love,ROLB,FR,0,6-2,219,60,Richmond,Virginia
+2,Joseph,Tabe,CB,SR,0,5-10,185,68,White Oaks,Maryland
+12,CJ,Dale Jr.,CB,JR,0,6-0,185,63,West Palm Beach,Florida
+17,AJ,Smith-Jones,CB,SR,0,6-1,175,62,Hoover,Alabama
+21,Dre,Miller-Ross,CB,SR,0,6-0,180,60,Mckees Rocks,Pennsylvania
+14,DJ,Lawrence,CB,SR,0,6-0,185,60,Annandale,Virginia
+23,Julian,Green,CB,SO,0,6-0,181,60,Sicklerville,New Jersey
+28,Anthony,Bivines,CB,SR,0,5-11,185,60,Jacksonville,Florida
+6,Ben,Chandler IV,FS,SO,0,5-10,200,75,Washington,District of Columbia
+32,J. Augustus,Olidge,FS,SR,0,6-2,195,69,Atlanta,Georgia
+3,Michael,Grandy,FS,JR,0,6-1,210,66,Savannah,Georgia
+31,Camren,Brown,FS,SO,0,6-2,205,60,Baltimore,Maryland
+19,Ejike,Onuorah,FS,SO,0,6-2,200,59,Leesburg,Virginia
+8,Kaleb,Gallop,SS,SR,0,6-3,215,75,Portsmouth,Virginia
+11,Kedrick,Green,SS,SR,0,6-2,215,68,Winston-Salem,North Carolina
+1,Masiah,Thorne,SS,SR,0,6-2,200,65,Washington,District of Columbia
+34,Elisha,Glenn,SS,JR,0,6-1,195,60,Berkeley,California
+48,Matt,Conord,K,JR,0,5-9,180,74,Lithia,Florida
+40,Liam,Allen IV,P,SO,0,6-4,190,69,Sanford,Florida

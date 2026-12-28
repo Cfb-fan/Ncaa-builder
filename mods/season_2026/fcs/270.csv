@@ -1,0 +1,70 @@
+# Lindenwood 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+9,Pops,Battle,QB,JR,0,6-0,195,72,St. Louis,Missouri
+2,Hoyt,Gregory,QB,SO,0,6-4,215,59,St. Louis,Missouri
+5,Jed,West,QB,JR,0,6-2,200,59,Waynesville,North Carolina
+7,Jared,Rhodes,HB,SR,0,6-0,222,67,St. Louis,Missouri
+22,Steve,Hall,HB,SR,0,5-10,204,63,St. Louis,Missouri
+21,Robert,Giaimo,HB,SR,0,5-9,188,62,Bartlett,Tennessee
+28,Noah,Triplett,HB,SR,0,5-9,201,61,Littleton,Colorado
+26,River,Lakey,HB,SR,0,5-10,200,59,Frederick,Colorado
+4,Jalen,Smith,WR,SR,0,6-4,196,69,Shiloh,Illinois
+8,Drew,Krobath,WR,SR,0,6-3,202,69,Fenton,Missouri
+18,Elijah,Roy,WR,SO,0,6-3,169,65,Colorado Springs,Colorado
+1,Christopher,Bennett Jr.,WR,SO,0,5-5,164,61,East St. Louis,Illinois
+3,CJ,Reese,WR,JR,0,6-4,195,61,Littleton,Colorado
+13,Jacques,Wyatt,WR,SR,0,6-6,190,60,Clarksville,Tennessee
+0,Ryan,Boyd,WR,SR,0,6-0,188,60,St. Louis,Missouri
+19,Waylon,DeGrave,WR,JR,0,6-4,198,59,Monroe City,Missouri
+38,Jagg,Richer,WR,JR,0,5-10,170,59,Burbank,California
+87,Aiden,Grote,TE,SO,0,6-6,250,66,Bowling Green,Missouri
+80,Mac,Busteed,TE,SR,0,6-7,242,62,Fort Collins,Colorado
+81,Reid,Robinson,TE,SR,0,6-4,231,62,Brenham,Texas
+88,Vaughn,Johnson,TE,JR,0,6-7,240,61,Mason,Ohio
+83,Luke,Birkner,TE,JR,0,6-2,237,61,Farmington,Missouri
+85,Jack,Clifford,TE,JR,0,6-5,226,61,Prosper,Texas
+74,Trenton,VanBoening,LT,SR,0,6-7,302,68,Libertyville,Illinois
+67,Connor,Cook,LT,SO,0,6-9,328,65,Omaha,Nebraska
+56,Gavin,Hulet,LG,SR,0,6-6,309,69,Fort Worth,Texas
+79,Nate,Compere,LG,SR,0,6-3,301,67,Crystal Lake,Illinois
+75,Logan,Hunter,C,SR,0,6-3,315,69,Johnston City,Illinois
+55,Tony,Failla,C,SR,0,6-2,301,67,Omaha,Nebraska
+60,Trey,Morrison,RG,SR,0,6-5,314,69,Terry,Mississippi
+66,Aiden,Taylor,RG,JR,0,6-2,303,65,Houston,Texas
+77,Bryan,Ruiz,RT,SR,0,6-6,318,69,Orlando,Florida
+69,Eli,Freeman,RT,SR,0,6-5,292,67,Lebanon,Tennessee
+40,David,Amaliri,LE,JR,0,6-5,238,66,Winnipeg,Canada
+6,Jesse,Smith,LE,SR,0,6-7,266,63,Daytona Beach,Florida
+8,Zach,Neilsen,LE,SR,0,6-3,235,61,Brisbane,-
+4,Mason,Burke,RE,JR,0,6-5,268,70,Wentzville,Missouri
+9,Ke'Andre,McClendon,RE,SO,0,6-1,233,64,St. Louis,Missouri
+92,Reece,Satterwhite,RE,SO,0,6-2,276,63,Owasso,Oklahoma
+53,King,Smith,DT,JR,0,6-2,311,68,Decatur,Illinois
+91,Ashtin,Rustemeyer,DT,SR,0,6-2,281,67,St. Charles,Missouri
+98,Andrew,Zook,DT,SR,0,6-4,292,65,Yorkville,Illinois
+99,Eddie,Becu,DT,JR,0,6-1,304,61,Cedar Rapids,Iowa
+95,Keenan,Paschall,DT,JR,0,6-3,279,61,Minneapolis,Minnesota
+23,Andrew,Baumgart,LOLB,JR,0,6-2,241,69,De Pere,Wisconsin
+5,Jacob,Waller,LOLB,SR,0,6-1,212,66,Bellevue,Iowa
+30,Caleb,Jacobmeier,MLB,SR,0,6-3,217,74,Bellevue,Nebraska
+24,Nolan,O'Hara,MLB,SR,0,6-0,219,67,Coatesville,Pennsylvania
+11,Caelum,Jones,MLB,SR,0,6-4,230,64,Cedar Rapids,Iowa
+7,Elijah,Thomas,MLB,SR,0,6-2,197,64,St. Louis,Missouri
+34,Owen,Thomas,MLB,JR,0,6-3,230,62,Council Bluffs,Iowa
+15,Zach,Lewis,ROLB,SR,0,6-2,230,68,Superior,Colorado
+31,Mason,Van Der Brink,ROLB,JR,0,6-4,227,64,Runnells,Iowa
+20,Jalon,Jones,CB,SR,0,5-11,187,71,Hillside,Illinois
+3,Keshawn,Lyons,CB,SR,0,6-0,180,67,Cahokia,Illinois
+10,Isaac,Edwards,CB,JR,0,6-2,185,65,Granite City,Illinois
+0,Zech,Pratt,CB,SR,0,6-0,160,64,Houlka,Mississippi
+12,Jaheim,Williams,CB,JR,0,5-10,187,62,Miami Gardens,Florida
+39,Eric,Gant,CB,SR,0,6-1,186,61,Poway,California
+35,Tytan,Thurston,CB,FR,0,6-2,168,59,Belton,Missouri
+2,DeVonta,Owens,FS,SR,0,6-0,191,74,Tulsa,Oklahoma
+1,Sam,Owens,FS,JR,0,6-1,201,66,Decatur,Illinois
+22,Aiden,Knapke,FS,SO,0,6-1,202,63,Aurora,Colorado
+16,Brayon,Crawford,SS,SR,0,6-1,198,71,Jeannette,Pennsylvania
+14,Carter,Johnson,SS,SO,0,6-5,215,63,Waukee,Iowa
+41,Omarion,Gooden,SS,JR,0,6-1,195,62,Cahokia,Illinois
+37,Will,Graham,K,SR,0,6-0,200,73,Centralia,Illinois
+43,Connor,Lander,P,JR,0,5-11,175,70,St. Louis,Missouri

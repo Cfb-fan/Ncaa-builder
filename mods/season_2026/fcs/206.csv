@@ -1,0 +1,70 @@
+# Montana 2026. Names, numbers, sizes, classes, home towns: ESPN (2026-12-25). Ratings and order: estimates, see fcs_make.py.
+no,first,last,pos,class,rs,height,weight,ovr,town,state
+8,Keali'i,Ah Yat,QB,SR,0,6-1,210,82,Kaneohe,Hawaii
+4,Luke,Flowers,QB,JR,0,6-1,191,61,Rigby,Idaho
+12,Gage,Sliter,QB,SR,0,6-1,199,62,Kalispell,Montana
+10,Eli,Gillman,HB,SR,0,6-0,215,84,Dassel,Minnesota
+23,Dylan,Paine,HB,SR,0,5-9,198,66,Tumwater,Washington
+39,Fynn,Ridgeway,HB,SR,0,6-1,208,61,Whitefish,Montana
+28,Hashim,Jones,HB,SO,0,6-0,200,61,Hartford,Connecticut
+26,Chase,Cook,HB,SO,0,5-11,197,60,Red Lodge,Montana
+3,Brooks,Davis,WR,JR,0,6-0,180,83,Brentwood,California
+2,Landon,Ransom-Goelz,WR,SR,0,6-1,188,75,Trophy Club,Texas
+13,Lekeldrick,Bridges,WR,JR,0,5-11,175,70,Cedar Hill,Texas
+9,Jordan,Dever,WR,SR,0,6-0,175,63,Spokane,Washington
+5,Ian,Finch,WR,SR,0,6-3,210,63,Missoula,Montana
+7,Weston,Adams,WR,SR,0,5-11,192,62,Shell,Wyoming
+14,Korbin,Hendrix,WR,SR,0,6-3,190,62,McKinney,Texas
+11,Cameron,Gurnsey,WR,SR,0,6-1,195,62,Butte,Montana
+0,Monte,Gillman,WR,JR,0,5-8,167,61,Dassel,Minnesota
+81,Mariano,Birdno,TE,JR,0,6-6,255,72,Flagstaff,Arizona
+88,Reese,Brooks,TE,SO,0,6-4,230,67,Round Rock,Texas
+44,Titus,Rohrer,TE,SR,0,6-7,235,67,Bryan,Ohio
+84,Grady,Walker,TE,JR,0,6-4,235,64,Missoula,Montana
+77,Carter,Bowen,LT,SR,0,6-7,305,70,Dawson,Minnesota
+76,Campbell,Vandiver,LT,SR,0,6-8,285,68,Nashville,Tennessee
+60,Wyatt,Sandford,LG,SR,0,6-4,298,70,Coeur d'Alene,Idaho
+64,Matt,Hilden,LG,JR,0,6-5,304,67,Santa Rosa,California
+72,Jack,D'Ambra,C,SR,0,6-3,303,70,Wildomar,California
+75,Dyllan,Drummond,C,JR,0,6-4,315,68,Tyler,Texas
+65,Dylan,Jemtegaard,RG,SR,0,6-4,296,70,Yelm,Washington
+69,Trevor,Steinbach,RG,JR,0,6-5,300,67,Sammamish,Washington
+78,Lucas,Freitas,RT,SR,0,6-6,310,71,Snoqualmie,Washington
+55,Austin,Buehler,RT,SR,0,6-7,295,69,Helena,Montana
+92,Zekiel,Seumalo,LE,SR,0,6-0,265,70,Kent,Washington
+57,Jake,Mason,LE,SR,0,6-2,265,64,Ferndale,Washington
+97,Hayden,Schwartz,LE,SR,0,6-4,245,63,Jacksonville,Florida
+90,Tyler,King,RE,SR,0,6-5,252,82,Happy Valley,Oregon
+59,Nui,Tovey,RE,SO,0,6-3,250,65,Lake Oswego,Oregon
+96,Logan,Knaevelsrud,RE,SO,0,6-4,252,63,Snoqualmie,Washington
+91,Cooper,Buffington,DT,SO,0,6-4,275,70,Winfield,Iowa
+95,Manase,Tupou,DT,JR,0,6-1,315,68,Kihei,Hawaii
+48,Isaac,Keim,DT,JR,0,6-4,280,66,Kalispell,Montana
+99,Braydon,Bailey,DT,SR,0,6-2,302,63,Kona,Hawaii
+55,Zaiden,Wallace,DT,JR,0,6-4,300,62,Ewa Beach,Hawaii
+32,Peyton,Wing,LOLB,SR,0,6-0,225,76,Sumner,Washington
+31,Tanner,Williams,LOLB,JR,0,6-1,218,69,Orange,California
+38,Nai,Mose,MLB,SR,0,6-0,225,76,Euless,Texas
+24,Justin,Eklund,MLB,SR,0,6-2,235,70,Rocklin,California
+40,Colton,Lentz,MLB,SO,0,6-3,223,67,Nooksack,Washington
+58,Solomon,Tuliaupupu,MLB,SR,0,6-3,260,64,Pomona,California
+50,Sam,Merriman,MLB,SO,0,6-0,230,62,Seattle,Washington
+37,Clay,Oven,ROLB,SR,0,6-2,225,72,Billings,Montana
+10,Styles,Goodman,ROLB,SO,0,6-2,230,67,Austin,Texas
+20,Sage,Salopek,CB,SO,0,6-0,171,75,Seattle,Washington
+6,Chris,Johnson II,CB,JR,0,6-1,190,69,Fort Worth,Texas
+11,Jayden,Nicholas,CB,FR,0,6-0,168,66,Concord,California
+0,Gabe,Stroud,CB,JR,0,6-0,185,65,Tyler,Texas
+12,Elijah,Brady,CB,SR,0,6-1,176,65,Seattle,Washington
+3,Jeilani,Davis,CB,JR,0,6-0,201,62,Inglewood,California
+27,Nohi,Casco,CB,FR,0,5-11,195,62,Lahaina,Hawaii
+17,Kade,Boyd,FS,SR,0,6-0,198,80,Billings,Montana
+29,Tanner,Huff,FS,SR,0,6-0,208,76,Butte,Montana
+21,Ashton,Paine,FS,SR,0,6-1,193,69,Tumwater,Washington
+13,Brock,Beaner,FS,SO,0,6-0,202,67,Anacortes,Washington
+18,Devin,Dunn,SS,SR,0,5-10,190,77,Chandler,Arizona
+16,Braeden,Orlandi,SS,SR,0,6-1,200,75,Valley Springs,California
+25,Brady,Beaner,SS,SO,0,6-0,191,68,Anacortes,Washington
+30,Kade,Cutler,SS,SR,0,6-0,207,66,Philipsburg,Montana
+46,Jo,Silver,K,SR,0,6-0,221,71,Fremont,Ohio
+87,Everett,O'Donnell,P,JR,0,6-2,199,72,Melbourne,-
