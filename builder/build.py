@@ -50,6 +50,10 @@ TOOLS = [
 # what paints the uniforms, fields and logos of the 2026 season; only for Revamped. A Python package: one program in a zip
 FFMPEG = ('ffmpeg-imageio-0.8.2', 'https://files.pythonhosted.org/packages/d9/07/73b19acba7237928a8199c5526d9370b842bf51db457c4cbe835d7d2b9cd/'
           'imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl', 38893844, 'c5d528e1daa9c17c71d7a600c31e1a0983ca739a20dd014159b2b7431b0b1ea7')
+# made for this project, in a release of its own: the intro, and shots of nine stadiums for the menus. Taken away there, it is simply not in new games
+EXTRAS = 'https://github.com/%s/releases/download/extras-1/' % REPOSITORY
+INTRO = ('intro.vp6', 36247312, 'cd355de432f0992258fd8203952d6233ce2e16a3b71b294f2f19cc2993871810')
+PICTURES = ('stadium-pictures.zip', 340849, '73d1078cc7f5be942d5dfb4d0f73a0bed700ef55fb8cb9f87dc484a46649d14b')
 # XenonRecomp and its libraries: folder, repository, commit, fingerprint of the contents (see tree_hash; GitHub may pack the same files differently)
 SOURCES = [
     ('', 'hedge-dev/XenonRecomp', 'ddd128bcca99fe8bfbb99bea583c972351fa6ace', 'b2403852f0d475730e76880a53e9bc035cc34e7c717eda1bd04d35cccd34aa03'),
@@ -253,8 +257,12 @@ def number(v):
 # --- the build --------------------------------------------------------------------------------------------------------------
 class Build:
     def __init__(self, root, jobs):
+        global addmods, packs                   # (not at the top: an update from an old version may still lack their files, see lacking())
+        import addmods
+        import packs
         self.root, self.work = root, os.path.join(root, 'build')
         self.game = os.path.join(root, 'game')
+        self.packs = os.path.join(self.work, 'packs')
         self.state_file = os.path.join(self.work, 'state.json')
         self.state = {}
         if os.path.exists(self.state_file):
@@ -492,7 +500,55 @@ class Build:
                 shutil.copyfile(self.builder, to)
             except OSError as e:
                 say('the new builder could not be put in place: %s' % e)
+        self.steps.show(.5, 'intro')
+        self.intro(os.path.join(data, INTRO[0]))
         self.save(version=version())
+
+    def extra(self, what, to, show):
+        """One of our own extras, or False: the game works without."""
+        name, size, good = what
+        try:
+            download(EXTRAS + name, to, size, lambda p: os.path.getsize(p) == size and sha(p) == good, show)
+            return True
+        except Problem as e:
+            say('without %s: %s' % (name, e))
+            return False
+
+    def intro(self, to):
+        """Once: whoever takes it out or puts another one there keeps it that way."""
+        if self.state.get('intro') == INTRO[2] or os.path.exists(to) and self.state.get('intro') != sha(to):
+            return
+        got = os.path.join(self.work, 'downloads', INTRO[0])
+        if self.extra(INTRO, got, lambda n: self.steps.show(.5 + .5 * n / INTRO[1], 'intro, %d of %d MB' % (n >> 20, INTRO[1] >> 20))):
+            os.replace(got, to)
+            self.save(intro=INTRO[2])
+
+    # What the season has from other people's release pages (mods/packs.py). Without it there are painted stand-ins; the next build tries again
+    def to_fetch(self):
+        return [n for n in ('pictures', 'fcs_real', 'dynasty_tool') if not os.path.exists(os.path.join(self.packs, n, packs.DONE))]
+
+    def fetch(self):
+        todo, tmp = self.to_fetch(), os.path.join(self.work, 'downloads')
+        os.makedirs(tmp, exist_ok=True)
+        if 'pictures' in todo and self.extra(PICTURES, z := os.path.join(tmp, PICTURES[0]), lambda n: None):
+            unpack(z, os.path.join(self.packs, 'pictures'))
+            write(os.path.join(self.packs, 'pictures', packs.DONE), 'ok')
+            os.remove(z)
+        if 'fcs_real' in todo:
+            try:
+                packs.fcs(self.packs, lambda part, text: self.steps.show(.05 + .4 * part, 'FCS uniforms, ' + text))
+            except OSError as e:
+                say('without the real FCS uniforms: %s' % e)
+        if 'dynasty_tool' in todo:
+            url, size, good = packs.TOOL
+            z = os.path.join(tmp, os.path.basename(url))
+            try:
+                download(url, z, size, lambda p: os.path.getsize(p) == size and sha(p) == good,
+                         lambda n: self.steps.show(.45 + .5 * n / size, 'bracket pictures, %d of %d MB' % (n >> 20, size >> 20)))
+                packs.dynasty_tool(self.packs, z, tmp, addmods.TAR)
+                os.remove(z)
+            except (Problem, OSError, KeyError, ValueError, subprocess.CalledProcessError) as e:
+                say('without the bracket\'s pictures: %s' % e)
 
     # College Football Revamped, if the person has added it: the 2026 season on top (rosters, conferences, schools, playoff)
     def revamped(self):
@@ -502,7 +558,15 @@ class Build:
         """Changes with everything the season is made of; None: no Revamped here."""
         if not all(os.path.exists(os.path.join(self.revamped(), n)) for n in ('qkl_boot.ast', 'qkl_fe2ig.ast', 'mod.txt')):
             return None
-        return key('1', *(os.path.join(SOURCE, f) for f in ours(SOURCE) if f.startswith('mods')))
+        have = [n for n in sorted(os.listdir(self.packs)) if not packs.missing(self.packs, n)] if os.path.isdir(self.packs) else []
+        return key('2', *have, *(os.path.join(SOURCE, f) for f in ours(SOURCE) if f.startswith('mods')))
+
+    def season_steps(self, name):
+        """What there is to do for the season, for Steps. Asked again when it is its turn: more may be there by then."""
+        if self.season_key() is None:
+            return []
+        fetch = [('Getting uniforms and pictures', 150)] * bool(self.to_fetch())
+        return fetch + [(name, 500)] * (bool(fetch) or self.season_key() != self.state.get('season'))
 
     def season(self):
         have, to = self.season_key(), self.revamped()
@@ -526,33 +590,47 @@ class Build:
             if m := re.match(r'%(\d+) (.*)', t):
                 self.steps.show(.05 + .95 * int(m[1]) / 1000, m[2])
         self.run([sys.executable, '-B', os.path.join(SOURCE, 'mods', 'update_2026.py'), self.state['iso'], to, new], line=line,
-                 env={'NCAA_ART': art, 'PATH': tool + os.pathsep + self.env['PATH']})
+                 env={'NCAA_ART': art, 'NCAA_PACKS': self.packs, 'PATH': tool + os.pathsep + self.env['PATH']})
         for n in os.listdir(new):
             os.replace(os.path.join(new, n), os.path.join(to, n))
         remove(new)
         self.save(season=have)
 
     def add(self, paths):
-        import addmods
         work = os.path.join(self.work, 'unpacked')
         remove(work)
         os.makedirs(work)
         try:
             print('@p 0 Looking at the files', flush=True)
-            mods = [addmods.identify(p, work) for p in paths]
-            mods = list({m.folder: m for m in mods}.values())       # (several of Revamped's files are one mod)
+            found = {}                          # (several of Revamped's files are one mod, several of a school's downloads one pack)
+            for m in (m for p in paths for m in addmods.identify(p, work)):
+                if isinstance(m, addmods.Uniforms) and m.folder in found:
+                    found[m.folder].files.update(m.files)
+                else:
+                    found[m.folder] = m
+            mods = list(found.values())
+            on_top, new = any(isinstance(m, (addmods.NewBar, addmods.Uniforms)) for m in mods), any(m.folder == addmods.FOLDER for m in mods)
+            if on_top and not new and self.season_key() is None:
+                raise addmods.Unknown('%s goes onto College Football Revamped. Add Revamped first, or choose its qkl_boot.ast together with this.'
+                                      % next(m.name for m in mods if isinstance(m, (addmods.NewBar, addmods.Uniforms))))
             steps = [('Adding ' + m.name, m.weight) for m in mods]
-            self.steps = Steps(*steps, *[('Adding the 2026 season', 500)] * any(m.folder == addmods.FOLDER for m in mods))
+            fetch = [('Getting uniforms and pictures', 150)] * bool((on_top or new) and self.to_fetch())
+            self.steps = Steps(*steps, *fetch, *[('Adding the 2026 season', 500)] * (on_top or new))
             for m, (name, _) in zip(mods, steps):
                 self.steps.start(name)
                 say(name)
                 m.add(self, work, self.steps.show)
                 for n in os.listdir(work):
                     remove(os.path.join(work, n))
+            if fetch:
+                self.steps.start(fetch[0][0])
+                say(fetch[0][0])
+                self.fetch()
             if 'Adding the 2026 season' in self.steps.steps:
                 self.steps.start('Adding the 2026 season')
                 say('Adding the 2026 season')
-                self.save(season=None)
+                if new:
+                    self.save(season=None)
                 try:
                     self.season()
                 except Problem as e:
@@ -575,12 +653,15 @@ class Build:
         self.save(root=self.root)
         self.steps = Steps(('Checking the disc image', 3), ('Getting the tools', 60), ('Building the recompiler', 40), ('Translating the game', 90),
                            ('Compiling the game', 500), ('Building the launcher', 10), ('Installing', 10),
-                           *[('Updating the 2026 season', 500)] * (self.season_key() not in (None, self.state.get('season'))))
-        for name, do in zip(self.steps.steps, (lambda: self.disc(iso), self.tools, self.recompiler, self.translate, self.compile, self.windows, self.install, self.season)):
+                           *self.season_steps('Updating the 2026 season'))
+        do = {'Checking the disc image': lambda: self.disc(iso), 'Getting the tools': self.tools, 'Building the recompiler': self.recompiler, 'Translating the game': self.translate,
+              'Compiling the game': self.compile, 'Building the launcher': self.windows, 'Installing': self.install,
+              'Getting uniforms and pictures': self.fetch, 'Updating the 2026 season': self.season}
+        for name in self.steps.steps:
             t = time.time()
             self.steps.start(name)
             say(name)
-            do()
+            do[name]()
             say('%s: %d s' % (name, time.time() - t))
         print('@p 1000 Finished', flush=True)
         say('@done ' + version())

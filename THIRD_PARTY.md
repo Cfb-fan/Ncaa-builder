@@ -66,3 +66,13 @@ calculations in `runtime_latest/xenos.cpp` and `render.cpp` follow it.
 fmt (MIT), libmspack (LGPL 2.1), SIMDe (MIT), tiny-AES-c (public domain), toml++ (MIT), xxHash (BSD 2-Clause), Python (PSF License),
 llvm-mingw (Apache 2.0 with LLVM exceptions, and others), CMake (BSD 3-Clause), Ninja (Apache 2.0),
 ffmpeg (GPL 3) in imageio-ffmpeg (BSD 2-Clause).
+
+## Other people's art, fetched from their own pages
+
+Not in this repository or its releases. When a person adds College Football Revamped, their builder reads these from where their makers
+published them, for that person's own game:
+
+- FCS uniforms and logos: https://github.com/ericfox5/fcs-mod-companion (`mods/fcs_uniforms.json` lists where in its release files they are)
+- the bracket's pictures and three logos: NCAA 14 Dynasty Tool, https://github.com/Bowersrd/NCAA14DynastyToolRelease
+
+If you made one of these, or something in the intro video, and don't want it used here, open an issue and it will be taken out.

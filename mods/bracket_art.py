@@ -1,15 +1,14 @@
 """The pictures of the playoff bracket (runtime_latest/bracket.cpp), all at the size they are drawn at: writes bracket.bin into the mod's folder.
 
-usage: python mods/bracket_art.py <folder of the mod> <app.asar of the NCAA 14 Dynasty Tool> [<folder to write to>]
+usage: python mods/bracket_art.py <folder of the mod> <app.asar of the NCAA 14 Dynasty Tool, or packs.py's folder of it> [<folder to write to>]
 
 Look and places are the tool's 12-team bracket (its pages are 1600 x 900): background, plates, bowl logos, lettering and font are its
 files, the team logos the mod's own library. Needs ffmpeg. The result is made of other people's art: not in git, not to be passed on.
-Without the tool (- in its place, as update_2026.py does) the same page gets a plain design of our own, lettered with Windows' fonts.
+Without the tool (- in its place) the same page gets a plain design of our own, lettered with Windows' fonts.
 
 bracket.bin: "BRKT", number of files, then for each: name (16 bytes), width, height, size, data. Pictures are BGRA with the colours
 multiplied by alpha; the font has width 0.
 """
-import json
 import os
 import struct
 import subprocess
@@ -20,6 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 import fcs_real
 import fcs_schools as fcs
 import jacksonville_art as art
+import packs
 from add_fcs import LOGO, LOGO_LIBRARY, Source, rebuild
 from season_2026 import playoff
 
@@ -91,17 +91,12 @@ def own():
 def main(folder, asar, out=None):
     jobs = []                                   # name, file, height on the tool's page (0: as it is)
     tool, font, mine = asar not in (None, '-'), None, []
-    with tempfile.TemporaryDirectory() as tmp, open(asar if tool else os.devnull, 'rb') as f:
+    with tempfile.TemporaryDirectory() as tmp:
         if tool:
-            a = struct.unpack('<4I', f.read(16))
-            files = json.loads(f.read(a[3]))['files']['dist']['files']['electron']['files']
-
             def take(part, name):
-                e = files[part]['files'][name]
-                f.seek(8 + a[1] + int(e['offset']))
                 path = os.path.join(tmp, name)
                 with open(path, 'wb') as g:
-                    g.write(f.read(e['size']))
+                    g.write(packs.tool_file(asar, part, name))
                 return path
 
             jobs += [('page', take('imgs', 'playoff_background_2_step4--twelve.png'), 856),

@@ -1,9 +1,9 @@
 """Uniforms for the schools of mods/fcs_schools.py: paints them and writes their packages into mods/fcs_src.
 
-usage: python mods/fcs_schools_art.py <folder of the mod, as add_fcs.py's> <app.asar of the NCAA 14 Dynasty Tool> [<codes>]
+usage: python mods/fcs_schools_art.py <folder of the mod, as add_fcs.py's> <app.asar of the NCAA 14 Dynasty Tool, or packs.py's folder of it> [<codes>]
 
 Jerseys and pants are Western Kentucky's in the school's colours, the helmet one colour, all with the logo library's emblem. Needs ffmpeg.
-Without the tool (update_2026.py) the three logos it is for are the school's letters. `others` paints the schools of fcs_real.py the same way, for
+Without the tool the three logos it is for are the school's letters. `others` paints the schools of fcs_real.py the same way, for
 those who don't have the PS3 mod their real uniforms and logos come from.
 """
 import json
@@ -16,6 +16,7 @@ import delaware_art as dye
 import fcs_real
 import fcs_schools as fcs
 import jacksonville_art as art
+import packs
 from add_fcs import Source, key, rebuild, recode
 from liberty_sacramento_art import unpressed, without
 
@@ -65,18 +66,14 @@ def logo_dds(menus, number):
 
 def tool_logos(asar, menus):
     """The three logos the mod does not have, as the library's."""
-    with open(asar, 'rb') as f:
-        a = struct.unpack('<4I', f.read(16))
-        files = json.loads(f.read(a[3]))['files']['dist']['files']['electron']['files']['imgs']['files']
-        for number, name in fcs.LOGOS.items():
-            f.seek(8 + a[1] + int(files[name]['offset']))
-            png = os.path.join(art.OUT, '_logo.png')
-            with open(png, 'wb') as g:
-                g.write(f.read(files[name]['size']))
-            old = logo_dds(menus, number)
-            px = art.ffmpeg([], "movie='" + png.replace('\\', '/').replace(':', '\\:') + "',format=rgba,scale=512:512:flags=area", 512, 512)
-            art.save(f'logo_{number}.dds', px, 512, 512, old)
-            os.remove(png)
+    for number, name in fcs.LOGOS.items():
+        png = os.path.join(art.OUT, '_logo.png')
+        with open(png, 'wb') as g:
+            g.write(packs.tool_file(asar, 'imgs', name))
+        old = logo_dds(menus, number)
+        px = art.ffmpeg([], "movie='" + png.replace('\\', '/').replace(':', '\\:') + "',format=rgba,scale=512:512:flags=area", 512, 512)
+        art.save(f'logo_{number}.dds', px, 512, 512, old)
+        os.remove(png)
 
 
 def light(c):

@@ -4,18 +4,23 @@
                    (tu...), also one that is in an archive. mods/build_mod.py makes an overlay for the disc's files out of it.
   Revamped         College Football Revamped V21 for Xbox 360: any of its six qkl_*.ast (the others are beside it) or an archive with them, and
                    its add-on packages "CFBR DLC - ..." in the same folder, a folder below, or in an archive there (DLC.rar)
+  a score bar      qkl_fe2ig.ast of Revamped's set "New ESPN Scorebug" alone, for a Revamped with the old one
+  uniforms         packs for Sam Houston, Kennesaw State and Houston: any of their files or zips, known by what is in them (mods/packs.py)
 
 Nothing of these mods is in this repository. The downloads themselves are only read.
 """
 import os
 import re
 import shutil
+import struct
 import subprocess
 import sys
+import zlib
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'mods'))
 import build_mod  # noqa: E402
 import install_cfbr  # noqa: E402
+import packs  # noqa: E402
 from stfs import Stfs  # noqa: E402
 
 TAR = os.path.join(os.environ.get('WINDIR', 'C:\\Windows'), 'System32', 'tar.exe')
@@ -27,7 +32,9 @@ REVAMPED = {'qkl_boot.ast': [79766082], 'qkl_cache.ast': [469479416], 'qkl_fe2ig
             'qkl_misc.ast': [236731112], 'qkl_stream.ast': [1463069515]}
 FOLDER, NAME = 'cfbr', 'College Football Revamped V21'
 ADDONS = 'CFBR DLC - FCS Teams'          # one of its add-on packages, and one the 2026 season needs
-KNOWS = 'It knows College Football Revamped V21 for Xbox 360, and scorebugs that come as a qkl_patch.ast.'
+NEW_BAR = 3326220376                    # qkl_fe2ig.ast with the new scorebug
+PACKS = {'sam_houston_src': 'Sam Houston uniforms', 'kennesaw_src': 'Kennesaw State uniforms', 'houston': 'Houston uniforms'}
+KNOWS = 'It knows College Football Revamped V21 for Xbox 360, scorebugs that come as a qkl_patch.ast, and the uniform packs its README lists.'
 
 
 class Unknown(Exception):
@@ -113,7 +120,7 @@ class Revamped:
         if not addons:
             raise Unknown('Revamped\'s add-on packages ("CFBR DLC - ...") are missing. They come with the mod as DLC.rar; put it into the folder of qkl_boot.ast and try again.')
         same = os.stat(self.source).st_dev == os.stat(b.root).st_dev
-        free, need = shutil.disk_usage(b.root).free, 4e9 if same else 10e9
+        free, need = shutil.disk_usage(b.root).free, 5e9 if same else 11e9
         if free < need:
             raise Unknown('There are only %.1f GB free on the game\'s drive; Revamped needs %d GB.' % (free / 1e9, need / 1e9))
         show(.3, '')
@@ -137,6 +144,37 @@ class Revamped:
                 unpack(p, os.path.join(work, 'dlc'))
                 return Revamped.addons(os.path.join(work, 'dlc'), work)
         return None
+
+
+class NewBar:
+    """The in-match screens of the set with the new scorebug, for add_fcs.py."""
+    weight, folder, name = 5, 'cfbr_scorebug_src', 'Revamped\'s new ESPN score bar'
+
+    def __init__(self, path):
+        self.path = path
+
+    def add(self, b, work, show):
+        from add_fcs import INGAME, Source
+        try:
+            data = Source(*os.path.split(self.path)).read(INGAME)
+        except (KeyError, ValueError, IndexError, struct.error, zlib.error):
+            data = b''
+        if data[:4] != b'BGFA':
+            raise Unknown('%s is damaged. Download it again.' % self.path)
+        packs.put(os.path.join(b.packs, self.folder, 'ingame.pkg'), data)
+
+
+class Uniforms:
+    weight = 5
+
+    def __init__(self, pack, files):
+        self.folder, self.name, self.files = pack, PACKS[pack], files
+
+    def add(self, b, work, show):
+        for name, data in self.files.items():
+            packs.put(os.path.join(b.packs, self.folder, name), data)
+        if n := len(packs.missing(b.packs, self.folder)):
+            self.name += ' (not used yet: %d of its %d files are in another download)' % (n, len(packs.PICKED[self.folder]))
 
 
 def check(folder):
@@ -171,12 +209,20 @@ def package(path, before=None):
 
 
 def identify(path, work):
-    """What a chosen file is."""
+    """What a chosen file is: a list, a zip can hold the uniforms of several schools."""
+    if os.path.isfile(path) and (found := packs.collect(path)):
+        return [Uniforms(p, {n: data for (q, n), data in found.items() if q == p}) for p in PACKS if any(q == p for q, _ in found)]
+    return [_mod(path, work)]
+
+
+def _mod(path, work):
     name = os.path.basename(path)
     if not os.path.isfile(path):
         raise Unknown('There is no file %s.' % path)
     kind = magic(path)
     if kind == 'files' and name.lower() in REVAMPED:
+        if os.path.getsize(path) == NEW_BAR and not {n.lower() for n in os.listdir(os.path.dirname(path))} >= set(REVAMPED):
+            return NewBar(path)
         check(os.path.dirname(path))
         return Revamped(folder=os.path.dirname(path))
     if kind == 'files' and 'patch' in name.lower():

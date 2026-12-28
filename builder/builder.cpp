@@ -357,7 +357,7 @@ namespace
         DWORD o = 0;
         d->GetOptions(&o);
         d->SetOptions(o | FOS_FORCEFILESYSTEM | FOS_FILEMUSTEXIST | FOS_ALLOWMULTISELECT);
-        d->SetTitle(L"Choose the mods you downloaded: a scorebug's file, or qkl_boot.ast in Revamped's folder");
+        d->SetTitle(L"Choose what you downloaded: qkl_boot.ast in Revamped's folder, uniform packs, scorebugs");
         const COMDLG_FILTERSPEC f[] = { { L"Mods", L"*.zip;*.rar;*.7z;*.ast" }, { L"All files", L"*.*" } };
         d->SetFileTypes(2, f);
         IShellItemArray* a = nullptr;

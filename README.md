@@ -3,7 +3,7 @@
 Builds a native Windows version of **NCAA Football 14** from your own Xbox 360 disc image.
 
 You provide the game. This repository holds only the builder and its own source: no game program, art, sound or anything
-else from the disc, and no mods. The builder reads the game's program out of your image, translates it to C++ on your computer, and compiles
+else from the disc, and no mods. (The intro video before the title screen is a fan-made edit; it comes with the releases.) The builder reads the game's program out of your image, translates it to C++ on your computer, and compiles
 it there. Not affiliated with or endorsed by EA, Microsoft or the NCAA.
 
 **Please don't share what it builds.** The finished `ncaa14.exe` contains the game's code, so it is for you alone. Everyone builds
@@ -20,7 +20,7 @@ their own from their own disc.
 1. Get `NCAA Builder.exe` from [Releases](https://github.com/Cfb-fan/Ncaa-builder/releases/latest). It isn't signed, so Windows may ask
    whether you want to run it.
 2. Choose your disc image and a folder for the game. A short path like `C:\NCAA 14` is best.
-3. Press **Build**. The first build downloads about 265 MB of free tools and then keeps the processor busy: about ten minutes
+3. Press **Build**. The first build downloads about 265 MB of free tools and the 36 MB intro, and then keeps the processor busy: about ten minutes
    on a fast PC, up to an hour or so on an old one. You can stop it at any time; it goes on where it was.
 4. Press **Play**.
 
@@ -29,12 +29,13 @@ Keep the disc image where it is: the game reads it while you play. If you move i
 ## Mods: College Football Revamped with the 2026 season, and TV scorebugs
 
 The game works without mods. If you have downloaded some, press **Add mods...** and choose the files; they then appear in the
-launcher's list. These mods are other people's work, so they are not in this repository and the builder doesn't download them: get
-them from their makers.
+launcher's list. These mods are other people's work, so they are not in this repository: get them from their makers.
+You can choose several files at once.
 
 | Mod | What to choose |
 |---|---|
 | [College Football Revamped](https://www.collegefootballrevamped.com/) V21, the **Xbox 360** version | `qkl_boot.ast` in its folder. The other five `qkl_*.ast` files and the add-ons (`DLC.rar`, or the `CFBR DLC - ...` files) have to be in that folder too |
+| Uniform packs for **Sam Houston**, **Kennesaw State** and **Houston** (see below) | any one of their files; the others are found if they are in the same folder |
 | A scorebug for the PS3 or Xbox 360 version (ESPN, FOX, CBS and others) | its `.zip` or `.rar`, or the `qkl_patch.ast` in it. Only its score bar, menus and fonts are used |
 
 On top of Revamped the builder puts **the 2026 season**, which is part of this repository:
@@ -44,9 +45,30 @@ On top of Revamped the builder puts **the 2026 season**, which is part of this r
 - the 12-team playoff and the 24-team FCS playoff with their brackets, and an FCS Top 25
 - FCS schools can move up to the FBS
 
-For this it paints the uniforms, fields and logos that neither Revamped nor your disc has. Those are simple designs in the schools'
-colours, not their real uniforms. It takes about ten minutes, downloads 37 MB more (ffmpeg, which does the painting) and needs about 4 GB
-of space, or 10 GB if Revamped is on another drive. Keep your downloads or delete them afterwards, as you like.
+For this it needs uniforms and pictures that neither Revamped nor your disc has. It gets them itself, straight from their makers' pages:
+
+- the real uniforms and logos of 70 FCS schools from the [FCS mod](https://github.com/ericfox5/fcs-mod-companion/releases) (200 MB)
+- the look of the playoff bracket from the [NCAA 14 Dynasty Tool](https://github.com/Bowersrd/NCAA14DynastyToolRelease/releases) (230 MB)
+
+The rest it paints: simple designs in the schools' colours, not their real uniforms. If one of those pages is gone, its part is painted too.
+All this takes about fifteen minutes, also downloads ffmpeg (37 MB), which does the painting, and needs about 5 GB of space, or 11 GB if
+Revamped is on another drive. Keep your downloads or delete them afterwards, as you like.
+
+### To get everything
+
+1. **Revamped V21 for Xbox 360, the set with the new ESPN scorebug.** If you have the set with the old one, also choose the new set's
+   `qkl_fe2ig.ast`, from a folder of its own.
+2. **The three uniform packs.** The builder knows them by what is in them, so their names don't matter:
+   - Sam Houston: two downloads, one with a folder `FE2IG Files`, one with pictures (`grey.dds`, `alt numbers.dds` and more)
+   - Kennesaw State: `KENSAW_..._BIG.AST` files (helmets, jerseys, pants, gloves of 2024 and 2025) and a zip with pictures
+   - Houston: a zip with three "Luv Ya Blue" sets and two jerseys of 2022
+
+   Without them Sam Houston and Kennesaw State get painted uniforms, and Houston keeps Revamped's.
+3. Choose all of it in **Add mods...**, at once or one after another.
+
+### The intro
+
+The intro is `game\ncaa14_data\intro.vp6`. Delete it to have the game's own back; the builder won't put it there again.
 
 ## Updating
 
@@ -61,7 +83,7 @@ Saves, settings and mods stay as they are; the 2026 season is made again if it h
 | `game\` | the launcher, the game, `ncaa14_data` with your saves and settings |
 | `game\ncaa14_data\mods\NAME\` | the mods you added. To remove one, delete its folder |
 | `online\` | the league server, started by "Host a league" in the launcher |
-| `build\` | tools and compiled parts. Deleting it is safe, but the next build starts from nothing |
+| `build\` | tools, compiled parts and the uniform packs you added. Deleting it is safe, but the next build starts from nothing, and the packs have to be added again |
 
 If something goes wrong, `build\log.txt` says what.
 
@@ -71,7 +93,8 @@ Every file is checked against a fingerprint in the source before it is used.
 
 - [Python 3.13](https://www.python.org/) (embeddable package)
 - [llvm-mingw](https://github.com/mstorsjo/llvm-mingw), [CMake](https://cmake.org/) and [Ninja](https://ninja-build.org/), to compile
-- [ffmpeg](https://ffmpeg.org/), as packed by [imageio-ffmpeg](https://pypi.org/project/imageio-ffmpeg/), only when you add Revamped
+- [ffmpeg](https://ffmpeg.org/), as packed by [imageio-ffmpeg](https://pypi.org/project/imageio-ffmpeg/), and what is named under Mods, only when you add Revamped
+- the intro, and pictures of nine stadiums for the menus, from [this repository's releases](https://github.com/Cfb-fan/Ncaa-builder/releases/tag/extras-1)
 - [XenonRecomp](https://github.com/hedge-dev/XenonRecomp) and its libraries, which translate the game's program; `recomp/xenonrecomp-ncaa14.patch` has our changes
 
 ## Without the window
