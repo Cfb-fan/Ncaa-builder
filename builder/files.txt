@@ -373,6 +373,7 @@ runtime_latest/playoff.cpp
 runtime_latest/query.h
 runtime_latest/render.cpp
 runtime_latest/render.h
+runtime_latest/rosters.cpp
 runtime_latest/threads.cpp
 runtime_latest/thunk_overrides.cpp
 runtime_latest/tunnel.cpp

@@ -22,12 +22,12 @@
 
 using namespace host;
 
-std::atomic<uint32_t> netreal::Teams{ 0 };
+std::atomic<uint32_t> netreal::Teams{ 0 }, netreal::TeamList{ 0 }, netreal::TeamsMod{ 0 }, netreal::TeamsAll{ 0 };
 
 #ifndef _WIN32
 bool netreal::On() { return false; }
 uint32_t netreal::OwnAddress() { return 0x7F000001; }
-std::string netreal::Http(const std::string&, const std::string&, const std::string&) { return {}; }
+std::string netreal::Http(const std::string&, const std::string&, const std::string&, size_t) { return {}; }
 bool netreal::Call(Op, PPCContext&, uint32_t&) { return false; }
 #else
 
@@ -55,8 +55,8 @@ uint32_t netreal::OwnAddress()
     return a;
 }
 
-// One request to the league server's file port (online/locker.py). Blocks, at most 2 seconds a step: not for game threads.
-std::string netreal::Http(const std::string& method, const std::string& path, const std::string& body)
+// One request to the league server's file port (online/locker.py). Blocks, at most 2 seconds a step: not for game threads, except while loading.
+std::string netreal::Http(const std::string& method, const std::string& path, const std::string& body, size_t most)
 {
     if (!On()) return {};
     SOCKET s = socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);
@@ -70,10 +70,12 @@ std::string netreal::Http(const std::string& method, const std::string& path, co
     if (connect(s, (sockaddr*)&a, sizeof(a)) == 0)
     {
         const std::string out = method + " " + path + " HTTP/1.1\r\nContent-Length: " + std::to_string(body.size()) + "\r\nConnection: close\r\n\r\n" + body;
-        if (send(s, out.data(), int(out.size()), 0) == int(out.size()))
+        size_t sent = 0; // in pieces: two seconds are enough for each, not for a whole roster
+        for (int n; sent < out.size() && (n = send(s, out.data() + sent, int(std::min<size_t>(out.size() - sent, 16384)), 0)) > 0;) sent += size_t(n);
+        if (sent == out.size())
         {
-            char b[2048];
-            for (int n; in.size() < 65536 && (n = recv(s, b, sizeof(b), 0)) > 0;) in.append(b, size_t(n));
+            char b[16384];
+            for (int n; in.size() < most && (n = recv(s, b, sizeof(b), 0)) > 0;) in.append(b, size_t(n));
         }
     }
     closesocket(s);

@@ -47,29 +47,98 @@ def out(uid): # a player leaves every room, list and search
     for g in list(GAMES.values()):
         if uid in g['players']: o+=remove(g,uid,1)
     return [n for n in o if n[3]!=uid]
-def gone(uid): COUNTS.pop(uid,None); return out(uid) # a dropped line
+def gone(uid): # a dropped line
+    [d.pop(uid,None) for d in (COUNTS,TEAMS,WHICH,MODS,EXACT)]; forget(uid); return out(uid)
 # Invites (Xbox Live carried them): /invite?from=&to= leaves one (to=0: everybody who is free, for two minutes), /invite?me= looks for one. Good while the inviter's room is open.
 INVITES=globals().get('INVITES',{}) # invited xuid -> (inviter xuid, Live session of the match, until when)
-# The question also says what stands for the teams in that player's game (runtime_latest/hooks.cpp; it is in OSDK_rosterVersion too). With another mod or
-# version two games would drift apart, so such players don't get a match (a league brings its own teams), and are told why.
-TEAMS=globals().get('TEAMS',{}) # player -> that number
+# The question also says what stands for the teams in that player's game (runtime_latest/rosters.cpp). With other teams two games would drift apart. A match
+# uses the mod's own, whatever saved roster is loaded, or those in use if both have the same. Who has neither in common gets no match and is told why (a
+# league brings its own teams).
+TEAMS=globals().get('TEAMS',{}) # player -> the number of the rosters in use
+MODS=globals().get('MODS',{}) # player -> of those of the mod
+EXACT=globals().get('EXACT',{}) # player -> of those in use, with the FCS schools
 SAY=globals().get('SAY',{}) # xuid -> a line for the screen, the answer to the next question
-OTHER='%s: another mod or version of the game, so no match'
+# Rosters: with the same teams they can still be different (a saved roster, edited players). Then both players are asked, and who holds BACK gets the
+# other's rosters through here (runtime_latest/rosters.cpp), in memory only: /want, the other game's /put, /get, and /done with what went wrong, if anything.
+WHICH=globals().get('WHICH',{}) # player -> what stands for which teams there are, whatever their ratings; only from games that can do this
+OFFERS=globals().get('OFFERS',{}) # player -> (whose rosters that player can have, until when)
+SWAPS=globals().get('SWAPS',{}) # who gets rosters -> {of, data, asked (the other game knows), told (this one knows they are here), until}
+OFFERED=globals().get('OFFERED',set()) # what the lobby has offered already: (two players, their two numbers)
+MOST=8<<20 # bytes
+def name(i): return (store.user_by_id(i) or {}).get('name','')
+def tell(i,line): u=store.user_by_id(i); SAY.update({u['xuid']:line} if u else {})
+def forget(i): # this player's rosters are out of reach, or no longer wanted
+    for k in [k for k,o in OFFERS.items() if i in (k,o[0])]: del OFFERS[k]
+    for k in [k for k,s in SWAPS.items() if i in (k,s['of'])]: del SWAPS[k]
+def why(i,other): # what stands between these two, for player i
+    n=name(other)
+    if other not in TEAMS or other not in WHICH: return '%s needs the newest version of the game'%n
+    if i not in WHICH: return 'Get the newest version of the game to play %s'%n
+    return '%s has another mod, so no match'%n if WHICH[i]!=WHICH[other] else '%s has other rosters, so no match'%n
+def playable(a,b): return MODS.get(a)==MODS.get(b) or None not in (EXACT.get(a),EXACT.get(b)) and EXACT[a]==EXACT[b]
+def swappable(a,b): return a!=b and a in WHICH and WHICH[a]==WHICH.get(b) and None not in (TEAMS.get(a),TEAMS.get(b)) and TEAMS[a]!=TEAMS[b] and not any(i in SWAPS or any(s['of']==i for s in SWAPS.values()) for i in (a,b))
+def offer(a,b,seconds=30): OFFERS[a]=(b,time.time()+seconds)
+def rosters(method,what,i,body,log):
+    s=SWAPS.get(i)
+    if method=='POST' and what=='want':
+        o=OFFERS.get(i); b=o and o[0]
+        if not o or time.time()>o[1] or not swappable(i,b): return b''
+        forget(i); forget(b); SWAPS[i]={'of':b,'data':None,'asked':False,'told':False,'until':time.time()+60}; log('  %s wants the rosters of %s'%(name(i),name(b))); return b'1'
+    if method=='POST' and what=='put':
+        for k,s in list(SWAPS.items()):
+            if s['of']!=i or not s['asked'] or s['data'] is not None: continue
+            log('  rosters of %s for %s: %d bytes'%(name(i),name(k),len(body)))
+            if body[:4]==b'DB\0\x08' and len(body)<=MOST: s['data']=body; s['until']=time.time()+60
+            else: del SWAPS[k]; tell(k,'%s is in a Dynasty now, so no rosters'%name(i))
+    if method=='GET' and what=='match': # a match begins: do both use the same rosters? The first question settles it for both
+        g=next((g for g in GAMES.values() if i in g['players']),None); l=[EXACT.get(x) for x in g['players']] if g else []
+        if not g: return b''
+        if 'same' not in g: g['same']=len(l)>1 and None not in l and len(set(l))==1; log('  room %d: %s'%(g['id'],"the players' rosters" if g['same'] else "the mod's rosters"))
+        return b'1' if g['same'] else b''
+    if method=='GET' and what=='get' and s and s['data']: return s['data']
+    if method=='POST' and what=='done' and s and s['told']:
+        del SWAPS[i]; log('  %s has the rosters of %s%s'%(name(i),name(s['of']),': '+body[:80].decode('latin1') if body else ''))
+        tell(s['of'],'%s could not use your rosters'%name(i) if body else '%s has your rosters now. Search again.'%name(i))
+    return b''
+def poll(i): # what this player's game is to do about rosters: four letters and the other player's name
+    for k,s in SWAPS.items():
+        if s['of']==i and not s['asked']: s['asked']=True; return b'SEND'+name(k).encode('latin1')
+    s=SWAPS.get(i)
+    if s and s['data'] and not s['told']: s['told']=True; return b'TAKE'+name(s['of']).encode('latin1')
+    o=OFFERS.get(i)
+    if o and time.time()<o[1] and swappable(i,o[0]): return b'ROST'+name(o[0]).encode('latin1')
+    OFFERS.pop(i,None)
+def lobby(): # two in the same room of the lobby, with other rosters: offered once each time they meet there
+    import rooms
+    now=set()
+    for r in list(rooms.ROOMS.values()):
+        l=sorted(i for i in r['members'] if i in WHICH and not any(i in g['players'] for g in GAMES.values()))
+        now|={(a,b,TEAMS.get(a),TEAMS.get(b)) for a in l for b in l if a!=b}
+    OFFERED.intersection_update(now)
+    for k in sorted(now-OFFERED,key=str):
+        if k[0] not in OFFERS and swappable(*k[:2]): OFFERED.add(k); offer(*k[:2])
 def together(a,b): # in the same room, by name
     return any({a.lower(),b.lower()}<={p['user']['name'].lower() for p in g['players'].values()} for g in list(GAMES.values()))
 def http(method,path,body,log,who=None):
     p={k:int(v) for k,v in re.findall(r'(from|to|me)=(\d+)',path)}; users=store.S['users']
     if path.startswith('/invite/name'): return 200,users.get(str(p.get('me')),{}).get('name','').encode('latin1') # who is this account
     if who and p.get('from' if method=='POST' else 'me')!=accounts.xuid(who): return 404,b'' # only in one's own name
-    m=re.search(r'&teams=([0-9A-F]{8})',path); me=users.get(str(p.get('me')),{})
-    if method=='GET' and me: TEAMS.pop(me['id'],None); TEAMS.update({me['id']:m[1]} if m else {})
-    if method=='GET' and m and p['me'] in SAY: return 200,bytes(8)+SAY.pop(p['me']).encode('latin1')
+    i=users.get(str(p.get('from' if method=='POST' else 'me')),{}).get('id'); w=re.match(r'/invite/rosters/(\w+)',path)
+    if w:
+        with store.LOCK: return 200,rosters(method,w[1],i,body,log) if i else b''
+    m,n,o,a=[re.search('&%s=([0-9A-F]{8})'%k,path) for k in ('teams','list','mod','all')]
+    if method=='GET' and i:
+        with store.LOCK:
+            for d,x in ((TEAMS,m),(WHICH,n),(MODS,o),(EXACT,a)): d.pop(i,None); d.update({i:x[1]} if x else {})
+            if m and p['me'] in SAY: return 200,bytes(8)+SAY.pop(p['me']).encode('latin1')
+            x=poll(i) if n else None
+            if x: return 200,bytes(4)+x
     place=lambda i: next((g for g in GAMES.values() if g['host']==i and len(g['players'])<sum(g['cap'])),None) # this host's room, while there is a free place
     if method=='POST' and p.get('to')==0 and str(p.get('from')) in users and len(body)==60:
         i=users[str(p['from'])]['id']; g=place(i); busy={i}.union(*(x['players'] for x in GAMES.values() if len(x['players'])>1)); on=ONLINE[0]()
         to=[u for u in users.values() if g and u['id'] in on and u['id'] not in busy and agree(g,u['id'])]; names=lambda l: ', '.join(u['name'] for u in l)
-        other=[u for u in to if TEAMS.get(u['id'])!=TEAMS.get(i)]; to=[u for u in to if u not in other]; INVITES.update({u['xuid']:(p['from'],body,time.time()+120) for u in to})
-        line='. '.join(['Invited: '+names(to)]*bool(to)+[OTHER%names(other)]*bool(other)); log('  %s invites everybody. %s'%(users[str(p['from'])]['name'],line or 'Nobody is free')); return 200,line.encode('latin1')
+        other=[u for u in to if WHICH.get(u['id'])!=WHICH.get(i) or not playable(i,u['id'])]; to=[u for u in to if u not in other]; INVITES.update({u['xuid']:(p['from'],body,time.time()+120) for u in to})
+        line='. '.join(['Invited: '+names(to)]*bool(to)+[why(i,u['id']) for u in other]); log('  %s invites everybody. %s'%(users[str(p['from'])]['name'],line or 'Nobody is free')); return 200,line.encode('latin1')
     if method=='POST' and str(p.get('from')) in users and str(p.get('to')) in users and len(body)==60:
         INVITES[p['to']]=(p['from'],body,float('inf')); log('  %s invites %s'%(users[str(p['from'])]['name'],users[str(p['to'])]['name'])); return 200,b''
     if method=='GET' and p.get('me') in INVITES:
@@ -87,7 +156,8 @@ SAME=('OSDK_gameMode','OSDK_roomId','OSDK_rosterVersion')
 def fits(g,w,bit): return bool(g['set']&bit) and g['state']==PRE_GAME and len(g['players'])<sum(g['cap']) and all(g['attr'].get(k)==w.get(k) for k in SAME) and w.get('ranked') in (None,bool(g['set']&stats.RANKED))
 def alike(g,w): return sum(g['attr'].get(k)==v for k,v in w.items())
 def enter(g,u,q,attr,search=None): # a player takes a free place
-    INVITES.pop(u['xuid'],None)
+    INVITES.pop(u['xuid'],None); h=g['host']
+    if g['attr'].get('OSDK_gameMode')!='16' and None not in (TEAMS.get(h),TEAMS.get(u['id'])) and TEAMS[h]!=TEAMS[u['id']]: [tell(x,"Different rosters: this match uses the mod's own. Swap in the lobby.") for x in (h,u['id'])]
     for x in list(LISTS): LISTS.pop(x) if x==u['id'] else None
     g['players'][u['id']]=seat(u,dict(q,ATTRP=attr),max([p['slot'] for p in g['players'].values()],default=-1)+1,CONNECTING)
     return everyone(g,21,{'GID':g['id'],'PDAT':player(g,g['players'][u['id']])},u['id'])+[(4,20,setup(g,JOIN,search),u['id'])]
@@ -96,14 +166,14 @@ def agree(g,i,mine={}): # do the room's conditions (Max DNF%, Skill Level) suit 
     return stats.allowed(i,g['asked'].get('CRIT',{})) and all(stats.allowed(p,mine) for p in g['players'])
 def found(k,log): # a search meets an open room, else another search: the newer one becomes the host of a new room
     s=SEARCHES[k]; w=wants(s['asked'].get('CRIT',{})); mine=s['asked'].get('ECRI',{}); i=s['user']['id']
-    r=[g for g in GAMES.values() if fits(g,w,SEARCH) and g.get('for') in (None,k) and agree(g,i,mine)]
+    r=[g for g in GAMES.values() if fits(g,w,SEARCH) and g.get('for') in (None,k) and agree(g,i,mine) and playable(i,g['host'])]
     if r:
         g=max(r,key=lambda g:alike(g,w)); SEARCHES.pop(k); log('  search %d: %s joins room %d'%(k,s['user']['name'],g['id'])); g.pop('for',None)
         return enter(g,s['user'],s['net'],s['asked'].get('PATT',{}),(k,s['user']['id'],JOINED))
     if s.get('room'): return []
     for j,o in SEARCHES.items():
         q=o['asked']; v=o['user']; t=wants(q.get('CRIT',{}))
-        if j!=k and not o.get('room') and all(t.get(x)==w.get(x) for x in SAME+('ranked',)) and stats.allowed(i,q.get('ECRI',{})) and stats.allowed(v['id'],mine):
+        if j!=k and not o.get('room') and all(t.get(x)==w.get(x) for x in SAME+('ranked',)) and playable(i,v['id']) and stats.allowed(i,q.get('ECRI',{})) and stats.allowed(v['id'],mine):
             SEARCHES.pop(j); g=opened(v,dict(q,ATTR=dict({'OSDK_rosterURL':''},**{x:y for x,y in t.items() if x!='ranked'}),CRIT=q.get('ECRI',{}),GTYP='gameType0',PCAP=[2,0],HNET=[o['net']],VSTR=q.get('GVER','')),log); g['for']=k; s['room']=g['id']; s['until']+=20
             return [(4,20,setup(g,CREATE,(j,v['id'],CREATED)),v['id'])]
     return []
@@ -124,13 +194,20 @@ def tick(log): # once a second: the numbers, and searches that found nobody
             if time.time()>s['until']:
                 o=[] if s.get('room') else unlike(k)
                 for n in ended(k,TIMED_OUT): PUSH[0](n[3],n)
-                if o: SAY[s['user']['xuid']]=OTHER%', '.join(u['name'] for u in o); SAY.update({u['xuid']:OTHER%s['user']['name'] for u in o})
-                log('  search %d: nobody found%s'%(k,'' if not o else ', %d with other teams'%len(o)))
+                i=s['user']['id']; o=[u['id'] for u in o]; x=next((u for u in o if swappable(i,u)),None)
+                if x: offer(i,x) # a host keeps the open room and the rosters it was opened with
+                elif o: tell(i,'. '.join(why(i,u) for u in o))
+                for u in o:
+                    if u==x and u not in [h['host'] for h in GAMES.values()]: offer(u,i)
+                    else: tell(u,why(u,i))
+                log('  search %d: nobody found%s'%(k,''.join('; %s has %s %s, %s has %s %s'%(name(i),TEAMS.get(i),WHICH.get(i),name(u),TEAMS.get(u),WHICH.get(u)) for u in o)))
+        for k in [k for k,s in SWAPS.items() if time.time()>s['until']]: tell(k,'The rosters of %s did not arrive'%name(SWAPS[k]['of'])); del SWAPS[k]
+        lobby()
         for n in counted(): PUSH[0](n[3],n)
 def listed(): # what changed on the lists of open rooms on somebody's screen
     o=[]
     for i,l in list(LISTS.items()):
-        now={k:listing(g) for k,g in GAMES.items() if fits(g,l['wants'],BROWSE) and i not in g['players'] and agree(g,i)}
+        now={k:listing(g) for k,g in GAMES.items() if fits(g,l['wants'],BROWSE) and i not in g['players'] and agree(g,i) and playable(i,g['host'])}
         new={k:v for k,v in now.items() if l['sent'].get(k)!=repr(v)}; old=[k for k in l['sent'] if k not in now]
         if new or old or not l['told']: o.append((4,201,{'DONE':1,'GLID':l['id'],'REMV':L(INT,old),'UPDT':L(STRUCT,[{'FIT':100,'GAM':v} for v in new.values()])},i))
         l['sent']={k:repr(v) for k,v in now.items()}; l['told']=True

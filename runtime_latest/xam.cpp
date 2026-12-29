@@ -249,6 +249,7 @@ static uint64_t OnlineXuid(const std::string& n)
 }
 
 static uint64_t OnlineXuid() { return OnlineXuid(PlayerName()); }
+uint64_t netreal::Xuid() { return OnlineXuid(); }
 
 static bool ValidUser(uint32_t index) { return index == 0; }
 
@@ -1153,7 +1154,7 @@ static bool ReadPadState(uint32_t index, uint32_t& packet, HostPad& pad)
 #endif
 
 // while the playoff bracket covers the menus, only B reaches them
-static bool Invited();
+static bool Invited(bool back);
 static void StartInvites();
 // While the menu does not know its row yet (host::MenuBusy) a new press of A is kept back, and given when it does, even if the button is up again
 static void HoldA(uint32_t index, uint32_t& packet, HostPad& pad)
@@ -1179,7 +1180,7 @@ static bool ReadPad(uint32_t index, uint32_t& packet, HostPad& pad)
 {
     StartInvites();
     if (!ReadPadState(index, packet, pad)) return false;
-    if (netreal::On() && Invited()) pad.buttons &= ~0x20; // BACK answers the invite
+    if (netreal::On() && Invited(pad.buttons & 0x20)) pad.buttons &= ~0x20; // BACK answers the invite
     if (bracket::Visible()) { const uint16_t b = pad.buttons & 0x2000; pad = {}; pad.buttons = b; }
     HoldA(index, packet, pad);
     return true;
@@ -1590,7 +1591,19 @@ static uint32_t SessionMessage(uint32_t message, uint32_t b)
 
 // Invites to a match. On a console Xbox Live carries them; here the league server does (online/games.py). The invited
 // player sees a line on screen and holds BACK; the game is then told "invite accepted" and asks for the details.
-static std::atomic<bool> g_invited{ false };
+// The same question brings what the server wants to say (eight zeros, a line) and moves rosters (rosters.cpp), each with the other player's
+// name: ROST offers that player's to this one, who takes them by holding BACK, SEND asks for this player's, TAKE has the other's ready.
+static std::atomic<bool> g_invited{ false }, g_answered{ false }; // g_answered: BACK is still down from the answer
+static std::string TakeRosters(const std::string& name) // the line about it
+{
+    const std::string me = std::to_string(OnlineXuid());
+    render::SetNotice("Getting " + name + "'s rosters...");
+    std::string b = netreal::Http("GET", "/invite/rosters/get?me=" + me, "", 8 << 20);
+    const std::string wrong = b.empty() ? name + "'s rosters did not arrive." : netreal::UseRosters(std::move(b));
+    netreal::Http("POST", "/invite/rosters/done?from=" + me, wrong);
+    fprintf(stderr, "[live] rosters of %s: %s\n", name.c_str(), wrong.empty() ? "in use" : wrong.c_str());
+    return wrong.empty() ? "You have " + name + "'s rosters until you close the game. Search again." : wrong;
+}
 static void InviteThread()
 {
     std::string answered; // session of the invite already accepted
@@ -1598,35 +1611,61 @@ static void InviteThread()
     std::chrono::steady_clock::time_point until{}; // a message of the server's is on screen until then
     int held = 0;
     auto next = std::chrono::steady_clock::now();
-    std::string invite;
+    std::string invite, offer; // offer: whose rosters this player can have
+    auto say = [&](const std::string& line)
+    {
+        render::SetNotice(line);
+        next = std::chrono::steady_clock::now() + std::chrono::seconds(1);
+        until = next + std::chrono::seconds(7);
+        g_invited = shown = false;
+        invite.clear(); offer.clear();
+    };
     for (;;)
     {
         std::this_thread::sleep_for(std::chrono::milliseconds(100));
         if (std::chrono::steady_clock::now() >= next)
         {
-            char teams[24]; snprintf(teams, sizeof(teams), "&teams=%08X", netreal::Teams.load());
+            char teams[64]; snprintf(teams, sizeof(teams), "&teams=%08X&list=%08X&mod=%08X&all=%08X", netreal::Teams.load(), netreal::TeamList.load(), netreal::TeamsMod.load(), netreal::TeamsAll.load());
             invite = netreal::Http("GET", "/invite?me=" + std::to_string(OnlineXuid()) + (netreal::Teams ? teams : ""), "");
             next = std::chrono::steady_clock::now() + std::chrono::seconds(1);
-            if (invite.size() > 8 && invite.compare(0, 8, std::string(8, '\0')) == 0) // no invite, a message
+            if (invite.size() > 8 && invite.compare(0, 4, std::string(4, '\0')) == 0) // no invite
             {
-                render::SetNotice(invite.substr(8));
-                until = next + std::chrono::seconds(7);
-                g_invited = shown = false;
-                invite.clear();
-                continue;
+                const std::string what = invite.substr(4, 4), text = invite.substr(8);
+                if (what == "TAKE") { say(TakeRosters(text)); continue; }
+                if (what == "SEND")
+                {
+                    say("Sending your rosters to " + text + "...");
+                    netreal::Http("POST", "/invite/rosters/put?from=" + std::to_string(OnlineXuid()), netreal::OwnRosters());
+                    continue;
+                }
+                if (what != "ROST") { say(text); continue; }
+                offer = text; invite.clear();
+                g_invited = shown = true;
+                until = {};
+                render::SetNotice(offer + " has other rosters: hold BACK to get them");
             }
+            else offer.clear();
             if (until != std::chrono::steady_clock::time_point{} && next > until) { until = {}; render::SetNotice(""); }
             if (invite.size() < 68) { invite.clear(); answered.clear(); } // over: the same match may invite again
             if (!invite.empty() && invite.compare(8, 60, answered) == 0) invite.clear();
-            g_invited = !invite.empty();
-            if (g_invited) render::SetNotice(invite.substr(68) + " invites you to play: hold BACK to join");
-            else if (shown) render::SetNotice("");
+            g_invited = !invite.empty() || !offer.empty();
+            if (!invite.empty()) render::SetNotice(invite.substr(68) + " invites you to play: hold BACK to join");
+            else if (shown && !g_invited) render::SetNotice("");
             shown = g_invited;
         }
         uint32_t packet; HostPad pad{};
-        held = !invite.empty() && ReadPadState(0, packet, pad) && (pad.buttons & 0x20) ? held + 1 : 0;
+        held = g_invited && ReadPadState(0, packet, pad) && (pad.buttons & 0x20) ? held + 1 : 0;
         if (held < 7) continue;
         held = 0;
+        g_answered = true;
+        if (!offer.empty())
+        {
+            const std::string name = offer;
+            const bool asked = !netreal::Http("POST", "/invite/rosters/want?from=" + std::to_string(OnlineXuid()), "").empty();
+            fprintf(stderr, "[live] wants the rosters of %s%s\n", name.c_str(), asked ? "" : ": too late");
+            say(asked ? "Asking " + name + "'s game for the rosters..." : "Those rosters are not there any more.");
+            continue;
+        }
         answered = invite.substr(8, 60);
         { std::lock_guard l(g_inviteLock); g_accepted = invite.substr(0, 68); }
         invite.clear(); shown = false;
@@ -1637,7 +1676,11 @@ static void InviteThread()
         g_invited = false;
     }
 }
-static bool Invited() { return g_invited; }
+static bool Invited(bool back) // whether BACK is meant for the line on screen, not for the game
+{
+    if (!back) g_answered = false;
+    return g_invited || g_answered;
+}
 static void StartInvites()
 {
     static std::once_flag once;
