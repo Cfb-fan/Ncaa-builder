@@ -93,6 +93,22 @@ with the same mod selected in the launcher.
   opens one, **Join Match** finds it, and **Lobby** has rooms with a chat. While you wait for an opponent in an unranked match, RT invites
   everybody who is online; they hold BACK to join. Ranked matches count for the **Leaderboards**, and leaving one early is a loss.
 
+## Ultimate Team
+
+EA's servers for Ultimate Team are gone; the league server takes their place. Start it with **Host a league...** (or join somebody's league), turn on
+**Play online**, press **Play**, and choose **Ultimate Team** in the main menu. Alone on your own PC works too. The host needs Revamped with the 2026 season:
+the cards are made from its rosters, which takes half a minute the first time the server starts.
+
+- **Your team:** pick a school and open the starter pack, a whole team. Set the line-up yourself or press Y for the best one.
+- **Coins** come from games. In the **Store** they buy packs, and six players of the day.
+- **Solo challenges:** 40 games in four roads, from the weakest teams of 2026 to the Top Ten.
+- **Head-to-head seasons:** ten games against other people in the league, then playoffs. A championship takes you up a level (there are eight) and pays a
+  pack; a bad season takes you down one. Leaving a game early is a loss.
+- **Auctions:** the server always has about a hundred cards up: players, coaches, playbooks, stadiums and uniforms. You can put up your own for the others.
+- **Collections:** hand in a school's best players for coins and a pack.
+
+Nothing costs real money. Contracts don't run out, and injuries last one game. Trading isn't there: the game itself has no menu for it.
+
 ## Updating
 
 Press **Check for updates**. If there is a newer version, the builder gets its source from here and compiles only what changed.

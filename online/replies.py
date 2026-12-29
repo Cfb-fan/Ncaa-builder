@@ -1,5 +1,5 @@
 import time,secrets
-import store,locker,dynasty,games,rooms,stats,accounts
+import store,locker,dynasty,games,rooms,stats,accounts,ultimate,seasons
 from tdf import *
 def http(port,d):
     if b'bugsentry' in d: return b'<?xml version="1.0"?><session><sampleRate>0</sampleRate></session>'
@@ -37,6 +37,9 @@ def answer(comp,cmd,q,st,log):
         new=stats.report(q,u,log) if u else []; return {},[numbers(p)+(x,) for p in new for x in games.ONLINE[0]()]
     if comp==6: return lobby(cmd,q,u,st) if u else 1
     if comp==2148: return dynasty.answer(cmd,q,u,log) if u else 1
+    if comp==2050: return ultimate.answer(cmd,q,u,log) if u else 1
+    if comp==2064: return seasons.answer(cmd,q,u,log) if u else 1
+    if (comp,cmd)==(28,7): return seasons.report(q,u) if u else {}
     if (comp,cmd)==(5,1): # where is the game server
         return {'ADDR':U(1,'VALU',{'PORT':33152,'SITE':'gos-core','SVID':0x45410805}),'SECU':0,'XDNS':0}
     if (comp,cmd)==(9,7): # preAuth
@@ -71,6 +74,8 @@ def answer(comp,cmd,q,st,log):
         return {'PSS':{'ADRS':'','CSIG':b'','OIDS':L(STR),'PJID':'','PORT':0,'RPRT':0,'TIID':0},
           'TELE':{'ADRS':'127.0.0.1','ANON':0,'DISA':'','FILT':'','LOC':1701729619,'NOOK':'','PORT':9988,'SDLY':15000,'SESS':'','SKEY':'','SPCT':0},
           'TICK':{'ADRS':'127.0.0.1','PORT':8999,'SKEY':''},'UROP':{'TMOP':0,'UID':i}}
+    if (comp,cmd)==(2250,1): return ultimate.banner(q)
+    if (comp,cmd)==(2250,2): return {'CMMC':10,'CMDI':10,'CDRD':600,'CERD':60} # banner messages: at most ten (without a number the game keeps none), seconds between them and between requests
     if (comp,cmd)==(2249,1): return {'LSIN':L(STRUCT),'LSST':L(STRUCT,[{'DEF':'','HLAB':'','ID':'O_TKfilter','LABL':''}])}
     if (comp,cmd)==(2249,2): return {'LGRP':L(STRUCT,[{'ID':'O_SG_TCKR','LSET':L(STR,['O_TKfilter']),'LVWS':L(STRUCT)}])}
     if (comp,cmd)==(15,1): return rooms.say(q,u) if u else 1

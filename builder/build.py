@@ -559,7 +559,7 @@ class Build:
         if not all(os.path.exists(os.path.join(self.revamped(), n)) for n in ('qkl_boot.ast', 'qkl_fe2ig.ast', 'mod.txt')):
             return None
         have = [n for n in sorted(os.listdir(self.packs)) if not packs.missing(self.packs, n)] if os.path.isdir(self.packs) else []
-        return key('2', *have, *(os.path.join(SOURCE, f) for f in ours(SOURCE) if f.startswith('mods')))
+        return key('2', *have, *(os.path.join(SOURCE, f) for f in ours(SOURCE) if f.startswith('mods') and 'ultimate' not in f))   # the server makes the Ultimate Team cards itself
 
     def season_steps(self, name):
         """What there is to do for the season, for Steps. Asked again when it is its turn: more may be there by then."""

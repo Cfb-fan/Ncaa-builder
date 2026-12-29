@@ -2,9 +2,9 @@
 # come in through one more port, 33200 TCP and UDP (gateway.py). --listen ADDRESS[:PORT] opens that port on one address only.
 # --router also asks the router to let that port through (router.py).
 import os,importlib,socket,struct,threading,time,traceback,sys
-import tdf,replies,store,locker,dynasty,games,rooms,stats,gateway,accounts,router
+import tdf,replies,store,locker,dynasty,games,rooms,stats,gateway,accounts,router,ultimate,seasons
 def log(*a): print(time.strftime('%H:%M:%S'),*a,flush=True)
-MODS=[locker,dynasty,games,rooms,stats,replies]; AGE={}
+MODS=[locker,dynasty,games,rooms,ultimate,seasons,stats,replies]; AGE={}
 def fresh(): # edited answers are used without a restart
     with store.LOCK:
         t=max(os.path.getmtime(m.__file__) for m in MODS)
@@ -81,6 +81,7 @@ def http(c,port):
     if port==locker.PORT and line[1].startswith('/invite'):
         fresh(); code,b=games.http(line[0],line[1],body,log,who)
         if line[0]=='GET': quiet=True
+    elif port==locker.PORT and line[1].startswith('/ultimate/'): fresh(); code,b=ultimate.http(line[1],log)
     elif port==locker.PORT: code,b=locker.http(line[0],line[1],body,who)
     else: code,b=200,replies.http(port,d)
     if not quiet: log('HTTP',port,line[0],line[1],'%d bytes in, %d, %d bytes out'%(len(body),code,len(b)))
@@ -111,6 +112,7 @@ if '--internet' in sys.argv or '--listen' in sys.argv:
     log('open to players with a join code at %s port %d, TCP and UDP'%w)
     router.forget()
     if '--router' in sys.argv: threading.Thread(target=router.keep,args=(w[1],log),daemon=True).start()
+threading.Thread(target=ultimate.prepare,args=(log,),daemon=True).start()
 games.PUSH[0]=push; games.ONLINE[0]=lambda: list(LINES)
 log('ready')
 while 1: # waiting players

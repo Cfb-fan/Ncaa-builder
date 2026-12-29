@@ -157,7 +157,7 @@ def fits(g,w,bit): return bool(g['set']&bit) and g['state']==PRE_GAME and len(g[
 def alike(g,w): return sum(g['attr'].get(k)==v for k,v in w.items())
 def enter(g,u,q,attr,search=None): # a player takes a free place
     INVITES.pop(u['xuid'],None); h=g['host']
-    if g['attr'].get('OSDK_gameMode')!='16' and None not in (TEAMS.get(h),TEAMS.get(u['id'])) and TEAMS[h]!=TEAMS[u['id']]: [tell(x,"Different rosters: this match uses the mod's own. Swap in the lobby.") for x in (h,u['id'])]
+    if g['attr'].get('OSDK_gameMode') not in ('16','17') and None not in (TEAMS.get(h),TEAMS.get(u['id'])) and TEAMS[h]!=TEAMS[u['id']]: [tell(x,"Different rosters: this match uses the mod's own. Swap in the lobby.") for x in (h,u['id'])]
     for x in list(LISTS): LISTS.pop(x) if x==u['id'] else None
     g['players'][u['id']]=seat(u,dict(q,ATTRP=attr),max([p['slot'] for p in g['players'].values()],default=-1)+1,CONNECTING)
     return everyone(g,21,{'GID':g['id'],'PDAT':player(g,g['players'][u['id']])},u['id'])+[(4,20,setup(g,JOIN,search),u['id'])]
@@ -202,7 +202,7 @@ def tick(log): # once a second: the numbers, and searches that found nobody
                     else: tell(u,why(u,i))
                 log('  search %d: nobody found%s'%(k,''.join('; %s has %s %s, %s has %s %s'%(name(i),TEAMS.get(i),WHICH.get(i),name(u),TEAMS.get(u),WHICH.get(u)) for u in o)))
         for k in [k for k,s in SWAPS.items() if time.time()>s['until']]: tell(k,'The rosters of %s did not arrive'%name(SWAPS[k]['of'])); del SWAPS[k]
-        lobby()
+        lobby(); stats.overdue(log)
         for n in counted(): PUSH[0](n[3],n)
 def listed(): # what changed on the lists of open rooms on somebody's screen
     o=[]
@@ -251,7 +251,7 @@ def room(cmd,q,u,log):
     if cmd==26: g['session']=q.get('XSES',b''); g['nonce']=q.get('XNNC',b''); return {},everyone(g,115,{'GID':G,'XNNC':g['nonce'],'XSES':g['session']})
     if cmd==3:
         g['state']=q['GSTA']
-        if g['state']==stats.IN_GAME: stats.begins(G,list(g['players']),bool(g['set']&stats.RANKED) and g['attr'].get('OSDK_gameMode')!='16') # 16: a league's match
+        if g['state']==stats.IN_GAME: x=g['attr'].get('OSDK_gameMode'); stats.begins(G,list(g['players']),bool(g['set']&stats.RANKED) and x not in ('16','17'),x=='17') # 16: a league's match, 17: a season game of two Ultimate Teams
         return {},everyone(g,100,{'GID':G,'GSTA':g['state']})
     if cmd==4: g['set']=q.get('GSET',0); return {},everyone(g,110,{'ATTR':g['set'],'GID':G})
     if cmd==7: g['attr'].update(q.get('ATTR',{})); return {},everyone(g,80,{'ATTR':M(STR,STR,q.get('ATTR',{})),'GID':G})

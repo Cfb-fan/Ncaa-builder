@@ -320,6 +320,7 @@ mods/season_badge.py
 mods/stadium_light.py
 mods/stfs.py
 mods/tdb.py
+mods/ultimate_cards.py
 mods/umass_uconn.py
 mods/update_2026.py
 mods/xpr2.py
@@ -331,10 +332,12 @@ online/locker.py
 online/replies.py
 online/rooms.py
 online/router.py
+online/seasons.py
 online/server.py
 online/stats.py
 online/store.py
 online/tdf.py
+online/ultimate.py
 recomp/EASwitchScan.cpp
 recomp/NCAA14.toml
 recomp/extra_entries.txt

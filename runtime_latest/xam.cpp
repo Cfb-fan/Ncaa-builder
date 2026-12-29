@@ -1848,12 +1848,13 @@ extern "C" PPC_FUNC(__imp__sub_83012488);
 PPC_FUNC(sub_83012488)
 {
     const uint32_t count = ctx.r5.u32, bytes = ctx.r7.u32, out = ctx.r8.u32, ov = ctx.r9.u32;
-    if (!netreal::On() || !out || !ov || count > 10 || bytes < 6 + count * 4) { __imp__sub_83012488(ctx, base); return; }
+    if (!netreal::On() || !out || count > 10 || bytes < 6 + count * 4) { __imp__sub_83012488(ctx, base); return; }
     uint8_t* p = base + out;
     const uint32_t codes = out + 6;
     p[0] = uint8_t(count >> 8); p[1] = uint8_t(count);
     for (int i = 0; i < 4; i++) p[2 + i] = uint8_t(codes >> (24 - 8 * i));
     memset(p + 6, 0, count * 4);
+    if (!ov) { ctx.r3.u64 = 0; return; } // the team name in Ultimate Team is checked without waiting
     CompleteOverlapped(ov, 0, 0, 6 + count * 4); // a size of 0 counts as an outage
     ctx.r3.u64 = X_ERROR_IO_PENDING;
 }
