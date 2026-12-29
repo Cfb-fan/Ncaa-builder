@@ -10,6 +10,7 @@
 #include "tunnel.h"
 #include "bracket.h"
 #include "controls.h"
+#include "firstperson.h"
 #include "fcs_season.h"
 #include "render.h"
 
@@ -1194,6 +1195,13 @@ static bool ReadPad(uint32_t index, uint32_t& packet, HostPad& pad)
     if (netreal::On() && Invited(pad.buttons & 0x20)) pad.buttons &= ~0x20; // BACK answers the invite
     if (bracket::Visible()) { const uint16_t b = pad.buttons & 0x2000; pad = {}; pad.buttons = b; }
     HoldA(index, packet, pad);
+    // First person: up on the stick is where the player looks. The view turns while the stick rests in one place, so the packet counts on by itself
+    static uint32_t turned[4]; static int16_t lastX[4], lastY[4];
+    if (index < 4)
+    {
+        if (firstperson::Steer(pad.buttons, pad.lx, pad.ly) && (pad.lx != lastX[index] || pad.ly != lastY[index])) { lastX[index] = pad.lx; lastY[index] = pad.ly; turned[index]++; }
+        packet += turned[index];
+    }
     return true;
 }
 

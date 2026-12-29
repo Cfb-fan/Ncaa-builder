@@ -29,10 +29,10 @@ namespace
 
     std::wstring g_dir;          // folder of this exe (bin\)
     std::vector<Mod> g_mods;
-    HWND g_list, g_play, g_status, g_fps, g_fast, g_res, g_aa, g_borderless, g_online, g_code, g_school;
+    HWND g_list, g_play, g_status, g_fps, g_fast, g_res, g_aa, g_first, g_borderless, g_online, g_code, g_school;
     HFONT g_font, g_title;
 
-    enum { ID_LIST = 100, ID_PLAY, ID_QUIT, ID_LOG, ID_FPS, ID_FAST, ID_RES, ID_AA, ID_BORDERLESS, ID_ONLINE, ID_CODE, ID_HOST, ID_SCHOOL, ID_HOWTO, ID_GET, ID_BUILDER, ID_CONTROLS };
+    enum { ID_LIST = 100, ID_PLAY, ID_QUIT, ID_LOG, ID_FPS, ID_FAST, ID_RES, ID_AA, ID_BORDERLESS, ID_ONLINE, ID_CODE, ID_HOST, ID_SCHOOL, ID_HOWTO, ID_GET, ID_BUILDER, ID_CONTROLS, ID_FIRST };
 
     // without any mods the list is one line high, and below it stands how to get some
     bool NoMods() { return g_mods.size() < 2; }
@@ -269,17 +269,21 @@ namespace
         bool borderless = SendMessageW(g_borderless, BM_GETCHECK, 0, 0) == BST_CHECKED;
         WritePrivateProfileStringW(L"launcher", L"borderless", borderless ? L"1" : L"0", Ini().c_str());
 
+        bool first = SendMessageW(g_first, BM_GETCHECK, 0, 0) == BST_CHECKED;
+        WritePrivateProfileStringW(L"launcher", L"firstperson", first ? L"1" : L"0", Ini().c_str());
+
         int school = int(SendMessageW(g_school, CB_GETCURSEL, 0, 0));
         school = school > 0 && school < int(g_schools.size()) ? g_schools[school].first : 0;
         if (g_schools.size() > 1) WritePrivateProfileStringW(L"launcher", L"fcs", std::to_wstring(school).c_str(), Ini().c_str());  // (a mod without them: keep the choice)
 
-        // the child inherits our environment: set or clear NCAA_MODS, NCAA_FCS, NCAA_FPS, NCAA_HZ, NCAA_SCALE, NCAA_AA, NCAA_BORDERLESS and NCAA_ONLINE for it
+        // the child inherits our environment: set or clear NCAA_MODS, NCAA_FCS, NCAA_FPS, NCAA_HZ, NCAA_SCALE, NCAA_AA, NCAA_FIRSTPERSON, NCAA_BORDERLESS and NCAA_ONLINE for it
         SetEnvironmentVariableW(L"NCAA_MODS", m.folder.empty() ? nullptr : m.folder.c_str());
         SetEnvironmentVariableW(L"NCAA_FCS", school ? std::to_wstring(school).c_str() : nullptr);
         SetEnvironmentVariableW(L"NCAA_FPS", fps ? L"1" : nullptr);
         SetEnvironmentVariableW(L"NCAA_HZ", kRates[rate].hz);
         SetEnvironmentVariableW(L"NCAA_SCALE", kRes[res].scale);
         SetEnvironmentVariableW(L"NCAA_AA", aa ? L"1" : L"0");
+        SetEnvironmentVariableW(L"NCAA_FIRSTPERSON", first ? L"1" : nullptr);
         SetEnvironmentVariableW(L"NCAA_BORDERLESS", borderless ? L"1" : nullptr);
         SetEnvironmentVariableW(L"NCAA_ONLINE", online ? L"1" : nullptr);   // the game takes the server and player from the join code
 
@@ -315,21 +319,22 @@ namespace
         int w = r.right, h = r.bottom, pad = S(16), bh = S(34), bw = S(110);
         MoveWindow(GetDlgItem(wnd, 1), pad, pad, w - 2 * pad, S(30), TRUE);
         MoveWindow(GetDlgItem(wnd, 2), pad, pad + S(32), w - 2 * pad, S(20), TRUE);
-        const int space = h - pad * 4 - bh - S(60) - S(234), line = NoMods() ? S(33) : space;
+        const int space = h - pad * 4 - bh - S(60) - S(258), line = NoMods() ? S(33) : space;
         MoveWindow(g_list, pad, pad + S(60), w - 2 * pad, line, TRUE);
         MoveWindow(GetDlgItem(wnd, ID_HOWTO), pad, pad + S(60) + line + S(10), w - 2 * pad, std::max(0, space - line - S(46)), TRUE);
         MoveWindow(GetDlgItem(wnd, ID_GET), pad, pad + S(60) + space - S(29), S(170), S(29), TRUE);
         MoveWindow(GetDlgItem(wnd, ID_BUILDER), pad + S(178), pad + S(60) + space - S(29), S(170), S(29), TRUE);
-        MoveWindow(GetDlgItem(wnd, 5), pad, h - pad * 2 - bh - S(229), S(156), S(24), TRUE);
-        MoveWindow(g_school, pad + S(156), h - pad * 2 - bh - S(234), S(210), S(330), TRUE);
-        MoveWindow(GetDlgItem(wnd, 3), pad, h - pad * 2 - bh - S(195), S(90), S(24), TRUE);
-        MoveWindow(g_res, pad + S(90), h - pad * 2 - bh - S(200), S(130), S(200), TRUE);   // (the height includes the open list)
-        MoveWindow(GetDlgItem(wnd, ID_CONTROLS), w - pad - S(130), h - pad * 2 - bh - S(201), S(130), S(29), TRUE);
+        MoveWindow(GetDlgItem(wnd, 5), pad, h - pad * 2 - bh - S(253), S(156), S(24), TRUE);
+        MoveWindow(g_school, pad + S(156), h - pad * 2 - bh - S(258), S(210), S(330), TRUE);
+        MoveWindow(GetDlgItem(wnd, 3), pad, h - pad * 2 - bh - S(219), S(90), S(24), TRUE);
+        MoveWindow(g_res, pad + S(90), h - pad * 2 - bh - S(224), S(130), S(200), TRUE);   // (the height includes the open list)
+        MoveWindow(GetDlgItem(wnd, ID_CONTROLS), w - pad - S(130), h - pad * 2 - bh - S(225), S(130), S(29), TRUE);
+        MoveWindow(g_first, pad, h - pad * 2 - bh - S(156), w - 2 * pad, S(24), TRUE);
         MoveWindow(g_borderless, pad, h - pad * 2 - bh - S(132), w - 2 * pad, S(24), TRUE);
         MoveWindow(g_aa, pad, h - pad * 2 - bh - S(108), w - 2 * pad, S(24), TRUE);
         MoveWindow(g_fps, pad, h - pad * 2 - bh - S(84), w - 2 * pad, S(24), TRUE);
-        MoveWindow(GetDlgItem(wnd, 6), pad, h - pad * 2 - bh - S(161), S(90), S(24), TRUE);
-        MoveWindow(g_fast, pad + S(90), h - pad * 2 - bh - S(166), S(240), S(200), TRUE);
+        MoveWindow(GetDlgItem(wnd, 6), pad, h - pad * 2 - bh - S(185), S(90), S(24), TRUE);
+        MoveWindow(g_fast, pad + S(90), h - pad * 2 - bh - S(190), S(240), S(200), TRUE);
         MoveWindow(g_online, pad, h - pad * 2 - bh - S(60), w - 2 * pad - S(138), S(24), TRUE);
         MoveWindow(GetDlgItem(wnd, ID_HOST), w - pad - S(130), h - pad * 2 - bh - S(65), S(130), S(29), TRUE);
         MoveWindow(GetDlgItem(wnd, 4), pad + S(18), h - pad * 2 - bh - S(29), S(72), S(22), TRUE);
@@ -370,6 +375,8 @@ namespace
                                      0, 0, 0, 0, wnd, HMENU(ID_LIST), hi, nullptr);
             g_play = CreateWindowW(L"BUTTON", L"Play", WS_CHILD | WS_VISIBLE | WS_TABSTOP | BS_DEFPUSHBUTTON, 0, 0, 0, 0, wnd, HMENU(ID_PLAY), hi, nullptr);
             CreateWindowW(L"BUTTON", L"Quit", WS_CHILD | WS_VISIBLE | WS_TABSTOP, 0, 0, 0, 0, wnd, HMENU(ID_QUIT), hi, nullptr);
+            g_first = CreateWindowW(L"BUTTON", L"First person: see through your player's eyes (F7 in game)", WS_CHILD | WS_VISIBLE | WS_TABSTOP | BS_AUTOCHECKBOX, 0, 0, 0, 0, wnd, HMENU(ID_FIRST), hi, nullptr);
+            if (GetPrivateProfileIntW(L"launcher", L"firstperson", 0, Ini().c_str())) SendMessageW(g_first, BM_SETCHECK, BST_CHECKED, 0);
             g_borderless = CreateWindowW(L"BUTTON", L"Borderless full screen (Alt+Enter in game switches)", WS_CHILD | WS_VISIBLE | WS_TABSTOP | BS_AUTOCHECKBOX, 0, 0, 0, 0, wnd, HMENU(ID_BORDERLESS), hi, nullptr);
             if (GetPrivateProfileIntW(L"launcher", L"borderless", 0, Ini().c_str())) SendMessageW(g_borderless, BM_SETCHECK, BST_CHECKED, 0);
             g_aa = CreateWindowW(L"BUTTON", L"Anti-aliasing: smooth edges (F8 in game turns it on or off)", WS_CHILD | WS_VISIBLE | WS_TABSTOP | BS_AUTOCHECKBOX, 0, 0, 0, 0, wnd, HMENU(ID_AA), hi, nullptr);
@@ -494,7 +501,7 @@ namespace
         case WM_GETMINMAXINFO:
         {
             UINT dpi = GetDpiForWindow(wnd);
-            ((MINMAXINFO*)lp)->ptMinTrackSize = { MulDiv(414, int(dpi), 96), MulDiv(NoMods() ? 640 : 560, int(dpi), 96) };
+            ((MINMAXINFO*)lp)->ptMinTrackSize = { MulDiv(414, int(dpi), 96), MulDiv(NoMods() ? 664 : 584, int(dpi), 96) };
             return 0;
         }
         case WM_CTLCOLORSTATIC:
@@ -522,7 +529,7 @@ int WINAPI wWinMain(HINSTANCE hi, HINSTANCE, PWSTR, int show)
     RegisterClassW(&wc);
     UINT dpi = GetDpiForSystem();
     HWND wnd = CreateWindowW(wc.lpszClassName, L"NCAA 14 Launcher", WS_OVERLAPPEDWINDOW, CW_USEDEFAULT, CW_USEDEFAULT,
-                             MulDiv(460, int(dpi), 96), MulDiv(640, int(dpi), 96), nullptr, nullptr, hi, nullptr);
+                             MulDiv(460, int(dpi), 96), MulDiv(664, int(dpi), 96), nullptr, nullptr, hi, nullptr);
     ShowWindow(wnd, show);
     MSG m;
     while (GetMessageW(&m, nullptr, 0, 0))

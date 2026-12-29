@@ -4,6 +4,7 @@
 // Personal project; not for redistribution. (Diagnostic hooks used during bring-up are kept in hooks_debug_backup.cpp.)
 #include "host.h"
 #include "controls.h"
+#include "firstperson.h"
 #include "fcs_season.h"
 #include "netreal.h"
 #include "query.h"
@@ -571,6 +572,7 @@ static void Field(uint32_t state, bool paused)
     if (l) fprintf(stderr, "[match] state %u%s\n", state, paused ? ", paused" : "");
     g_matchState = state;
     controls::OnField(!paused && (state == 1 || state == 3 || state == 4));
+    firstperson::Match(state, paused);
 }
 static void FieldCall(const char* script)
 {

@@ -80,8 +80,8 @@ namespace
         if (scan && GetKeyNameTextW(LONG(scan << 16), t, 64) > 0) return t;
         return L"Key " + std::to_wstring(vk);
     }
-    // Windows keeps these for itself, or the game does (F8 to F12, Alt+Enter)
-    bool KeyAllowed(int vk) { return vk > 7 && vk < 256 && vk != VK_MENU && vk != VK_LWIN && vk != VK_RWIN && vk != VK_APPS && !(vk >= VK_F8 && vk <= VK_F12) && vk != VK_CAPITAL && vk != VK_NUMLOCK && vk != VK_SNAPSHOT; }
+    // Windows keeps these for itself, or the game does (F7 to F12, Alt+Enter)
+    bool KeyAllowed(int vk) { return vk > 7 && vk < 256 && vk != VK_MENU && vk != VK_LWIN && vk != VK_RWIN && vk != VK_APPS && !(vk >= VK_F7 && vk <= VK_F12) && vk != VK_CAPITAL && vk != VK_NUMLOCK && vk != VK_SNAPSHOT; }
 
     // every connected controller counts, so the player can take any of them
     uint32_t PadDown()

@@ -357,6 +357,8 @@ runtime_latest/controls.h
 runtime_latest/fcs_menu.cpp
 runtime_latest/fcs_season.cpp
 runtime_latest/fcs_season.h
+runtime_latest/firstperson.cpp
+runtime_latest/firstperson.h
 runtime_latest/fs.cpp
 runtime_latest/gpu.cpp
 runtime_latest/hooks.cpp

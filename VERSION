@@ -1,5 +1,5 @@
-2026.12.29.1
-Your own controls: "Controls..." in the launcher shows every button of the game with your controller button and your key beside it. Click a box and press what you want to use.
-If it already does something else, the two trade places. Right-click empties a box, "Usual controls" brings everything back.
-Your controller buttons count on the field. Menus, play call and the pause menu keep the usual ones, unless you tick the box at the bottom. Keys count everywhere.
-You can change them while the game runs.
+2026.12.29.2
+First person: see the play through the eyes of the player you control. Tick "First person" in the launcher, or press F7 in the game to switch it on and off.
+The passer looks downfield, a runner where he runs, and when you switch players the view moves over to the new one. Up on the left stick is where you look.
+Play calls, close-ups and replays look as usual. In online matches, and with two people on one PC, the usual camera stays.
+F7 can no longer be picked as a key in the "Controls..." window.

@@ -76,6 +76,12 @@ The intro is `game\ncaa14_data\intro.vp6`. Delete it to have the game's own back
 key, you want to use. Your controller buttons count on the field; the menus, the play call and the pause menu keep the usual ones, because their
 pictures of buttons mean those (a box at the bottom changes that). Keys count everywhere. It also works while the game runs.
 
+## First person
+
+Tick **First person** in the launcher, or press **F7** in the game, and plays are seen through the eyes of the player you control: the passer looks
+downfield, a runner where he runs, and when you switch players the view glides over to the new one. Up on the left stick is then where you look.
+Play calls, close-ups and replays look as usual. It is for one player at the controls: with two on one PC, and in online matches, the usual camera stays.
+
 ## Playing online
 
 One person hosts; everybody plays with their own game, made from their own disc, in the same version and

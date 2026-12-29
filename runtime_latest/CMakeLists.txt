@@ -57,7 +57,7 @@ target_include_directories(ncaa14_ppc PUBLIC "${PPC_DIR}" "${THIRDPARTY_ROOT}/si
 target_compile_options(ncaa14_ppc PRIVATE ${PPC_FLAGS})
 
 # The host runtime
-add_executable(ncaa14 main.cpp kernel.cpp threads.cpp fs.cpp net.cpp netreal.cpp rosters.cpp tunnel.cpp xam.cpp controls.cpp misc.cpp gpu.cpp xenos.cpp xenos_shader.cpp render.cpp audio.cpp hooks.cpp conferences.cpp playoff.cpp bracket.cpp fcs_season.cpp fcs_menu.cpp more_teams.cpp imports_stubs.cpp imports_table.cpp thunk_overrides.cpp ordinals.cpp)
+add_executable(ncaa14 main.cpp kernel.cpp threads.cpp fs.cpp net.cpp netreal.cpp rosters.cpp tunnel.cpp xam.cpp controls.cpp misc.cpp gpu.cpp xenos.cpp xenos_shader.cpp render.cpp audio.cpp hooks.cpp firstperson.cpp conferences.cpp playoff.cpp bracket.cpp fcs_season.cpp fcs_menu.cpp more_teams.cpp imports_stubs.cpp imports_table.cpp thunk_overrides.cpp ordinals.cpp)
 target_link_libraries(ncaa14 PRIVATE ncaa14_ppc XenonUtils fmt::fmt)
 target_include_directories(ncaa14 PRIVATE "${THIRDPARTY_ROOT}" "${XENONRECOMP_DIR}/XenonUtils")
 target_compile_options(ncaa14 PRIVATE ${HOST_FLAGS})
