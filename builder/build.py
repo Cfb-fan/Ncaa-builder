@@ -450,7 +450,7 @@ class Build:
     # 6. the launcher, and this builder for the next time
     def windows(self):
         L, B = os.path.join(SOURCE, 'launcher'), HERE
-        self.launcher = os.path.join(self.work, 'obj', 'launcher', key(self.tools_key, L + '\\launcher.cpp', L + '\\host.h') + '.exe')
+        self.launcher = os.path.join(self.work, 'obj', 'launcher', key(self.tools_key, L + '\\launcher.cpp', L + '\\host.h', L + '\\controls.h', os.path.join(SOURCE, 'runtime_latest', 'controls.h')) + '.exe')
         if not os.path.exists(self.launcher):
             remove(os.path.dirname(self.launcher))
             os.makedirs(os.path.dirname(self.launcher))

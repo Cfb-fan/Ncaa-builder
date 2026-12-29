@@ -3,6 +3,7 @@
 // NCAA 14 recompiled runtime: fixes applied to specific game functions (strong overrides of the weak sub_X aliases).
 // Personal project; not for redistribution. (Diagnostic hooks used during bring-up are kept in hooks_debug_backup.cpp.)
 #include "host.h"
+#include "controls.h"
 #include "fcs_season.h"
 #include "netreal.h"
 #include "query.h"
@@ -561,6 +562,27 @@ PPC_FUNC(sub_8291D918)
         fprintf(stderr, "[teams] %d FBS teams, room for %d\n", teams, cap);
     g_maxTeams = cap;
 }
+// On the field, or in a menu? A match tells its screens what state it is in: 1 before the snap, 2 the coin toss, 3 the play, 4 after it,
+// 5 the play call. The pause menu and the Skills Trainer's boxes come on top of any of them.
+static uint32_t g_matchState = 0;
+static void Field(uint32_t state, bool paused)
+{
+    static const bool l = getenv("NCAA_UILOG") != nullptr;
+    if (l) fprintf(stderr, "[match] state %u%s\n", state, paused ? ", paused" : "");
+    g_matchState = state;
+    controls::OnField(!paused && (state == 1 || state == 3 || state == 4));
+}
+static void FieldCall(const char* script)
+{
+    if (!strcmp(script, "GameResumeGame") || !strcmp(script, "StopTutorialVideo") || !strcmp(script, "ClosePreDrillTip")) Field(g_matchState, false);
+    else if (!strcmp(script, "InitTutorialVideo") || !strcmp(script, "GetTutorialInfo")) Field(g_matchState, true);       // the Skills Trainer's boxes
+    else if (!strcmp(script, "GameLoadFrontEnd")) Field(0, false);      // the match is over
+}
+extern "C" PPC_FUNC(__imp__sub_825D5538);
+PPC_FUNC(sub_825D5538) { Field(ctx.r4.u32, false); __imp__sub_825D5538(ctx, base); }
+extern "C" PPC_FUNC(__imp__sub_8279BB60);
+PPC_FUNC(sub_8279BB60) { Field(g_matchState, true); __imp__sub_8279BB60(ctx, base); }
+
 // What the menus' scripts ask of the game, with their whole-number arguments (logged with NCAA_UILOG)
 static uint32_t g_scriptCall = 0;
 extern "C" PPC_FUNC(__imp__sub_82A33358);
@@ -570,6 +592,7 @@ PPC_FUNC(sub_82A33358)
     g_scriptCall = ctx.r3.u32;
     if (l) fprintf(stderr, "[script] %s\n", (const char*)host::Ptr(ctx.r3.u32));
     host::ScriptCall(ctx, base, (const char*)host::Ptr(ctx.r3.u32));
+    FieldCall((const char*)host::Ptr(ctx.r3.u32));
     if (netreal::On()) netreal::RosterWork(ctx, base);
     if (netreal::On() && !netreal::Teams) // known from the main menu on: an invite can come before any other online page is opened
     {

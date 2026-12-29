@@ -9,6 +9,7 @@
 #include "netreal.h"
 #include "tunnel.h"
 #include "bracket.h"
+#include "controls.h"
 #include "fcs_season.h"
 #include "render.h"
 
@@ -1029,10 +1030,13 @@ template <typename P> static void ApplyScriptAxes(P& pad, uint32_t sb)
     if (sb & 0x1000000) pad.lt = 255;  if (sb & 0x2000000) pad.rt = 255;
 }
 
+// NCAA_SCRIPTPAD=1: the presses of pad.txt go through the player's own controls, as a real controller's do
+static bool ScriptMapped() { static const bool on = getenv("NCAA_SCRIPTPAD") != nullptr; return on; }
+
 // ---------------------------------------------------------------- controllers (XInput on Windows)
 
+using HostPad = controls::Pad;
 #ifdef _WIN32
-struct HostPad { WORD buttons; BYTE lt, rt; SHORT lx, ly, rx, ry; };
 typedef DWORD(WINAPI* XInputGetStateFn)(DWORD, void*);
 typedef DWORD(WINAPI* XInputSetStateFn)(DWORD, void*);
 static XInputGetStateFn g_xiGet;
@@ -1061,7 +1065,7 @@ static bool ReadPadState(uint32_t index, uint32_t& packet, HostPad& pad)
     if (!quiet && g_xiGet && g_xiGet(index, &st) == 0)
     {
         packet = st.packet;
-        pad = st.pad;
+        pad = controls::Map(index, st.pad, packet);
         // the keyboard also drives controller 1 when a gamepad is connected
         HostPad kb{};
         if (index == 0 && KeyboardPad(kb.buttons, kb.lt, kb.rt, kb.lx, kb.ly, kb.rx, kb.ry) && (kb.buttons || kb.lt || kb.rt || kb.lx || kb.ly || kb.rx || kb.ry))
@@ -1084,7 +1088,7 @@ static bool ReadPadState(uint32_t index, uint32_t& packet, HostPad& pad)
             static uint32_t lastSb = 0xFFFFFFFF;
             if (sb || ScriptActive()) scripting = true;
             else if (scripting && !sb) { scripting = false; lastSb = 0xFFFFFFFF; }
-            if (scripting) { pad = {}; pad.buttons = uint16_t(sb); ApplyScriptAxes(pad, sb); if (sb != lastSb) { lastSb = sb; ++sp; } packet = sp; }
+            if (scripting) { pad = {}; pad.buttons = uint16_t(sb); ApplyScriptAxes(pad, sb); if (sb != lastSb) { lastSb = sb; ++sp; } packet = sp; if (ScriptMapped()) pad = controls::Map(index, pad, packet); }
         }
         static bool reported = false;
         if (!reported) { reported = true; fprintf(stderr, "[input] gamepad %u connected (keyboard also works)\n", index); }
@@ -1094,7 +1098,15 @@ static bool ReadPadState(uint32_t index, uint32_t& packet, HostPad& pad)
     static uint32_t keyboardPacket = 0;
     if (index == 0 && KeyboardPad(pad.buttons, pad.lt, pad.rt, pad.lx, pad.ly, pad.rx, pad.ry))
     {
-        { uint32_t sb = ScriptedButtons(); pad.buttons |= uint16_t(sb); ApplyScriptAxes(pad, sb); }
+        const uint32_t sb = ScriptedButtons();
+        if (ScriptMapped())
+        {
+            HostPad script{}; uint32_t n = 0;
+            script.buttons = uint16_t(sb); ApplyScriptAxes(script, sb);
+            script = controls::Map(index, script, n);
+            if (sb) pad = script;
+        }
+        else { pad.buttons |= uint16_t(sb); ApplyScriptAxes(pad, sb); }
         // like a real controller, the packet number only changes when the state does
         static HostPad last{};
         if (memcmp(&last, &pad, sizeof(pad)) != 0 || !keyboardPacket) { last = pad; ++keyboardPacket; }
@@ -1104,7 +1116,6 @@ static bool ReadPadState(uint32_t index, uint32_t& packet, HostPad& pad)
     return false;
 }
 #else
-struct HostPad { uint16_t buttons; uint8_t lt, rt; int16_t lx, ly, rx, ry; };
 // Headless test builds: NCAA_AUTOPRESS=1 connects a virtual controller 1 that taps START and A every 3 seconds;
 // NCAA_AUTOPRESS="A@20,START@38,RIGHT@45" instead presses each button (A B X Y START BACK UP DOWN LEFT RIGHT LB RB)
 // for 300 ms at the given number of seconds after start.

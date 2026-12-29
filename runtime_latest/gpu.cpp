@@ -7,6 +7,7 @@
 // waits, raises interrupts and counts presented frames. Draw commands are skipped. On Windows a window opens when
 // the game initializes the GPU; it shows the frame count until rendering exists.
 #include "host.h"
+#include "controls.h"
 #include "xenos.h"
 #include "render.h"
 
@@ -243,35 +244,27 @@ static void WindowThread()
     }
 }
 
-// Keyboard as controller 1 when no gamepad is connected (window focused):
-// arrows/WASD = left stick, IJKL = right stick, Enter = A, Backspace = B, X = X, Y = Y, Q/E = bumpers,
-// Z/C = triggers, Tab = Back, Esc = Start, numpad 8/2/4/6 = d-pad. Stays connected while the window exists.
+// Keyboard as controller 1, also beside a gamepad (window focused). Which key is what: controls.h, or the player's own choice in
+// controls.txt. Stays connected while the window exists.
 bool host::KeyboardPad(uint16_t& buttons, uint8_t& lt, uint8_t& rt, int16_t& lx, int16_t& ly, int16_t& rx, int16_t& ry)
 {
     if (!g_window) return false;
-    // stays "connected" while the window exists; reads as idle when another window has focus
-    bool focused = GetForegroundWindow() == g_window;
+    // stays "connected" while the window exists; reads as idle when another window has focus (a test's window never has it)
+    static const bool quiet = getenv("NCAA_QUIET") != nullptr;
+    const bool focused = quiet || GetForegroundWindow() == g_window;
     int64_t nowMs = int64_t(GetTickCount64());
-    auto k = [focused, nowMs](int vk) { return focused && (g_keys[vk].load() || nowMs - g_keyDownAt[vk].load() < 120); };
+    const controls::Layout l = controls::Now();
+    bool on[controls::kCount];
+    auto k = [focused, nowMs](int vk) { return vk > 0 && vk < 256 && focused && (g_keys[vk].load() || nowMs - g_keyDownAt[vk].load() < 120); };
+    for (int i = 0; i < controls::kCount; i++) on[i] = k(l.key[i]);
+    for (int i = 0; i < 4; i++) if (l.Arrow(i)) on[controls::kArrows[i].control] |= k(controls::kArrows[i].key);
     buttons = 0;
-    if (k(VK_NUMPAD8)) buttons |= 0x0001;
-    if (k(VK_NUMPAD2)) buttons |= 0x0002;
-    if (k(VK_NUMPAD4)) buttons |= 0x0004;
-    if (k(VK_NUMPAD6)) buttons |= 0x0008;
-    if (k(VK_ESCAPE)) buttons |= 0x0010;
-    if (k(VK_TAB)) buttons |= 0x0020;
-    if (k('Q')) buttons |= 0x0100;
-    if (k('E')) buttons |= 0x0200;
-    if (k(VK_RETURN)) buttons |= 0x1000;
-    if (k(VK_BACK)) buttons |= 0x2000;
-    if (k('X')) buttons |= 0x4000;
-    if (k('Y')) buttons |= 0x8000;
-    lt = k('Z') ? 255 : 0;
-    rt = k('C') ? 255 : 0;
-    lx = int16_t(((k(VK_RIGHT) || k('D')) ? 32767 : 0) - ((k(VK_LEFT) || k('A')) ? 32767 : 0));
-    ly = int16_t(((k(VK_UP) || k('W')) ? 32767 : 0) - ((k(VK_DOWN) || k('S')) ? 32767 : 0));
-    rx = int16_t((k('L') ? 32767 : 0) - (k('J') ? 32767 : 0));
-    ry = int16_t((k('I') ? 32767 : 0) - (k('K') ? 32767 : 0));
+    for (int i = 0; i < controls::LT; i++) if (on[i]) buttons |= controls::kBits[i];
+    lt = on[controls::LT] ? 255 : 0;
+    rt = on[controls::RT] ? 255 : 0;
+    auto axis = [&](int plus, int minus) { return int16_t((on[plus] ? 32767 : 0) - (on[minus] ? 32767 : 0)); };
+    lx = axis(controls::LSRIGHT, controls::LSLEFT); ly = axis(controls::LSUP, controls::LSDOWN);
+    rx = axis(controls::RSRIGHT, controls::RSLEFT); ry = axis(controls::RSUP, controls::RSDOWN);
     return true;
 }
 

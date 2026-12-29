@@ -70,6 +70,12 @@ Revamped is on another drive. Keep your downloads or delete them afterwards, as 
 
 The intro is `game\ncaa14_data\intro.vp6`. Delete it to have the game's own back; the builder won't put it there again.
 
+## Controls
+
+**Controls...** in the launcher shows every button of the game with yours beside it: click a box and press the button of your controller, or the
+key, you want to use. Your controller buttons count on the field; the menus, the play call and the pause menu keep the usual ones, because their
+pictures of buttons mean those (a box at the bottom changes that). Keys count everywhere. It also works while the game runs.
+
 ## Playing online
 
 One person hosts; everybody plays with their own game, made from their own disc, in the same version and

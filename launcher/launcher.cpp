@@ -32,7 +32,7 @@ namespace
     HWND g_list, g_play, g_status, g_fps, g_fast, g_res, g_aa, g_borderless, g_online, g_code, g_school;
     HFONT g_font, g_title;
 
-    enum { ID_LIST = 100, ID_PLAY, ID_QUIT, ID_LOG, ID_FPS, ID_FAST, ID_RES, ID_AA, ID_BORDERLESS, ID_ONLINE, ID_CODE, ID_HOST, ID_SCHOOL, ID_HOWTO, ID_GET, ID_BUILDER };
+    enum { ID_LIST = 100, ID_PLAY, ID_QUIT, ID_LOG, ID_FPS, ID_FAST, ID_RES, ID_AA, ID_BORDERLESS, ID_ONLINE, ID_CODE, ID_HOST, ID_SCHOOL, ID_HOWTO, ID_GET, ID_BUILDER, ID_CONTROLS };
 
     // without any mods the list is one line high, and below it stands how to get some
     bool NoMods() { return g_mods.size() < 2; }
@@ -208,6 +208,7 @@ namespace
     std::wstring Ini() { return Path(L"launcher.ini"); }
 }
 #include "host.h"
+#include "controls.h"
 namespace
 {
 
@@ -322,7 +323,8 @@ namespace
         MoveWindow(GetDlgItem(wnd, 5), pad, h - pad * 2 - bh - S(229), S(156), S(24), TRUE);
         MoveWindow(g_school, pad + S(156), h - pad * 2 - bh - S(234), S(210), S(330), TRUE);
         MoveWindow(GetDlgItem(wnd, 3), pad, h - pad * 2 - bh - S(195), S(90), S(24), TRUE);
-        MoveWindow(g_res, pad + S(90), h - pad * 2 - bh - S(200), S(240), S(200), TRUE);   // (the height includes the open list)
+        MoveWindow(g_res, pad + S(90), h - pad * 2 - bh - S(200), S(130), S(200), TRUE);   // (the height includes the open list)
+        MoveWindow(GetDlgItem(wnd, ID_CONTROLS), w - pad - S(130), h - pad * 2 - bh - S(201), S(130), S(29), TRUE);
         MoveWindow(g_borderless, pad, h - pad * 2 - bh - S(132), w - 2 * pad, S(24), TRUE);
         MoveWindow(g_aa, pad, h - pad * 2 - bh - S(108), w - 2 * pad, S(24), TRUE);
         MoveWindow(g_fps, pad, h - pad * 2 - bh - S(84), w - 2 * pad, S(24), TRUE);
@@ -396,6 +398,7 @@ namespace
                 }
                 SendMessageW(g_res, CB_SETCURSEL, pick, 0);
             }
+            CreateWindowW(L"BUTTON", L"Controls...", WS_CHILD | WS_VISIBLE | WS_TABSTOP, 0, 0, 0, 0, wnd, HMENU(ID_CONTROLS), hi, nullptr);
             CreateWindowW(L"STATIC", L"Frame rate", WS_CHILD | WS_VISIBLE, 0, 0, 0, 0, wnd, HMENU(6), hi, nullptr);
             g_fast = CreateWindowW(L"COMBOBOX", nullptr, WS_CHILD | WS_VISIBLE | WS_TABSTOP | CBS_DROPDOWNLIST, 0, 0, 0, 0, wnd, HMENU(ID_FAST), hi, nullptr);
             {
@@ -467,6 +470,7 @@ namespace
             }
             else if (LOWORD(wp) == ID_LIST && HIWORD(wp) == LBN_SELCHANGE) FillSchools();
             else if (LOWORD(wp) == ID_HOST) OpenHost(wnd);
+            else if (LOWORD(wp) == ID_CONTROLS) OpenControls(wnd);
             else if (LOWORD(wp) == ID_GET) ShellExecuteW(wnd, L"open", L"https://www.collegefootballrevamped.com/", nullptr, nullptr, SW_SHOWNORMAL);
             else if (LOWORD(wp) == ID_BUILDER)
             {
@@ -523,6 +527,8 @@ int WINAPI wWinMain(HINSTANCE hi, HINSTANCE, PWSTR, int show)
     MSG m;
     while (GetMessageW(&m, nullptr, 0, 0))
     {
+        if (ControlsKey(m)) continue;
+        if (g_controls && IsDialogMessageW(g_controls, &m)) continue;
         if (g_host && IsDialogMessageW(g_host, &m)) continue;
         if (IsDialogMessageW(wnd, &m)) continue;
         TranslateMessage(&m);

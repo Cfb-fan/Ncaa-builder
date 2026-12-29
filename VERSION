@@ -1,7 +1,5 @@
-2026.12.28.5
-XBOX LIVE: two players with the same mod always get a match now. Before, opening Edit Rosters or Auto Re-order once was enough to be told that the other player has other rosters.
-Get the other player's rosters: meet in the same lobby room and hold BACK when the line "has other rosters" appears. It takes a few seconds, and the match then uses them.
-They stay until you close the game. Your own rosters are not changed.
-If the rosters are different and nobody swaps, the match uses the mod's own for both.
-Your own edited rosters come back by themselves after an online match.
-Both players need this version.
+2026.12.29.1
+Your own controls: "Controls..." in the launcher shows every button of the game with your controller button and your key beside it. Click a box and press what you want to use.
+If it already does something else, the two trade places. Right-click empties a box, "Usual controls" brings everything back.
+Your controller buttons count on the field. Menus, play call and the pause menu keep the usual ones, unless you tick the box at the bottom. Keys count everywhere.
+You can change them while the game runs.
