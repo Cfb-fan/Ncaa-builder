@@ -20,6 +20,8 @@ from build_mod import ART, Archive, width  # noqa: E402
 from tdb import Tdb  # noqa: E402
 from xpr2 import to_xpr2  # noqa: E402
 from season_2026 import conferences, fcs_rosters, playoff, season  # noqa: E402
+import custom_teams  # noqa: E402
+import custom_uniforms  # noqa: E402
 import fbs_teams  # noqa: E402
 import delaware  # noqa: E402
 import fcs_dynasty  # noqa: E402
@@ -76,10 +78,12 @@ SCHOOLS = [
     *fcs_schools.SCHOOLS,
     # fcs_real.py: the 70 others
     *fcs_real.SCHOOLS,
+    # made with the team editor
+    *custom_teams.schools(),
 ]
 PACKS = {x.TEAM: x for x in (sam_houston.SCHOOL, kennesaw.SCHOOL, jacksonville.SCHOOL, delaware.SCHOOL, new_mexico_state.SCHOOL, umass_uconn.UCONN, umass_uconn.UMASS,
                              liberty_sacramento.LIBERTY, liberty_sacramento.SACRAMENTO)}      # with uniforms, field and stadium of their own
-FCS_PACKS = {**fcs_schools.PACKS, **fcs_real.PACKS}      # uniforms only
+FCS_PACKS = {**fcs_schools.PACKS, **fcs_real.PACKS, **custom_teams.packs()}      # uniforms only
 SWAPPED = {'North Dakota'}       # Revamped has the white jersey as Home and the green one as Away
 # uniform list and add-on package a school's uniforms are in
 WARDROBE = ('D1AAMW', 'CFBR DLC - FCS Teams')
@@ -180,7 +184,7 @@ def roster(b, static_b):
     def dress(i, school):
         """Names, colours and logo of a team."""
         tid, code, _, name, nick, short, campus, logo, c1, c2, rival, city = school[:12]
-        for f, v in (('TDNA', name), ('TLNA', fcs_real.LONG[name] if name in fcs_real.LONG else name if len(name) <= 17 else 'Jacksonville St.' if tid == 177 else 'E. Tennessee St.' if tid == 193 else re.sub('^(.)[a-z]+ ', r'\1. ', name)), ('TMNA', nick), ('TMNC', nick), ('TSNA', short), ('TMCC', campus),
+        for f, v in (('TDNA', name), ('TLNA', {**fcs_real.LONG, **custom_teams.LONG}[name] if name in fcs_real.LONG or name in custom_teams.LONG else name if len(name) <= 17 else 'Jacksonville St.' if tid == 177 else 'E. Tennessee St.' if tid == 193 else re.sub('^(.)[a-z]+ ', r'\1. ', name)), ('TMNA', nick), ('TMNC', nick), ('TSNA', short), ('TMCC', campus),
                      ('CSAT', code), ('TLGL', logo), ('TLGS', logo), ('TRIV', rival)):
             t.set(i, f, v)
         for f, v in zip(('TBCR', 'TBCG', 'TBCB', 'TB2R', 'TB2G', 'TB2B', 'TFRD', 'TFFG', 'TFFB', 'TFOR', 'TFOG', 'TFOB'),
@@ -221,6 +225,7 @@ def roster(b, static_b):
     db['PLAY'].grow(added * 70 + len(GENERIC) * 14)
     db['DCHT'].grow(added * 80)
     fcs_dynasty.room_roster(db)
+    custom_teams.finish(db)
     print(f'roster: {len(t.rows)} teams, room for {t.max}')
     return db.bytes()
 
@@ -238,6 +243,7 @@ def template_db(b, names):
     fcs_dynasty.room_template(db)
     conferences.template(db, names)
     playoff.template(db)
+    custom_teams.template(db)
     return db.bytes()
 
 
@@ -284,6 +290,7 @@ def static(b, teams):
     campus = {s[0]: (s[6].rpartition(', ')[0], fcs_rosters.STATE[s[6][-2:]]) for s in SCHOOLS if s[0] not in FBS}
     fcs_rosters.static(db, Tdb(teams), campus)
     fcs_dynasty.room_static(db)
+    custom_teams.static(db)
     return db.bytes()
 
 
@@ -467,11 +474,13 @@ def main(folder, out=None, only=None):
         for k in STADIUM_LISTS:
             ig.put(k, pack.stadium_lists(ig.latest(k).decode('latin1')).encode('latin1'), k)
         menus.put(STADIUM_PICTURES, with_file(menus.latest(STADIUM_PICTURES), *pack.menu_picture(menus.latest(STADIUM_PICTURES))), STADIUM_PICTURES)
+    fcs_fields.update(folder)
     fcs_fields.put(ig, key, recode, rebuild)
     for new, old in fcs_dynasty.STADIUMS.items():       # the pictures of the stadiums a school from the launcher's list may have
         menus.put(STADIUM_PICTURES, with_file(menus.latest(STADIUM_PICTURES), *school_pack.menu_copy(menus.latest(STADIUM_PICTURES), new, old)), STADIUM_PICTURES)
-    pictures = {struct.pack('<I', n + k) + LOGO: to_xpr2(d) for n, d in {**fcs_schools.logos(), **fcs_real.logos()}.items() for k in (0, 340)}     # 340: the score bar's
+    pictures = {struct.pack('<I', n + k) + LOGO: to_xpr2(d) for n, d in {**fcs_schools.logos(), **fcs_real.logos(), **custom_teams.logos()}.items() for k in (0, 340)}     # 340: the score bar's
     menus.put(LOGO_LIBRARY, rebuild(menus.latest(LOGO_LIBRARY), lambda e, d: pictures.get(e['key'])), LOGO_LIBRARY)
+    custom_uniforms.put(ig, folder, menus.latest(LOGO_LIBRARY), {**{t.get(i, 'TGID'): t.get(i, 'CSAT') for t in [Tdb(teams)['TEAM']] for i in range(len(t.rows))}} if not only else {s[0]: s[1] for s in SCHOOLS})
     for stadium, k in stadium_light.STADIUMS.items():
         ig.put(k, stadium_light.package(ig.read(k), stadium, rebuild), k)
     assert MENU_PACKAGES not in boot.new

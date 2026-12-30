@@ -59,20 +59,23 @@ def static(db, roster, campus):
         assert len(mine) <= len(team), (tid, len(mine))
         mine = mine + [t.add_copy(mine[0]) for _ in range(len(team) - len(mine))]
         for i, x in zip(mine, team):
-            pos = POS.index(x['pos'])
+            pos, (copied, want, own) = POS.index(x['pos']), season.changes(x)
             ft, inch = x['height'].split('-')
             high, heavy = int(ft) * 12 + int(inch), min(415, max(160, int(x['weight'])))     # (what the game can store)
-            like = min((k for k in pool[pos] if k[3:5] not in used), key=lambda k: 8 * abs(k[0] - x['ovr']) + abs(k[1] - high) + abs(k[2] - heavy) / 6)
+            like = min((k for k in pool[copied] if k[3:5] not in used), key=lambda k: 8 * abs(k[0] - want) + abs(k[1] - high) + abs(k[2] - heavy) / 6)
             used.add(like[3:5])
-            off += abs(like[0] - x['ovr']) > 2
+            off += abs(like[0] - want) > 2
             if like[3]:
                 t.rows[i][:] = like[5]
             else:
                 for f in both:
                     t.set(i, f, p.get(like[4], f))
-            x['ovr'] = like[0]
+            if copied != pos or want != x['ovr'] or own.keys() - {'PGHE', 'PHAN'}:
+                own['POVR'] = x['ovr']
+            else:
+                x['ovr'] = like[0]
             for f, v in dict(PGID=x['id'], POID=x['id'], TGID=tid, PFNA=x['first'], PLNA=x['last'], PJEN=int(x['no']), PHGT=high, PWGT=heavy - 160, PYEA=YEARS[x['class']],
-                             PRSD=int(x['rs']), PPOS=pos, RCHD=season.town(cities, x['town'], x['state'], campus[tid], log)).items():
+                             PRSD=int(x['rs']), PPOS=pos, RCHD=season.town(cities, x['town'], x['state'], campus[tid], log), **own).items():
                 t.set(i, f, v)
         chart = lists(team)
         for i in slots[tid]:

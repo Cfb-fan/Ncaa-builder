@@ -19,6 +19,7 @@ import struct
 import sys
 import zlib
 
+import custom_teams
 import fcs_fields
 import tdb
 from build_mod import Archive
@@ -62,13 +63,13 @@ def room_template(db):
 
 
 def room_schedule(db):
-    db['SKNW'].grow(13 + 12 * LATER)
+    db['SKNW'].grow(13 + (13 if custom_teams.NEW else 12) * LATER)      # (a new school's games are a 13th for some)
 
 
 # --- one school ---------------------------------------------------------------------------------------------------------
 def facts():
     with open(os.path.join(HERE, 'season_2026', 'fcs_facts.json'), encoding='utf-8') as f:
-        return {int(k): v for k, v in json.load(f).items()}
+        return custom_teams.facts({int(k): v for k, v in json.load(f).items()})
 
 
 def put(t, key, tid, rows):
@@ -115,7 +116,7 @@ def _coaches(db, tid, fact, short, titles=('Coach', 'OC', 'DC')):
 
 def _stadium(db, tid, fact, name):
     s = db['STAD']
-    sgid = 237 if fact['name'] in DOMES else 236
+    sgid = 237 if (fact.get('was') or fact['name']) in DOMES else 236
     code = fcs_fields.schools()[tid][1]
     r = s.find('SGID', STADIUMS[sgid])[0]
     i = s.add_copy(r)

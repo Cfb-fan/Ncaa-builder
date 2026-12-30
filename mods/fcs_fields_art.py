@@ -11,6 +11,7 @@ import struct
 import sys
 import tempfile
 
+import custom_teams
 import fcs_real
 import fcs_schools
 import fcs_schools_art
@@ -68,6 +69,7 @@ def main(folder, only=None):
     rebuild(Source(folder, 'qkl_interface.ast').read(LOGO_LIBRARY), logo)
     logos.update(fcs_schools.logos())
     logos.update(fcs_real.logos())
+    logos.update(custom_teams.logos())
     jobs = [(row, logos[row[7]]) for tid, row in schools().items() if not only or tid in only]
     with concurrent.futures.ProcessPoolExecutor(fcs_schools_art.WORKERS, initializer=_start, initargs=(grass,)) as pool:
         done = list(pool.map(_paint, jobs))

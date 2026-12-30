@@ -93,6 +93,12 @@ with the same mod selected in the launcher.
   opens one, **Join Match** finds it, and **Lobby** has rooms with a chat. While you wait for an opponent in an unranked match, RT invites
   everybody who is online; they hold BACK to join. Ranked matches count for the **Leaderboards**, and leaving one early is a loss.
 
+## Team editor
+
+**Team editor...** in the launcher opens a window where you can change players and ratings, move and rename schools, make a school or an FCS conference of your
+own, and design helmets, jerseys and pants on a 3D player. It doesn't change your game: **Export file** saves your changes as one `.ncaaedit` file, which
+you send to whoever builds the game. Your work is kept in `Documents\NCAA 14 Team Editor`.
+
 ## Ultimate Team
 
 EA's servers for Ultimate Team are gone; the league server takes their place. Start it with **Host a league...** (or join somebody's league), turn on

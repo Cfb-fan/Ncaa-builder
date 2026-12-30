@@ -6,6 +6,8 @@ its returners go in RETURNERS or in "# KR:" and "# PR:" lines of the .csv.
 Every player starts as a copy of one in the database with the same position and overall rating and about the same size, so
 the single ratings fit the overall; names, numbers, sizes, classes and home towns are the real ones. Faces come with the
 copy, except for players who were already on the team: they keep theirs.
+Players changed in the team editor have a last column, set: "from=WR:74 PSPD=97 PGHE=36" is a copy of a receiver rated 74 with these fields changed;
+ovr is then what he is rated with them.
 """
 import csv
 import os
@@ -143,6 +145,13 @@ def town(cities, name, state, campus, log):
     return min(c for (_, s), c in cities.items() if s == st)
 
 
+def changes(x):
+    """The column set of a row -> position and rating of the player he is a copy of, fields to set. pos and ovr are his own without it."""
+    out = dict(w.split('=') for w in (x.get('set') or '').split())
+    pos, ovr = out.pop('from', f"{x['pos']}:{x['ovr']}").split(':')
+    return POS.index(pos), int(ovr), {k: int(v) for k, v in out.items()}
+
+
 def solve(a, b):
     """Least squares by normal equations (slightly damped)."""
     n = len(a[0])
@@ -191,14 +200,15 @@ def apply(db, static_db):
         with open(os.path.join(HERE, file), encoding='utf-8') as f:
             text = f.read().splitlines()
         players = list(csv.DictReader(x for x in text if x[0] != '#'))
-        returners = RETURNERS.get(team) or [[n.strip() for x in text if x.startswith(f'# {q}:') for n in x[5:].split(',')] for q in ('KR', 'PR')]
+        returners = [[n.strip() for x in text if x.startswith(f'# {q}:') for n in x[5:].split(',')] for q in ('KR', 'PR')]
+        returners = [own or old for own, old in zip(returners, RETURNERS.get(team, ([], [])))]
         mine = p.find('TGID', tid)
         assert len(players) == len(mine), f'{team}: {len(players)} players, the game has {len(mine)}'
         ids = sorted((p.get(i, 'PGID'), i) for i in mine)
         faces = {(p.get(i, 'PFNA'), p.get(i, 'PLNA').split('-')[0]): {f: p.get(i, f) for f in FACE} for i in mine}
         numbers, used, new, kept = set(), set(), {}, 0
         for (pid, i), x in zip(ids, players):
-            pos, want = POS.index(x['pos']), int(x['ovr'])
+            pos, (copied, want, own) = POS.index(x['pos']), changes(x)
             ft, inch = x['height'].split('-')
             high, heavy = int(ft) * 12 + int(inch), max(160, int(x['weight']))      # 160: the lightest the game can store
             side = (pos > 9) + (pos > 18)       # a kicker may share a number, as on the game's own teams
@@ -206,8 +216,8 @@ def apply(db, static_db):
             numbers.add((x['no'], side))
             fast = x.get('speed') or '0'
             speed = 0 if fast[0] == '=' else int(fast)      # =97: only the speed is changed, he is copied from the same player as without it
-            like = min((k for k in pool[pos] if k[4] not in used), key=lambda k: 8 * abs(k[0] - want) + abs(k[1] - high) + abs(k[2] - heavy) / 6 + (abs(k[3] - speed) if speed else 0))
-            assert abs(like[0] - want) <= 4, x
+            like = min((k for k in pool[copied] if k[4] not in used), key=lambda k: 8 * abs(k[0] - want) + abs(k[1] - high) + abs(k[2] - heavy) / 6 + (abs(k[3] - speed) if speed else 0))
+            assert abs(like[0] - want) <= 4 or x.get('set'), x
             if abs(like[0] - want) > 1:         # nobody in the game is rated like that at this position
                 print(f"  {x['first']} {x['last']} ({team} {x['pos']}): rated {like[0]} instead of {want}")
             used.add(like[4])
@@ -217,8 +227,10 @@ def apply(db, static_db):
             face = faces.get((x['first'], x['last'].split('-')[0]), {})
             kept += bool(face)
             for f, v in dict(face, PGID=pid, POID=pid, TGID=tid, PFNA=x['first'], PLNA=x['last'], PJEN=int(x['no']), PHGT=high, PWGT=heavy - 160,
-                             PYEA=YEARS[x['class']], PRSD=int(x['rs']), PPOS=pos, RCHD=town(cities, x['town'], x['state'], CAMPUS[team], log)).items():
+                             PYEA=YEARS[x['class']], PRSD=int(x['rs']), PPOS=pos, RCHD=town(cities, x['town'], x['state'], CAMPUS[team], log), **own).items():
                 p.set(i, f, v)
+            if x.get('set') and (copied != pos or want != int(x['ovr']) or len(own.keys() - {'PGHE', 'PHAN'})):
+                p.set(i, 'POVR', int(x['ovr']))
             new.setdefault(x['pos'], []).append((pid, p.get(i, 'POVR'), x['last'], x['first'] + ' ' + x['last']))
         every = [y for v in new.values() for y in v]
         by_name = {}
@@ -232,7 +244,9 @@ def apply(db, static_db):
                 names += [y[0] for y in new.get(b, []) if y[0] not in names]
             lists.append(names[:n])
         line = sorted((y for q in 'LT LG C RG RT'.split() for y in new[q]), key=lambda y: -y[1])
-        kr, pr = ([by_name[n] for n in q] for q in returners)
+        quick = [y[0] for q in ('WR', 'CB', 'HB') for y in new.get(q, [])[2:5]] + [y[0] for q in ('WR', 'CB', 'HB') for y in new.get(q, [])[:2]]
+        kr, pr = ([by_name[n] for n in q if n in by_name] for q in returners)
+        kr, pr = (list(dict.fromkeys(q + (quick if len(q) < 5 else [])))[:5] for q in (kr, pr))          # (a returner may have left in the team editor)
         kickoff = [y[0] for y in new['K']][::-1] + [y[0] for y in new['P']]
         lists += [kr, pr, kickoff[:3], [new['C'][0][0]] + [y[0] for y in line if y[0] != new['C'][0][0]][:2]]
         slots = d.find('TGID', tid)

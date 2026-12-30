@@ -8,6 +8,8 @@ import collections
 import os
 import random
 
+import custom_teams
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 STYLE = 'NoDivsAllConfOppsPlayedStyle'
 SEASONS = 8                     # later seasons in the tables; after them they start again
@@ -30,6 +32,10 @@ LEAGUES = {
          'Arkansas State, Louisiana, Louisiana Tech, South Alabama, Southern Miss, Troy, ULM'),
 }
 SUN_BELT = 13
+REAL = {n.strip(): c for c, v in LEAGUES.items() for n in v[3].split(',')}         # school -> its conference of 2026
+LEAGUES, CHANGED = custom_teams.leagues(LEAGUES, IND)           # as the team editor left them
+if SUN_BELT in CHANGED and len(LEAGUES[SUN_BELT][3].split(',')) != 14:
+    SUN_BELT = None             # no two halves of seven: one table, as the others
 # games of every season: week, teams (no week: any)
 RIVALS = '''13 Alabama - Auburn; 13 Ole Miss - Mississippi State; 13 Texas - Texas A&M; 13 Missouri - Oklahoma; 13 Arkansas - LSU; 13 Tennessee - Vanderbilt; 9 Florida - Georgia;
 7 Alabama - Tennessee; 6 Oklahoma - Texas; Auburn - Georgia; LSU - Ole Miss; Florida - Kentucky; Kentucky - Tennessee; Georgia - South Carolina; Alabama - Mississippi State; Arkansas - Texas;
@@ -71,7 +77,7 @@ def division(c, teams, team):
 
 
 def names_of(t):
-    return {t.get(i, 'TDNA'): t.get(i, 'TGID') for i in range(len(t.rows))}
+    return {custom_teams.WAS.get(t.get(i, 'TGID'), t.get(i, 'TDNA')): t.get(i, 'TGID') for i in range(len(t.rows))}
 
 
 def realign(db):
@@ -97,10 +103,10 @@ def _names(db):
     for i in range(len(d.rows)):
         c = d.get(i, 'CGID')
         if c in LEAGUES and c != IND:
-            conf = d.get(i, 'DNAM').split(' (')[0]
+            conf = custom_teams.division_name(c, d.get(i, 'DNAM').split(' (')[0])
             second = d.get(i, 'DGID') % 2
             short = ('East', 'West')[second] if c == SUN_BELT else ('Group A', 'Group B')[second]
-            d.set(i, 'DNAM', f'{conf} ({short})')
+            d.set(i, 'DNAM', f'{conf[:17 - len(short)].strip()} ({short})')
             d.set(i, 'SDNM', short)
 
 
@@ -110,7 +116,7 @@ def template(db, names):
     s = db['SCRT']
     for c, teams in league.items():
         rows = sorted(s.find('CGID', c), key=lambda r: s.get(r, 'SLNU'))
-        while len(rows) < len(teams):
+        while len(rows) < len(teams) + (c == IND):          # (one more for the FCS school of fcs_dynasty.py)
             s.grow(1)
             r = s.add_copy(rows[-1])
             s.set(r, 'SLNU', len(rows))
@@ -230,6 +236,66 @@ def _row(t, week, day, time, away, home, season):
         t.set(r, f, v)
 
 
+def _first_season(first, league, where, names, rivals, army, small, rnd):
+    """The season as played, but with conference games to match for the conferences that have other members now. A school that is an independent now
+    keeps its games."""
+    was = {names[n]: c for n, c in REAL.items()}
+    def gone(g):
+        a, h = g[3:]
+        if a not in where or h not in where or frozenset((a, h)) == army:
+            return False
+        return where[a] == where[h] in CHANGED - {IND} or was[a] == was[h] in CHANGED - {IND} and IND not in (where[a], where[h])
+    out = [g for g in first if not gone(g)]
+    for c in sorted(CHANGED - {IND}):
+        teams = league[c]
+        busy = collections.defaultdict(set)
+        for g in out:
+            for x in g[3:]:
+                busy[x].add(g[0])
+        n = min(LEAGUES[c][1], *(sum(w not in busy[x] for w in range(FIRST, LAST + 1)) for x in teams))
+        always = {p: w for p, w in rivals.items() if p <= set(teams)}
+        if c == SUN_BELT:
+            always = {frozenset((a, b)): None for d in (teams[:7], teams[7:]) for i, a in enumerate(d) for b in d[i + 1:]}
+        elif any(sum(x in p for p in always) > n for x in teams):
+            always = {}
+        games = sorted(opponents(teams, n, always, {army}, collections.Counter(), rnd), key=sorted)
+        at = weeks(games, {p: w for p, w in always.items() if w and not any(w in busy[x] for x in p)}, busy, rnd)
+        host = homes(games, {}, rnd)
+        for p, w in sorted(at.items(), key=lambda y: (y[1], sorted(y[0]))):
+            out.append([w, 5, rnd.choice((720, 750, 930, 960, 1140, 1170, 1200)), next(x for x in p if x != host[p]), host[p]])
+    # whoever has fewer than twelve games now gets some against each other, then an FCS school as a visitor
+    busy, met = collections.defaultdict(set), {frozenset(g[3:]) for g in out}
+    for g in out:
+        for x in g[3:]:
+            busy[x].add(g[0])
+    was_full = collections.Counter(x for g in first for x in g[3:])
+    short = {x: min(12, was_full[x]) - len(busy[x]) for x in where if len(busy[x]) < min(12, was_full[x])}
+    visits = 0
+    while any(short.values()):
+        a = max((x for x in short if short[x]), key=lambda x: (short[x], -x))
+        free = [w for w in range(1, LAST + 1) if w not in busy[a]]
+        others = [(sum(w not in busy[b] for w in free), b) for b in short if short[b] and b != a and where[a] != where[b] and frozenset((a, b)) not in met]
+        others = [o for o in others if o[0]]
+        if others:
+            b = max(others)[1]
+            w = min(w for w in free if w not in busy[b])
+            short[b] -= 1
+        elif free:
+            w = free[0]
+            b = min(small, key=lambda g: (w in busy[g], len(busy[g]), rnd.random()))
+            visits += 1
+        else:
+            short[a] = 0
+            continue
+        short[a] -= 1
+        met.add(frozenset((a, b)))
+        busy[a].add(w)
+        busy[b].add(w)
+        out.append([w, 5, 900, b, a])
+    print(f'new conference games in the first season for {len(CHANGED - {IND})} conferences; {len(first)} games before, {len(out)} now, {visits} of them against FCS schools to fill up')
+    return sorted(out, key=lambda g: g[:3])
+
+
 # names of schedule.csv that are others in the game (22 letters at most)
 SHORTER = {'Nicholls': 'Nicholls State', 'Mississippi Valley State': 'Miss. Valley State', 'North Carolina Central': 'N. Carolina Central',
            'Long Island University': 'Long Island'}
@@ -245,6 +311,8 @@ def schedule(db, t):
     where = {x: c for c, l in league.items() for x in l}
     ids = lambda text: {frozenset(names[n] for n in p): w for p, w in pairs(text).items() if all(n in names for n in p)}
     yearly, rivals = ids(YEARLY), ids(RIVALS)
+    if CHANGED:
+        rivals = {p: w for p, w in rivals.items() if len({where[x] for x in p}) == 1}
     assert all(len({where[x] for x in p}) == 1 for p in rivals), [set(back[x] for x in p) for p in rivals if len({where[x] for x in p}) > 1]
     skip = {'FBS Generic'}
     small = [g for n, g in names.items() if kind[g] == 1 and n not in skip and 'HS' not in n]
@@ -271,6 +339,8 @@ def schedule(db, t):
     # Army - Navy is no conference game, but both are in the American, and the game leaves out other games between members: so it goes with
     # the American's. It is alone in week 14, and the game counts the dates of a season back from the last week that has a game.
     army = frozenset((names['Army'], names['Navy']))
+    if CHANGED:
+        first = _first_season(first, league, where, names, rivals, army, small, rnd)
     every = [g for g in first if frozenset(g[3:]) in yearly and not same(*g[3:])]
     met, once = set(), []
     for g in first:                             # the Pac-12's second meetings: a conference pair plays once in the game
@@ -322,7 +392,7 @@ def schedule(db, t):
                 for x in p:
                     taken[season, x].add(w)
             count[c] = len(games_now)
-            if army <= set(teams):
+            if army <= set(teams) and army in last:
                 h = names['Army' if season % 2 else 'Navy'] if last[army] == names['Navy'] else names['Navy' if season % 2 else 'Army']
                 _row(tab, 14, 5, 900, next(x for x in army if x != h), h, season % SEASONS + 1)
                 count[c] += 1

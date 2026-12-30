@@ -174,6 +174,7 @@ namespace
         bool readback = false;                 // waiting in g_readbacks: guest memory and memSig are not up to date yet
         uint64_t memSig = 0, memChecked = 0;   // sampled guest bytes at the destination right after the resolve
         bool fullSig = false;                  // signature over every byte (destinations written back to memory)
+        uint32_t texelBytes = 4;               // size of one pixel at the destination (see ResolvedFor)
     };
     // a cheap signature of the guest memory a resolve covers: if the CPU later loads something else there (the memory
     // is reused for an ordinary texture), the resolve's image is stale and the texture must come from memory again
@@ -1603,8 +1604,14 @@ float4 dps(P i) : SV_Target
                 bool oneOff = r.prevFrame == 0 || r.prevFrame + 1 < g_frame;
                 // by default each destination is written back the first two times it is resolved: the compositing the
                 // game does at load (field paint, uniforms, faces) is read back by the CPU, while per-frame targets then
-                // stop costing a GPU readback
-                static std::map<uint32_t, int> wbCount;
+                // stop costing a GPU readback. The count starts again when a destination was left alone for a while: the next
+                // match puts its pictures together at the same addresses, and from the third match in one run on the CPU got
+                // to read those of an older one (sideline players in another team's uniform; flags.txt "wbonce": as before)
+                struct WbCount { int n = 0; uint64_t last = 0; };
+                static std::map<uint32_t, WbCount> wbCounts;
+                WbCount& wbCount = wbCounts[destBase];
+                if (wbCount.last + 600 < g_frame && !Flag("wbonce")) wbCount.n = 0;
+                wbCount.last = g_frame;
                 // the field texture chain (1024x2048 and its mips, twice as tall as wide) is rebuilt as the field
                 // streams in, and the CPU compresses each result: always write those back
                 bool fieldChain = destH == destW * 2 && destW >= 32 && !Flag("nofieldwb");
@@ -1617,12 +1624,12 @@ float4 dps(P i) : SV_Target
                 // an old one (flags.txt "nocubewb": as before)
                 const bool cubeSide = destW == destH && (destW == 256 || destW == 64) && cw == destW && ch == destH && !Flag("nocubewb");
                 if (cubeSide && Flag("logcube"))
-                    fprintf(stderr, "[cube] f%llu dest=%08X %u count=%d src pitch=%u fmt=%u\n", (unsigned long long)g_frame, destBase, destW, wbCount[destBase], srcPitch, src ? (Reg(ColorInfoReg(source)) >> 16) & 0xF : 99u);
-                bool want = Flag("resmem") || (Flag("resmem1") && oneOff) || (!Flag("noresmem") && !screenCopy && (wbCount[destBase] < 2 || fieldChain || cubeSide));
+                    fprintf(stderr, "[cube] f%llu dest=%08X %u count=%d src pitch=%u fmt=%u\n", (unsigned long long)g_frame, destBase, destW, wbCount.n, srcPitch, src ? (Reg(ColorInfoReg(source)) >> 16) & 0xF : 99u);
+                bool want = Flag("resmem") || (Flag("resmem1") && oneOff) || (!Flag("noresmem") && !screenCopy && (wbCount.n < 2 || fieldChain || cubeSide));
                 if (want && scale == 1.0f && is8888 && !dsrc && dendian <= 3 && cw && ch)
                 {
                     render::Cost cost(render::CostReadback, uint64_t(cw) * ch * 4);
-                    wbCount[destBase]++;
+                    wbCount.n++;
                     wroteBack = true;
                     // (the game's CPU-side consumers, e.g. the uniform compositor, read the copy with red and blue the other way
                     // round from copy_dest_swap: Nebraska came out blue. flags.txt "wbnoflip" restores the old order)
@@ -1657,6 +1664,7 @@ float4 dps(P i) : SV_Target
             r.memChecked = 0;
             r.swapped = (info >> 24) & 1;
             r.srcFormat = src ? (Reg(ColorInfoReg(source)) >> 16) & 0xF : 0;
+            r.texelBytes = dsrc ? 4 : std::max(1u, xenos::FormatBytesPerBlock((info >> 7) & 0x3F));
             r.version++;
             // "tracebig2048": keep only frames that resolve a 1024x2048 target (the field paint), not 1024x1024 menu targets
             if (g_traceBig && destW >= 1024 && destH >= (Flag("tracebig2048") ? 2048u : 1024u)) g_traceKeep = true;
@@ -2064,6 +2072,21 @@ float4 dps(P i) : SV_Target
         return r.packedSrv;
     }
 
+    // The picture a resolve left at this texture's address, or null if the fetch can't mean it. A compressed or 8-bit
+    // texture is never a picture that was drawn with 4 bytes per pixel: the game loaded something else into that memory.
+    // Checking the bytes alone (MemSignature) misses it when the same data is loaded there again: a resolve that is not
+    // written back leaves the old bytes in place. From the fourth match in one run on, the shade of the field (an 8-bit
+    // plane, PS A4EF) was read from a fan's sign drawn at its address in the match before, and the field had the sign's
+    // letters on it, 20 yards tall (flags.txt "anyres": as before).
+    Resolved* ResolvedFor(const xenos::TextureInfo& t)
+    {
+        auto it = g_resolved.find(t.address & 0x1FFFFFFF);
+        if (it == g_resolved.end()) return nullptr;
+        const uint32_t bytes = xenos::FormatBytesPerBlock(t.format);
+        if ((xenos::FormatBlockWidth(t.format) > 1 || (bytes && bytes != it->second.texelBytes)) && !Flag("anyres")) return nullptr;
+        return &it->second;
+    }
+
     ID3D11ShaderResourceView* GetTexture(uint32_t slot, float size[4], uint32_t info[4], ID3D11SamplerState** sampler, bool want3d, bool wantCube = false)
     {
         uint32_t fc[6];
@@ -2075,7 +2098,7 @@ float4 dps(P i) : SV_Target
         // a base level that is still all zero (never filled in) while a mip chain exists: show the largest mip level
         // that has data instead of black (the game fills or streams the levels separately)
         if (minLevel == 0 && maxLevel > 0 && mipAddr && t.valid && t.dimension < 2 && t.width >= 256 && !Flag("nozerobase") &&
-            !g_resolved.count(t.address & 0x1FFFFFFF))
+            !ResolvedFor(t))
         {
             uint32_t phys0 = t.address & 0x1FFFFFFF;
             uint32_t bytes0 = std::min(xenos::TextureByteSize(t), 0x20000000u - phys0);
@@ -2092,7 +2115,7 @@ float4 dps(P i) : SV_Target
                 minLevel = 1;
             }
         }
-        if (minLevel > 0 && mipAddr && t.valid && t.dimension < 2 && !Flag("nominlevel") && !g_resolved.count(t.address & 0x1FFFFFFF))
+        if (minLevel > 0 && mipAddr && t.valid && t.dimension < 2 && !Flag("nominlevel") && !ResolvedFor(t))
         {
             auto pow2 = [](uint32_t v) { uint32_t p = 1; while (p < v) p <<= 1; return p; };
             uint32_t bw = xenos::FormatBlockWidth(t.format), bpb = xenos::FormatBytesPerBlock(t.format);
@@ -2153,21 +2176,23 @@ float4 dps(P i) : SV_Target
         if (t.dimension == 0) { /* 1D: the row as a 2D texture */ }
         // a texture a resolve wrote?
         uint32_t phys = t.address & 0x1FFFFFFF;
-        if (auto it = g_resolved.find(phys); !wantCube && !as3d && it != g_resolved.end() && (it->second.memChecked != g_frame || it->second.frame == g_frame) && !it->second.readback && !Flag("nostaleres"))
+        Resolved* drawn = !wantCube && !as3d ? ResolvedFor(t) : nullptr;
+        if (drawn && (drawn->memChecked != g_frame || drawn->frame == g_frame) && !drawn->readback && !Flag("nostaleres"))
         {
-            Resolved& r = it->second;
+            Resolved& r = *drawn;
             r.memChecked = g_frame;
             if (MemSignature(phys, r.w * r.h * 4, r.fullSig) != r.memSig)
             {
                 static int n = 0;
                 if (n++ < 40) fprintf(stderr, "[render] resolve target %08X was overwritten by the CPU: using the memory again\n", phys);
                 ReleaseResolved(r, false);
-                g_resolved.erase(it);
+                g_resolved.erase(phys);
+                drawn = nullptr;
             }
         }
-        if (auto it = g_resolved.find(phys); !wantCube && !as3d && it != g_resolved.end())
+        if (drawn)
         {
-            Resolved& r = it->second;
+            Resolved& r = *drawn;
             // a 7e3 render target read back through a 2_10_10_10 (unorm) fetch: the shader wants the bit patterns
             if ((r.srcFormat == 3 || r.srcFormat == 12) && (t.format == 7 || t.format == 54) && Flag("packedview"))
                 return PackedView(r);
@@ -3017,7 +3042,7 @@ static void DrawOnce(uint32_t initiator, uint32_t indexBase, uint32_t indexSize,
                 for (int k = 0; k < 6; k++) fc[k] = Reg(0x4800 + slot * 6 + k);
                 xenos::TextureInfo t = xenos::ParseTextureFetch(fc);
                 fprintf(g_trace, " t%u=[%08X %ux%u %s dim%u sw%03X %s]", slot, t.address, t.width, t.height, xenos::FormatName(t.format), t.dimension, t.swizzle,
-                    textures[slot] == g_white ? "WHITE" : g_resolved.count(t.address & 0x1FFFFFFF) ? "resolved" : "decoded");
+                    textures[slot] == g_white ? "WHITE" : ResolvedFor(t) ? "resolved" : "decoded");
                 fprintf(g_trace, "{fc %08X %08X %08X %08X %08X %08X tiled=%u pitch=%u mips=%u-%u packed=%u mipaddr=%08X}", fc[0], fc[1], fc[2], fc[3], fc[4], fc[5], unsigned(t.tiled), t.pitch, (fc[4] >> 2) & 15, (fc[4] >> 6) & 15, (fc[5] >> 11) & 1, fc[5] & 0xFFFFF000);
                 // flags.txt "texdump" with a cdump match: save the texture as the shader sees it
                 char key[24]; snprintf(key, sizeof(key), "cdump:%04X", unsigned(psHash >> 48));

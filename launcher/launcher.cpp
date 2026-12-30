@@ -32,7 +32,7 @@ namespace
     HWND g_list, g_play, g_status, g_fps, g_fast, g_res, g_aa, g_first, g_borderless, g_online, g_code, g_school;
     HFONT g_font, g_title;
 
-    enum { ID_LIST = 100, ID_PLAY, ID_QUIT, ID_LOG, ID_FPS, ID_FAST, ID_RES, ID_AA, ID_BORDERLESS, ID_ONLINE, ID_CODE, ID_HOST, ID_SCHOOL, ID_HOWTO, ID_GET, ID_BUILDER, ID_CONTROLS, ID_FIRST };
+    enum { ID_LIST = 100, ID_PLAY, ID_QUIT, ID_LOG, ID_FPS, ID_FAST, ID_RES, ID_AA, ID_BORDERLESS, ID_ONLINE, ID_CODE, ID_HOST, ID_SCHOOL, ID_HOWTO, ID_GET, ID_BUILDER, ID_CONTROLS, ID_FIRST, ID_EDITOR };
 
     // without any mods the list is one line high, and below it stands how to get some
     bool NoMods() { return g_mods.size() < 2; }
@@ -311,6 +311,30 @@ namespace
         DestroyWindow(wnd);   // the game runs on its own; its log is in run_log.txt
     }
 
+    // the team editor (editor\editor.py): in the project beside bin, in a game made by NCAA Builder among the sources it was built from
+    std::wstring EditorDir()
+    {
+        for (const wchar_t* p : { L"..\\editor", L"..\\build\\source\\editor" })
+            if (Exists(Path(p) + L"\\editor.py")) return Path(p);
+        return L"";
+    }
+    void OpenEditor(HWND wnd)
+    {
+        const std::wstring python = Python(), dir = EditorDir();
+        if (python.empty()) { MessageBoxW(wnd, L"The team editor needs Python 3. Install it from python.org, then try again.", L"NCAA 14", MB_ICONINFORMATION); return; }
+        std::wstring cmd = L"\"" + python + L"\" -B editor.py";
+        STARTUPINFOW si{ sizeof(si) };
+        PROCESS_INFORMATION pi{};
+        if (!CreateProcessW(nullptr, cmd.data(), nullptr, nullptr, FALSE, CREATE_NO_WINDOW, nullptr, dir.c_str(), &si, &pi))
+        {
+            MessageBoxW(wnd, L"Couldn't start the team editor.", L"NCAA 14", MB_ICONERROR);
+            return;
+        }
+        CloseHandle(pi.hThread);
+        CloseHandle(pi.hProcess);
+        SetWindowTextW(g_status, L"The team editor opens in a window of its own.");
+    }
+
     void Layout(HWND wnd)
     {
         RECT r; GetClientRect(wnd, &r);
@@ -334,7 +358,9 @@ namespace
         MoveWindow(g_aa, pad, h - pad * 2 - bh - S(108), w - 2 * pad, S(24), TRUE);
         MoveWindow(g_fps, pad, h - pad * 2 - bh - S(84), w - 2 * pad, S(24), TRUE);
         MoveWindow(GetDlgItem(wnd, 6), pad, h - pad * 2 - bh - S(185), S(90), S(24), TRUE);
-        MoveWindow(g_fast, pad + S(90), h - pad * 2 - bh - S(190), S(240), S(200), TRUE);
+        const bool editor = GetDlgItem(wnd, ID_EDITOR) != nullptr;
+        MoveWindow(g_fast, pad + S(90), h - pad * 2 - bh - S(190), editor ? std::min(S(240), w - 2 * pad - S(228)) : S(240), S(200), TRUE);
+        MoveWindow(GetDlgItem(wnd, ID_EDITOR), w - pad - S(130), h - pad * 2 - bh - S(191), S(130), S(29), TRUE);
         MoveWindow(g_online, pad, h - pad * 2 - bh - S(60), w - 2 * pad - S(138), S(24), TRUE);
         MoveWindow(GetDlgItem(wnd, ID_HOST), w - pad - S(130), h - pad * 2 - bh - S(65), S(130), S(29), TRUE);
         MoveWindow(GetDlgItem(wnd, 4), pad + S(18), h - pad * 2 - bh - S(29), S(72), S(22), TRUE);
@@ -406,6 +432,7 @@ namespace
                 SendMessageW(g_res, CB_SETCURSEL, pick, 0);
             }
             CreateWindowW(L"BUTTON", L"Controls...", WS_CHILD | WS_VISIBLE | WS_TABSTOP, 0, 0, 0, 0, wnd, HMENU(ID_CONTROLS), hi, nullptr);
+            if (!EditorDir().empty()) CreateWindowW(L"BUTTON", L"Team editor...", WS_CHILD | WS_VISIBLE | WS_TABSTOP, 0, 0, 0, 0, wnd, HMENU(ID_EDITOR), hi, nullptr);
             CreateWindowW(L"STATIC", L"Frame rate", WS_CHILD | WS_VISIBLE, 0, 0, 0, 0, wnd, HMENU(6), hi, nullptr);
             g_fast = CreateWindowW(L"COMBOBOX", nullptr, WS_CHILD | WS_VISIBLE | WS_TABSTOP | CBS_DROPDOWNLIST, 0, 0, 0, 0, wnd, HMENU(ID_FAST), hi, nullptr);
             {
@@ -478,6 +505,7 @@ namespace
             else if (LOWORD(wp) == ID_LIST && HIWORD(wp) == LBN_SELCHANGE) FillSchools();
             else if (LOWORD(wp) == ID_HOST) OpenHost(wnd);
             else if (LOWORD(wp) == ID_CONTROLS) OpenControls(wnd);
+            else if (LOWORD(wp) == ID_EDITOR) OpenEditor(wnd);
             else if (LOWORD(wp) == ID_GET) ShellExecuteW(wnd, L"open", L"https://www.collegefootballrevamped.com/", nullptr, nullptr, SW_SHOWNORMAL);
             else if (LOWORD(wp) == ID_BUILDER)
             {

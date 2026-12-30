@@ -670,10 +670,10 @@ class Build:
 def ours(folder):
     """The source's files. Only kinds of files that belong to it, whatever else lies there."""
     files = [n for n in ('VERSION', 'README.md', 'LICENSE', 'THIRD_PARTY.md') if os.path.exists(os.path.join(folder, n))]
-    for top in ('builder', 'launcher', 'mods', 'online', 'recomp', 'runtime_latest', 'tools'):
+    for top in ('builder', 'editor', 'launcher', 'mods', 'online', 'recomp', 'runtime_latest', 'tools'):
         for at, folders, names in os.walk(os.path.join(folder, top)):
-            folders[:] = [f for f in folders if f in ('compat', 'season_2026', 'fcs')]
-            files += [os.path.relpath(os.path.join(at, n), folder) for n in names if n.endswith(('.py', '.cpp', '.h', '.c', '.txt', '.toml', '.patch', '.cmake', '.rc', '.csv', '.json'))]
+            folders[:] = [f for f in folders if f in ('compat', 'season_2026', 'fcs', 'web', 'edits', 'art') and (f != 'art' or os.path.basename(at) == 'edits')]
+            files += [os.path.relpath(os.path.join(at, n), folder) for n in names if n.endswith(('.py', '.cpp', '.h', '.c', '.txt', '.toml', '.patch', '.cmake', '.rc', '.csv', '.json', '.js', '.css', '.html', '.svg', '.png'))]
     return sorted(files)
 
 
