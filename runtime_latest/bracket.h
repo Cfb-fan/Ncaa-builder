@@ -1,6 +1,7 @@
 // The playoff bracket as a picture over the menus (bracket.cpp). Without a mod's bracket.bin (mods/bracket_art.py) there is none.
 #pragma once
 #include <string>
+#include <vector>
 
 namespace bracket
 {
@@ -19,10 +20,27 @@ namespace bracket
         Team champion;
         std::string title, status, place, date;
     };
+    struct Career                       // Road to Glory (portal.cpp): schools, statistics and earnings
+    {
+        struct Line { std::string year, rating, games, stats, awards, deal, bonus, earned; Team school; bool current = false; };
+        std::vector<Line> lines;
+        std::vector<Team> schools;      // in the order he was there
+        std::string title, status, total, season, deal, games;
+    };
+    struct Portal                       // Road to Glory: the schools that want him
+    {
+        struct Line { Team school; std::string rating, conference, role, deal, bonus; bool stay = false; };
+        std::vector<Line> lines;
+        std::string title, status, note;
+        int focus = 0, chosen = -1;     // chosen: where he plays next season
+        bool open = false, asking = false, popup = false;
+    };
     void Load(const char* path);        // a mod's bracket.bin
     bool Available();
     void Show(const Page& page);
     void Show(const Page24& page);
+    void Show(const Career& page);
+    void Show(const Portal& page);
     void Hide();
     void Label(const std::string& text);        // a heading above the match-up screens; empty: none
     bool Visible();                     // the pad only gets B through while it is

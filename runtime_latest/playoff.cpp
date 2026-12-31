@@ -9,6 +9,7 @@
 // round before is over; the top four seeds wait in the home score (GHSC) of their quarterfinals.
 #include "host.h"
 #include "bracket.h"
+#include "portal.h"
 #include "fcs_season.h"
 #include "query.h"
 #include <algorithm>
@@ -612,6 +613,7 @@ void host::MenuKey(uint32_t key)
 // The menus' scripts call the game: the match-up screen opens and closes, so do the pages of the loading screen (ratings, players, injuries)
 void host::ScriptCall(PPCContext& ctx, uint8_t* base, const char* name)
 {
+    portal::ScriptCall(ctx, base, name);
     if (!strcmp(name, "GetListArticles")) { g_espn = true; g_moved = Now(); }     // ESPN's tab opens
     else if (!strcmp(name, "GameOnScreenExit")) g_espn = false;
     if (!strcmp(name, "InitializeTeamSelect") || !strcmp(name, "GetDynamicPanelEnums")) { Db db(ctx, base); bracket::Label(Occasion(db)); }
@@ -663,6 +665,7 @@ void host::MenuFocus(PPCContext& ctx, uint8_t* base, uint32_t call, uint32_t arg
 {
     static uint32_t team = 0;
     if (call) ScheduleFocus(ctx, base, (const char*)Ptr(call), argument, value);
+    if (call) portal::Focus(ctx, base, (const char*)Ptr(call), argument, value);
     if (call && argument == 0 && value != POLL_PAGE && value != DIALOG && !strcmp((const char*)Ptr(call), "GameOnScreenEnter")) g_poll.clear();
     if (!call || strcmp((const char*)Ptr(call), "GetListTopicStoryInfo")) return;
     if (argument == 1) team = value;

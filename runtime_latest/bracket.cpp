@@ -310,6 +310,134 @@ void bracket::Show(const Page24& page)
     g_visible = true;
 }
 
+// --- Road to Glory ------------------------------------------------------------------------------------------------------
+namespace
+{
+constexpr uint32_t GOLD = 0xFFD24A, GREY = 0x9A9AA2, WHITE = 0xF0F0F0;
+void Dark()
+{
+    g_page.resize(W * H);
+    for (int y = 0; y < H; y++)                         // dark, a little lighter in the middle
+    {
+        const float d = 1 - std::fabs(y - H / 2.0f) / (H / 2.0f);
+        const uint32_t v = uint32_t(20 + 14 * d);
+        std::fill_n(&g_page[y * W], W, 0xFF000000 | v << 16 | v << 8 | (v + 4));
+    }
+}
+void Box(float x0, float y0, float x1, float y1, uint32_t c) { Fill(At(x0), At(y0), At(x1), At(y1), c); }
+void Button(char letter, const std::string& what, float x, float y)
+{
+    const float bx = x * SCALE, by = y * SCALE, r = 14.5f;
+    const uint32_t c = letter == 'A' ? 0x3FA535 : 0xC82020;
+    for (int j = int(by - r - 1); j < by + r + 1; j++)
+        for (int i = int(bx - r - 1); i < bx + r + 1; i++)
+        {
+            const uint32_t a = uint32_t(std::clamp(r - std::sqrt((i - bx) * (i - bx) + (j - by) * (j - by)) + 0.5f, 0.0f, 1.0f) * 255);
+            if (a) Blend(i, j, a << 24 | (c >> 16 & 255) * a / 255 << 16 | (c >> 8 & 255) * a / 255 << 8 | (c & 255) * a / 255);
+        }
+    Text(std::string(1, letter), x + 0.5f, y, 15);
+    Text(what, x + 20, y, 22, Left);
+}
+}
+
+void bracket::Show(const Career& page)
+{
+    Dark();
+    Header(page.title, page.status);
+    const struct { const char* name; const std::string& value; } SUMS[] = { { "Career earnings", page.total }, { "This season so far", page.season }, { "This season's deal", page.deal }, { "Games played", page.games } };
+    for (int i = 0; i < 4; i++)
+    {
+        const float x = 60 + i * 375.0f;
+        Box(x, 80, x + 355, 180, 0x33333B);
+        Box(x, 80, x + 355, 83, i ? 0x55555F : GOLD);
+        Text(SUMS[i].name, x + 177, 104, 20, Centre, 0xBBBBBB);
+        Text(SUMS[i].value, x + 177, 146, i ? 36 : 44, Centre, i ? WHITE : GOLD);
+    }
+    Text("Schools", 60, 222, 23, Left, 0xBBBBBB);
+    float x = 175;
+    for (size_t i = 0; i < page.schools.size() && i < 6; i++)
+    {
+        if (i) { Text(">", x - 14, 222, 23, Centre, GREY); }
+        PutSmall("logo" + std::to_string(page.schools[i].logo), At(x + 16), At(222), 34);
+        TextIn(page.schools[i].name, x + 40, 222, 23, 160, WHITE);
+        x += 235;
+    }
+    constexpr float TOPMOST = 262, HIGH = 68;
+    const struct { const char* name; float x; Align align; } HEADS[] = { { "Season", 72, Left }, { "School", 160, Left }, { "Ovr", 422, Centre }, { "Games", 495, Centre }, { "Statistics and awards", 545, Left },
+        { "Deal", 1220, Right }, { "Bonuses", 1375, Right }, { "Earned", 1525, Right } };
+    Box(60, TOPMOST, 1540, TOPMOST + 32, 0x45454F);
+    for (const auto& h : HEADS) Text(h.name, h.x, TOPMOST + 16, 20, h.align, 0xDDDDDD);
+    for (size_t i = 0; i < page.lines.size() && i < 8; i++)
+    {
+        const auto& l = page.lines[i];
+        const float y0 = TOPMOST + 36 + i * (HIGH + 4), y = y0 + HIGH / 2;
+        Box(60, y0, 1540, y0 + HIGH, l.current ? 0x3A3A46 : 0x2C2C32);
+        if (l.current) Box(60, y0, 64, y0 + HIGH, GOLD);
+        Text(l.year, 72, y, 23, Left);
+        PutSmall("logo" + std::to_string(l.school.logo), At(178), At(y), 40);
+        TextIn(l.school.name, 205, y, 23, 180, WHITE);
+        Text(l.rating, 422, y, 23);
+        Text(l.games, 495, y, 23);
+        TextIn(l.stats, 545, l.awards.empty() ? y : y - 14, 22, 545, WHITE);
+        TextIn(l.awards, 545, y + 16, 19, 545, GOLD);
+        Text(l.deal, 1220, y, 23, Right);
+        Text(l.bonus, 1375, y, 23, Right);
+        Text(l.earned, 1525, y, 24, Right, GOLD);
+    }
+    Text("The deal is paid week by week. Bonuses: signing, touchdowns, sacks, interceptions, field goals and awards.", 800, 872, 18, Centre, GREY);
+    render::SetOverlay(g_page.data(), W, H);
+    g_visible = true;
+}
+
+void bracket::Show(const Portal& page)
+{
+    Dark();
+    Header(page.title, page.status);
+    Text(page.note, 800, 82, 23, Centre, 0xCCCCCC);
+    constexpr float TOPMOST = 116, HIGH = 74;
+    if (!page.lines.empty())
+    {
+        const struct { const char* name; float x; Align align; } HEADS[] = { { "School", 130, Left }, { "Conference", 560, Left }, { "Team", 830, Centre }, { "Your place", 975, Centre }, { "Deal for the season", 1240, Right }, { "Signing bonus", 1410, Right } };
+        Box(60, TOPMOST, 1540, TOPMOST + 32, 0x45454F);
+        for (const auto& h : HEADS) Text(h.name, h.x, TOPMOST + 16, 20, h.align, 0xDDDDDD);
+    }
+    for (size_t i = 0; i < page.lines.size() && i < 9; i++)
+    {
+        const auto& l = page.lines[i];
+        const bool focus = page.open && int(i) == page.focus, chosen = page.open && int(i) == page.chosen;
+        const float y0 = TOPMOST + 36 + i * (HIGH + 4), y = y0 + HIGH / 2;
+        if (focus) Box(56, y0 - 3, 1544, y0 + HIGH + 3, WHITE);
+        Box(60, y0, 1540, y0 + HIGH, focus ? 0x474756 : 0x2C2C32);
+        PutSmall("logo" + std::to_string(l.school.logo), At(95), At(y), 44);
+        TextIn(l.school.name, 130, l.stay ? y - 13 : y, 27, 400, WHITE);
+        if (l.stay) Text("Your school", 130, y + 18, 18, Left, GREY);
+        TextIn(l.conference, 560, y, 22, 220, 0xCCCCCC);
+        Text(l.rating, 830, y, 24);
+        Text(l.role, 975, y, 22, Centre, l.role == "Starter" ? 0x8FE08F : 0xCCCCCC);
+        Text(l.deal, 1240, y, 27, Right, GOLD);
+        Text(l.bonus, 1410, y, 23, Right);
+        if (chosen) Text(l.stay ? "Staying" : "Committed", 1478, y, 20, Centre, 0x8FE08F);
+    }
+    if (page.open && !page.asking)
+    {
+        Button('A', "Choose", 640, 868);
+        Button('B', page.popup ? "Done" : "Back", 860, 868);
+    }
+    if (page.asking && page.focus < int(page.lines.size()))
+    {
+        const auto& l = page.lines[page.focus];
+        Box(396, 326, 1204, 574, 0xE8E8E8);
+        Box(400, 330, 1200, 570, 0x24242C);
+        PutSmall("logo" + std::to_string(l.school.logo), At(800), At(376), 36);
+        Text(l.stay ? "Stay at " + l.school.name + "?" : "Transfer to " + l.school.name + "?", 800, 428, 34);
+        Text(l.stay ? "You take your name out of the portal." : l.deal + " for the season" + (l.bonus == "-" ? "" : " and " + l.bonus + " for signing") + ". You move when the next season begins.", 800, 474, 22, Centre, 0xCCCCCC);
+        Button('A', "Yes", 690, 530);
+        Button('B', "No", 860, 530);
+    }
+    render::SetOverlay(g_page.data(), W, H);
+    g_visible = true;
+}
+
 void bracket::Hide()
 {
     if (g_visible.exchange(false)) render::SetOverlay(nullptr, 0, 0);

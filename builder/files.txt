@@ -402,6 +402,8 @@ runtime_latest/netreal.cpp
 runtime_latest/netreal.h
 runtime_latest/ordinals.cpp
 runtime_latest/playoff.cpp
+runtime_latest/portal.cpp
+runtime_latest/portal.h
 runtime_latest/query.h
 runtime_latest/render.cpp
 runtime_latest/render.h

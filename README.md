@@ -101,6 +101,12 @@ you send to whoever builds the game. Your work is kept in `Documents\NCAA 14 Tea
 
 The **Fields** page paints football fields: end zones, turf, lines and numbers, text, logos and your own pictures, on the field a school already has or on a new one.
 
+## Transfer portal in Road to Glory
+
+When a season is over, up to seven schools make your player an offer: a deal for the season, a signing bonus, and whether you would start. The portal opens by
+itself before the next season; it is also in **My Career > Transfer Portal**. You play at the new school right away, and your statistics and awards go with you.
+**My Career > Career & Earnings** shows every season with its school, statistics and money. The dollars are only in the game.
+
 ## Ultimate Team
 
 EA's servers for Ultimate Team are gone; the league server takes their place. Start it with **Host a league...** (or join somebody's league), turn on
