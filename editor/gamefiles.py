@@ -20,11 +20,12 @@ from tdb import Tdb  # noqa: E402
 import custom_teams  # noqa: E402
 import field_paint  # noqa: E402
 from player_ratings import POSITIONS, RATINGS  # noqa: E402
-from uniform_paint import KINDS, WHAT, choose, picture  # noqa: E402, F401
+from uniform_paint import KINDS, SHOES, WHAT, choose, picture, shoes  # noqa: E402, F401
 
 ROSTER, STATIC = bytes.fromhex('10519a437e672f09'), bytes.fromhex('1447e7e80a5e7bb5')       # as in mods/add_fcs.py
 LOGO_LIBRARY, LOGO = bytes.fromhex('8dc297aa4ca24b09'), bytes.fromhex('45d74e95')
 MODELS = dict(player='c1db0f029762712d', helmet='8cd1567c84ae08b9', shoes='5f601659adc8c4e1', arms='c07ac934668b6963', head='826682e86e395113')
+SHOE_PICTURES = bytes.fromhex('b22914541f9a1b29')       # the package with the game's own shoes
 CLASSES = ('FR', 'SO', 'JR', 'SR')
 STATES = '''Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas
 Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada New_Hampshire New_Jersey New_Mexico
@@ -142,6 +143,8 @@ FIGURE = [
     ('hidden', 'player', 'sleeveTight_BL1Shape', ''),           # (other players wear these: a design has to cover them too)
     ('pants', 'player', 'pants_BL1Shape', ''),
     ('socks', 'player', 'shinSocksHigh_BL1Shape', ''), ('shoes', 'shoes', 'shoeLowL_BL1Shape', 'shoeLowCutGeneric'), ('shoes', 'shoes', 'shoeLowR_BL1Shape', 'shoeLowCutGeneric'),
+    ('shoes_nike', 'shoes', 'shoeNikeLowL_BL1Shape', ''), ('shoes_nike', 'shoes', 'shoeNikeLowR_BL1Shape', ''), ('shoes_mid', 'shoes', 'shoeNikeMidL_BL1Shape', 'shoeMidCutNike'),
+    ('shoes_mid', 'shoes', 'shoeNikeMidR_BL1Shape', 'shoeMidCutNike'), ('shoes_ua', 'shoes', 'shoeUnderArmourLowL_BL1Shape', ''), ('shoes_ua', 'shoes', 'shoeUnderArmourLowR_BL1Shape', ''),
     ('skin', 'arms', 'arm', 'armSkin'), ('gloves', 'arms', 'gloveL_BL1Shape', ''), ('gloves', 'arms', 'gloveR_BL1Shape', ''),
     ('skin', 'head', 'baseHead|L1|head_L1', 'head_RN'), ('shell', 'helmet', 'standardShell_LShape1', ''), ('shell', 'helmet', 'standardShellRidge_L1Shape', ''),
     ('pads', 'helmet', 'standardPads_L1Shape', ''), ('pads', 'helmet', 'stanndardBackFlap_L1Shape', ''), ('pads', 'helmet', 'standardMountClips_L11Shape', ''), ('pads', 'helmet', 'standardRiddellFlap_L1Shape', ''),
@@ -296,8 +299,19 @@ class Game:
     def texture(self, package, end):
         """A picture of a uniform package."""
         pack = self.package(package) or {}
+        if end.startswith('SHOE_'):
+            name, _ = self.shoes(package).get(end[5:], (None, None))
+            if name not in pack:
+                if not hasattr(self, 'shoe_pictures'):
+                    self.shoe_pictures = {n: x for n, _, x in files(self.boot.read(SHOE_PICTURES))}
+                pack = self.shoe_pictures
+            return picture(pack[name]) if name in pack else None
         n = choose(pack, end)
         return picture(pack[n]) if n else None
+
+    def shoes(self, package):
+        x = next((d for d in (self.package(package) or {}).values() if d[:3] == b'RSF'), None)
+        return shoes(x) if x else {}
 
     def field(self, code):
         pack = self.package(code + '_FIELD_BIG') or {}
@@ -329,12 +343,16 @@ class Game:
                 place = re.search(r'<uvSet value="([^"]*)"', body)
                 pieces.append(dict(kind=kind[1], name=name[1], package=big[1], uv=place and place[1]))
                 for s in re.findall(r'<official name="([^"]*)"', body):
+                    if kind[1] == 'shoes':              # (of two pairs for one uniform the game takes the last)
+                        sets.setdefault(s, {})[kind[1]] = big[1]
                     sets.setdefault(s, {}).setdefault(kind[1], big[1])
-        return dict(sets=[dict(name=k, **v) for k, v in sets.items() if v], pieces=pieces)
+        return dict(sets=[dict(name=k, **v) for k, v in sets.items() if v.keys() & {'jersey', 'helmet', 'pants'}], pieces=pieces)
 
     def scene(self, package):
         """What a uniform package has as values: where numbers and name are (offset, scale), colours of the face mask and of the pads."""
         x, out = next((d for d in (self.package(package) or {}).values() if d[:3] == b'RSF'), b''), {}
+        if b'shoeLowCutNike_mat\0' in x:
+            return dict(shoes={k: tone for k, (_, tone) in shoes(x).items()})
         for k, name in (('chest', b'Base_Torso_Num_Chest'), ('back', b'Base_Torso_Num_Back'), ('shoulder', b'Base_Torso_Num_ShoulderL'), ('name', b'Base_Torso_name')):
             at = x.find(name + b'\0')
             at = x.find(b'stripeOverlayOffsetScale\0', at) if at >= 0 else -1

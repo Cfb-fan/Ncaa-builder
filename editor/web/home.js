@@ -34,7 +34,7 @@ export function page(go) {
       part('rosters', 'Rosters', 'Names, numbers, ratings, depth charts, transfers and new players for all 266 schools.'),
       part('teams', 'Teams', 'Names, colors, logos and rivals. Or start a school of your own.'),
       part('conferences', 'Conferences', 'Drag schools between conferences, rename them, or make new FCS ones.'),
-      part('uniforms', 'Uniforms', 'Design helmets, jerseys and pants on a 3D player.'),
+      part('uniforms', 'Uniforms', 'Design helmets, jerseys, pants, gloves and cleats on a 3D player.'),
       part('fields', 'Fields', 'End zones, midfield logo, turf color and lines, seen from above or from the stands.')),
     h('div.row.wrap', null, n ? h('button.main', { onclick: () => go('changes') }, `See your ${n} ${n === 1 ? 'change' : 'changes'}`) : null, h('button', { onclick: () => openFile(go) }, 'Open an exported file…'),
       n ? h('button.plain.warn', { onclick: () => dialog('Start over?', close => [h('p', null, 'All changes in the editor are cleared. Files you exported stay where they are. You can still undo this until you close the window.'), h('div.end', null, h('button', { type: 'button', onclick: close }, 'Cancel'), h('button.main', { type: 'button', onclick: () => { close(); replaceAll(blank(), 'Start over'); go('home'); } }, 'Start over'))]) }, 'Start over') : null),
@@ -62,7 +62,7 @@ export function changes(go) {
     for (const [id, x] of Object.entries(c.new)) line(null, `New conference: ${x.name}`, 'FCS', 'conferences', y => { delete y.conferences.new[id]; for (const [k, v] of Object.entries(y.conferences.moves)) if (v === id) delete y.conferences.moves[k]; });
     for (const [id, to] of Object.entries(c.moves)) if (G.teams.has(id)) line(team(id), `${team(id).name} moves to ${league(to)?.name}`, 'From ' + league(G.teams.get(id).league)?.name, 'conferences', y => { delete y.conferences.moves[id]; });
     for (const [id, f] of Object.entries(e.fields)) if (team(id)) line(team(id), `${team(id).name}: field`, f.base ? 'Changed' : 'New field', 'fields', y => { delete y.fields[id]; });
-    for (const [id, u] of Object.entries(e.uniforms)) if (team(u.team)) line(team(u.team), `${team(u.team).name}: ${u.name}`, 'New uniform: ' + ['helmet', 'jersey', 'pants'].filter(k => u[k]?.art || u[k]?.design).join(', '), 'uniforms', y => { delete y.uniforms[id]; });
+    for (const [id, u] of Object.entries(e.uniforms)) if (team(u.team)) line(team(u.team), `${team(u.team).name}: ${u.name}`, 'New uniform: ' + ['helmet', 'jersey', 'pants', 'gloves', 'shoes'].filter(k => u[k]?.art || u[k]?.design).map(k => k === 'shoes' ? 'cleats' : k).join(', '), 'uniforms', y => { delete y.uniforms[id]; });
     const stop = S.problems.filter(p => p.stop), mild = S.problems.filter(p => !p.stop), about = e.about;
     const field = (k, label, more) => h('label.f', null, label, h(more ? 'textarea' : 'input', { value: about[k] || '', maxLength: more ? 2000 : 60, rows: more ? 3 : null, onchange: ev => change('Edit the description', y => { y.about[k] = ev.target.value; }, { quiet: true }) }));
     fill(el, h('h1', null, 'Changes & export'),

@@ -1,7 +1,7 @@
 // A uniform's design -> the pictures of its pieces. mods/uniform_paint.py lays them on the game's cloth by the same rule the 3D view uses.
 import { G, rgb, logoImage, team, upload, loadImage } from './core.js';
 import * as dxt from './dxt.js';
-import { shape, loadFigure, SIZE } from './figure.js';
+import { shape, loadFigure, SIZE, SHOES, isShoe } from './figure.js';
 
 export const canvas = (w, ht) => { const c = document.createElement('canvas'); c.width = w; c.height = ht; return c; };
 const css = c => rgb(c);
@@ -124,11 +124,19 @@ export function cloth(kind) {
 // ---------------------------------------------------------------- areas and stripes
 const COLLAR = 'M404 1424C404 1384 438 1356 512 1356C586 1356 617 1384 617 1424C617 1494 586 1552 546 1580L478 1580C436 1552 404 1494 404 1424Z';
 export const ZONES = { all: 'Everything', body: 'Body', sleeves: 'Sleeves', shoulders: 'Shoulders', sides: 'Side panels', collar: 'Collar' };
+export const AREAS = { jersey: ZONES, gloves: { all: 'Everything', back: 'Back of the hand', palm: 'Palm', fingers: 'Fingers', cuff: 'Cuff' }, shoes: { all: 'Everything', upper: 'Upper', sole: 'Sole', toe: 'Toe', heel: 'Heel', ankle: 'Collar' } };
 const cache = new Map();
 
 async function areaPicture(kind, l) {       // a layer that follows the body: its own picture, kept until it changes
   const key = kind + JSON.stringify(l);
   if (cache.has(key)) { const v = cache.get(key); cache.delete(key); cache.set(key, v); return v; }
+  if (kind === 'gloves') {                  // right hand above, left hand below; the back of each on the left
+    const [w, ht] = SIZE.gloves, c = canvas(w, ht), g = c.getContext('2d'), half = ht / 2;
+    g.fillStyle = css(l.color);
+    for (const y of [0, half]) g.fillRect(...{ back: [0, y, w * .51, half], palm: [w * .51, y, w * .49, half], fingers: [0, y, w, half * .415], cuff: [0, y + half * .87, w, half * .13] }[l.zone] || [0, y, w, half]);
+    cache.set(key, c);
+    return c;
+  }
   const s = await shape(kind), { w, h: ht } = s, m = s.map(), c = canvas(w, ht), g = c.getContext('2d'), img = g.createImageData(w, ht), px = img.data, parts = await loadFigure();
   const bands = l.type === 'stripes' ? l.bands : [{ color: l.color, w: 1 }], sum = bands.reduce((a, b) => a + b.w, 0) / 100;
   const info = parts.map(p => ({ kind: p.kind, mat: p.mat }));
@@ -149,6 +157,7 @@ async function areaPicture(kind, l) {       // a layer that follows the body: it
     const n = m.part[o];
     if (!n) continue;
     const p = info[n - 1], X = m.xyz[3 * o], Y = m.xyz[3 * o + 1], Z = m.xyz[3 * o + 2];
+    if (isShoe(kind)) { const d = { sole: .026 - Y, upper: Y - .026, toe: Math.min(Z - .1, Y - .026), heel: Math.min(-.115 - Z, Y - .026, .1 - Y), ankle: Y - .1 }[l.zone] ?? 1, a = d / fine + .5; if (a > 0) put(o, l.color, Math.min(1, a)); continue; }
     if (kind === 'helmet') { const t = X + sum / 2 - (l.from || 0) / 100; if (t > -.01 && t < sum + .01) cover(o, t, fine); continue; }
     const arm = p.kind !== 'jersey';
     if (l.type === 'stripes') {
@@ -170,9 +179,12 @@ const images = new Map();
 const image = id => { if (!images.has(id)) images.set(id, loadImage('/pic/' + id).catch(() => null)); return images.get(id); };
 export const isFlat = l => l.type === 'text' || l.type === 'picture';
 
+export async function across(from, to, at) { const p = (await shape(from)).locate(...at); return (await shape(to)).nearest(p.P, p.t.N); }
 // places of a flat layer: canvas transforms from metres
 export async function places(kind, l) {
-  const s = await shape(kind), out = [s.lay(l.at, l.angle || 0, l.flip)];
+  const s = await shape(kind);
+  if (isShoe(kind) && kind !== 'shoes') l = { ...l, at: await across('shoes', kind, l.at) };      // (the same spot on another model)
+  const out = [s.lay(l.at, l.angle || 0, l.flip)];
   if (l.both) { const m = s.mirror(l.at); if (m && Math.hypot(m[0] - l.at[0], m[1] - l.at[1]) > 40) out.push(s.lay(m, -(l.angle || 0), l.type === 'picture' && l.turn !== false ? !l.flip : l.flip)); }
   return out;
 }
@@ -189,7 +201,7 @@ export async function paint(kind, piece, t, { forFile } = {}) {
     g.imageSmoothingQuality = 'high';
     if (l.type === 'fill' && l.zone === 'all') stick(q => { q.fillStyle = css(l.color); q.fillRect(0, 0, w, ht); }, true);
     else if (l.type === 'fill' || l.type === 'stripes') { const c = await areaPicture(kind, l); stick(q => q.drawImage(c, 0, 0), l.type === 'fill'); }
-    else if (l.type === 'full') { const i = await image(l.pic); if (i) stick(q => q.drawImage(i, 0, 0, w, ht), !l.sticker); }
+    else if (l.type === 'full') { const i = await image(l.pic); if (i) stick(q => { if (!isShoe(kind)) return q.drawImage(i, 0, 0, w, ht); const n = Object.keys(SHOES).indexOf(kind); q.drawImage(i, n % 2 * i.width / 2, (n >> 1) * i.height / 2, i.width / 2, i.height / 2, 0, 0, w, ht); }, !l.sticker); }
     else {
       let i, wide, high;
       if (l.type === 'text') { const x = words(l.text || ' ', l, 160); i = x.c; high = x.c.height * l.size / 100 / 160; wide = x.c.width * l.size / 100 / 160; }
@@ -225,12 +237,30 @@ export function bumperPicture(b) {      // the same for the other helmet model
   put(b.front, 67, 46); put(b.back, 187, 52);
   return c;
 }
+// a pair of shoes: the four models' pictures in one
+export async function shoeSheet(p, t, opt) {
+  const art = canvas(1024, 1024), g = art.getContext('2d'), logos = [];
+  g.imageSmoothingQuality = 'high';
+  for (const [n, k] of Object.keys(SHOES).entries()) {
+    const x = await paint(k, p, t, opt), dx = n % 2 * 512, dy = (n >> 1) * 512;
+    g.drawImage(x.art, dx, dy, 512, 512);
+    for (const l of x.logos) logos.push({ ...l, m: l.m.map((v, i) => +(v / 2 + (i === 4 ? dx : i === 5 ? dy : 0)).toFixed(4)) });
+  }
+  return { art, logos };
+}
+// The game keeps its own shoes in signal colors: how bright in red; blue: black to white, green: the second color, neither: the first (palette 1: the team's, 2: black, 4: white).
+export function toned(img, palette, t) {
+  if (palette == null) return img;
+  const d = img.data, [a, b] = palette === 1 ? [t.c1, t.c2] : palette === 2 ? [[30, 30, 32], [30, 30, 32]] : [[236, 236, 238], [236, 236, 238]];
+  for (let i = 0; i < d.length; i += 4) { const v = d[i], q = d[i + 2] / 255, s = Math.min(1, d[i + 1] / 255), k = Math.min(1.15, v / 120 + .12); for (let j = 0; j < 3; j++) d[i + j] = Math.min(255, q * Math.min(255, v * 1.35) + (1 - q) * k * (a[j] * (1 - s) + b[j] * s)); }
+  return img;
+}
 export const isPainted = p => !!p && (!p.base || !!p.design?.layers?.length || !!p.design?.numbers || !!p.design?.names || !!p.design?.bumper || !!p.design?.mask || !!p.design?.pads);
 
 // all pictures of a uniform for the file; only what changed since the last time
 export async function finish(u) {
   const t = team(u.team);
-  for (const kind of ['helmet', 'jersey', 'pants']) {
+  for (const kind of ['helmet', 'jersey', 'pants', 'gloves', 'shoes']) {
     const p = u[kind];
     if (!p) continue;
     const mark = JSON.stringify([p.base, p.design, t.logo_pic || t.logo, 4]);
@@ -239,7 +269,7 @@ export async function finish(u) {
     if (isPainted(p)) {
       const d = p.design || {};
       if (!p.base || d.layers?.length || d.bumper) {
-        const x = await paint(kind, p, t, { forFile: true });
+        const x = await (kind === 'shoes' ? shoeSheet(p, t, { forFile: true }) : paint(kind, p, t, { forFile: true }));
         if (kind === 'helmet') { const c = canvas(1024, 1024), g = c.getContext('2d'); g.drawImage(x.art, 0, 0); g.fillStyle = '#fff'; g.fillRect(0, 512, 1024, 512); g.drawImage(x.mask, 0, 512); p.art = await upload(c); } else p.art = await upload(x.art);
         if (x.logos.length) p.logos = x.logos;
       }

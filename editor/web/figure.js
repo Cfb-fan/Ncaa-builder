@@ -50,8 +50,11 @@ export function loadFigure() {
 }
 
 // ---------------------------------------------------------------- a piece of clothing and its picture
-export const SIZE = { jersey: [1024, 2048], helmet: [1024, 512], pants: [1024, 512] };
-export const KINDS = { jersey: ['jersey', 'sleeve', 'hidden'], helmet: ['shell'], pants: ['pants'] };
+export const SIZE = { jersey: [1024, 2048], helmet: [1024, 512], pants: [1024, 512], gloves: [1024, 1024], shoes: [1024, 1024], shoes_nike: [1024, 1024], shoes_mid: [1024, 1024], shoes_ua: [1024, 1024] };
+// the game's four models of shoes, in the order of the quarters of their picture (uniform_paint.SHOES)
+export const SHOES = { shoes: 'LOW', shoes_nike: 'NIKE', shoes_mid: 'MID', shoes_ua: 'UA' }, isShoe = k => k in SHOES;
+const CLOTH = { jersey: 'jersey', sleeve: 'jersey', hidden: 'jersey', pants: 'pants', shell: 'helmet', gloves: 'gloves', shoes: 'shoes', shoes_nike: 'shoes', shoes_mid: 'shoes', shoes_ua: 'shoes' };
+export const KINDS = { jersey: ['jersey', 'sleeve', 'hidden'], helmet: ['shell'], pants: ['pants'], gloves: ['gloves'], ...Object.fromEntries(Object.keys(SHOES).map(k => [k, [k]])) };
 const shapes = {};
 export async function shape(kind) { return shapes[kind] ||= new Shape(kind, await loadFigure()); }
 
@@ -79,7 +82,7 @@ class Shape {
     this.tris = [];
     parts.forEach(p => { if (KINDS[kind].includes(p.kind) && (p.kind === 'sleeve' || p.kind === 'hidden')) p.hem ||= hem(p); });
     parts.forEach((p, n) => {
-      if (!KINDS[kind].includes(p.kind)) return;
+      if (!KINDS[kind].includes(p.kind) || isShoe(kind) && /R_BL1/.test(p.name)) return;      // (both shoes have the same picture)
       for (let t = 0; t < p.tri.length; t += 3) {
         const v = [0, 1, 2].map(k => p.tri[t + k]), P = v.map(i => [...p.pos.subarray(3 * i, 3 * i + 3)]), U = v.map(i => [p.uv0[2 * i] * this.w, p.uv0[2 * i + 1] * this.h]);
         const [u1, v1] = [U[1][0] - U[0][0], U[1][1] - U[0][1]], [u2, v2] = [U[2][0] - U[0][0], U[2][1] - U[0][1]], d = u1 * v2 - u2 * v1;
@@ -114,11 +117,11 @@ class Shape {
     }
     return best;
   }
-  mirror([u, v]) { const p = this.locate(u, v); return this.nearest([-p.P[0], p.P[1], p.P[2]], [-p.t.N[0], p.t.N[1], p.t.N[2]]); }
+  mirror([u, v]) { const p = this.locate(u, v), mid = isShoe(this.kind) ? .384 : 0; return this.nearest([mid - p.P[0], p.P[1], p.P[2]], [-p.t.N[0], p.t.N[1], p.t.N[2]]); }
 
   // how a flat thing lies on the body there: canvas transform from metres (x to the right, y down, as seen from outside)
   lay([u, v], angle = 0, flip = false) {
-    const { t, P } = this.locate(u, v), near = this.tris.filter(x => x.src.kind === t.src.kind && Math.hypot(...sub(x.mid, P)) < .05 && dot(x.N, t.N) > .3 && Math.hypot(x.U[0][0] - u, x.U[0][1] - v) < 260), use = near.length ? near : [t];
+    const { t, P } = this.locate(u, v), room = this.kind === 'gloves' ? .02 : isShoe(this.kind) ? .03 : .05, near = this.tris.filter(x => x.src.kind === t.src.kind && Math.hypot(...sub(x.mid, P)) < room && dot(x.N, t.N) > .3 && Math.hypot(x.U[0][0] - u, x.U[0][1] - v) < 260), use = near.length ? near : [t];
     const mix = k => { const s = [0, 0, 0]; let w = 0; for (const x of use) { w += x.area; for (let i = 0; i < 3; i++) s[i] += x[k][i] * x.area; } return s.map(q => q / w); };
     const N = unit(mix('N')), du = mix('du'), dv = mix('dv');
     let up = Math.abs(N[1]) > .93 ? [0, 0, -Math.sign(N[1])] : [0, 1, 0];
@@ -153,7 +156,7 @@ class Shape {
 // ---------------------------------------------------------------- the view
 export class View {
   constructor(canvas, parts) {
-    this.c = canvas; this.parts = parts; this.tight = false;
+    this.c = canvas; this.parts = parts; this.tight = false; this.shoe = 'shoes';
     const gl = this.gl = canvas.getContext('webgl2', { antialias: true, preserveDrawingBuffer: true, alpha: true });
     if (!gl) throw new Error('This computer cannot show 3D pictures here.');
     const make = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
@@ -179,7 +182,7 @@ export class View {
     gl.generateMipmap(gl.TEXTURE_2D);
     return t;
   }
-  shown() { return this.parts.filter(p => p.kind !== (this.tight ? 'sleeve' : 'hidden')); }
+  shown() { return this.parts.filter(p => p.kind !== (this.tight ? 'sleeve' : 'hidden') && (!isShoe(p.kind) || p.kind === this.shoe)); }
   set(name, img) { if (img || this.tex[name]) this.tex[name] = img ? this.texture(img, this.tex[name]) : this.none; }
   matrix() {
     const cy = Math.cos(this.yaw), sy = Math.sin(this.yaw), cp = Math.cos(this.pitch), sp = Math.sin(this.pitch), f = [sy * cp, sp, cy * cp];
@@ -196,13 +199,13 @@ export class View {
     if (this.c.width !== w || this.c.height !== h) { this.c.width = w; this.c.height = h; }
     gl.viewport(0, 0, w, h); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gl.enable(gl.DEPTH_TEST);
     gl.uniformMatrix4fv(this.u.view, false, this.matrix()); gl.uniform3fv(this.u.eye, this.eye);
-    const flat = { skin: [.6, .42, .32], gloves: [.93, .93, .94], socks: [.92, .92, .93], shoes: [.9, .9, .92], pads: this.look.pads.map(v => v / 255), strap: [.92, .92, .92], mask: this.look.mask.map(v => v / 255) };
+    const flat = { skin: [.6, .42, .32], socks: [.92, .92, .93], pads: this.look.pads.map(v => v / 255), strap: [.92, .92, .92], mask: this.look.mask.map(v => v / 255) };
     const L = this.look, bind = (i, t) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t || this.none); };
     for (const q of this.shown()) {
-      const cloth = { jersey: 'jersey', sleeve: 'jersey', hidden: 'jersey', pants: 'pants', shell: 'helmet' }[q.kind];
-      gl.uniform1i(this.u.mode, cloth ? cloth === 'helmet' ? 2 : 1 : 0);
-      gl.uniform1f(this.u.gloss, { shell: 1, mask: .5, pads: .25, shoes: .3, strap: .1 }[q.kind] || .03);
-      if (cloth) { bind(0, this.tex[cloth + '_base']); bind(1, this.tex[cloth + '_art']); bind(2, this.tex[cloth + '_cloth']); gl.uniform1f(this.u.level, (cloth === 'pants' ? 236 : 241) / 255); } else gl.uniform3fv(this.u.flat_, flat[q.kind]);
+      const cloth = CLOTH[q.kind];
+      gl.uniform1i(this.u.mode, cloth ? cloth === 'helmet' || cloth === 'shoes' ? 2 : 1 : 0);
+      gl.uniform1f(this.u.gloss, { shell: 1, mask: .5, pads: .25, shoes: .3, strap: .1 }[isShoe(q.kind) ? 'shoes' : q.kind] || .03);
+      if (cloth) { bind(0, this.tex[cloth + '_base']); bind(1, this.tex[cloth + '_art']); bind(2, this.tex[cloth + '_cloth']); gl.uniform1f(this.u.level, ({ pants: 236, gloves: 240 }[cloth] || 241) / 255); } else gl.uniform3fv(this.u.flat_, flat[q.kind]);
       const small = L.uv !== '0' && 'shoulder', spot = q.kind === 'jersey' && { 2: 'chest', 7: 'back', 3: small, 8: small, 5: 'name' }[q.mat];      // (uvSet 0: no small numbers)
       gl.uniform1i(this.u.over, spot ? spot === 'name' ? 2 : 1 : 0);
       if (spot) { bind(3, this.tex[spot === 'name' ? 'name' : 'number']); gl.uniform4fv(this.u.place, L[spot] || { chest: [0, -.09, .95, .95], back: [.04, .008, 1.072, 1.072], shoulder: [-.004, 0, 1.008, 1.008], name: [0, -.1, .7, 1.6] }[spot]); gl.uniform2fv(this.u.mid, spot === 'name' ? [.5, .5] : [1, .5]); }
@@ -221,7 +224,7 @@ export class View {
       const d = dot(e2, r) / det;
       if (d > 0 && d < far) { far = d; best = { p, uv: [0, 1].map(m => p.uv0[2 * i + m] * (1 - u - v) + p.uv0[2 * j + m] * u + p.uv0[2 * k + m] * v) }; }
     }
-    const kind = best && { jersey: 'jersey', sleeve: 'jersey', hidden: 'jersey', pants: 'pants', shell: 'helmet' }[best.p.kind];
-    return kind ? { kind, at: [best.uv[0] * SIZE[kind][0], best.uv[1] * SIZE[kind][1]] } : null;
+    const kind = best && CLOTH[best.p.kind];
+    return kind ? { kind, on: best.p.kind, at: [best.uv[0] * SIZE[kind][0], best.uv[1] * SIZE[kind][1]] } : null;
   }
 }

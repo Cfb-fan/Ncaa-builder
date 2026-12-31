@@ -96,7 +96,7 @@ with the same mod selected in the launcher.
 ## Team editor
 
 **Team editor...** in the launcher opens a window where you can change players and ratings, move and rename schools, make a school or an FCS conference of your
-own, and design helmets, jerseys and pants on a 3D player. It doesn't change your game: **Export file** saves your changes as one `.ncaaedit` file, which
+own, and design helmets, jerseys, pants, gloves and cleats on a 3D player. It doesn't change your game: **Export file** saves your changes as one `.ncaaedit` file, which
 you send to whoever builds the game. Your work is kept in `Documents\NCAA 14 Team Editor`.
 
 The **Fields** page paints football fields: end zones, turf, lines and numbers, text, logos and your own pictures, on the field a school already has or on a new one.

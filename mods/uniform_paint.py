@@ -15,12 +15,17 @@ import subprocess
 BLANK = dict(
     jersey=dict(package='WKENTU_JERSEY_2009_WHITE', end='JERSEYBAKED_COL', level=241, clear=[(328, 1556, 440, 1600), (484, 1542, 548, 1606), (606, 1556, 674, 1602)]),
     pants=dict(package='WKENTU_PANTSX_2011_WHITE', end='PANTSBAKED_COL', level=236, clear=[(168, 0, 298, 512), (306, 56, 394, 124), (630, 66, 708, 106), (732, 0, 850, 512)]),
-    helmet=dict(package='WKENTU_HELMET_2011_WHITE', end='HELMETBAKED_COL', level=255, clear=[]))
+    helmet=dict(package='WKENTU_HELMET_2011_WHITE', end='HELMETBAKED_COL', level=255, clear=[]),
+    gloves=dict(package='AIRFOR_GLOVES_2013_BLUE', end='GLOVESBAKED_COL', level=240, clear=[(60, 48, 120, 108), (60, 176, 120, 236)]),      # right hand above, left hand below
+    shoes=dict(package='GENERIC_SHOESX_WHIWHI', end='SHOE_LOW', level=255, clear=[]))
+# The game has four models of shoes, each with a picture of its own. A design has all four in one: the quarters of 1024 x 1024 pixels, row by row.
+SHOES = ('LOW', 'NIKE', 'MID', 'UA')
+SHOE_MATERIALS = dict(LOW=('shoeLowCutGeneric_mat', 'shoeLowCutAdidas_mat'), NIKE=('shoeLowCutNike_mat',), MID=('shoeMidCutNike_mat', 'shoeMidCutAdidas_mat'), UA=('shoeLowCutUnderArmour_mat',))
 CORNER = (710, 456, 1024, 512)      # of the helmet's picture: small parts have theirs there
 SIZE = {'DXT1': 8, 'DXT5': 16}
-KINDS = ('jersey', 'helmet', 'pants')
+KINDS = ('jersey', 'helmet', 'pants', 'gloves', 'shoes')
 WHAT = {'JERSEYBAKED_COL': ('_JERSEY(BAKED)?_COL', (1024, 2048)), 'HELMETBAKED_COL': ('_HELMET(BAKED)?_COL', (1024, 512)), 'PANTSBAKED_COL': ('_PANTS(BAKED)?_COL', (1024, 512)),
-        'NUMS_DECAL': ('_NUMS?_(DECAL|COL)', (256, 4096)), 'NAME_DECAL': ('_NAME_(DECAL|COL)', (128, 4096))}
+        'GLOVESBAKED_COL': ('GLOVES?(BAKED)?\\w*_COL', (256, 256)), 'NUMS_DECAL': ('_NUMS?_(DECAL|COL)', (256, 4096)), 'NAME_DECAL': ('_NAME_(DECAL|COL)', (128, 4096))}
 
 
 def _rgb(v):
@@ -230,7 +235,71 @@ def choose(pack, end):
     scene = next((x for x in pack.values() if x[:3] == b'RSF'), b'')
     order = [n.decode().upper() for n in re.findall(rb'(\w+)\.p3s', scene)]
     name, size = WHAT[end]
+    if end == 'GLOVESBAKED_COL':                # (Revamped keeps gloves in packages of other things: only the scene knows)
+        v = _values(scene, 'gloveL_mat', ('colorMap',)) if scene else None
+        n = [p.replace('\\', '/').rsplit('/', 1)[-1].rsplit('.', 1)[0].upper() for _, p in _texts(scene)][struct.unpack_from('>I', scene, v['colorMap'])[0]] if v else None
+        return n if n in pack else None
     found = [(order.index(n) if n in order else 999, not re.search(name, n), n) for n, x in pack.items()
              if x[:4] == b'XPR2' and not re.search('CPATCH|RIDDELL|_NORM|_SPEC', n) and (re.search(name, n) or measure(x) == size)]
     found = [f for f in found if measure(pack[f[2]])[0] >= size[0] // 2] or found
     return min(found)[2] if found else None
+
+
+# ------------------------------------------------------------------ shoes
+def _texts(x):
+    """The files a scene names: list of (where the path starts, path)"""
+    o = x.index(b'TEXT\0\0\0\0', 16)
+    n, o, out = struct.unpack_from('>I', x, o + 16)[0], o + 20, []
+    for _ in range(n):
+        o = x.index(b'TEXT', o) + 4
+        o += 4 + struct.unpack_from('>I', x, o)[0] + 1
+        k = struct.unpack_from('>I', x, o)[0]
+        out.append((o + 4, x[o + 4:o + 4 + k].decode('latin1')))
+        o += 5 + k
+    return out
+
+
+def _values(x, material, names=('decalTexture', 'diffuseMap', 'toneMap', 'teamPaletteSelection', 'playerDegCOLTexture')):
+    """Where the numbers of a material's pictures and of its colours are."""
+    at = x.find(b'MATL' + bytes(7) + bytes((len(material),)) + material.encode() + b'\0')
+    if at < 0:
+        return None
+    out = {}
+    for k in names:
+        o = x.index(bytes((len(k),)) + k.encode() + b'\0', at)
+        out[k] = o + len(k) + 2
+    return out
+
+
+def shoes(x):
+    """What a scene of shoes shows on each model: LOW.. -> (name of the picture, how the game colours it: None: not at all, else the number of its palette)"""
+    names, out = [p.replace('\\', '/').rsplit('/', 1)[-1].rsplit('.', 1)[0].upper() for _, p in _texts(x)], {}
+    at = lambda o: struct.unpack_from('>I', x, o)[0]
+    for k, (material, *_) in SHOE_MATERIALS.items():
+        v = _values(x, material)
+        if v and at(v['diffuseMap']) < len(names):
+            out[k] = names[at(v['diffuseMap'])], at(v['teamPaletteSelection']) if 'TEAMCOLOR' in names[at(v['toneMap'])] else None
+    return out
+
+
+def shoe_scene(x, mark):
+    """The game's scene of white shoes, with a picture of our own for each model, in its own colours and without a maker's marks.
+    mark: letters its pictures' names begin with. -> scene, model -> name of its picture"""
+    x, texts, names = bytearray(x), _texts(x), {}
+    none = next(i for i, (_, p) in enumerate(texts) if 'invisible' in p.lower())
+    first = {}
+    for k, materials in SHOE_MATERIALS.items():
+        for m in materials:
+            v = _values(x, m)
+            if k not in first:
+                first[k] = struct.unpack_from('>I', x, v['diffuseMap'])[0]
+                o, path = texts[first[k]]
+                old = path.replace('\\', '/').rsplit('/', 1)[-1].rsplit('.', 1)[0]
+                names[k] = (mark + k).ljust(len(old) - 4, 'X') + '_COL'
+                assert len(names[k]) == len(old), names[k]
+                end = o + path.rindex('.')
+                x[end - len(old):end] = names[k].encode()
+            struct.pack_into('>I', x, v['diffuseMap'], first[k])
+            struct.pack_into('>I', x, v['decalTexture'], none)
+            x[v['toneMap']:v['toneMap'] + 4] = x[v['playerDegCOLTexture']:v['playerDegCOLTexture'] + 4]
+    return bytes(x), names

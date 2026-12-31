@@ -1,6 +1,7 @@
 """Uniforms made with the team editor, as packages of the game. Called by add_fcs.py when everything else is in place.
 
-A set (custom_teams.UNIFORMS): team, name, n (its number, 1-999, names its packages), jersey, helmet, pants. A piece: base (a package of the game it was
+A set (custom_teams.UNIFORMS): team, name, n (its number, 1-999, names its packages), jersey, helmet, pants, gloves, shoes (the last two: none is the
+school's usual pair; shoes are either the game's own or painted whole, see uniform_paint.SHOES). A piece: base (a package of the game it was
 drawn on; none: the plain white one, uniform_paint.BLANK), art (picture; a helmet's has the mask below), logos (of the game's library, laid on top: number,
 size in metres, matrix), numbers, names, widths, bumper, mask, pads (colours). Without any of these it is the game's own piece.
 
@@ -21,7 +22,7 @@ from build_mod import ART, Archive
 
 BUILT = os.path.join(ART, 'custom_built')
 VERSION = 1                     # one more: every package is made anew
-END = dict(jersey='JERSEYBAKED_COL', helmet='HELMETBAKED_COL', pants='PANTSBAKED_COL')
+END = dict(jersey='JERSEYBAKED_COL', helmet='HELMETBAKED_COL', pants='PANTSBAKED_COL', gloves='GLOVESBAKED_COL', shoes='SHOE_LOW')
 PLACE = ('1', '-0.1440000087,0.2099999934,0.0700000003,0.03500000015')          # as jacksonville.PLACE
 PAINTED = ('art', 'logos', 'numbers', 'names', 'bumper', 'mask', 'pads', 'fill', 'ink')
 LETTERS = b'40\r\n2\r\nABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#-  \r\n'
@@ -134,9 +135,45 @@ def looks_light(name):
 
 
 # ------------------------------------------------------------------ packages
+def make_shoes(piece, n, base, gloves, logos, scene, to):
+    """A pair of shoes: the scene of the game's white ones with a picture for each model, in a package made like the one of a pair of gloves."""
+    from add_fcs import key, rebuild, with_file
+    from xpr2 import to_xpr2
+    px = bytearray(paint.load(custom_teams.picture(piece['art']), 1024, 1024) if piece.get('art') else bytes((*piece['fill'], 255)) * (1024 * 1024))
+    for l in piece.get('logos', ()):
+        if l['logo'] in logos:
+            stamp(px, 1024, 1024, logos[l['logo']], l['size'], l['m'])
+    x = next(d for d in files(base).values() if d[:3] == b'RSF')
+    x = re.sub(re.escape(scene.encode()), to.encode(), x, flags=re.I)
+    x, names = paint.shoe_scene(x, f'{to[:6]}E{n:03d}')
+    pictures = {}
+    for i, k in enumerate(paint.SHOES):
+        o = (i // 2 * 1024 + i % 2) * 512 * 4
+        quarter = b''.join(px[o + y * 4096:o + y * 4096 + 2048] for y in range(512))
+        solid = bytearray(quarter)                  # (whatever the design leaves open is white)
+        for q in range(0, len(solid), 4):
+            a = solid[q + 3]
+            if a < 255:
+                solid[q:q + 4] = bytes((*((v * a + 240 * (255 - a)) // 255 for v in solid[q:q + 3]), 255))
+        pictures[names[k]] = to_xpr2(paint.dds(paint.compress(bytes(solid), 512, 512, 'DXT1')))
+    room, own = Archive(gloves).nl, {e['key']: d for e, d in zip(Archive(gloves).ents, files(gloves).values())}
+    old = [k for k, d in own.items() if d[:4] == b'XPR2']
+    fresh = list(pictures)
+    gloves = with_file(gloves, key(fresh[3]), pictures[fresh[3]], old[0])
+    place = {**dict(zip(old, fresh)), key(fresh[3]): fresh[3]}
+
+    def change(e, d):
+        name = place.get(e['key'], to)
+        e['key'], e['name'] = key(name), name.encode('latin1').ljust(room, b'\0')
+        return pictures.get(name, x)
+    return rebuild(gloves, change)
+
+
 def make(job):
     """One package: the base with the new pictures under new names."""
     kind, piece, n, base, blank, logos, scene, to = job
+    if kind == 'shoes' and not piece.get('base'):
+        return make_shoes(piece, n, base, blank, logos, scene, to)
     import tempfile
 
     import jacksonville_art
@@ -155,6 +192,8 @@ def make(job):
         if not old or old[0] not in paint.SIZE:
             raise ValueError(f'{scene}: a picture of this kind cannot be painted')
         _, w, h, _ = old
+        if kind == 'gloves' and w < 512:                            # (small in the game; letters need more)
+            old, w, h = paint.compress(bigger(pixels(old), w, h, 512, 512), 512, 512, old[0]), 512, 512
         if not piece.get('base') and kind != 'helmet':
             old = cloth(kind, plain, old)
         mask = None
@@ -187,7 +226,7 @@ def make(job):
                 elif piece.get('ink'):
                     new[name] = paint.compress(bytes((*piece['fill'], 255)) * 4096, 64, 64)
     relief = {}
-    if not piece.get('base') and kind != 'helmet':                  # the marks pressed into the plain cloth
+    if not piece.get('base') and kind in ('jersey', 'pants'):       # the marks pressed into the plain cloth
         with tempfile.TemporaryDirectory(dir=BUILT) as tmp:
             jacksonville_art.OUT = tmp
             for name, x in own.items():
@@ -316,6 +355,8 @@ def put(ig, folder, library, codes):
             have = {u['name'] for u in sets.get(tid, ())}
             sets[tid] = [u for u in plain(t, high + 1) if u['name'] not in have] + sets.get(tid, [])
             high += 2
+        if tid in codes:                    # (the game's choice of uniforms begins with the first)
+            sets[tid].sort(key=lambda u: ('Home', 'Away', u['name']).index(u['name']))
     if not sets:
         return
     os.makedirs(BUILT, exist_ok=True)
@@ -346,9 +387,9 @@ def put(ig, folder, library, codes):
             s = School.__new__(School)
             s.sets, s.looks, s.places = (), [('gloves', 'White', '', 'AIRFOR_GLOVES_2013_BLUE', ())], {}
             xml, like = s.uniform_list().decode('latin1'), None
-            first = [u['name'] for u in l]
             for q in ('generic_shoesx_whiwhi', 'generic_shoesx_whipri', 'generic_socksx_white', 'AIRFOR_GLOVES_2013_BLUE'):
                 old = next(w for w, _, _, big in parts(xml) if big.lower() == q.lower() + '_big')
+                first = [u['name'] for u in l if not u.get('gloves' if 'GLOVES' in q else 'shoes' if 'shoes' in q else 'socks')]
                 xml = xml.replace(old, old.replace('  </part>', ''.join(f'    <official name="{n}"/>\r\n' for n in first) + '  </part>', 1), 1)
         else:
             xml = ig.latest(k).decode('latin1')
@@ -376,6 +417,8 @@ def put(ig, folder, library, codes):
                 if not p:
                     continue
                 base = (p.get('base') or '').upper()
+                if kind == 'shoes' and base:            # (as they are: their pictures differ from model to model)
+                    p = dict(base=p['base'])
                 if base and not any(p.get(q) for q in PAINTED) and (kind, base) in in_list:
                     wears[kind] = base
                     continue
@@ -383,6 +426,8 @@ def put(ig, folder, library, codes):
                 old = known.get((kind, base), '')
                 scene = re.search(r'<scene name="([^"]*)"', old)[1].upper() if old else base.removesuffix('_BIG') or paint.BLANK[kind]['package']
                 src = package(base) if base else blank
+                if kind == 'shoes' and not base:
+                    blank = ig.read(key(paint.BLANK['gloves']['package'] + '_BIG'))
                 to = new_name(scene, u['n'])
                 if not base:
                     to = codes[tid] + to[6:]

@@ -25,8 +25,8 @@ BACKUP = {'FB': 'TE HB', 'TE': 'FB', 'LT': 'LG RT', 'LG': 'RG C', 'C': 'LG RG', 
           'LOLB': 'ROLB MLB', 'MLB': 'ROLB LOLB', 'ROLB': 'LOLB MLB', 'CB': 'SS FS', 'FS': 'SS CB', 'SS': 'FS CB', 'K': 'P', 'P': 'K', 'DT': 'LE RE', 'HB': 'FB', 'QB': 'WR', 'WR': 'TE'}
 NAME = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ0-9 .,'&()\-]*")
 STATES = 'AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC'.split()
-PIECES = ('jersey', 'helmet', 'pants')
-SIZES = dict(jersey=dict(art=(1024, 2048), numbers=(256, 4096), names=(128, 4096)), helmet=dict(art=(1024, 1024), bumper=(256, 256)), pants=dict(art=(1024, 512)))
+PIECES = ('jersey', 'helmet', 'pants', 'gloves', 'shoes')
+SIZES = dict(jersey=dict(art=(1024, 2048), numbers=(256, 4096), names=(128, 4096)), helmet=dict(art=(1024, 1024), bumper=(256, 256)), pants=dict(art=(1024, 512)), gloves=dict(art=(1024, 1024)), shoes=dict(art=(1024, 1024)))
 LOGO = (512, 512)
 FIELD = (1024, 2048)
 
