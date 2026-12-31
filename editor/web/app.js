@@ -5,8 +5,9 @@ import { anyFace } from './rosters.js';
 import * as teams from './teams.js';
 import * as conferences from './conferences.js';
 import * as uniforms from './uniforms.js';
+import * as fields from './fields.js';
 
-const PAGES = { home: ['Home', home], rosters: ['Rosters', rosters], teams: ['Teams', teams], conferences: ['Conferences', conferences], uniforms: ['Uniforms', uniforms], changes: ['Changes & export', { page: home.changes }] };
+const PAGES = { home: ['Home', home], rosters: ['Rosters', rosters], teams: ['Teams', teams], conferences: ['Conferences', conferences], uniforms: ['Uniforms', uniforms], fields: ['Fields', fields], changes: ['Changes & export', { page: home.changes }] };
 let current;
 
 export function open(name) {
@@ -22,7 +23,7 @@ export function open(name) {
 
 function rail() {
   const e = S.edits, bad = p => S.problems.filter(x => x.page === p && x.stop).length;
-  const n = { rosters: Object.keys(e.rosters).length, teams: Object.keys(e.teams).length + Object.keys(e.new_teams).length, conferences: Object.keys(e.conferences.moves).length + Object.keys(e.conferences.names).length + Object.keys(e.conferences.new).length, uniforms: Object.keys(e.uniforms).length };
+  const n = { rosters: Object.keys(e.rosters).length, teams: Object.keys(e.teams).length + Object.keys(e.new_teams).length, conferences: Object.keys(e.conferences.moves).length + Object.keys(e.conferences.names).length + Object.keys(e.conferences.new).length, uniforms: Object.keys(e.uniforms).length, fields: Object.keys(e.fields).length };
   $('#rail').replaceChildren(h('div.brand', null, h('img', { src: 'icon.svg', alt: '' }), h('span', null, 'Team Editor')),
     ...Object.entries(PAGES).map(([k, [label]]) => h('button.go', { class: k === S.page ? 'on' : '', 'aria-current': k === S.page ? 'page' : null, onclick: () => open(k) }, label,
       bad(k) ? h('span.count.bad', { title: 'Something here must be put right before you can export' }, bad(k)) : n[k] ? h('span.count', { title: 'Changed' }, n[k]) : null)),

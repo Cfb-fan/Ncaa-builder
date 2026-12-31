@@ -18,6 +18,7 @@ from build_mod import Archive  # noqa: E402
 from tdb import Tdb  # noqa: E402
 
 import custom_teams  # noqa: E402
+import field_paint  # noqa: E402
 from player_ratings import POSITIONS, RATINGS  # noqa: E402
 from uniform_paint import KINDS, WHAT, choose, picture  # noqa: E402, F401
 
@@ -166,6 +167,7 @@ class Game:
         self.stadiums = {s.get(i, 'SGID'): dict(name=s.get(i, 'SNAM'), city=s.get(i, 'SCIT'), seats=s.get(i, 'SCAP')) for i in range(len(s.rows))}
         self.facts = {str(k): v for k, v in custom_teams.facts({int(k): v for k, v in self._json('season_2026/fcs_facts.json').items()}).items()}
         self.teams, self.conferences = self._teams(db)
+        self._fields(db)
         self.logos = {}
         lib = self.menus.read(LOGO_LIBRARY)
         for e in Archive(lib).ents:
@@ -199,6 +201,22 @@ class Game:
                             ovr=g('TROV'), off=g('TROF'), dfn=g('TRDE'))
         real = {k: dict(id=k, name=v, kind='FCS' if k[0] == 'f' else 'FBS') for k, v in leagues.items()}
         return out, real
+
+    def _fields(self, db):
+        """Each team's field: the code of its package; field_of: the school whose stadium (and field) it shares."""
+        t, s = db['TEAM'], db['STAD']
+        fields, owner = {s.get(i, 'SGID'): s.get(i, 'FLID') for i in range(len(s.rows))}, {}
+        for i in range(len(t.rows)):
+            x = self.teams.get(t.get(i, 'TGID'))
+            if not x:
+                continue
+            code = fields.get(t.get(i, 'SGID'), x['code']) if x['kind'] == 'FBS' else x['code']
+            x['field'] = code if key(code + '_FIELD_BIG') in self.ig else None
+            if code == x['code']:
+                owner[code] = x['id']
+        for x in self.teams.values():
+            if x['field'] and x['field'] != x['code'] and x['field'] in owner:
+                x['field_of'] = owner[x['field']]
 
     def roster(self, tid):
         """Players in the order of the roster files (inside a position that is the depth chart)."""
@@ -280,6 +298,16 @@ class Game:
         pack = self.package(package) or {}
         n = choose(pack, end)
         return picture(pack[n]) if n else None
+
+    def field(self, code):
+        pack = self.package(code + '_FIELD_BIG') or {}
+        n = next((n for n in pack if n.endswith('FIELD_COL')), None)
+        return picture(pack[n]) if n else None
+
+    def grain(self):
+        if not hasattr(self, 'grass'):
+            self.grass = field_paint.grain(self.field(field_paint.PLAIN))
+        return self.grass
 
     def uniforms(self, tid):
         """The team's sets: name -> jersey, helmet and pants package (the first of each kind)."""

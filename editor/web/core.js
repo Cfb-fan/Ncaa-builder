@@ -46,7 +46,7 @@ export function toast(text, { bad, act, go } = {}) {
 }
 
 // ---------------------------------------------------------------- changes
-export const blank = () => ({ about: { name: 'My edits', author: '', note: '' }, rosters: {}, teams: {}, new_teams: {}, conferences: { moves: {}, names: {}, new: {} }, uniforms: {} });
+export const blank = () => ({ about: { name: 'My edits', author: '', note: '' }, rosters: {}, teams: {}, new_teams: {}, conferences: { moves: {}, names: {}, new: {} }, uniforms: {}, fields: {} });
 let pressed = null;
 
 export function change(label, f, { quiet, merge } = {}) {

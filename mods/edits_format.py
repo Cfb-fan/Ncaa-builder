@@ -28,6 +28,7 @@ STATES = 'AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN M
 PIECES = ('jersey', 'helmet', 'pants')
 SIZES = dict(jersey=dict(art=(1024, 2048), numbers=(256, 4096), names=(128, 4096)), helmet=dict(art=(1024, 1024), bumper=(256, 256)), pants=dict(art=(1024, 512)))
 LOGO = (512, 512)
+FIELD = (1024, 2048)
 
 
 def who(p):
@@ -54,6 +55,9 @@ def pictures(x):
             for layer in (u.get(k) or {}).get('design', {}).get('layers', ()):
                 if layer.get('pic'):
                     out.add(layer['pic'])
+    for f in x.get('fields', {}).values():
+        out |= {f['art']} if f.get('art') else set()
+        out |= {layer['pic'] for layer in f.get('design', {}).get('layers') or () if layer.get('pic')}
     return out
 
 
@@ -174,6 +178,16 @@ def check(x, teams, sets=None):
             say(f"{every[k]['name']} has more than {LIMITS['sets']} new uniforms.", 'uniforms', k)
         elif sets and k.isdigit() and len({s.lower() for s in sets(int(k))} | set(l)) > LIMITS['all_sets']:
             say(f"{every[k]['name']} would have more than {LIMITS['all_sets']} uniforms, the most the game can show.", 'uniforms', k)
+    for k, f in x.get('fields', {}).items():
+        t = every.get(k)
+        if not t:
+            say('A field belongs to no team.', 'fields')
+        elif t.get('field_of') is not None:
+            say(f"{t['name']} plays on the field of {every[str(t['field_of'])]['name']}. Change that one instead.", 'fields', k)
+        elif f.get('base') and not t.get('field'):
+            say(f"{t['name']} has no field in the game to draw on. Start a new one.", 'fields', k)
+        elif len(f.get('design', {}).get('layers') or ()) > 60:
+            say(f"{t['name']}: the field has more than 60 things on it.", 'fields', k)
     return out
 
 

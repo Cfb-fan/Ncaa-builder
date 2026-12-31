@@ -5,6 +5,7 @@ edits/edits.json holds:
   new_teams    team id -> a new school, everything add_fcs.SCHOOLS and fcs_facts.json have about one. They are always FCS schools.
   leagues      moves: school's name in our lists -> conference (CGID as text); fcs: team id -> name of its conference; names: old or CGID -> new name
   uniforms     list of sets, see custom_uniforms.py
+  fields       team id -> its field, see custom_fields.py
 edits/art/*.png: the pictures. Players are not in here: import_edits.py writes them into the rosters (season_2026/*.csv).
 Without edits.json nothing changes.
 """
@@ -34,6 +35,7 @@ TEAMS = {int(k): v for k, v in DATA.get('teams', {}).items()}
 NEW = {int(k): v for k, v in DATA.get('new_teams', {}).items()}
 LEAGUES = DATA.get('leagues', {})
 UNIFORMS = DATA.get('uniforms', [])
+FIELDS = {int(k): v for k, v in DATA.get('fields', {}).items()}
 WAS = {k: v['was'] for k, v in TEAMS.items() if v.get('name')}      # renamed schools: every list of ours has the old name
 OLD = {}                                                            # conferences: old name -> new one, once the roster is made
 STADIUM = {}                                                        # team id -> SGID, once the roster is made

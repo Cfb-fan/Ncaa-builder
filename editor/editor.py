@@ -1,4 +1,4 @@
-"""NCAA 14 Team Editor: rosters, teams, conferences and uniforms, in a window of its own.
+"""NCAA 14 Team Editor: rosters, teams, conferences, uniforms and fields, in a window of its own.
 
     python editor/editor.py [<folder of the mod>] [--port N] [--no-window]
 
@@ -24,6 +24,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path[:0] = [HERE, os.path.join(ROOT, 'mods')]
 import edits_format  # noqa: E402
+import field_paint  # noqa: E402
 import gamefiles  # noqa: E402
 import player_ratings as ratings  # noqa: E402
 import uniform_paint  # noqa: E402
@@ -206,6 +207,10 @@ class Page(BaseHTTPRequestHandler):
             return self.reply(g.scene(p[2]))
         if p[0] == 'api' and p[1] == 'figure':
             return self.reply(g.figure(), 'application/octet-stream')
+        if p[0] == 'api' and p[1] == 'grain':
+            return self.reply(g.grain(), 'application/octet-stream')
+        if p[0] == 'dxt' and p[1] == 'field':
+            return self.dxt(g.field(g.teams[int(p[2])]['field'] or field_paint.PLAIN))
         if p[0] == 'dxt' and p[1] == 'logo':
             return self.dxt(g.logo(int(p[2])))
         if p[0] == 'dxt':

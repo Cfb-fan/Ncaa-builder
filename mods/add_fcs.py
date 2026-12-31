@@ -22,6 +22,7 @@ from xpr2 import to_xpr2  # noqa: E402
 from season_2026 import conferences, fcs_rosters, playoff, season  # noqa: E402
 import custom_teams  # noqa: E402
 import custom_uniforms  # noqa: E402
+import custom_fields  # noqa: E402
 import fbs_teams  # noqa: E402
 import delaware  # noqa: E402
 import fcs_dynasty  # noqa: E402
@@ -480,7 +481,12 @@ def main(folder, out=None, only=None):
         menus.put(STADIUM_PICTURES, with_file(menus.latest(STADIUM_PICTURES), *school_pack.menu_copy(menus.latest(STADIUM_PICTURES), new, old)), STADIUM_PICTURES)
     pictures = {struct.pack('<I', n + k) + LOGO: to_xpr2(d) for n, d in {**fcs_schools.logos(), **fcs_real.logos(), **custom_teams.logos()}.items() for k in (0, 340)}     # 340: the score bar's
     menus.put(LOGO_LIBRARY, rebuild(menus.latest(LOGO_LIBRARY), lambda e, d: pictures.get(e['key'])), LOGO_LIBRARY)
+    teams_, places = Tdb(teams)['TEAM'], Tdb(teams)['STAD']
+    codes_ = {teams_.get(i, 'TGID'): teams_.get(i, 'CSAT') for i in range(len(teams_.rows))}
+    fields = {places.get(i, 'SGID'): places.get(i, 'FLID') for i in range(len(places.rows))}
+    fields = {teams_.get(i, 'TGID'): fields.get(teams_.get(i, 'SGID')) for i in range(len(teams_.rows)) if teams_.get(i, 'TTYP') == 0}     # (FCS schools: their own, fcs_fields.py)
     custom_uniforms.put(ig, folder, menus.latest(LOGO_LIBRARY), {**{t.get(i, 'TGID'): t.get(i, 'CSAT') for t in [Tdb(teams)['TEAM']] for i in range(len(t.rows))}} if not only else {s[0]: s[1] for s in SCHOOLS})
+    custom_fields.put(ig, menus.latest(LOGO_LIBRARY), codes_, fields, key, recode, rebuild)
     for stadium, k in stadium_light.STADIUMS.items():
         ig.put(k, stadium_light.package(ig.read(k), stadium, rebuild), k)
     assert MENU_PACKAGES not in boot.new

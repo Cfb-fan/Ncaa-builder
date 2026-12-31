@@ -1,5 +1,4 @@
-2026.12.29.4
-Team editor: "Team editor..." in the launcher opens a window for rosters, teams, conferences and uniforms. Change names, numbers, ratings and depth charts of all 266 schools, move players between schools or add new ones.
-Make a school or an FCS conference of your own, and design helmets, jerseys and pants on a 3D player.
-It doesn't change your game. "Export file" saves your changes as one file, to send to whoever makes this version; they can come with a later update.
-Fixed: from the fourth match in one sitting on, giant letters could lie on the field like a shadow, and players on the sideline could wear another team's uniform.
+2026.12.30
+Field editor: the Team editor has a new page, "Fields". Paint over the field a school already has, or make a new one: end zones, turf color, mowing stripes, lines, numbers, sidelines, text, logos and your own pictures.
+Look at it from above or from the stands. "Grass over it" hides old marks. Fields go into the same export file as your other changes.
+An FCS school's own field shows only in a Dynasty with that school. North Dakota State, Missouri State and FIU share the field of another school; the editor says whose.
