@@ -1,6 +1,7 @@
 // The "Controls" window of the launcher: which button of the player's controller, and which key, is which button of the game. Included by
 // launcher.cpp. It writes ncaa14_data\controls.txt, which the game reads (runtime_latest\controls.cpp), also while it runs.
 #include "../runtime_latest/controls.h"
+#include "../runtime_latest/dualsense.h"
 
 namespace
 {
@@ -13,7 +14,7 @@ namespace
     int g_ask = -1;                             // the cell that waits for a button or key; -1: none
     uint32_t g_rest = 0;                        // what was already pressed then: counts after it was let go
     ULONGLONG g_askUntil = 0;
-    bool g_padThere = false;
+    bool g_padThere = false, g_sony = false;    // a controller is connected; and it is a DualSense: its buttons have other names
 
     // how the rows stand in the window: two columns, buttons left, sticks and D-pad right
     const int kRows[2][12] = {
@@ -102,6 +103,16 @@ namespace
             g_padThere = true;
             for (int c = 0; c < kCount; c++) if (controls::Down(s.pad, c)) down |= 1u << c;
         }
+        g_sony = false;
+        const bool xbox = g_padThere;
+        dualsense::Start();
+        for (int i = 0; i < dualsense::kMost; i++)
+        {
+            controls::Pad pad; uint32_t packet;
+            if (!dualsense::Read(i, pad, packet)) continue;
+            g_padThere = true; g_sony = !xbox;
+            for (int c = 0; c < kCount; c++) if (controls::Down(pad, c)) down |= 1u << c;
+        }
         return down;
     }
 
@@ -109,14 +120,16 @@ namespace
     {
         for (int i = 0; i < kCount; i++)
         {
-            SetDlgItemTextW(g_controls, ID_PADCELL + i, g_ask == ID_PADCELL + i ? L"Press..." : g_layout.pad[i] < 0 ? L"-" : kControls[g_layout.pad[i]].text);
+            SetDlgItemTextW(g_controls, ID_PADCELL + i, g_ask == ID_PADCELL + i ? L"Press..." : g_layout.pad[i] < 0 ? L"-" : g_sony ? dualsense::kNames[g_layout.pad[i]] : kControls[g_layout.pad[i]].text);
             SetDlgItemTextW(g_controls, ID_KEYCELL + i, g_ask == ID_KEYCELL + i ? L"Press..." : KeyName(g_layout.key[i]).c_str());
         }
         SendDlgItemMessageW(g_controls, ID_MENUS, BM_SETCHECK, g_layout.menus ? BST_CHECKED : BST_UNCHECKED, 0);
     }
     void ShowPad()
     {
-        const wchar_t* t = g_padThere ? L"Controller connected." : L"No controller found. Connect it to change its buttons.";
+        static bool sony = false;
+        if (sony != g_sony) { sony = g_sony; ShowCells(); }
+        const wchar_t* t = g_sony ? L"DualSense connected." : g_padThere ? L"Controller connected." : L"No controller found. Connect it to change its buttons.";
         wchar_t now[100] = {};
         GetDlgItemTextW(g_controls, ID_PADSTATE, now, 100);
         if (wcscmp(now, t)) { SetDlgItemTextW(g_controls, ID_PADSTATE, t); InvalidateRect(g_controls, nullptr, TRUE); }
@@ -233,7 +246,7 @@ namespace
             Add(L"BUTTON", L"Usual controls", WS_TABSTOP, ID_USUAL);
             Add(L"BUTTON", L"Cancel", WS_TABSTOP, IDCANCEL);
             Add(L"BUTTON", L"Save", WS_TABSTOP | BS_DEFPUSHBUTTON, ID_SAVE);
-            ControlsFonts(wnd); ControlsLayout(wnd); ShowCells(); PadDown(); ShowPad();
+            ControlsFonts(wnd); ControlsLayout(wnd); PadDown(); ShowCells(); ShowPad();
             SetTimer(wnd, 1, 30, nullptr);
             return 0;
         }

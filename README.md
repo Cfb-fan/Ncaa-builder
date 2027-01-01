@@ -72,6 +72,9 @@ The intro is `game\ncaa14_data\intro.vp6`. Delete it to have the game's own back
 
 ## Controls
 
+Xbox controllers and the PS5 DualSense work by cable and Bluetooth, with rumble. The DualSense needs no other program; if DS4Windows or Steam already turns it into
+an Xbox controller, the game uses that one.
+
 **Controls...** in the launcher shows every button of the game with yours beside it: click a box and press the button of your controller, or the
 key, you want to use. Your controller buttons count on the field; the menus, the play call and the pause menu keep the usual ones, because their
 pictures of buttons mean those (a box at the bottom changes that). Keys count everywhere. It also works while the game runs.

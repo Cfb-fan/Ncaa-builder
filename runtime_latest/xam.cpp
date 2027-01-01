@@ -11,6 +11,7 @@
 #include "bracket.h"
 #include "portal.h"
 #include "controls.h"
+#include "dualsense.h"
 #include "firstperson.h"
 #include "fcs_season.h"
 #include "render.h"
@@ -1035,7 +1036,7 @@ template <typename P> static void ApplyScriptAxes(P& pad, uint32_t sb)
 // NCAA_SCRIPTPAD=1: the presses of pad.txt go through the player's own controls, as a real controller's do
 static bool ScriptMapped() { static const bool on = getenv("NCAA_SCRIPTPAD") != nullptr; return on; }
 
-// ---------------------------------------------------------------- controllers (XInput on Windows)
+// ---------------------------------------------------------------- controllers (XInput on Windows, and the DualSense: dualsense.h)
 
 using HostPad = controls::Pad;
 #ifdef _WIN32
@@ -1058,13 +1059,59 @@ static void LoadXInput()
         }
 }
 
+// For tests while somebody plays: their controller is not for this copy (NCAA_PADS=1: it is after all)
+static bool NoPads() { return getenv("NCAA_QUIET") && !getenv("NCAA_PADS"); }
+struct XiState { DWORD packet; HostPad pad; };
+// Which DualSense is controller `index`, where no Xbox controller is; -1: none. Each keeps its place until it goes or an Xbox controller comes
+// there. Within its first seconds it still moves to a lower one that is asked for later, so the order of the game's questions does not matter.
+static std::atomic<bool> g_xbox[4];
+static int DualSenseAt(uint32_t index)
+{
+    using namespace std::chrono;
+    static std::mutex lock;
+    static struct { int at = -1; steady_clock::time_point since; } place[dualsense::kMost];
+    std::lock_guard guard(lock);
+    dualsense::Start();
+    const auto now = steady_clock::now();
+    bool there[dualsense::kMost], bluetooth[dualsense::kMost] = {};
+    int found = -1;
+    for (int i = 0; i < dualsense::kMost; i++)
+    {
+        HostPad pad; uint32_t packet;
+        there[i] = dualsense::Read(i, pad, packet, &bluetooth[i]);
+        if (!there[i] || (place[i].at >= 0 && g_xbox[place[i].at])) place[i].at = -1;
+        if (place[i].at == int(index)) found = i;
+    }
+    for (int i = 0; i < dualsense::kMost && found < 0; i++)
+        if (there[i] && (place[i].at < 0 || (place[i].at > int(index) && now - place[i].since < seconds(5))))
+        {
+            if (place[i].at < 0) place[i].since = now;
+            place[i].at = int(index);
+            found = i;
+            fprintf(stderr, "[input] DualSense by %s is controller %u\n", bluetooth[i] ? "Bluetooth" : "USB", index + 1);
+        }
+    return found;
+}
+// Controller `index` of the computer, whichever kind it is
+static bool RealPad(uint32_t index, XiState& st)
+{
+    const bool xbox = g_xiGet && g_xiGet(index, &st) == 0;
+    g_xbox[index] = xbox;
+    if (xbox) return true;
+    const int d = DualSenseAt(index);
+    uint32_t packet = 0;
+    if (d < 0 || !dualsense::Read(d, st.pad, packet)) return false;
+    st.packet = packet;
+    return true;
+}
+
 static bool ReadPadState(uint32_t index, uint32_t& packet, HostPad& pad)
 {
     LoadXInput();
     if (index > 3) return false;
-    struct { DWORD packet; HostPad pad; } st{};
-    static const bool quiet = getenv("NCAA_QUIET") != nullptr;      // for tests while somebody plays: their controller is not for this copy
-    if (!quiet && g_xiGet && g_xiGet(index, &st) == 0)
+    XiState st{};
+    static const bool quiet = NoPads();
+    if (!quiet && RealPad(index, st))
     {
         packet = st.packet;
         pad = controls::Map(index, st.pad, packet);
@@ -1276,11 +1323,13 @@ HOST_IMPORT(XamInputSetState)
     IMPL(XamInputSetState);
 #ifdef _WIN32
     LoadXInput();
-    if (g_xiSet && ctx.r3.u32 <= 3 && ctx.r5.u32)
+    static const bool quiet = NoPads();
+    if (ctx.r3.u32 <= 3 && ctx.r5.u32)
     {
         struct { WORD l, r; } v{ Load16(ctx.r5.u32), Load16(ctx.r5.u32 + 2) };
-        ctx.r3.u64 = g_xiSet(ctx.r3.u32, &v) == 0 ? 0 : X_ERROR_DEVICE_NOT_CONNECTED;
-        return;
+        if (g_xiSet && g_xiSet(ctx.r3.u32, &v) == 0) { ctx.r3.u64 = 0; return; }
+        const int d = quiet ? -1 : DualSenseAt(ctx.r3.u32);
+        if (d >= 0) { dualsense::Rumble(d, v.l, v.r); ctx.r3.u64 = 0; return; }
     }
 #endif
     ctx.r3.u64 = X_ERROR_DEVICE_NOT_CONNECTED;

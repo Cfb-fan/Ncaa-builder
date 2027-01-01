@@ -630,7 +630,7 @@ PPC_FUNC(sub_838B30B0)
     ctx.r3.u64 = db.In(0) != 0;
 }
 
-// Is the home team in its own stadium? If not, the field's code wants the bowl's paint as well. The FCS title game has none, so it gets the stadium's own field.
+// Is the home team in its own stadium? If not, the field's code wants the bowl's paint as well. The FCS title game and schools without a stadium have none, so they get the stadium's own field.
 namespace { thread_local bool g_field = false; }
 extern "C" PPC_FUNC(__imp__sub_8261C390);
 PPC_FUNC(sub_8261C390)
@@ -648,7 +648,14 @@ PPC_FUNC(sub_8295E638)
     db.Run("select 'GHTG' into %d and 'GATG' into %d from 'GINF'", { db.Out(0, NOBODY), db.Out(1, NOBODY) });
     const uint32_t home = db.In(0), away = db.In(1);
     db.Run("select count(*) into %d from 'SCHD' where 'SEWN' = %d and 'SGNM' = %d and 'GHTG' = %d and 'GATG' = %d", { db.Out(0, 0), fcs::FIRST_WEEK + 4, FCS_GAME + 4, home, away });
-    if (db.In(0)) ctx.r3.u64 = 1;
+    if (db.In(0)) { ctx.r3.u64 = 1; return; }
+    // nor is there paint for a school without a stadium (1023, most FCS ones) at home, unless the stadium has a bowl's
+    db.Run("select 'SGID' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, 0), home });
+    if (db.In(0) != 1023) return;
+    db.Run("select 'SGID' into %d from 'GINF'", { db.Out(0, 0) });
+    const uint32_t stadium = db.In(0);
+    db.Run("select count(*) into %d from 'BOWL' where 'SGID' = %d and 'SWPE' = %d and 'BIDX' < %d", { db.Out(0, 0), stadium, 1, FIRST[0].bidx });
+    if (!db.In(0)) ctx.r3.u64 = 1;
 }
 
 // --- the screens --------------------------------------------------------------------------------------------------------
