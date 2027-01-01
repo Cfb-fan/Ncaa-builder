@@ -8,6 +8,7 @@
 #include "fcs_season.h"
 #include "netreal.h"
 #include "portal.h"
+#include "fcs_career.h"
 #include "query.h"
 #include "render.h"
 #include <atomic>
@@ -611,6 +612,7 @@ PPC_FUNC(sub_82A33360)
     const uint32_t i = ctx.r3.u32;
     __imp__sub_82A33360(ctx, base);
     host::MenuFocus(ctx, base, g_scriptCall, i, ctx.r3.u32);
+    if (g_scriptCall) career::Number(ctx, base, (const char*)host::Ptr(g_scriptCall), i, ctx.r3.u32);
     if (g_scriptCall) ctx.r3.s64 = int32_t(portal::Number((const char*)host::Ptr(g_scriptCall), i, ctx.r3.u32));
     if (const uint32_t v = host::MenuNumber(ctx, base, g_scriptCall, i, ctx.r3.u32); v != ctx.r3.u32) ctx.r3.s64 = int32_t(v);
     if (l) fprintf(stderr, "[script]   %u: %d\n", i, ctx.r3.s32);

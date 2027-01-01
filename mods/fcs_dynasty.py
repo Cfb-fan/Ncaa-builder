@@ -126,7 +126,7 @@ def _stadium(db, tid, fact, name):
     if len(own) > room:
         own = own[:room].rsplit(' ', 1)[0]
     was = max(1, s.get(r, 'SCUL') or s.get(r, 'SCAP'))
-    for f, v in dict(SGID=sgid, SUID=sgid, SORD=max(s.get(k, 'SORD') for k in range(len(s.rows))) + 1, TDNA=name, SNAM=own, SCIT=fact['campus'][0][:s.fields['SCIT'][2] // 8],
+    for f, v in dict(SGID=sgid, SUID=sgid, SORD=max(s.get(k, 'SORD') for k in range(len(s.rows))) + 1, TDNA=name, SNAM=own, SCIT=fact['campus'][0][:s.fields['SCIT'][2] // 8], STAT=list(fcs_rosters.STATE).index(fact['campus'][1]),
                      SCAP=cap, SCUL=min(65535, cap), STNN='', FLID=code, **{f: round(s.get(r, f) * cap / was) for f in ('SCLL', 'SCML')}).items():
         s.set(i, f, v)
     return sgid

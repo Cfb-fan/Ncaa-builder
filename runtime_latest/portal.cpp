@@ -10,6 +10,7 @@
 //   CCID 60998 and 60999: the same for the school he goes to when this season is over
 #include "portal.h"
 #include "bracket.h"
+#include "fcs_career.h"
 #include "query.h"
 #include <algorithm>
 #include <atomic>
@@ -28,7 +29,7 @@ constexpr uint32_t ROAD_TO_GLORY = 20, SEASON_ROW = 61000, NEXT_ROW = 60998, NOB
 constexpr uint32_t PORTAL_PAGE = 75, CAREER_PAGE = 146, DIALOG = 386, CAREER_MENU = 163;      // the injury report and the formations' substitutions: Road to Glory has neither
 constexpr uint32_t REGULAR_WEEKS = 16, ALL_AMERICAN = 14;
 constexpr uint32_t PLAY = 0x59414C50, DCHT = 0x54484344;                    // tables, as the game's functions want them
-constexpr size_t OFFERS = 7;
+constexpr size_t OFFERS = 7, SMALL_OFFERS = 2;             // as many of them from the FCS, more if the others do not want him
 
 struct Player { uint32_t id = 65535, team = NOBODY, position = 0, rating = 0, year = 0, season = 0, week = 0; bool over = false; };
 struct Offer { uint32_t team = 0, deal = 0, bonus = 0; bool starter = false; };
@@ -86,9 +87,9 @@ uint32_t Hash(uint32_t a, uint32_t b, uint32_t c)
 uint32_t Deal(Db& db, uint32_t team, uint32_t position, uint32_t rating, bool starter)
 {
     static const double PLACE[] = { 1.6, 1.05, 0.5, 1.1, 0.8, 1.15, 0.85, 0.85, 0.85, 1.0, 1.1, 1.1, 1.0, 0.9, 0.9, 0.9, 1.05, 0.85, 0.85, 0.25, 0.2 };
-    db.Run("select 'TROV' into %d and 'TTYP' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, 75), db.Out(1, 0), team });
+    db.Run("select 'TROV' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, 75), team });
     double v = 15000 * std::pow(1.145, double(rating) - 65) * PLACE[position] * std::pow(1.05, double(db.In(0)) - 80);
-    if (db.In(1)) v *= 0.35;                            // FCS
+    if (career::IsFcs(team)) v *= 0.35;
     if (!starter) v *= 0.45;
     const double step = v >= 1e6 ? 25000 : v >= 1e5 ? 5000 : 500;
     return uint32_t(std::clamp(std::round(v / step) * step, 1000.0, 12e6));
@@ -262,7 +263,8 @@ bracket::Career CareerPage(Db& db, const Player& p)
     return c;
 }
 
-std::vector<Offer> Offers(Db& db, const Player& p)
+// next: the school he has chosen already
+std::vector<Offer> Offers(Db& db, const Player& p, uint32_t next_)
 {
     std::vector<uint32_t> teams;
     for (uint32_t next = 0; teams.size() < 200;)        // the FBS in the order of the numbers
@@ -278,34 +280,52 @@ std::vector<Offer> Offers(Db& db, const Player& p)
         if (t >= NOBODY) break;
         teams.push_back(t); next = t + 1;
     }
-    struct Choice { uint32_t team; int score; bool starter, keen; };
+    struct Choice { uint32_t team; int score; bool starter, keen, small; };
     std::vector<Choice> all;
     const uint32_t places = Starters(p.position);
-    for (uint32_t t : teams)
+    auto add = [&](uint32_t t, uint32_t better, bool small)
     {
-        if (t == p.team) continue;
-        db.Run("select count(*) into %d from 'PLAY' where 'TGID' = %d and 'PPOS' = %d and 'POVR' > %d and 'PYEA' < %d", { db.Out(0, 99), t, p.position, p.rating, SENIOR });
-        const uint32_t better = db.In(0);
-        if (better > places) continue;
+        if (better > places) return;
         db.Run("select 'TROV' into %d from 'TEAM' where 'TGID' = %d", { db.Out(0, 0), t });
         const uint32_t h = Hash(p.id * 8 + p.season, t, p.position);
         const bool starter = better < places;
-        all.push_back({ t, int(db.In(0)) + int(h >> 8) % 7, starter, h % 100 < (starter ? 45u : 20u) });
+        all.push_back({ t, int(db.In(0)) + int(h >> 8) % 7, starter, h % 100 < (starter ? 45u : 20u), small });
+    };
+    for (uint32_t t : teams)
+    {
+        if (t == p.team || career::IsFcs(t)) continue;
+        db.Run("select count(*) into %d from 'PLAY' where 'TGID' = %d and 'PPOS' = %d and 'POVR' > %d and 'PYEA' < %d", { db.Out(0, 99), t, p.position, p.rating, SENIOR });
+        add(t, db.In(0), false);
     }
+    const auto& schools = host::FcsSchools();           // the FCS: only the one he may be at has its players in the career; their seniors stay
+    const auto ratings = career::Ratings({ db.ctx, db.base }, p.position, SENIOR);
+    for (size_t i = 0; i < schools.size(); i++)
+        if (schools[i].team != p.team) add(schools[i].team, uint32_t(std::count_if(ratings[i].begin(), ratings[i].end(), [&](uint32_t r) { return r > p.rating; })), true);
     std::sort(all.begin(), all.end(), [](const Choice& a, const Choice& b) { return a.score != b.score ? a.score > b.score : a.team < b.team; });
     std::vector<Offer> offers;
     int benches = 0;
-    for (const bool keen : { true, false })
-        for (const Choice& c : all)
+    auto take = [&](const Choice& c)
         {
-            if (offers.size() >= OFFERS || c.keen != keen || (!c.starter && (!keen || ++benches > 2))) continue;
             Offer o;
             o.team = c.team; o.starter = c.starter;
             const uint32_t h = Hash(p.id * 8 + p.season, c.team, 1000), full = Deal(db, c.team, p.position, p.rating, c.starter), step = full >= 100000 ? 5000 : 500;
             o.deal = std::max(1000u, uint32_t(uint64_t(full) * (95 + h % 21) / 100) / step * step);
             o.bonus = std::min(4000000u, o.deal / 10 / 500 * 500);
             offers.push_back(o);
-        }
+        };
+    for (const Choice& c : all) if (c.team == next_) take(c);
+    auto fill = [&](bool small, size_t until)
+    {
+        for (const bool keen : { true, false })
+            for (const Choice& c : all)
+            {
+                if (offers.size() >= until || c.small != small || c.keen != keen || c.team == next_ || (!c.starter && (!keen || ++benches > 2))) continue;
+                take(c);
+            }
+    };
+    fill(false, schools.empty() ? OFFERS : OFFERS - SMALL_OFFERS);
+    fill(true, OFFERS);
+    fill(false, OFFERS);
     std::stable_sort(offers.begin(), offers.end(), [](const Offer& a, const Offer& b) { return a.deal > b.deal; });
     return offers;
 }
@@ -344,6 +364,7 @@ void OpenPortal(Db& db, const Player& p, bool popup)
             memset(db.base + db.out, 0, 64);
             db.Run("select 'CNAM' into $ from 'CONF' where 'CGID' = %d", { db.out, conference });
             l.conference.assign((const char*)db.base + db.out, strnlen((const char*)db.base + db.out, 32));
+            if (career::IsFcs(team)) l.conference = "FCS";
             l.role = starter ? "Starter" : "Backup";
             l.deal = Dollars(deal); l.bonus = bonus ? Dollars(bonus) : "-";
             page.lines.push_back(l);
@@ -351,7 +372,7 @@ void OpenPortal(Db& db, const Player& p, bool popup)
         const bool starter = Starter(db, p);
         line(p.team, Deal(db, p.team, p.position, p.rating, starter), 0, starter);
         page.lines[0].stay = true;
-        offers = Offers(db, p);
+        offers = Offers(db, p, next);
         for (const Offer& o : offers) line(o.team, o.deal, o.bonus, o.starter);
         for (size_t i = 0; i < offers.size(); i++) if (offers[i].team == next) page.chosen = page.focus = int(i) + 1;
         if (page.open && page.chosen < 0) page.chosen = 0;
@@ -529,6 +550,10 @@ PPC_FUNC(sub_829AE368)
         Looks v; for (int i = 0; i < 8; i++) v.push_back(db.In(i));
         return v;
     };
+    if (career::IsFcs(to) && !career::Exchange({ db.ctx, db.base }, to, 0)) { __imp__sub_829AE368(ctx, base); Forget(db, NEXT_ROW); return; }
+    // His new team mates are those of this season, and everybody is made a year older after this: the FCS schools' seniors stay, as they do
+    // at all the others of them, whose players never change.
+    if (career::IsFcs(to)) for (uint32_t year = 1; year <= SENIOR; year++) db.Run("update 'PLAY' set 'PYEA' = %d where 'TGID' = %d and 'PYEA' = %d", { year - 1, to, year });
     const Looks he = looks(p.id);
     const std::string name = PlayerName(db, p.id);
     bool there[70];
@@ -546,6 +571,8 @@ PPC_FUNC(sub_829AE368)
         db.Run("update 'PLAY' set 'PTYP' = %d where 'PGID' = %d", { 0, p.id });
         db.Run("delete from 'TRAN' where 'PGID' = %d", { p.id });
         Forget(db, NEXT_ROW);
+        if (career::IsFcs(to)) career::Exchange({ db.ctx, db.base }, 0, to);
+        if (career::IsFcs(p.team)) host::SetFcsSchool(p.team);
         return;
     }
     db.Run("delete from 'TRAN' where 'PGID' = %d", { now });
@@ -553,6 +580,7 @@ PPC_FUNC(sub_829AE368)
     db.Run("update 'LGPL' set 'TGID' = %d", { to });
     db.Run("update 'STTM' set 'CFUC' = %d where 'TGID' = %d", { 0, p.team });
     db.Run("update 'STTM' set 'CFUC' = %d where 'TGID' = %d", { 1, to });
+    if (career::IsFcs(p.team)) career::Exchange({ db.ctx, db.base }, 0, p.team);
     g_to = to; g_from = p.team;
     fprintf(stderr, "[portal] player %u of team %u is now %u of team %u\n", p.id, p.team, now, to);
 }

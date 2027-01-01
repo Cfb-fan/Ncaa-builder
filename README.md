@@ -41,7 +41,7 @@ You can choose several files at once.
 On top of Revamped the builder puts **the 2026 season**, which is part of this repository:
 
 - real 2026 rosters for every FBS and FCS team, the 2026 conferences and schedule, and rankings by the playoff committee
-- the new FBS teams, and all 128 FCS schools, playable in Play Now and in Dynasty
+- the new FBS teams, and all 128 FCS schools, playable in Play Now, Dynasty and Road to Glory
 - the 12-team playoff and the 24-team FCS playoff with their brackets, and an FCS Top 25
 - FCS schools can move up to the FBS
 
@@ -103,7 +103,7 @@ The **Fields** page paints football fields: end zones, turf, lines and numbers, 
 
 ## Transfer portal in Road to Glory
 
-When a season is over, up to seven schools make your player an offer: a deal for the season, a signing bonus, and whether you would start. The portal opens by
+When a season is over, up to seven schools, FCS schools among them, make your player an offer: a deal for the season, a signing bonus, and whether you would start. The portal opens by
 itself before the next season; it is also in **My Career > Transfer Portal**. You play at the new school right away, and your statistics and awards go with you.
 **My Career > Career & Earnings** shows every season with its school, statistics and money. The dollars are only in the game.
 

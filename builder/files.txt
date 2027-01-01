@@ -381,6 +381,8 @@ runtime_latest/compat/Windows.h
 runtime_latest/conferences.cpp
 runtime_latest/controls.cpp
 runtime_latest/controls.h
+runtime_latest/fcs_career.cpp
+runtime_latest/fcs_career.h
 runtime_latest/fcs_menu.cpp
 runtime_latest/fcs_season.cpp
 runtime_latest/fcs_season.h

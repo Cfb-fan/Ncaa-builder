@@ -8,6 +8,7 @@
 // They are also in the list "Add Team" of Custom Conferences: one can move up to the FBS. On that page it only takes a free place of the
 // conference (STTM); when the page is left, the Dynasty is made again with it as the full team, and it stays the one (see host::MovedUp).
 #include "host.h"
+#include "fcs_career.h"
 #include "query.h"
 #include "render.h"
 #include <chrono>
@@ -27,6 +28,7 @@ PPC_FUNC(sub_8328E690); PPC_FUNC(sub_8328ED18); PPC_FUNC(sub_829BB720); PPC_FUNC
 
 namespace
 {
+constexpr uint32_t COLLEGES = 172;                     // the wheel with the college choices of a Road to Glory
 constexpr uint32_t SETUP = 247, OFFER = 264, BUSY = 386, CONFERENCES = 179, BOWLS = 180;     // the menus' screens
 constexpr uint32_t GENERIC = 17;                        // the conference all FCS teams are in
 constexpr uint32_t CONTRACT = 1000000;                  // + 4 * team + position: the wheel's contracts
@@ -223,6 +225,9 @@ bool Again(Db& db, uint32_t school)
     return true;
 }
 
+// one of the two wheels is open that have all FCS schools (if one moved up, the Dynasty has no room for another)
+bool Wheel() { return (g_hiring && !g_up) || (g_screen == COLLEGES && !g_hiring && !host::FcsSchools().empty()); }
+
 bool Full(Db& db, uint32_t team)
 {
     db.Run("select count(*) into %d from 'CONT' where 'TGID' = %d", { db.Out(0, 0), team });
@@ -299,7 +304,7 @@ PPC_FUNC(sub_8289D178)
     const uint32_t table = ctx.r3.u32 + 608, most = ctx.r4.u32;
     PPCContext before = ctx;
     __imp__sub_8289D178(ctx, base);
-    if (!g_hiring || g_up) return;                      // (one of them moved up: there is no room for another)
+    if (!Wheel()) return;
     Db db(before, base);
     const uint32_t conference = db.text + 1200, user = conference + 16;
     strcpy((char*)host::Ptr(conference), "FCS");
@@ -323,7 +328,7 @@ thread_local uint32_t host::g_moreRows = 0;
 extern "C" PPC_FUNC(__imp__sub_828AA670);
 PPC_FUNC(sub_828AA670)
 {
-    host::g_moreRows = g_hiring ? MORE : 0;
+    host::g_moreRows = Wheel() ? MORE : 0;
     __imp__sub_828AA670(ctx, base);
     host::g_moreRows = 0;
 }
@@ -422,7 +427,7 @@ PPC_FUNC(sub_828D98F0)
     const uint32_t table = ctx.r3.u32 + 608;
     PPCContext before = ctx;
     __imp__sub_828D98F0(ctx, base);
-    if (!(g_hiring && !g_up) && !Editing()) return;
+    if (!Wheel() && !Editing()) return;
     Db db(before, base);
     const uint32_t name = db.text + 1200;
     strcpy((char*)host::Ptr(name), "FCS");
@@ -433,7 +438,7 @@ extern "C" PPC_FUNC(__imp__sub_8291D418);
 PPC_FUNC(sub_8291D418)
 {
     const uint32_t text = ctx.r4.u32, room = ctx.r5.u32;
-    const bool fcs = (g_hiring || Editing()) && ctx.r3.u32 == GENERIC && room > 3;
+    const bool fcs = ctx.r3.u32 == GENERIC && room > 3 && (g_hiring || Wheel() || Editing() || career::On({ ctx, base }));
     __imp__sub_8291D418(ctx, base);
     if (fcs) strcpy((char*)host::Ptr(text), "FCS");
 }
