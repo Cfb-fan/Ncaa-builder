@@ -1,2 +1,2 @@
-2027.01.01.2
-New: volumetric lighting. Light beams and haze under the stadium's lamps at night and in domes, and a soft glow from the sun by day. A checkbox in the launcher (on from the start) and F10 in the game turn it on or off.
+2027.01.01.3
+New: ray traced reflections. In the rain the field is now wet: the grass mirrors the players, the stands and the stadium's lamps. Helmets mirror the field and the players around them. A checkbox in the launcher (on from the start) and Shift+F9 in the game turn it on or off. It works without an RTX card.

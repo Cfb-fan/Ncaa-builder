@@ -90,6 +90,12 @@ Play calls, close-ups and replays look as usual. It is for one player at the con
 With **Volumetric lighting** ticked in the launcher (it is from the start), the air in the stadium catches the light: beams under the stadium's lamps at
 night and in domes, and a soft glow on the side of the sun by day. **F10** in the game turns it on or off. Untick it if the game is slow on an older graphics card.
 
+## Ray traced reflections
+
+With **Ray traced reflections** ticked in the launcher (it is from the start), helmets mirror the field and the players around them, and in the rain the
+grass gets wet: it mirrors players, stands and the stadium's lamps. **Shift+F9** in the game turns it on or off. This works on any DirectX 11 graphics card,
+no RTX needed. The rays search the picture itself, so things outside the picture can't be mirrored; helmets show the game's usual reflection there.
+
 ## Playing online
 
 One person hosts; everybody plays with their own game, made from their own disc, in the same version and

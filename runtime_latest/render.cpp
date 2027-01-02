@@ -24,6 +24,7 @@ void render::ToggleFps() {}
 void render::SetNotice(const std::string&) {}
 void render::ToggleAntiAliasing() {}
 void render::ToggleVolumetric() {}
+void render::ToggleReflections() {}
 void render::SetOverlay(const uint32_t*, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t) {}
 void render::FinishReadbacks() {}
 
@@ -34,6 +35,7 @@ void render::FinishReadbacks() {}
 #include <d3d11_1.h>
 #include <d3dcompiler.h>
 #include "volumetric.h"
+#include "reflections.h"
 
 #include <condition_variable>
 #include <deque>
@@ -74,6 +76,7 @@ namespace
     // Anti-aliasing (NCAA_AA=1, F8 in game): the picture is drawn twice as large again and averaged down when shown, which
     // smooths everything (the crowd, nets and wires too), unlike MSAA. 1440p can only afford 4 x 720 lines.
     const float g_outScale = ReadScale();
+    std::atomic<bool> g_reflections{ getenv("NCAA_REFLECTIONS") && atoi(getenv("NCAA_REFLECTIONS")) != 0 }; // ray traced reflections (reflections.h), Shift+F9 in game
     std::atomic<bool> g_volumetric{ getenv("NCAA_VOLUMETRIC") && atoi(getenv("NCAA_VOLUMETRIC")) != 0 }; // light in the air (volumetric.h), F10 in game
     std::atomic<bool> g_antiAlias{ getenv("NCAA_AA") && atoi(getenv("NCAA_AA")) != 0 };
     // Above 60 fps (NCAA_HZ) the card has half the time: anti-aliasing then starts at 1.5 x the output size instead of 2 and
@@ -1448,7 +1451,7 @@ float4 dps(P i) : SV_Target
         g_pair = on;
         if (on)
         {
-            g_other.scale = Flag("volpair") ? g_scale : WantedScale(!g_antiAlias); // ("pair volpair": with and without volumetric light instead)
+            g_other.scale = Flag("volpair") || Flag("refpair") ? g_scale : WantedScale(!g_antiAlias); // ("pair volpair": with and without volumetric light instead)
             for (auto& [address, r] : g_resolved) // the pictures made while loading are only made once: share them
                 if (r.scale == 1.0f && r.tex && r.frame + 2 < g_frame)
                 {
@@ -1893,9 +1896,16 @@ float4 dps(P i) : SV_Target
             }
             char name[64];
             snprintf(name, sizeof(name), "%s_%016llX", type ? "ps" : "vs", (unsigned long long)hash);
+            std::string plain;                          // the game's own text, if ours doesn't compile
+            if (const int slot = type ? reflections::CubeSlot(hash) : -1; slot >= 0 && c.info.ok)
+            {
+                plain = c.info.hlsl;
+                if (!reflections::Patch(c.info.hlsl, slot)) { plain.clear(); fprintf(stderr, "[reflections] shader %016llX is not as expected\n", (unsigned long long)hash); }
+            }
             if (c.info.ok) c.shader = static_cast<S*>(TakeReady(ShaderFile(c.info.hlsl, type ? "ps_5_0" : "vs_5_0", name)));
             const bool ready = c.shader != nullptr;
             ID3DBlob* blob = c.info.ok && !ready ? Compile(c.info.hlsl, type ? "ps_5_0" : "vs_5_0", name) : nullptr;
+            if (!blob && !ready && !plain.empty()) { c.info.hlsl = plain; blob = Compile(plain, "ps_5_0", name); }
             HRESULT hr = ready ? S_OK : E_FAIL;
             if (blob)
             {
@@ -2574,6 +2584,90 @@ namespace
         if (static uint32_t told = 0; told != corners) { told = corners; fprintf(stderr, "[volumetric] %u lamps in %zu places\n", corners / 4, g_lamps.size()); }
     }
 
+    // ---- ray traced reflections (reflections.h)
+    struct Camera { float right[4], up[4], back[4], lens[4], clip[4][4]; };
+    bool ReadCamera(Camera& c)                      // from the game's shared vertex constants
+    {
+        auto V = [](uint32_t i, int k) { return AsFloat(Reg(0x4000 + i * 4 + k)); };
+        for (int k = 0; k < 4; k++) { c.right[k] = V(176, k); c.up[k] = V(177, k); c.back[k] = V(178, k); for (int i = 0; i < 4; i++) c.clip[i][k] = V(156 + i, k); }
+        c.lens[0] = V(160, 0); c.lens[1] = V(161, 1); c.lens[2] = V(162, 2); c.lens[3] = V(163, 2);
+        return V(162, 3) == -1 && c.lens[0] > 0 && c.lens[1] > 0 && c.lens[2] < -0.9f && c.lens[3] < 0;
+    }
+    reflections::History& SceneHistory() { static reflections::History h(g_compile); return h; }
+    uint64_t g_rainFrame = 0;                           // when the last drops fell
+    float g_rain = 1;                                   // how hard: 1 = the game's heavy rain
+    void SeeRain(uint32_t corners)
+    {
+        static uint32_t sum = 0; static uint64_t at = 0;
+        if (g_secondOfPair) return;
+        if (at != g_frame) { if (sum) g_rain = std::clamp(sum / 24000.0f, 0.0f, 1.0f); sum = 0; at = g_frame; }
+        sum += corners; g_rainFrame = g_frame + 1;
+    }
+    Camera g_sceneCamera; uint64_t g_sceneFrame = 0;    // what SceneHistory holds, and since when
+    bool WantReflections() { return g_reflections != (Flag("refpair") && g_secondOfPair); }
+
+    void KeepScene()
+    {
+        Resolved *color = nullptr, *depth = nullptr;
+        for (uint32_t slot = 0; slot < 2; slot++)
+        {
+            uint32_t fc[6]; for (int k = 0; k < 6; k++) fc[k] = Reg(0x4800 + slot * 6 + k);
+            if (Resolved* r = ResolvedFor(xenos::ParseTextureFetch(fc)); r && r->w == 1280 && r->h == 720) (r->depth ? depth : color) = r;
+        }
+        Camera c;
+        if (!color || !depth || !ReadCamera(c)) return;
+        g_gpuTimer.Note("before reflections");
+        if (SceneHistory().Keep(g_dev, g_ctx, color->srv, depth->srv, c.lens)) { g_sceneCamera = c; g_sceneFrame = g_frame + 1; }
+        g_gpuTimer.Note("reflections: keep the scene");
+        if (g_sceneFrame != g_frame + 1 || !WantReflections()) return;
+
+        // the wet field: ten seconds after the last drop it counts as dry
+        if (!Flag("wet") && !(g_rainFrame && g_frame + 1 - g_rainFrame < 600)) return;
+        reflections::WetConstants w{};
+        memcpy(w.ray.right, c.right, 16); memcpy(w.ray.up, c.up, 16); memcpy(w.ray.back, c.back, 16); memcpy(w.ray.lens, c.lens, 16); memcpy(w.ray.old, c.clip, 64);
+        w.ray.size[2] = 1; w.ray.size[3] = Flag("refshow");
+        float tune[4] = { 1.5f, 0.045f, 1.4f, 0.07f };
+        if (size_t at = g_flags.find("wetk:"); at != std::string::npos) sscanf(g_flags.c_str() + at + 5, "%f:%f:%f:%f", tune, tune + 1, tune + 2, tune + 3);   // tests: how wet, roughness, lamps, their width
+        w.wet[0] = tune[0] * (0.6f + 0.4f * g_rain); w.wet[1] = tune[1]; w.wet[3] = tune[3];
+        if (g_lampFrame && g_frame + 1 - g_lampFrame < 4 && g_lampColor[0] + g_lampColor[1] + g_lampColor[2] > 0.05f)
+        {
+            const size_t n = std::min<size_t>(g_lamps.size(), volumetric::kLamps);
+            w.wet[2] = float(n);
+            for (size_t i = 0; i < n; i++) { memcpy(w.lamp[i], g_lamps[i].place, 12); w.lamp[i][3] = g_lamps[i].power / g_lamps[0].power; }
+            for (int k = 0; k < 3; k++) w.lampColor[k] = g_lampColor[k] * tune[2];
+        }
+        D3D11_TEXTURE2D_DESC d; color->tex->GetDesc(&d);
+        static reflections::WetField field(g_compile);
+        if (static bool told = false; !told) { told = true; fprintf(stderr, "[reflections] wet field, rain %.2f, %g lamps (%.2f %.2f %.2f)\n", g_rain, w.wet[2], w.lampColor[0], w.lampColor[1], w.lampColor[2]); }
+        if (field.Draw(g_dev, g_ctx, SceneHistory().srv, depth->srv, color->rtv, d.Width, d.Height, w)) color->version++;
+        g_gpuTimer.Note("reflections: wet field");
+    }
+
+    // Before a draw whose shader follows reflected rays
+    void BindReflections(bool mainView)             // (not the stadium's video board, which is a smaller picture from elsewhere)
+    {
+        static ID3D11Buffer* buffer = nullptr;
+        if (!buffer) { D3D11_BUFFER_DESC bd{ sizeof(reflections::Constants), D3D11_USAGE_DEFAULT, D3D11_BIND_CONSTANT_BUFFER, 0, 0, 0 }; g_dev->CreateBuffer(&bd, nullptr, &buffer); }
+        reflections::Constants k{}; Camera c;
+        if (mainView && WantReflections() && g_sceneFrame && g_frame + 1 - g_sceneFrame <= 2 && ReadCamera(c))
+        {
+            // after a cut the last picture shows something else
+            float moved = 0, turned = 0;
+            for (const auto& [a, b] : { std::pair{ c.right, g_sceneCamera.right }, std::pair{ c.up, g_sceneCamera.up }, std::pair{ c.back, g_sceneCamera.back } }) moved += (a[3] - b[3]) * (a[3] - b[3]), turned += a[2] * b[2];
+            if (moved < 9 && turned > 0.95f)
+            {
+                memcpy(k.right, c.right, 16); memcpy(k.up, c.up, 16); memcpy(k.back, c.back, 16); memcpy(k.lens, c.lens, 16); memcpy(k.old, g_sceneCamera.clip, 64);
+                k.size[0] = 1.0f / Scaled(1280, g_scale); k.size[1] = 1.0f / Scaled(720, g_scale); k.size[2] = 1.5f; k.size[3] = Flag("refshow");
+                if (size_t at = g_flags.find("refgain:"); at != std::string::npos) sscanf(g_flags.c_str() + at + 8, "%f", &k.size[2]);      // tests
+                static bool told = false; if (!told) { told = true; fprintf(stderr, "[reflections] first rays\n"); }
+            }
+        }
+        static reflections::Constants last{}; static bool filled = false;
+        if (!filled || memcmp(&last, &k, sizeof k)) { last = k; filled = true; g_ctx->UpdateSubresource(buffer, 0, nullptr, &k, 0, 0); }
+        g_ctx->PSSetConstantBuffers(5, 1, &buffer);
+        ID3D11ShaderResourceView* srv = SceneHistory().srv; g_ctx->PSSetShaderResources(60, 1, &srv);
+    }
+
     // The scene is finished and its depth copied; the draw that comes next reads both.
     void LightTheAir()
     {
@@ -2696,6 +2790,8 @@ static void DrawOnce(uint32_t initiator, uint32_t indexBase, uint32_t indexSize,
     if (!BuildIndices(initiator, indexBase, indexSize, imm, immCount, indices, topology, gs)) { g_stNoPrim++; if (g_trace) fprintf(g_trace, "#%u skipped prim=%u count=%u\n", g_traceDraw++, initiator & 0x3F, initiator >> 16); return; }
 
     if (vsHash == kLampVs) SeeLamps(initiator >> 16);
+    if (psHash == reflections::kRainPs) SeeRain(initiator >> 16);
+    if (psHash == kToneMapPs && (g_reflections || Flag("refpair"))) KeepScene();
     if (psHash == kToneMapPs && g_volumetric != (Flag("volpair") && g_secondOfPair)) LightTheAir();
 
     // ---- render targets
@@ -3038,6 +3134,7 @@ static void DrawOnce(uint32_t initiator, uint32_t indexBase, uint32_t indexSize,
     g_ctx->PSSetShader(ps->shader, nullptr, 0);
     if (g_ctx1) g_ctx1->PSSetConstantBuffers1(0, 2, cbs, cbFirst, cbCount); else g_ctx->PSSetConstantBuffers(0, 2, cbs);
     if (maxTex) g_ctx->PSSetShaderResources(16, maxTex, textures), g_ctx->PSSetSamplers(0, 16, samplers);
+    if (reflections::CubeSlot(psHash) >= 0) BindReflections(pitch == 1280);
     ID3D11Query* stats = nullptr;
     if (g_trace && !g_traceRing)
     {
@@ -3045,7 +3142,9 @@ static void DrawOnce(uint32_t initiator, uint32_t indexBase, uint32_t indexSize,
         g_dev->CreateQuery(&qd, &stats);
         g_ctx->Begin(stats);
     }
+    if (reflections::CubeSlot(psHash) >= 0) g_gpuTimer.Note("before helmets");
     { render::Cost cost(render::CostDraw); g_ctx->DrawIndexed(UINT(indices.size()), 0, 0); }
+    if (reflections::CubeSlot(psHash) >= 0) g_gpuTimer.Note("helmets");
     g_stDrawn++;
     // debug: flags.txt "hunt": after every draw into a 1280-wide target, read a 16x9 grid of pixels and log (once per
     // shader pair) the first draw that turns a grid pixel saturated yellow/green (G > 0.5, B < 0.1 G)
@@ -3395,6 +3494,7 @@ void render::SetOverlay(const uint32_t* pixels, uint32_t width, uint32_t height,
 
 void render::ToggleAntiAliasing() { g_antiAlias = !g_antiAlias; }
 void render::ToggleVolumetric() { g_volumetric = !g_volumetric; }
+void render::ToggleReflections() { g_reflections = !g_reflections; }
 
 void render::SetNotice(const std::string& text) { std::lock_guard<std::mutex> lock(g_noticeLock); g_notice = text; }
 void render::ToggleFps()

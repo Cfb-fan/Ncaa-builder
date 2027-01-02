@@ -168,7 +168,7 @@ static LRESULT CALLBACK WndProc(HWND h, UINT msg, WPARAM w, LPARAM l)
         if (w == VK_F10 && !(l & (1 << 30))) { if (GetKeyState(VK_SHIFT) < 0) host::ProfileReport(); else render::ToggleVolumetric(); } // F10: light in the air; with Shift: write the CPU profile
         if (w == VK_F7 && !(l & (1 << 30))) firstperson::Toggle(); // F7: first person
         if (w == VK_F8 && !(l & (1 << 30))) render::ToggleAntiAliasing(); // F8: anti-aliasing
-        if (w == VK_F9 && !(l & (1 << 30))) render::ToggleFps(); // F9: frame-rate counter
+        if (w == VK_F9 && !(l & (1 << 30))) { if (GetKeyState(VK_SHIFT) < 0) render::ToggleReflections(); else render::ToggleFps(); } // F9: frame-rate counter; with Shift: ray traced reflections
         if (w < 256) { g_keys[w] = true; g_keyDownAt[w] = int64_t(GetTickCount64()); }
         if (w == VK_F10) return 0; // (or Windows opens the window's menu, which takes the next key)
         break;
