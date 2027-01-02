@@ -31,7 +31,7 @@ struct Constants
     float lampColor[4];                 // .w: seconds
     float sunAt[4];                     // the sun on the picture (uv), how much of it is in view, aspect ratio
     float size[4];                      // of the small picture, and of one pixel of it
-    uint32_t lamps, shade, pad[2];
+    uint32_t lamps, shade; float most, pad;       // most: the haze comes near this brightness, but never gets past it
     Lamp lamp[kLamps];
 };
 struct Scene
@@ -42,7 +42,7 @@ struct Scene
 inline const char* const kCode = R"(
 cbuffer Volume : register(b0)
 {
-    float4 Right, Up, Back, Lens, Sun, SunColor, LampColor, SunAt, Size; uint Lamps, Shade; uint2 Pad;
+    float4 Right, Up, Back, Lens, Sun, SunColor, LampColor, SunAt, Size; uint Lamps, Shade; float Most, Pad;
     struct { float3 place; float power; float3 aim; float seed; } Lamp[24];
 };
 Texture2D<float4> Depth : register(t0); Texture2D<float4> Color : register(t1); Texture2D<float4> ShadeMap : register(t2); Texture2D<float4> Haze : register(t3);
@@ -136,7 +136,9 @@ float4 add(P i) : SV_Target
         float w = (x ? f.x : 1 - f.x) * (y ? f.y : 1 - f.y) * (0.002f + saturate(1 - abs(min(h.a, kFar) - min(own, kFar)) / (0.08f * own + 0.5f))) + 1e-5f;
         sum += float4(h.rgb * w, w);
     }
-    return float4(sum.rgb / sum.a, 0);
+    float3 light = sum.rgb / sum.a;
+    light *= Most / (Most + max(light.r, max(light.g, light.b)));                       // (right beside the lamps it would be a white wall)
+    return float4(all(light >= 0) ? min(light, 8) : 0, 0);                              // (no such thing as NaN may reach the picture: the blur of the glare would spread it)
 }
 )";
 
@@ -228,8 +230,17 @@ inline std::vector<Lamp> Gather(const std::vector<float>& corners)
     for (size_t i = 0; i + 32 <= corners.size(); i += 32)
     {
         const float* q = &corners[i];
+        // The game's list has room for more lamps than it holds. Behind the last one lie zeros or whatever was in that memory before, in each of its two
+        // buffers something else, so taking those for lamps made the light jump from frame to frame.
+        bool real = true;
+        for (int c = 0; c < 4 && real; c++)
+        {
+            const float* v = q + c * 8; const float m = sqrtf(v[4] * v[4] + v[5] * v[5] + v[6] * v[6]);
+            real = fabsf(v[7] - 1) < 0.001f && fabsf(v[0]) < 400 && fabsf(v[2]) < 400 && v[1] > -5 && v[1] < 200 && m > 0.05f && m < 1.5f &&     // (false for NaN, too)
+                   fabsf(v[0] - q[0]) < 20 && fabsf(v[1] - q[1]) < 20 && fabsf(v[2] - q[2]) < 20;
+        }
+        if (!real) continue;
         const float n = sqrtf(q[4] * q[4] + q[5] * q[5] + q[6] * q[6]);
-        if (!(n > 1e-4f) || !std::isfinite(q[0] + q[1] + q[2])) continue;
         const float aim[3] = { -q[4] / n, -q[5] / n, -q[6] / n };
         if (q[1] < 8 || aim[1] > 0.1f) continue;         // (one stadium has some on the ground, shining up)
         Lamp* best = nullptr; float closest = 15 * 15;

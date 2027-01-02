@@ -230,7 +230,8 @@ float4 lay(P i) : SV_Target
     if (RfSize.w > 0) return float4(sum.rgb, 1);
     float puddle = lerp(0.35f, 1, smoothstep(0.25f, 0.75f, Noise(p.xz * 0.35f) * 0.6f + Noise(p.xz * 1.3f) * 0.4f));
     float shine = min(0.08f + 0.92f * pow(saturate(1 + v.y), 5), 0.38f) * puddle * Wt.x * ground;
-    return float4(sum.rgb * shine, shine * sum.a * 0.6f + 0.03f * Wt.x * ground);      // (the grass keeps most of its own light: a dark stand in the mirror must not make it black)
+    if (!all(sum >= 0)) discard;
+    return float4(min(sum.rgb, 8) * shine, shine * sum.a * 0.6f + 0.03f * Wt.x * ground);      // (the grass keeps most of its own light: a dark stand in the mirror must not make it black)
 }
 )";
 

@@ -2581,7 +2581,19 @@ namespace
         std::vector<float> q(bytes / 4);
         for (size_t i = 0; i < q.size(); i++) { uint32_t v; memcpy(&v, p + 4 * i, 4); v = __builtin_bswap32(v); memcpy(&q[i], &v, 4); }
         g_lamps = volumetric::Gather(q);
-        if (static uint32_t told = 0; told != corners) { told = corners; fprintf(stderr, "[volumetric] %u lamps in %zu places\n", corners / 4, g_lamps.size()); }
+        if (static uint32_t told = 0; told != corners) { told = corners; float n = 0; for (const auto& l : g_lamps) n += l.power; fprintf(stderr, "[volumetric] %g lamps in %zu places\n", n, g_lamps.size()); }
+    }
+
+    // Do the lamps shine? By day the game draws them in black. In some scenes at night it leaves them out for a while: then they still do, as long as the
+    // light of the match (direction and colour, c204 and c205) is the one they were last seen in. Otherwise the air would flash in the light of the "sun".
+    bool LampsLit()
+    {
+        static float with[6]; float now[6];
+        for (int k = 0; k < 3; k++) { now[k] = AsFloat(Reg(0x4000 + 204 * 4 + k)); now[3 + k] = AsFloat(Reg(0x4000 + 205 * 4 + k)); }
+        if (!g_lampFrame || g_lamps.empty() || !(g_lampColor[0] + g_lampColor[1] + g_lampColor[2] > 0.05f)) return false;
+        if (g_frame + 1 - g_lampFrame < 4) { memcpy(with, now, sizeof with); return true; }
+        for (int k = 0; k < 6; k++) if (!(fabsf(with[k] - now[k]) < 0.002f)) return false;
+        return true;
     }
 
     // ---- ray traced reflections (reflections.h)
@@ -2629,7 +2641,7 @@ namespace
         float tune[4] = { 1.5f, 0.045f, 1.4f, 0.07f };
         if (size_t at = g_flags.find("wetk:"); at != std::string::npos) sscanf(g_flags.c_str() + at + 5, "%f:%f:%f:%f", tune, tune + 1, tune + 2, tune + 3);   // tests: how wet, roughness, lamps, their width
         w.wet[0] = tune[0] * (0.6f + 0.4f * g_rain); w.wet[1] = tune[1]; w.wet[3] = tune[3];
-        if (g_lampFrame && g_frame + 1 - g_lampFrame < 4 && g_lampColor[0] + g_lampColor[1] + g_lampColor[2] > 0.05f)
+        if (LampsLit())
         {
             const size_t n = std::min<size_t>(g_lamps.size(), volumetric::kLamps);
             w.wet[2] = float(n);
@@ -2692,7 +2704,7 @@ namespace
         float tune[3] = { 1, 1, 1 };
         if (size_t at = g_flags.find("vol:"); at != std::string::npos) sscanf(g_flags.c_str() + at + 4, "%f:%f:%f", tune, tune + 1, tune + 2);    // tests: haze, sun, lamps
         static const auto start = std::chrono::steady_clock::now();
-        const bool lamps = g_lampFrame && g_frame + 1 - g_lampFrame < 4 && !g_lamps.empty() && g_lampColor[0] + g_lampColor[1] + g_lampColor[2] > 0.05f;   // (by day they are drawn in black)
+        const bool lamps = LampsLit();
         if (lamps)
         {
             c.lamps = uint32_t(std::min<size_t>(g_lamps.size(), volumetric::kLamps));
@@ -2726,6 +2738,8 @@ namespace
             }
         }
         c.sunColor[3] = 0.0022f * tune[0];
+        c.most = 0.5f;
+        if (size_t at = g_flags.find("volmost:"); at != std::string::npos) sscanf(g_flags.c_str() + at + 8, "%f", &c.most);          // tests
         c.lampColor[3] = std::chrono::duration<float>(std::chrono::steady_clock::now() - start).count();
         D3D11_TEXTURE2D_DESC d; color->tex->GetDesc(&d);
         static volumetric::Pass pass(g_compile);
