@@ -1,3 +1,2 @@
-2027.01.01.1
-Fixed: the field was blank in bowls, kickoff games and other games at a neutral site.
-Fixed: games at UNLV were white with a grey field in Road to Glory careers that started in high school. Careers already begun are fixed too.
+2027.01.01.2
+New: volumetric lighting. Light beams and haze under the stadium's lamps at night and in domes, and a soft glow from the sun by day. A checkbox in the launcher (on from the start) and F10 in the game turn it on or off.

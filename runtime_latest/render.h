@@ -27,6 +27,7 @@ namespace render
     void ToggleFps();
     void SetNotice(const std::string& text); // a line of text over the picture; empty = none
     void ToggleAntiAliasing();
+    void ToggleVolumetric();
     // a finished picture (BGRX) to show in place of the game's, faded in and out; null takes it away. From any thread.
     void SetOverlay(const uint32_t* pixels, uint32_t width, uint32_t height, uint32_t left = 0, uint32_t top = 0, uint32_t pageWidth = 0, uint32_t pageHeight = 0);
     // write pending resolve read-backs to guest memory: call before anything that tells the CPU how far the GPU got

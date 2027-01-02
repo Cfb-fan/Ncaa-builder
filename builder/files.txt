@@ -416,6 +416,7 @@ runtime_latest/threads.cpp
 runtime_latest/thunk_overrides.cpp
 runtime_latest/tunnel.cpp
 runtime_latest/tunnel.h
+runtime_latest/volumetric.h
 runtime_latest/xam.cpp
 runtime_latest/xenos.cpp
 runtime_latest/xenos.h

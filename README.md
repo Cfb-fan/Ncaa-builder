@@ -85,6 +85,11 @@ Tick **First person** in the launcher, or press **F7** in the game, and plays ar
 downfield, a runner where he runs, and when you switch players the view glides over to the new one. Up on the left stick is then where you look.
 Play calls, close-ups and replays look as usual. It is for one player at the controls: with two on one PC, and in online matches, the usual camera stays.
 
+## Volumetric lighting
+
+With **Volumetric lighting** ticked in the launcher (it is from the start), the air in the stadium catches the light: beams under the stadium's lamps at
+night and in domes, and a soft glow on the side of the sun by day. **F10** in the game turns it on or off. Untick it if the game is slow on an older graphics card.
+
 ## Playing online
 
 One person hosts; everybody plays with their own game, made from their own disc, in the same version and

@@ -23,6 +23,7 @@ void render::RequestDump() {}
 void render::ToggleFps() {}
 void render::SetNotice(const std::string&) {}
 void render::ToggleAntiAliasing() {}
+void render::ToggleVolumetric() {}
 void render::SetOverlay(const uint32_t*, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t) {}
 void render::FinishReadbacks() {}
 
@@ -32,6 +33,7 @@ void render::FinishReadbacks() {}
 #include <immintrin.h>
 #include <d3d11_1.h>
 #include <d3dcompiler.h>
+#include "volumetric.h"
 
 #include <condition_variable>
 #include <deque>
@@ -72,6 +74,7 @@ namespace
     // Anti-aliasing (NCAA_AA=1, F8 in game): the picture is drawn twice as large again and averaged down when shown, which
     // smooths everything (the crowd, nets and wires too), unlike MSAA. 1440p can only afford 4 x 720 lines.
     const float g_outScale = ReadScale();
+    std::atomic<bool> g_volumetric{ getenv("NCAA_VOLUMETRIC") && atoi(getenv("NCAA_VOLUMETRIC")) != 0 }; // light in the air (volumetric.h), F10 in game
     std::atomic<bool> g_antiAlias{ getenv("NCAA_AA") && atoi(getenv("NCAA_AA")) != 0 };
     // Above 60 fps (NCAA_HZ) the card has half the time: anti-aliasing then starts at 1.5 x the output size instead of 2 and
     // gives way in steps while the card cannot keep up (AdaptScale).
@@ -1432,7 +1435,7 @@ float4 dps(P i) : SV_Target
         std::vector<Resolved> spare; std::vector<TileOwner> tiles = std::vector<TileOwner>(kEdramTiles);
         ColorTarget* mainRt = nullptr; float scale = 1.0f; uint64_t tileGen = 1;
     } g_other;
-    bool g_pair = false;
+    bool g_pair = false, g_secondOfPair = false;
     void SwapSurfaces()
     {
         std::swap(g_colors, g_other.colors); std::swap(g_depths, g_other.depths); std::swap(g_resolved, g_other.resolved);
@@ -1445,9 +1448,9 @@ float4 dps(P i) : SV_Target
         g_pair = on;
         if (on)
         {
-            g_other.scale = WantedScale(!g_antiAlias);
+            g_other.scale = Flag("volpair") ? g_scale : WantedScale(!g_antiAlias); // ("pair volpair": with and without volumetric light instead)
             for (auto& [address, r] : g_resolved) // the pictures made while loading are only made once: share them
-                if (r.scale == 1.0f && r.tex)
+                if (r.scale == 1.0f && r.tex && r.frame + 2 < g_frame)
                 {
                     Resolved c = r; c.packed = nullptr; c.packedSrv = nullptr; c.packedRtv = nullptr; c.parts.clear();
                     c.tex->AddRef(); c.srv->AddRef(); c.rtv->AddRef();
@@ -2540,9 +2543,109 @@ void render::Draw(uint32_t initiator, uint32_t indexBase, uint32_t indexSize, co
 {
     DrawOnce(initiator, indexBase, indexSize, imm, immCount, vsHash, vsCode, psHash, psCode);
     if (!g_pair) return;
-    SwapSurfaces();
+    SwapSurfaces(); g_secondOfPair = true;
     DrawOnce(initiator, indexBase, indexSize, imm, immCount, vsHash, vsCode, psHash, psCode);
-    SwapSurfaces();
+    SwapSurfaces(); g_secondOfPair = false;
+}
+
+// ---- volumetric lighting (volumetric.h)
+namespace
+{
+    constexpr uint64_t kLampVs = 0xBBDCDEEDDCEA647Bull, kToneMapPs = 0x609EE2429A8687BDull, kFieldPs = 0x8A082AAF1E4789CBull;
+    std::vector<volumetric::Lamp> g_lamps; float g_lampColor[3];
+    uint64_t g_lampFrame = 0;                       // when the game last drew its lamps
+    ID3D11ShaderResourceView* g_fieldShade = nullptr;
+
+    // The game draws the glare of its stadium's lamps: remember where they are. (several times per frame, the same ones)
+    void SeeLamps(uint32_t corners)
+    {
+        static uint64_t seen = 0;
+        const uint32_t a = Reg(0x4800 + 95 * 2) & 0x1FFFFFFC, bytes = corners * 32;
+        if (g_lampFrame == g_frame + 1 || !a || !corners || corners > 8192 || a + bytes > 0x20000000u) return;
+        g_lampFrame = g_frame + 1;
+        for (int k = 0; k < 3; k++) g_lampColor[k] = AsFloat(Reg(0x4000 + 4 * 4 + k));
+        const uint8_t* p = host::Ptr(PhysToVirt(a));
+        const uint64_t h = HashBytes(p, bytes) ^ a;
+        if (h == seen) return;
+        seen = h;
+        std::vector<float> q(bytes / 4);
+        for (size_t i = 0; i < q.size(); i++) { uint32_t v; memcpy(&v, p + 4 * i, 4); v = __builtin_bswap32(v); memcpy(&q[i], &v, 4); }
+        g_lamps = volumetric::Gather(q);
+        if (static uint32_t told = 0; told != corners) { told = corners; fprintf(stderr, "[volumetric] %u lamps in %zu places\n", corners / 4, g_lamps.size()); }
+    }
+
+    // The scene is finished and its depth copied; the draw that comes next reads both.
+    void LightTheAir()
+    {
+        Resolved *color = nullptr, *depth = nullptr;
+        for (uint32_t slot = 0; slot < 2; slot++)
+        {
+            uint32_t fc[6]; for (int k = 0; k < 6; k++) fc[k] = Reg(0x4800 + slot * 6 + k);
+            const xenos::TextureInfo t = xenos::ParseTextureFetch(fc);
+            if (Resolved* r = ResolvedFor(t); r && r->w == 1280 && r->h == 720) (r->depth ? depth : color) = r;
+        }
+        auto V = [](uint32_t i, int k) { return AsFloat(Reg(0x4000 + i * 4 + k)); };    // the game's shared vertex constants
+        volumetric::Constants c{};
+        for (int k = 0; k < 4; k++) { c.right[k] = V(176, k); c.up[k] = V(177, k); c.back[k] = V(178, k); }
+        c.lens[0] = V(160, 0); c.lens[1] = V(161, 1); c.lens[2] = V(162, 2); c.lens[3] = V(163, 2);
+        if (!color || !depth || V(162, 3) != -1 || !(c.lens[0] > 0) || !(c.lens[1] > 0) || !(c.lens[2] < -0.9f) || !(c.lens[3] < 0))
+        {
+            static int told = 0;
+            if (told++ < 5) fprintf(stderr, "[volumetric] nothing done: colour %d depth %d lens %g %g %g %g %g\n", color != nullptr, depth != nullptr, c.lens[0], c.lens[1], c.lens[2], c.lens[3], V(162, 3));
+            return;
+        }
+
+        float tune[3] = { 1, 1, 1 };
+        if (size_t at = g_flags.find("vol:"); at != std::string::npos) sscanf(g_flags.c_str() + at + 4, "%f:%f:%f", tune, tune + 1, tune + 2);    // tests: haze, sun, lamps
+        static const auto start = std::chrono::steady_clock::now();
+        const bool lamps = g_lampFrame && g_frame + 1 - g_lampFrame < 4 && !g_lamps.empty() && g_lampColor[0] + g_lampColor[1] + g_lampColor[2] > 0.05f;   // (by day they are drawn in black)
+        if (lamps)
+        {
+            c.lamps = uint32_t(std::min<size_t>(g_lamps.size(), volumetric::kLamps));
+            for (uint32_t i = 0; i < c.lamps; i++) c.lamp[i] = g_lamps[i];
+            // How much of it reaches the air over midfield: under a roof the lamps hang much nearer, and the same strength would be fog
+            float middle = 0; for (const auto& l : g_lamps) middle += l.power / (l.place[0] * l.place[0] + (l.place[1] - 20) * (l.place[1] - 20) + l.place[2] * l.place[2] + 300);
+            const float each = std::clamp(powf(0.0083f / std::max(middle, 1e-5f), 0.8f), 0.1f, 1.5f);      // (0.0083: Falcon Stadium)
+            if (static size_t told = 0; told != g_lamps.size()) { told = g_lamps.size(); fprintf(stderr, "[volumetric] light over midfield %.4f, strength %.2f\n", middle, each); }
+            for (int k = 0; k < 3; k++) c.lampColor[k] = g_lampColor[k] * tune[2] * 120 * each;
+        }
+        else
+        {
+            const float n = sqrtf(V(204, 0) * V(204, 0) + V(204, 1) * V(204, 1) + V(204, 2) * V(204, 2));
+            if (!(n > 0.9f && n < 1.1f) || V(204, 1) < 0.02f) return;
+            for (int k = 0; k < 3; k++) { c.sun[k] = V(204, k) / n; c.sunColor[k] = V(205, k); }
+            if (size_t at = g_flags.find("volsun:"); at != std::string::npos)       // tests: the sun somewhere else
+            {
+                float d[3] = { 0, 1, 0 }; sscanf(g_flags.c_str() + at + 7, "%f:%f:%f", d, d + 1, d + 2);
+                const float m = std::max(1e-3f, sqrtf(d[0] * d[0] + d[1] * d[1] + d[2] * d[2]));
+                for (int k = 0; k < 3; k++) c.sun[k] = d[k] / m;
+            }
+            c.sun[3] = tune[1] * std::clamp(V(207, 0), 0.0f, 6.0f) * 0.026f;
+            // where the sun is on the picture
+            const float x = c.sun[0] * c.right[0] + c.sun[1] * c.up[0] + c.sun[2] * c.back[0], y = c.sun[0] * c.right[1] + c.sun[1] * c.up[1] + c.sun[2] * c.back[1],
+                        z = -(c.sun[0] * c.right[2] + c.sun[1] * c.up[2] + c.sun[2] * c.back[2]);
+            if (z > 0.05f)
+            {
+                c.sunAt[0] = (x / z * c.lens[0] + 1) / 2; c.sunAt[1] = (1 - y / z * c.lens[1]) / 2;
+                const float out = std::max(fabsf(c.sunAt[0] - 0.5f), fabsf(c.sunAt[1] - 0.5f)) - 0.5f;
+                c.sunAt[2] = std::clamp(1 - out / 0.5f, 0.0f, 1.0f); c.sunAt[3] = c.lens[1] / c.lens[0];
+            }
+        }
+        c.sunColor[3] = 0.0022f * tune[0];
+        c.lampColor[3] = std::chrono::duration<float>(std::chrono::steady_clock::now() - start).count();
+        D3D11_TEXTURE2D_DESC d; color->tex->GetDesc(&d);
+        static volumetric::Pass pass(g_compile);
+        static uint64_t said = 0;
+        if (g_frame > said + 600)
+        {
+            said = g_frame;
+            fprintf(stderr, "[volumetric] %u lights (%.2f %.2f %.2f), sun %.2f from (%.2f %.2f %.2f) colour (%.2f %.2f %.2f), shade %d; c204.w %.3f c205.w %.3f c207 (%.3f %.3f %.3f %.3f)\n", c.lamps, g_lampColor[0], g_lampColor[1], g_lampColor[2],
+                c.sun[3], c.sun[0], c.sun[1], c.sun[2], c.sunColor[0], c.sunColor[1], c.sunColor[2], g_fieldShade != nullptr, V(204, 3), V(205, 3), V(207, 0), V(207, 1), V(207, 2), V(207, 3));
+        }
+        g_gpuTimer.Note("before volumetric light");
+        if (pass.Draw(g_dev, g_ctx, { depth->srv, color->srv, color->rtv, d.Width, d.Height, g_fieldShade }, c)) color->version++;
+        g_gpuTimer.Note("volumetric light");
+    }
 }
 
 static void DrawOnce(uint32_t initiator, uint32_t indexBase, uint32_t indexSize, const uint32_t* imm, uint32_t immCount,
@@ -2591,6 +2694,9 @@ static void DrawOnce(uint32_t initiator, uint32_t indexBase, uint32_t indexSize,
     D3D11_PRIMITIVE_TOPOLOGY topology;
     ID3D11GeometryShader* gs;
     if (!BuildIndices(initiator, indexBase, indexSize, imm, immCount, indices, topology, gs)) { g_stNoPrim++; if (g_trace) fprintf(g_trace, "#%u skipped prim=%u count=%u\n", g_traceDraw++, initiator & 0x3F, initiator >> 16); return; }
+
+    if (vsHash == kLampVs) SeeLamps(initiator >> 16);
+    if (psHash == kToneMapPs && g_volumetric != (Flag("volpair") && g_secondOfPair)) LightTheAir();
 
     // ---- render targets
     ID3D11RenderTargetView* rtvs[4] = {};
@@ -2903,6 +3009,8 @@ static void DrawOnce(uint32_t initiator, uint32_t indexBase, uint32_t indexSize,
     };
     bindTextures(vs->info.textureSlots);
     bindTextures(ps->info.textureSlots);
+    if (psHash == kFieldPs && textures[2] && textures[2] != g_white && textures[2] != g_fieldShade)
+    { textures[2]->AddRef(); if (g_fieldShade) g_fieldShade->Release(); g_fieldShade = textures[2]; }
     {
         static SysConstants lastSys;
         static bool haveLastSys = false;
@@ -3286,6 +3394,7 @@ void render::SetOverlay(const uint32_t* pixels, uint32_t width, uint32_t height,
 }
 
 void render::ToggleAntiAliasing() { g_antiAlias = !g_antiAlias; }
+void render::ToggleVolumetric() { g_volumetric = !g_volumetric; }
 
 void render::SetNotice(const std::string& text) { std::lock_guard<std::mutex> lock(g_noticeLock); g_notice = text; }
 void render::ToggleFps()
