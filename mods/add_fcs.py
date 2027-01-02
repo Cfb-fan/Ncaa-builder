@@ -469,6 +469,8 @@ def main(folder, out=None, only=None):
         if e['z'] > 400_000 or not e['flag'] & 1:
             continue
         d = ig.read(e['key'])
+        if b'<selectionChoice Name="D1AAMW"' in d:
+            continue        # a list of choices holds 255 names at most, those past that are never found; the game gives a school that is missing the generic one (field.cpp)
         if b'Name="D1AAMW"' in d and e['key'] != mw:
             ig.put(e['key'], clone_choices(d.decode('latin1'), 'D1AAMW', codes).encode('latin1'), e['key'])
     for pack in PACKS.values():
